@@ -3,6 +3,7 @@
  "unit": "EUR/MWh",
  "timezone": "CET/CEST",
  "sources": [
+  "Bundesnetzagentur | SMARD.de (CC BY 4.0)",
   "Bundesnetzagentur | SMARD.de via api.energy-charts.info (CC BY 4.0)"
  ],
  "zones": [
@@ -211,6 +212,40 @@
    }
   },
   {
+   "zone": "IE(SEM)",
+   "zoneName": "Ireland (SEM)",
+   "country": "Ireland",
+   "averageEurMwh": 212.41,
+   "minEurMwh": 163.75,
+   "minTimeCet": "2026-10-12T23:00",
+   "maxEurMwh": 322.23,
+   "maxTimeCet": "2026-10-12T10:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-12T14:00",
+    "averageEurMwh": 175.24,
+    "endCet": "2026-10-12T17:00"
+   }
+  },
+  {
+   "zone": "IT-North",
+   "zoneName": "Italy North",
+   "country": "Italy",
+   "averageEurMwh": 233.33,
+   "minEurMwh": 185.23,
+   "minTimeCet": "2026-10-12T12:45",
+   "maxEurMwh": 336.76,
+   "maxTimeCet": "2026-10-12T08:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-12T11:30",
+    "averageEurMwh": 193.57,
+    "endCet": "2026-10-12T14:30"
+   }
+  },
+  {
    "zone": "NL",
    "zoneName": "Netherlands",
    "country": "Netherlands",
@@ -333,17 +368,17 @@
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 151.76,
-   "minEurMwh": 0,
-   "minTimeCet": "2026-10-12T15:00",
-   "maxEurMwh": 273.01,
-   "maxTimeCet": "2026-10-12T20:00",
+   "averageEurMwh": 153.71,
+   "minEurMwh": 1.96,
+   "minTimeCet": "2026-10-12T16:00",
+   "maxEurMwh": 272.44,
+   "maxTimeCet": "2026-10-12T21:15",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-12T13:00",
-    "averageEurMwh": 0.04,
-    "endCet": "2026-10-12T16:00"
+    "startCet": "2026-10-12T14:15",
+    "averageEurMwh": 11.53,
+    "endCet": "2026-10-12T17:15"
    }
   },
   {
