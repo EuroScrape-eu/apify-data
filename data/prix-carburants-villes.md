@@ -9,12 +9,12 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 |---|---|---|---|---|---|---|
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,388 | 65 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,348 | 30 ct | 1,990 | 1,990 |
-| Lyon | 2,239 | 145, Rue Anatole France, Villeurbanne | 2,359 | 31 ct | 1,990 | 1,990 |
+| Lyon | 2,239 | 145, Rue Anatole France, Villeurbanne | 2,368 | 31 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,327 | 25 ct | 1,990 | 2,258 |
 | Nice | 2,249 | 456 Boulevard Du Mercantour - Quartier Saint Isidore, Nice | 2,330 | 32 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,289 | 22 ct | 1,990 | 1,990 |
-| Montpellier | 2,249 | Ecoparc Departemental Cd.112, Saint-Aunes | 2,355 | 25 ct | 1,990 | 1,990 |
-| Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,515 | 67 ct | 1,990 | 1,990 |
+| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,293 | 22 ct | 1,990 | 1,990 |
+| Montpellier | 2,249 | Ecoparc Departemental Cd.112, Saint-Aunes | 2,359 | 25 ct | 1,990 | 1,990 |
+| Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,515 | 67 ct | 1,990 | 2,389 |
 | Bordeaux | 2,249 | Centre Commercial Grand Tour, Sainte-Eulalie | 2,322 | 31 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 331 Rue Charles Saint-Venant, Ronchin | 2,309 | 42 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,296 | 23 ct | 1,990 | 1,990 |
@@ -23,10 +23,10 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,302 | 35 ct | 1,990 | 1,990 |
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,307 | 24 ct | 1,990 | 1,990 |
 | Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,355 | 28 ct | 1,990 | 1,990 |
-| Dijon | 2,250 | 170 Route De Langres, Dijon | 2,359 | 20 ct | 1,990 | 2,272 |
-| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,329 | 56 ct | 1,990 | 1,990 |
+| Dijon | 2,250 | 170 Route De Langres, Dijon | 2,349 | 20 ct | 1,990 | 1,990 |
+| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,329 | 56 ct | 2,139 | 2,235 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,339 | 29 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | Fontchenille, Gerzat | 2,307 | 26 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,250 | Fontchenille, Gerzat | 2,309 | 26 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
