@@ -1,32 +1,32 @@
 ---
 lang: fr
 ---
-# Carburant le moins cher aujourd'hui dans 20 villes de France (11 octobre 2026)
+# Carburant le moins cher aujourd'hui dans 20 villes de France (12 octobre 2026)
 
-Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 11 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
+Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 12 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,389 | 65 ct | 1,990 | 1,990 |
-| Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,348 | 30 ct | 1,990 | 1,990 |
-| Lyon | 2,239 | 145, Rue Anatole France, Villeurbanne | 2,368 | 31 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 98 Avenue Tolosane, Ramonville Saint Agne | 2,339 | 25 ct | 1,990 | 2,258 |
-| Nice | 2,249 | 456 Boulevard Du Mercantour - Quartier Saint Isidore, Nice | 2,336 | 32 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,293 | 22 ct | 1,990 | 1,990 |
+| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,391 | 65 ct | 1,990 | 1,990 |
+| Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,355 | 30 ct | 1,990 | 1,990 |
+| Lyon | 2,239 | 145, Rue Anatole France, Villeurbanne | 2,375 | 31 ct | 1,990 | 1,990 |
+| Toulouse | 2,250 | 65 Route D Agde, Toulouse | 2,364 | 25 ct | 1,990 | 2,215 |
+| Nice | 2,249 | 456 Boulevard Du Mercantour - Quartier Saint Isidore, Nice | 2,330 | 32 ct | 1,990 | 1,990 |
+| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,299 | 22 ct | 1,990 | 1,990 |
 | Montpellier | 2,249 | Ecoparc Departemental Cd.112, Saint-Aunes | 2,359 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,520 | 67 ct | 1,990 | 2,389 |
-| Bordeaux | 2,249 | Centre Commercial Grand Tour, Sainte-Eulalie | 2,329 | 31 ct | 1,990 | 1,990 |
+| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,341 | 30 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 331 Rue Charles Saint-Venant, Ronchin | 2,309 | 42 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,296 | 23 ct | 1,990 | 1,990 |
-| Reims | 2,250 | 12, Avenue Brebant, Reims | 2,350 | 55 ct | 1,990 | 2,239 |
+| Reims | 2,250 | 12, Avenue Brebant, Reims | 2,359 | 55 ct | 1,990 | 2,239 |
 | Saint-Étienne | 2,250 | 35 Rue Holtzer, Unieux | 2,299 | 25 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,302 | 35 ct | 1,990 | 1,990 |
-| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,307 | 24 ct | 1,990 | 1,990 |
-| Grenoble | 2,250 | Rn 87, Meylan | 2,355 | 28 ct | 1,990 | 2,217 |
-| Dijon | 2,250 | 88 Boulevard De Troyes, Talant | 2,349 | 20 ct | 1,990 | 2,272 |
-| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,329 | 56 ct | 2,139 | 2,235 |
+| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,334 | 35 ct | 1,990 | 1,990 |
+| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,321 | 24 ct | 1,990 | 1,990 |
+| Grenoble | 2,250 | Rn 87, Meylan | 2,381 | 28 ct | 1,990 | 2,217 |
+| Dijon | 2,250 | 88 Boulevard De Troyes, Talant | 2,359 | 20 ct | 1,990 | 1,990 |
+| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 56 ct | 2,139 | 2,235 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,339 | 29 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | Avenue Du Puy De Dome, Clermont-Ferrand | 2,313 | 26 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,309 | 26 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
