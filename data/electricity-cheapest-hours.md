@@ -3,7 +3,7 @@ lang: en
 ---
 # Cheapest electricity hours in Europe: day-ahead prices for 13 October 2026
 
-The three cheapest consecutive hours of electricity on 13 October 2026 in 25 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
+The three cheapest consecutive hours of electricity on 13 October 2026 in 26 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
 
 | Zone | Cheapest 3 hours | Average in that window | Day average | Lowest | Highest | Negative hours |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,8 @@ The three cheapest consecutive hours of electricity on 13 October 2026 in 25 Eur
 | Germany-Luxembourg (DE-LU) | 12:00–15:00 | 121 | 160 | 110 at 23:45 | 248 at 08:00 | 0 |
 | Greece (GR) | 02:45–05:45 | 199 | 227 | 175 at 15:00 | 288 at 07:15 | 0 |
 | Hungary (HU) | 11:15–14:15 | 166 | 223 | 152 at 14:00 | 293 at 07:15 | 0 |
-| Ireland (SEM) (IE(SEM)) | 00:00–03:00 | 101 | 130 | 94 at 00:00 | 209 at 08:00 | 0 |
+| Ireland (SEM) (IE(SEM)) | 13:00–16:00 | 97 | 157 | 94 at 00:00 | 298 at 21:00 | 0 |
+| Italy North (IT-North) | 11:45–14:45 | 190 | 225 | 170 at 13:00 | 314 at 08:00 | 0 |
 | Latvia (LV) | 01:45–04:45 | 170 | 226 | 124 at 22:45 | 400 at 15:15 | 0 |
 | Netherlands (NL) | 12:45–15:45 | 112 | 164 | 104 at 14:45 | 252 at 08:00 | 0 |
 | Norway Kristiansand (NO2) | 12:45–15:45 | 118 | 138 | 93 at 23:45 | 167 at 08:00 | 0 |
@@ -28,14 +29,14 @@ The three cheapest consecutive hours of electricity on 13 October 2026 in 25 Eur
 | Romania (RO) | 10:30–13:30 | 168 | 219 | 152 at 14:00 | 291 at 18:45 | 0 |
 | Slovakia (SK) | 10:30–13:30 | 165 | 224 | 152 at 14:00 | 322 at 20:30 | 0 |
 | Slovenia (SI) | 11:15–14:15 | 168 | 213 | 152 at 14:00 | 290 at 08:00 | 0 |
-| Spain (ES) | 13:30–16:30 | 32 | 167 | 25 at 15:00 | 269 at 20:00 | 0 |
+| Spain (ES) | 13:45–16:45 | 73 | 176 | 65 at 15:00 | 265 at 08:15 | 0 |
 | Sweden Stockholm (SE3) | 21:00–00:00 | 5.4 | 122 | 0 at 22:45 | 236 at 07:45 | 0.5 |
 | Sweden Malmö (SE4) | 21:00–00:00 | 59 | 150 | 5.3 at 23:45 | 260 at 08:00 | 0 |
 | Switzerland (CH) | 02:00–05:00 | 188 | 209 | 187 at 03:00 | 231 at 08:00 | 0 |
 
 ## What stands out
 
-- In 16 of 25 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
+- In 18 of 26 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
 - Cheapest day on average: Finland (118 EUR/MWh). Most expensive: Bulgaria (227 EUR/MWh).
 - Negative prices: Sweden Stockholm.
 
