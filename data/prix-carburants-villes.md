@@ -10,23 +10,23 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,391 | 65 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,361 | 30 ct | 1,990 | 1,990 |
 | Lyon | 2,239 | 145, Rue Anatole France, Villeurbanne | 2,368 | 31 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,375 | 25 ct | 1,990 | 2,215 |
+| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,385 | 25 ct | 1,990 | 2,215 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,349 | 32 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,299 | 22 ct | 1,990 | 1,990 |
-| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,362 | 25 ct | 1,990 | 1,990 |
+| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,369 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,545 | 63 ct | 1,990 | 2,261 |
 | Bordeaux | 2,245 | Avenue Des Frères Robinson, Mérignac | 2,355 | 31 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 331 Rue Charles Saint-Venant, Ronchin | 2,309 | 42 ct | 1,990 | 1,990 |
-| Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,307 | 23 ct | 1,990 | 1,990 |
+| Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,315 | 24 ct | 1,990 | 1,990 |
 | Reims | 2,250 | 12, Avenue Brebant, Reims | 2,359 | 48 ct | 1,990 | 2,239 |
 | Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,299 | 25 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,352 | 35 ct | 1,990 | 1,990 |
+| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,359 | 35 ct | 1,990 | 1,990 |
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,321 | 24 ct | 1,990 | 1,990 |
-| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,381 | 28 ct | 1,990 | 1,990 |
+| Grenoble | 2,250 | Rn 87, Meylan | 2,381 | 29 ct | 1,990 | 1,990 |
 | Dijon | 2,250 | 88 Boulevard De Troyes, Talant | 2,377 | 20 ct | 2,145 | 2,285 |
 | Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 56 ct | 1,990 | 2,239 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,349 | 29 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,329 | 24 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,338 | 24 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
