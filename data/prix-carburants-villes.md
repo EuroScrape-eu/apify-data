@@ -9,7 +9,7 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 |---|---|---|---|---|---|---|
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,392 | 65 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,372 | 30 ct | 1,990 | 1,990 |
-| Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,368 | 31 ct | 1,990 | 1,990 |
+| Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,364 | 31 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,364 | 25 ct | 1,990 | 1,990 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,355 | 32 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,319 | 22 ct | 1,990 | 1,990 |
