@@ -1,36 +1,36 @@
 ---
 lang: fr
 ---
-# Carburant le moins cher aujourd'hui dans 20 villes de France (12 octobre 2026)
+# Carburant le moins cher aujourd'hui dans 20 villes de France (13 octobre 2026)
 
-Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 12 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
+Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 13 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,391 | 65 ct | 1,990 | 1,990 |
-| Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,361 | 30 ct | 1,990 | 1,990 |
-| Lyon | 2,239 | 145, Rue Anatole France, Villeurbanne | 2,368 | 31 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,385 | 25 ct | 1,990 | 2,245 |
+| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,392 | 65 ct | 1,990 | 1,990 |
+| Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,369 | 30 ct | 1,990 | 1,990 |
+| Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,364 | 31 ct | 1,990 | 1,990 |
+| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,369 | 25 ct | 1,990 | 2,245 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,349 | 32 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,299 | 22 ct | 1,990 | 1,990 |
-| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,375 | 25 ct | 1,990 | 1,990 |
+| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,367 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,545 | 63 ct | 1,990 | 2,261 |
 | Bordeaux | 2,245 | Avenue Des Frères Robinson, Mérignac | 2,355 | 31 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 331 Rue Charles Saint-Venant, Ronchin | 2,309 | 42 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,315 | 24 ct | 1,990 | 1,990 |
 | Reims | 2,250 | 12, Avenue Brebant, Reims | 2,359 | 48 ct | 1,990 | 1,990 |
-| Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,299 | 25 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | 715 Rte De La Seyne, Ollioules | 2,359 | 35 ct | 1,990 | 1,990 |
-| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,321 | 24 ct | 1,990 | 1,990 |
-| Grenoble | 2,250 | Rn 87, Meylan | 2,381 | 29 ct | 1,990 | 1,990 |
-| Dijon | 2,250 | 88 Boulevard De Troyes, Talant | 2,377 | 20 ct | 2,145 | 2,285 |
+| Saint-Étienne | 2,250 | 35 Rue Holtzer, Unieux | 2,299 | 25 ct | 1,990 | 1,990 |
+| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,352 | 35 ct | 1,990 | 1,990 |
+| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,327 | 24 ct | 1,990 | 1,990 |
+| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,370 | 29 ct | 1,990 | 1,990 |
+| Dijon | 2,250 | 88 Boulevard De Troyes, Talant | 2,369 | 20 ct | 1,990 | 1,990 |
 | Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 56 ct | 1,990 | 2,239 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,349 | 29 ct | 1,990 | 1,990 |
 | Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,338 | 24 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
-- Le gazole le moins cher du jour dans ces villes : 2,239 € le litre, autour de Lyon.
+- Le gazole le moins cher du jour dans ces villes : 2,240 € le litre, autour de Lyon.
 - Le plus grand écart entre stations d'un même secteur : 65 centimes par litre autour de Paris ; sur un plein de 50 litres, cela fait 32 €.
 
 ## Les mêmes chiffres pour votre ville
