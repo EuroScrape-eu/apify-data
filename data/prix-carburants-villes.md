@@ -8,23 +8,23 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,392 | 65 ct | 1,990 | 1,990 |
-| Marseille | 2,250 | Avenue Frederic Mistral, Marseille | 2,369 | 30 ct | 1,990 | 1,990 |
+| Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,372 | 30 ct | 1,990 | 1,990 |
 | Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,364 | 31 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,369 | 25 ct | 1,990 | 2,245 |
-| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,349 | 32 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,299 | 22 ct | 1,990 | 1,990 |
-| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,367 | 25 ct | 1,990 | 1,990 |
-| Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,545 | 63 ct | 1,990 | 2,261 |
-| Bordeaux | 2,245 | Avenue Des Frères Robinson, Mérignac | 2,355 | 31 ct | 1,990 | 1,990 |
-| Lille | 2,250 | 331 Rue Charles Saint-Venant, Ronchin | 2,309 | 42 ct | 1,990 | 1,990 |
-| Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,315 | 24 ct | 1,990 | 1,990 |
-| Reims | 2,250 | 12, Avenue Brebant, Reims | 2,359 | 48 ct | 1,990 | 1,990 |
-| Saint-Étienne | 2,250 | 35 Rue Holtzer, Unieux | 2,299 | 25 ct | 1,990 | 1,990 |
+| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,364 | 25 ct | 1,990 | 1,990 |
+| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,353 | 32 ct | 1,990 | 1,990 |
+| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,319 | 22 ct | 1,990 | 1,990 |
+| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,359 | 25 ct | 1,990 | 1,990 |
+| Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,545 | 63 ct | 1,990 | 2,289 |
+| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,350 | 30 ct | 1,990 | 1,990 |
+| Lille | 2,250 | 48 Avenue Gustave Delory, Roubaix | 2,309 | 42 ct | 1,990 | 1,990 |
+| Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,329 | 24 ct | 1,990 | 1,990 |
+| Reims | 2,250 | 252 Bis, Avenue Jean Jaures, Reims | 2,359 | 46 ct | 1,990 | 1,990 |
+| Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,336 | 25 ct | 1,990 | 1,990 |
 | Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,352 | 35 ct | 1,990 | 1,990 |
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,327 | 24 ct | 1,990 | 1,990 |
-| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,370 | 29 ct | 1,990 | 1,990 |
-| Dijon | 2,250 | 88 Boulevard De Troyes, Talant | 2,369 | 20 ct | 1,990 | 1,990 |
-| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 56 ct | 1,990 | 2,239 |
+| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,359 | 29 ct | 1,990 | 1,990 |
+| Dijon | 2,250 | 170 Route De Langres, Dijon | 2,369 | 20 ct | 1,990 | 1,990 |
+| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 56 ct | 1,990 | 1,990 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,349 | 29 ct | 1,990 | 1,990 |
 | Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,338 | 24 ct | 1,990 | 1,990 |
 
