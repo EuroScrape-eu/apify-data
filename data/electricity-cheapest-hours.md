@@ -9,24 +9,24 @@ The three cheapest consecutive hours of electricity on 13 October 2026 in 26 Eur
 |---|---|---|---|---|---|---|
 | Austria (AT) | 11:15–14:15 | 170 | 209 | 152 at 14:00 | 314 at 08:00 | 0 |
 | Belgium (BE) | 12:45–15:45 | 126 | 182 | 120 at 14:00 | 310 at 20:00 | 0 |
-| Bulgaria (BG) | 02:45–05:45 | 199 | 227 | 175 at 15:00 | 288 at 07:15 | 0 |
+| Bulgaria (BG) | 02:45–05:45 | 199 | 225 | 174 at 23:45 | 288 at 07:15 | 0 |
 | Croatia (HR) | 11:15–14:15 | 167 | 214 | 152 at 14:00 | 289 at 08:00 | 0 |
 | Czechia (CZ) | 11:45–14:45 | 131 | 169 | 97 at 21:45 | 274 at 19:00 | 0 |
 | Denmark West (DK1) | 13:30–16:30 | 114 | 140 | 90 at 23:45 | 193 at 08:00 | 0 |
 | Denmark East (DK2) | 21:00–00:00 | 117 | 157 | 91 at 23:45 | 258 at 08:00 | 0 |
-| Finland (FI) | 20:00–23:00 | 18 | 118 | 9.2 at 22:45 | 233 at 11:00 | 0 |
+| Finland (FI) | 21:00–00:00 | 12 | 113 | 6.2 at 23:30 | 233 at 11:00 | 0 |
 | France (FR) | 13:30–16:30 | 89 | 169 | 69 at 16:00 | 269 at 20:00 | 0 |
 | Germany-Luxembourg (DE-LU) | 12:00–15:00 | 121 | 160 | 110 at 23:45 | 248 at 08:00 | 0 |
-| Greece (GR) | 02:45–05:45 | 199 | 227 | 175 at 15:00 | 288 at 07:15 | 0 |
+| Greece (GR) | 02:45–05:45 | 199 | 225 | 174 at 23:45 | 288 at 07:15 | 0 |
 | Hungary (HU) | 11:15–14:15 | 166 | 223 | 152 at 14:00 | 293 at 07:15 | 0 |
 | Ireland (SEM) (IE(SEM)) | 13:00–16:00 | 97 | 157 | 94 at 00:00 | 298 at 21:00 | 0 |
 | Italy North (IT-North) | 11:45–14:45 | 190 | 225 | 170 at 13:00 | 314 at 08:00 | 0 |
-| Latvia (LV) | 01:45–04:45 | 170 | 226 | 124 at 22:45 | 400 at 15:15 | 0 |
+| Latvia (LV) | 21:00–00:00 | 148 | 221 | 97 at 23:45 | 400 at 15:15 | 0 |
 | Netherlands (NL) | 12:45–15:45 | 112 | 164 | 104 at 14:45 | 252 at 08:00 | 0 |
 | Norway Kristiansand (NO2) | 12:45–15:45 | 118 | 138 | 93 at 23:45 | 167 at 08:00 | 0 |
 | Poland (PL) | 10:15–13:15 | 115 | 181 | 97 at 23:45 | 379 at 19:00 | 0 |
-| Portugal (PT) | 13:15–16:15 | 34 | 169 | 25 at 15:00 | 269 at 20:00 | 0 |
-| Romania (RO) | 10:30–13:30 | 168 | 219 | 152 at 14:00 | 291 at 18:45 | 0 |
+| Portugal (PT) | 13:15–16:15 | 34 | 167 | 25 at 15:00 | 269 at 20:00 | 0 |
+| Romania (RO) | 10:30–13:30 | 168 | 218 | 152 at 14:00 | 291 at 18:45 | 0 |
 | Slovakia (SK) | 10:30–13:30 | 165 | 224 | 152 at 14:00 | 322 at 20:30 | 0 |
 | Slovenia (SI) | 11:15–14:15 | 168 | 213 | 152 at 14:00 | 290 at 08:00 | 0 |
 | Spain (ES) | 13:45–16:45 | 73 | 176 | 65 at 15:00 | 265 at 08:15 | 0 |
@@ -37,7 +37,7 @@ The three cheapest consecutive hours of electricity on 13 October 2026 in 26 Eur
 ## What stands out
 
 - In 18 of 26 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
-- Cheapest day on average: Finland (118 EUR/MWh). Most expensive: Bulgaria (227 EUR/MWh).
+- Cheapest day on average: Finland (113 EUR/MWh). Most expensive: Italy North (225 EUR/MWh).
 - Negative prices: Sweden Stockholm.
 
 ## Get these numbers yourself
