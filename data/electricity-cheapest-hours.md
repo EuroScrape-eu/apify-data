@@ -9,26 +9,26 @@ The three cheapest consecutive hours of electricity on 14 October 2026 in 17 Eur
 |---|---|---|---|---|---|---|
 | Austria (AT) | 01:30–04:30 | 178 | 223 | 157 at 03:00 | 343 at 08:00 | 0 |
 | Belgium (BE) | 12:30–15:30 | 104 | 198 | 88 at 13:45 | 323 at 09:00 | 0 |
-| Czechia (CZ) | 02:15–05:15 | 92 | 163 | 83 at 03:45 | 303 at 18:45 | 0 |
+| Bulgaria (BG) | 11:30–14:30 | 182 | 215 | 172 at 13:15 | 314 at 17:30 | 0 |
 | Denmark West (DK1) | 12:15–15:15 | 102 | 162 | 87 at 13:45 | 303 at 18:45 | 0 |
 | Denmark East (DK2) | 12:15–15:15 | 100 | 164 | 86 at 13:45 | 304 at 18:45 | 0 |
+| Estonia (EE) | 03:45–06:45 | 36 | 88 | 21 at 06:00 | 264 at 21:00 | 0 |
 | Finland (FI) | 00:15–03:15 | 5.9 | 29 | 5.3 at 01:45 | 47 at 13:45 | 0 |
 | France (FR) | 12:30–15:30 | 102 | 191 | 84 at 13:45 | 303 at 18:45 | 0 |
 | Germany-Luxembourg (DE-LU) | 12:15–15:15 | 102 | 179 | 88 at 13:45 | 303 at 18:45 | 0 |
-| Ireland (SEM) (IE(SEM)) | 12:00–15:00 | 101 | 170 | 96 at 14:00 | 243 at 08:00 | 0 |
+| Ireland (SEM) (IE(SEM)) | 13:00–16:00 | 101 | 175 | 96 at 14:00 | 243 at 08:00 | 0 |
+| Italy North (IT-North) | 12:30–15:30 | 184 | 230 | 167 at 12:45 | 343 at 08:00 | 0 |
 | Norway Kristiansand (NO2) | 12:15–15:15 | 106 | 141 | 95 at 13:45 | 178 at 19:15 | 0 |
-| Poland (PL) | 01:30–04:30 | 109 | 137 | 103 at 13:45 | 226 at 18:45 | 0 |
 | Portugal (PT) | 12:45–15:45 | 58 | 186 | 58 at 13:45 | 299 at 09:00 | 0 |
 | Slovenia (SI) | 12:30–15:30 | 180 | 222 | 167 at 12:45 | 316 at 08:00 | 0 |
-| Spain (ES) | 12:45–15:45 | 58 | 186 | 58 at 13:45 | 299 at 09:00 | 0 |
+| Spain (ES) | 13:00–16:00 | 84 | 199 | 80 at 14:15 | 299 at 19:45 | 0 |
 | Sweden Stockholm (SE3) | 00:00–03:00 | 4.8 | 66 | 3.8 at 01:00 | 136 at 18:00 | 0 |
 | Sweden Malmö (SE4) | 00:00–03:00 | 5.2 | 120 | 4.3 at 01:00 | 269 at 19:30 | 0 |
-| Switzerland (CH) | 12:00–15:00 | 186 | 216 | 185 at 13:00 | 292 at 19:00 | 0 |
 
 ## What stands out
 
-- In 11 of 17 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
-- Cheapest day on average: Finland (29 EUR/MWh). Most expensive: Austria (223 EUR/MWh).
+- In 12 of 17 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
+- Cheapest day on average: Finland (29 EUR/MWh). Most expensive: Italy North (230 EUR/MWh).
 - No zone has negative prices that day.
 
 ## Get these numbers yourself
