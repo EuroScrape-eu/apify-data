@@ -19,7 +19,7 @@
     "spreadCts": 65
    },
    "E10": {
-    "stations": 119,
+    "stations": 116,
     "cheapest": {
      "price": 1.99,
      "address": "60 AV DE STALINGRAD",
@@ -27,11 +27,11 @@
      "distanceKm": 8,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.215,
+    "median": 2.22,
     "spreadCts": 51.9
    },
    "SP98": {
-    "stations": 103,
+    "stations": 100,
     "cheapest": {
      "price": 1.99,
      "address": "60 AV DE STALINGRAD",
@@ -39,7 +39,7 @@
      "distanceKm": 8,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.388,
+    "median": 2.392,
     "spreadCts": 89
    }
   },
@@ -124,19 +124,19 @@
   {
    "ville": "Toulouse",
    "Gazole": {
-    "stations": 61,
+    "stations": 59,
     "cheapest": {
-     "price": 2.225,
-     "address": "328 Route de Saint-Simon",
-     "city": "Toulouse",
-     "distanceKm": 3.3,
-     "updatedAt": "2026-10-14T11:12:23"
+     "price": 2.25,
+     "address": "55 BOULEVARD DE SUISSE",
+     "city": "TOULOUSE",
+     "distanceKm": 2.3,
+     "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.355,
-    "spreadCts": 21.4
+    "median": 2.364,
+    "spreadCts": 18.9
    },
    "E10": {
-    "stations": 51,
+    "stations": 48,
     "cheapest": {
      "price": 1.99,
      "address": "55 BOULEVARD DE SUISSE",
@@ -148,7 +148,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 44,
+    "stations": 42,
     "cheapest": {
      "price": 1.99,
      "address": "43 AVENUE DES AEROSTIERS",
@@ -156,7 +156,7 @@
      "distanceKm": 3.7,
      "updatedAt": "2026-10-14T12:13:18"
     },
-    "median": 2.319,
+    "median": 2.32,
     "spreadCts": 40.9
    }
   },
@@ -175,7 +175,7 @@
     "spreadCts": 31.7
    },
    "E10": {
-    "stations": 34,
+    "stations": 33,
     "cheapest": {
      "price": 1.99,
      "address": "93 ROUTE DE TURIN RN 204",
@@ -187,7 +187,7 @@
     "spreadCts": 47
    },
    "SP98": {
-    "stations": 31,
+    "stations": 30,
     "cheapest": {
      "price": 1.99,
      "address": "217 PROMENADE DES ANGLAIS",
@@ -195,7 +195,7 @@
      "distanceKm": 3,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.306,
+    "median": 2.329,
     "spreadCts": 55
    }
   },
@@ -226,7 +226,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 37,
+    "stations": 36,
     "cheapest": {
      "price": 1.99,
      "address": "RUE BAUCHE THIRAUD - ROCADE SUD",
@@ -234,14 +234,14 @@
      "distanceKm": 6.5,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.245,
+    "median": 2.248,
     "spreadCts": 46.9
    }
   },
   {
    "ville": "Montpellier",
    "Gazole": {
-    "stations": 45,
+    "stations": 44,
     "cheapest": {
      "price": 2.25,
      "address": "A9 - AIRE DE FABREGUES NORD",
@@ -249,11 +249,11 @@
      "distanceKm": 9.9,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.359,
+    "median": 2.362,
     "spreadCts": 24.9
    },
    "E10": {
-    "stations": 39,
+    "stations": 38,
     "cheapest": {
      "price": 1.99,
      "address": "A9 - AIRE DE FABREGUES NORD",
@@ -261,11 +261,11 @@
      "distanceKm": 9.9,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.179,
+    "median": 2.188,
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 35,
+    "stations": 34,
     "cheapest": {
      "price": 1.99,
      "address": "A9 - AIRE DE FABREGUES NORD",
@@ -273,47 +273,47 @@
      "distanceKm": 9.9,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.297,
+    "median": 2.299,
     "spreadCts": 40.9
    }
   },
   {
    "ville": "Strasbourg",
    "Gazole": {
-    "stations": 27,
+    "stations": 26,
     "cheapest": {
-     "price": 2.25,
-     "address": "RN 4 - ROUTE DE SAVERNE",
-     "city": "WOLFISHEIM",
-     "distanceKm": 8,
-     "updatedAt": "2026-10-14T16:14:28"
+     "price": 2.465,
+     "address": "Rue d'Eckbolsheim",
+     "city": "LINGOLSHEIM",
+     "distanceKm": 4.7,
+     "updatedAt": "2026-10-14T09:59:24"
     },
-    "median": 2.532,
-    "spreadCts": 62.6
+    "median": 2.541,
+    "spreadCts": 41.1
    },
    "E10": {
-    "stations": 21,
+    "stations": 20,
     "cheapest": {
-     "price": 2.259,
-     "address": "Rue de Paris",
-     "city": "Reichstett",
-     "distanceKm": 8.9,
-     "updatedAt": "2026-10-13T17:49:03"
+     "price": 2.26,
+     "address": "1 Boulevard des Enseignes",
+     "city": "Mundolsheim",
+     "distanceKm": 9.3,
+     "updatedAt": "2026-10-14T13:11:44"
     },
-    "median": 2.339,
-    "spreadCts": 24.2
+    "median": 2.36,
+    "spreadCts": 24.1
    },
    "SP98": {
     "stations": 23,
     "cheapest": {
-     "price": 2.359,
-     "address": "Rue de Paris",
-     "city": "Reichstett",
-     "distanceKm": 8.9,
-     "updatedAt": "2026-10-13T17:49:03"
+     "price": 2.36,
+     "address": "1 Boulevard des Enseignes",
+     "city": "Mundolsheim",
+     "distanceKm": 9.3,
+     "updatedAt": "2026-10-14T13:11:44"
     },
-    "median": 2.459,
-    "spreadCts": 23.1
+    "median": 2.46,
+    "spreadCts": 23
    }
   },
   {
@@ -331,7 +331,7 @@
     "spreadCts": 30.5
    },
    "E10": {
-    "stations": 55,
+    "stations": 53,
     "cheapest": {
      "price": 1.99,
      "address": "RN230- AIRE DE LORMONT SENS BAYONNE-PARIS",
@@ -339,11 +339,11 @@
      "distanceKm": 7,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.169,
+    "median": 2.171,
     "spreadCts": 32.9
    },
    "SP98": {
-    "stations": 43,
+    "stations": 44,
     "cheapest": {
      "price": 1.99,
      "address": "RN230- AIRE DE LORMONT SENS BAYONNE-PARIS",
@@ -382,7 +382,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 38,
+    "stations": 36,
     "cheapest": {
      "price": 1.99,
      "address": "48 AVENUE GUSTAVE DELORY",
@@ -390,7 +390,7 @@
      "distanceKm": 8.8,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.269,
+    "median": 2.273,
     "spreadCts": 44.9
    }
   },
@@ -409,7 +409,7 @@
     "spreadCts": 24.9
    },
    "E10": {
-    "stations": 26,
+    "stations": 25,
     "cheapest": {
      "price": 1.99,
      "address": "RUE DU GENERAL DE GAULLE",
@@ -421,15 +421,15 @@
     "spreadCts": 31.9
    },
    "SP98": {
-    "stations": 25,
+    "stations": 24,
     "cheapest": {
      "price": 1.99,
-     "address": "CENTRE COMMERCIAL ALMA, 10 RUE B",
+     "address": "100-102 ROUTE DE SAINT-BRIEUC",
      "city": "RENNES",
-     "distanceKm": 3.2,
-     "updatedAt": "2026-10-14T15:50:24"
+     "distanceKm": 2.2,
+     "updatedAt": "2026-10-14T13:23:11"
     },
-    "median": 2.279,
+    "median": 2.295,
     "spreadCts": 47.9
    }
   },
@@ -499,7 +499,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 21,
+    "stations": 20,
     "cheapest": {
      "price": 1.99,
      "address": "148 RUE ANTOINE DURAFOUR",
@@ -538,7 +538,7 @@
     "spreadCts": 38.9
    },
    "SP98": {
-    "stations": 29,
+    "stations": 28,
     "cheapest": {
      "price": 1.99,
      "address": "AV.DE L'UNIVERSITE",
@@ -546,7 +546,7 @@
      "distanceKm": 6.8,
      "updatedAt": "2026-10-14T14:28:26"
     },
-    "median": 2.287,
+    "median": 2.288,
     "spreadCts": 55.9
    }
   },
@@ -592,7 +592,7 @@
   {
    "ville": "Grenoble",
    "Gazole": {
-    "stations": 29,
+    "stations": 28,
     "cheapest": {
      "price": 2.235,
      "address": "ZI LES CONDAMINES",
@@ -600,23 +600,23 @@
      "distanceKm": 4.9,
      "updatedAt": "2026-10-14T11:53:09"
     },
-    "median": 2.359,
+    "median": 2.37,
     "spreadCts": 31.4
    },
    "E10": {
-    "stations": 26,
+    "stations": 24,
     "cheapest": {
      "price": 1.99,
-     "address": "96 COURS ST ANDRE",
-     "city": "Pont-de-claix",
-     "distanceKm": 6,
-     "updatedAt": "2026-10-14T00:01:00"
+     "address": "ROCADE SUD",
+     "city": "EYBENS",
+     "distanceKm": 3.9,
+     "updatedAt": "2026-10-14T16:51:58"
     },
     "median": 2.194,
     "spreadCts": 34.9
    },
    "SP98": {
-    "stations": 23,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "ROCADE SUD",
@@ -624,7 +624,7 @@
      "distanceKm": 3.9,
      "updatedAt": "2026-10-14T16:51:59"
     },
-    "median": 2.314,
+    "median": 2.327,
     "spreadCts": 51.9
    }
   },
@@ -643,7 +643,7 @@
     "spreadCts": 19.9
    },
    "E10": {
-    "stations": 21,
+    "stations": 20,
     "cheapest": {
      "price": 1.99,
      "address": "88 BOULEVARD DE TROYES",
@@ -655,7 +655,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 21,
+    "stations": 20,
     "cheapest": {
      "price": 1.99,
      "address": "88 BOULEVARD DE TROYES",
@@ -682,7 +682,7 @@
     "spreadCts": 56.9
    },
    "E10": {
-    "stations": 24,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "170 RUE LETANDUERE",
@@ -694,7 +694,7 @@
     "spreadCts": 68.9
    },
    "SP98": {
-    "stations": 19,
+    "stations": 18,
     "cheapest": {
      "price": 1.99,
      "address": "170 RUE LETANDUERE",
@@ -717,7 +717,7 @@
      "distanceKm": 3.9,
      "updatedAt": "2026-10-14T00:01:00"
     },
-    "median": 2.349,
+    "median": 2.356,
     "spreadCts": 26.9
    },
    "E10": {
@@ -748,7 +748,7 @@
   {
    "ville": "Clermont-Ferrand",
    "Gazole": {
-    "stations": 31,
+    "stations": 29,
     "cheapest": {
      "price": 2.25,
      "address": "Route de Clermont",
@@ -760,7 +760,7 @@
     "spreadCts": 24
    },
    "E10": {
-    "stations": 28,
+    "stations": 26,
     "cheapest": {
      "price": 1.99,
      "address": "Route de Clermont",
@@ -772,7 +772,7 @@
     "spreadCts": 30
    },
    "SP98": {
-    "stations": 25,
+    "stations": 24,
     "cheapest": {
      "price": 1.99,
      "address": "Route de Clermont",
@@ -780,7 +780,7 @@
      "distanceKm": 8,
      "updatedAt": "2026-10-14T10:23:56"
     },
-    "median": 2.279,
+    "median": 2.288,
     "spreadCts": 43.5
    }
   }
