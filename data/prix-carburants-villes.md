@@ -24,9 +24,9 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,327 | 24 ct | 1,990 | 1,990 |
 | Grenoble | 2,235 | Zi Les Condamines, Bresson | 2,376 | 31 ct | 1,990 | 1,990 |
 | Dijon | 2,250 | Bld Des Allobroges, Fontaine-Lès-Dijon | 2,379 | 22 ct | 1,990 | 1,990 |
-| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 57 ct | 1,990 | 1,990 |
+| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,339 | 57 ct | 1,990 | 2,249 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,356 | 27 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,339 | 24 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,340 | 24 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
