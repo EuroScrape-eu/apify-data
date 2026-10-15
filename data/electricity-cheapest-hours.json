@@ -4,8 +4,8 @@
  "timezone": "CET/CEST",
  "sources": [
   "Bundesnetzagentur | SMARD.de (CC BY 4.0)",
+  "Bundesnetzagentur | SMARD.de via api.energy-charts.info (CC BY 4.0)",
   "Elering (Estonian TSO), Nord Pool day-ahead prices",
-  "Energinet | Energi Data Service (CC BY 4.0)",
   "OMIE (Iberian market operator)"
  ],
  "zones": [
@@ -41,6 +41,40 @@
     "startCet": "2026-10-15T12:30",
     "averageEurMwh": 100.14,
     "endCet": "2026-10-15T15:30"
+   }
+  },
+  {
+   "zone": "BG",
+   "zoneName": "Bulgaria",
+   "country": "Bulgaria",
+   "averageEurMwh": 233.29,
+   "minEurMwh": 76.8,
+   "minTimeCet": "2026-10-15T08:15",
+   "maxEurMwh": 320.52,
+   "maxTimeCet": "2026-10-15T18:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-15T12:30",
+    "averageEurMwh": 185.07,
+    "endCet": "2026-10-15T15:30"
+   }
+  },
+  {
+   "zone": "HR",
+   "zoneName": "Croatia",
+   "country": "Croatia",
+   "averageEurMwh": 241.54,
+   "minEurMwh": 170.2,
+   "minTimeCet": "2026-10-15T15:00",
+   "maxEurMwh": 351.99,
+   "maxTimeCet": "2026-10-15T17:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-15T11:30",
+    "averageEurMwh": 184.16,
+    "endCet": "2026-10-15T14:30"
    }
   },
   {
@@ -160,6 +194,23 @@
     "startCet": "2026-10-15T12:15",
     "averageEurMwh": 100.84,
     "endCet": "2026-10-15T15:15"
+   }
+  },
+  {
+   "zone": "GR",
+   "zoneName": "Greece",
+   "country": "Greece",
+   "averageEurMwh": 160.54,
+   "minEurMwh": -0.01,
+   "minTimeCet": "2026-10-15T08:45",
+   "maxEurMwh": 320.52,
+   "maxTimeCet": "2026-10-15T18:00",
+   "negativeHours": 6.5,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-15T08:45",
+    "averageEurMwh": -0.01,
+    "endCet": "2026-10-15T11:45"
    }
   },
   {
@@ -295,6 +346,40 @@
     "hours": 3,
     "startCet": "2026-10-15T12:30",
     "averageEurMwh": 75.42,
+    "endCet": "2026-10-15T15:30"
+   }
+  },
+  {
+   "zone": "RO",
+   "zoneName": "Romania",
+   "country": "Romania",
+   "averageEurMwh": 248.44,
+   "minEurMwh": 169.03,
+   "minTimeCet": "2026-10-15T15:00",
+   "maxEurMwh": 374.74,
+   "maxTimeCet": "2026-10-15T17:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-15T12:30",
+    "averageEurMwh": 185.33,
+    "endCet": "2026-10-15T15:30"
+   }
+  },
+  {
+   "zone": "SK",
+   "zoneName": "Slovakia",
+   "country": "Slovakia",
+   "averageEurMwh": 268.02,
+   "minEurMwh": 166.37,
+   "minTimeCet": "2026-10-15T15:00",
+   "maxEurMwh": 437.94,
+   "maxTimeCet": "2026-10-15T17:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-15T12:30",
+    "averageEurMwh": 185.86,
     "endCet": "2026-10-15T15:30"
    }
   },
