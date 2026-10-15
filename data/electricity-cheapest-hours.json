@@ -126,6 +126,23 @@
    }
   },
   {
+   "zone": "EE",
+   "zoneName": "Estonia",
+   "country": "Estonia",
+   "averageEurMwh": 123.84,
+   "minEurMwh": 45.86,
+   "minTimeCet": "2026-10-16T09:45",
+   "maxEurMwh": 231.4,
+   "maxTimeCet": "2026-10-16T19:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-16T02:30",
+    "averageEurMwh": 78.6,
+    "endCet": "2026-10-16T05:30"
+   }
+  },
+  {
    "zone": "FI",
    "zoneName": "Finland",
    "country": "Finland",
@@ -214,7 +231,7 @@
    "zone": "IE(SEM)",
    "zoneName": "Ireland (SEM)",
    "country": "Ireland",
-   "averageEurMwh": 218.76,
+   "averageEurMwh": 223.95,
    "minEurMwh": 175.61,
    "minTimeCet": "2026-10-16T14:00",
    "maxEurMwh": 273.28,
@@ -222,9 +239,26 @@
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-16T12:00",
-    "averageEurMwh": 185.06,
-    "endCet": "2026-10-16T15:00"
+    "startCet": "2026-10-16T13:00",
+    "averageEurMwh": 177.78,
+    "endCet": "2026-10-16T16:00"
+   }
+  },
+  {
+   "zone": "IT-North",
+   "zoneName": "Italy North",
+   "country": "Italy",
+   "averageEurMwh": 242.05,
+   "minEurMwh": 189.04,
+   "minTimeCet": "2026-10-16T12:45",
+   "maxEurMwh": 326.42,
+   "maxTimeCet": "2026-10-16T07:30",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-16T12:15",
+    "averageEurMwh": 195.21,
+    "endCet": "2026-10-16T15:15"
    }
   },
   {
@@ -384,17 +418,17 @@
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 191.64,
-   "minEurMwh": 79.26,
+   "averageEurMwh": 193.8,
+   "minEurMwh": 73.26,
    "minTimeCet": "2026-10-16T15:15",
-   "maxEurMwh": 285.95,
+   "maxEurMwh": 286.95,
    "maxTimeCet": "2026-10-16T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-16T13:00",
-    "averageEurMwh": 88.01,
-    "endCet": "2026-10-16T16:00"
+    "startCet": "2026-10-16T13:30",
+    "averageEurMwh": 94.28,
+    "endCet": "2026-10-16T16:30"
    }
   },
   {
