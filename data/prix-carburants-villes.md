@@ -11,8 +11,8 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,374 | 31 ct | 1,990 | 1,990 |
 | Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,382 | 25 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,369 | 34 ct | 1,990 | 1,990 |
-| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,359 | 29 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,314 | 23 ct | 1,990 | 1,990 |
+| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,369 | 29 ct | 1,990 | 1,990 |
+| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,319 | 23 ct | 1,990 | 1,990 |
 | Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,378 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,553 | 63 ct | 1,990 | 2,369 |
 | Bordeaux | 2,250 | Rn230- Aire De Lormont Sens Bayonne-Paris, Lormont | 2,358 | 30 ct | 1,990 | 1,990 |
@@ -22,7 +22,7 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,356 | 26 ct | 1,990 | 1,990 |
 | Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,359 | 35 ct | 1,990 | 1,990 |
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,348 | 24 ct | 1,990 | 1,990 |
-| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,381 | 30 ct | 1,990 | 1,990 |
+| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,381 | 30 ct | 1,990 | 2,246 |
 | Dijon | 2,250 | 170 Route De Langres, Dijon | 2,388 | 22 ct | 1,990 | 2,220 |
 | Angers | 2,250 | 170 Rue Letanduere, Angers | 2,357 | 57 ct | 1,990 | 1,990 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,356 | 27 ct | 1,990 | 1,990 |
