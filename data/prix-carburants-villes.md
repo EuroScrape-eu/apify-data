@@ -1,9 +1,9 @@
 ---
 lang: fr
 ---
-# Carburant le moins cher aujourd'hui dans 20 villes de France (17 octobre 2026)
+# Carburant le moins cher aujourd'hui dans 20 villes de France (18 octobre 2026)
 
-Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 17 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
+Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 18 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
@@ -12,9 +12,9 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,385 | 25 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,369 | 34 ct | 1,990 | 1,990 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,369 | 29 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,319 | 23 ct | 1,990 | 1,990 |
+| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,314 | 23 ct | 1,990 | 1,990 |
 | Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,378 | 25 ct | 1,990 | 1,990 |
-| Strasbourg | 2,441 | Rue D'Eckbolsheim, Lingolsheim | 2,561 | 44 ct | 1,990 | 2,369 |
+| Strasbourg | 2,446 | Rue D'Eckbolsheim, Lingolsheim | 2,561 | 43 ct | 1,990 | 2,375 |
 | Bordeaux | 2,250 | Rn230- Aire De Lormont Sens Bayonne-Paris, Lormont | 2,358 | 30 ct | 1,990 | 1,990 |
 | Lille | 2,194 | Rn 352, Haubourdin | 2,331 | 49 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,339 | 25 ct | 1,990 | 1,990 |
@@ -26,7 +26,7 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Dijon | 2,250 | 170 Route De Langres, Dijon | 2,388 | 22 ct | 1,990 | 2,220 |
 | Angers | 2,250 | 170 Rue Letanduere, Angers | 2,357 | 57 ct | 1,990 | 1,990 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,356 | 27 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,349 | 24 ct | 1,990 | 2,225 |
+| Clermont-Ferrand | 2,250 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,349 | 24 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
