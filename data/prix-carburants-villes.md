@@ -7,15 +7,15 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,406 | 45 ct | 1,990 | 1,990 |
+| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,411 | 45 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,372 | 30 ct | 1,990 | 1,990 |
 | Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,378 | 30 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,363 | 34 ct | 1,990 | 1,990 |
-| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,350 | 28 ct | 1,990 | 1,990 |
+| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,369 | 34 ct | 1,990 | 1,990 |
+| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,359 | 28 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,327 | 22 ct | 1,990 | 1,990 |
 | Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,378 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,536 | 63 ct | 1,990 | 2,369 |
-| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,356 | 25 ct | 1,990 | 1,990 |
+| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,358 | 25 ct | 1,990 | 1,990 |
 | Lille | 2,225 | 48 Avenue Gustave Delory, Roubaix | 2,348 | 46 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | 19, Bd Leon Bourgeois, Rennes | 2,342 | 25 ct | 1,990 | 1,990 |
 | Reims | 2,250 | 11 Avenue Des Bornes, Gueux | 2,368 | 46 ct | 1,990 | 2,266 |
