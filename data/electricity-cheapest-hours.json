@@ -240,7 +240,7 @@
    "cheapestWindow": {
     "hours": 3,
     "startCet": "2026-10-20T04:00",
-    "averageEurMwh": 204.04,
+    "averageEurMwh": 204.05,
     "endCet": "2026-10-20T07:00"
    }
   },
