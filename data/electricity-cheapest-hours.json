@@ -1,5 +1,5 @@
 {
- "deliveryDay": "2026-10-20",
+ "deliveryDay": "2026-10-21",
  "unit": "EUR/MWh",
  "timezone": "CET/CEST",
  "sources": [
@@ -10,459 +10,306 @@
    "zone": "AT",
    "zoneName": "Austria",
    "country": "Austria",
-   "averageEurMwh": 242.74,
-   "minEurMwh": 183.56,
-   "minTimeCet": "2026-10-20T16:00",
-   "maxEurMwh": 312.68,
-   "maxTimeCet": "2026-10-20T07:45",
+   "averageEurMwh": 235.67,
+   "minEurMwh": 180,
+   "minTimeCet": "2026-10-21T23:45",
+   "maxEurMwh": 300.22,
+   "maxTimeCet": "2026-10-21T16:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T13:30",
-    "averageEurMwh": 213.06,
-    "endCet": "2026-10-20T16:30"
+    "startCet": "2026-10-21T01:15",
+    "averageEurMwh": 193.22,
+    "endCet": "2026-10-21T04:15"
    }
   },
   {
    "zone": "BE",
    "zoneName": "Belgium",
    "country": "Belgium",
-   "averageEurMwh": 210.57,
-   "minEurMwh": 168.34,
-   "minTimeCet": "2026-10-20T03:45",
-   "maxEurMwh": 285.71,
-   "maxTimeCet": "2026-10-20T19:30",
+   "averageEurMwh": 196.07,
+   "minEurMwh": 136.66,
+   "minTimeCet": "2026-10-21T13:45",
+   "maxEurMwh": 273.91,
+   "maxTimeCet": "2026-10-21T09:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T02:30",
-    "averageEurMwh": 171.2,
-    "endCet": "2026-10-20T05:30"
-   }
-  },
-  {
-   "zone": "BG",
-   "zoneName": "Bulgaria",
-   "country": "Bulgaria",
-   "averageEurMwh": 299.98,
-   "minEurMwh": 200.05,
-   "minTimeCet": "2026-10-20T15:00",
-   "maxEurMwh": 425.61,
-   "maxTimeCet": "2026-10-20T17:00",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T12:15",
-    "averageEurMwh": 217.4,
-    "endCet": "2026-10-20T15:15"
-   }
-  },
-  {
-   "zone": "HR",
-   "zoneName": "Croatia",
-   "country": "Croatia",
-   "averageEurMwh": 271.33,
-   "minEurMwh": 199.34,
-   "minTimeCet": "2026-10-20T16:00",
-   "maxEurMwh": 351.41,
-   "maxTimeCet": "2026-10-20T08:00",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T12:45",
-    "averageEurMwh": 231.41,
-    "endCet": "2026-10-20T15:45"
+    "startCet": "2026-10-21T12:45",
+    "averageEurMwh": 151.63,
+    "endCet": "2026-10-21T15:45"
    }
   },
   {
    "zone": "CZ",
    "zoneName": "Czechia",
    "country": "Czechia",
-   "averageEurMwh": 200.65,
-   "minEurMwh": 142.23,
-   "minTimeCet": "2026-10-20T00:30",
-   "maxEurMwh": 274.27,
-   "maxTimeCet": "2026-10-20T09:00",
+   "averageEurMwh": 209.78,
+   "minEurMwh": 143.37,
+   "minTimeCet": "2026-10-21T23:45",
+   "maxEurMwh": 282.72,
+   "maxTimeCet": "2026-10-21T16:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T00:00",
-    "averageEurMwh": 173.89,
-    "endCet": "2026-10-20T03:00"
+    "startCet": "2026-10-21T21:00",
+    "averageEurMwh": 169.89,
+    "endCet": "2026-10-22T00:00"
    }
   },
   {
    "zone": "DK1",
    "zoneName": "Denmark West",
    "country": "Denmark",
-   "averageEurMwh": 179.31,
-   "minEurMwh": 142.28,
-   "minTimeCet": "2026-10-20T12:45",
-   "maxEurMwh": 229.81,
-   "maxTimeCet": "2026-10-20T19:00",
+   "averageEurMwh": 198.33,
+   "minEurMwh": 145.26,
+   "minTimeCet": "2026-10-21T02:00",
+   "maxEurMwh": 264.69,
+   "maxTimeCet": "2026-10-21T09:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T11:45",
-    "averageEurMwh": 146.37,
-    "endCet": "2026-10-20T14:45"
+    "startCet": "2026-10-21T02:00",
+    "averageEurMwh": 157.36,
+    "endCet": "2026-10-21T05:00"
    }
   },
   {
    "zone": "DK2",
    "zoneName": "Denmark East",
    "country": "Denmark",
-   "averageEurMwh": 192.14,
-   "minEurMwh": 144.47,
-   "minTimeCet": "2026-10-20T12:45",
-   "maxEurMwh": 253.89,
-   "maxTimeCet": "2026-10-20T18:45",
+   "averageEurMwh": 209.48,
+   "minEurMwh": 148.87,
+   "minTimeCet": "2026-10-21T23:45",
+   "maxEurMwh": 281.16,
+   "maxTimeCet": "2026-10-21T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T11:45",
-    "averageEurMwh": 148.43,
-    "endCet": "2026-10-20T14:45"
-   }
-  },
-  {
-   "zone": "EE",
-   "zoneName": "Estonia",
-   "country": "Estonia",
-   "averageEurMwh": 91.45,
-   "minEurMwh": 5.23,
-   "minTimeCet": "2026-10-20T02:30",
-   "maxEurMwh": 195.69,
-   "maxTimeCet": "2026-10-20T15:45",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T21:00",
-    "averageEurMwh": 34.33,
-    "endCet": "2026-10-21T00:00"
+    "startCet": "2026-10-21T01:30",
+    "averageEurMwh": 166.7,
+    "endCet": "2026-10-21T04:30"
    }
   },
   {
    "zone": "FI",
    "zoneName": "Finland",
    "country": "Finland",
-   "averageEurMwh": 65.13,
-   "minEurMwh": 4.75,
-   "minTimeCet": "2026-10-20T01:00",
-   "maxEurMwh": 149.99,
-   "maxTimeCet": "2026-10-20T16:00",
+   "averageEurMwh": 36.93,
+   "minEurMwh": 20.19,
+   "minTimeCet": "2026-10-21T20:45",
+   "maxEurMwh": 70.08,
+   "maxTimeCet": "2026-10-21T13:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T00:00",
-    "averageEurMwh": 5.13,
-    "endCet": "2026-10-20T03:00"
+    "startCet": "2026-10-21T20:00",
+    "averageEurMwh": 24.83,
+    "endCet": "2026-10-21T23:00"
    }
   },
   {
    "zone": "FR",
    "zoneName": "France",
    "country": "France",
-   "averageEurMwh": 212.32,
-   "minEurMwh": 172.06,
-   "minTimeCet": "2026-10-20T03:45",
-   "maxEurMwh": 278.87,
-   "maxTimeCet": "2026-10-20T19:30",
+   "averageEurMwh": 161.33,
+   "minEurMwh": 0.3,
+   "minTimeCet": "2026-10-21T15:30",
+   "maxEurMwh": 273.85,
+   "maxTimeCet": "2026-10-21T09:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T02:30",
-    "averageEurMwh": 175.57,
-    "endCet": "2026-10-20T05:30"
+    "startCet": "2026-10-21T13:30",
+    "averageEurMwh": 15.05,
+    "endCet": "2026-10-21T16:30"
    }
   },
   {
    "zone": "DE-LU",
    "zoneName": "Germany-Luxembourg",
    "country": "Germany",
-   "averageEurMwh": 195.66,
-   "minEurMwh": 143.64,
-   "minTimeCet": "2026-10-20T12:45",
-   "maxEurMwh": 262.25,
-   "maxTimeCet": "2026-10-20T18:45",
+   "averageEurMwh": 211.94,
+   "minEurMwh": 152.81,
+   "minTimeCet": "2026-10-21T23:45",
+   "maxEurMwh": 279.61,
+   "maxTimeCet": "2026-10-21T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T11:45",
-    "averageEurMwh": 147.78,
-    "endCet": "2026-10-20T14:45"
-   }
-  },
-  {
-   "zone": "GR",
-   "zoneName": "Greece",
-   "country": "Greece",
-   "averageEurMwh": 247.82,
-   "minEurMwh": 0.01,
-   "minTimeCet": "2026-10-20T09:15",
-   "maxEurMwh": 406.48,
-   "maxTimeCet": "2026-10-20T07:15",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T10:30",
-    "averageEurMwh": 39.26,
-    "endCet": "2026-10-20T13:30"
-   }
-  },
-  {
-   "zone": "HU",
-   "zoneName": "Hungary",
-   "country": "Hungary",
-   "averageEurMwh": 326.57,
-   "minEurMwh": 201.16,
-   "minTimeCet": "2026-10-20T15:00",
-   "maxEurMwh": 522.65,
-   "maxTimeCet": "2026-10-20T08:00",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T12:15",
-    "averageEurMwh": 213.38,
-    "endCet": "2026-10-20T15:15"
-   }
-  },
-  {
-   "zone": "IE(SEM)",
-   "zoneName": "Ireland (SEM)",
-   "country": "Ireland",
-   "averageEurMwh": 226.8,
-   "minEurMwh": 202.88,
-   "minTimeCet": "2026-10-20T04:00",
-   "maxEurMwh": 285.4,
-   "maxTimeCet": "2026-10-20T20:00",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T04:00",
-    "averageEurMwh": 204.05,
-    "endCet": "2026-10-20T07:00"
-   }
-  },
-  {
-   "zone": "IT-North",
-   "zoneName": "Italy North",
-   "country": "Italy",
-   "averageEurMwh": 263.62,
-   "minEurMwh": 206.96,
-   "minTimeCet": "2026-10-20T23:45",
-   "maxEurMwh": 327.87,
-   "maxTimeCet": "2026-10-20T07:30",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T21:00",
-    "averageEurMwh": 235.64,
-    "endCet": "2026-10-21T00:00"
+    "startCet": "2026-10-21T00:30",
+    "averageEurMwh": 170.72,
+    "endCet": "2026-10-21T03:30"
    }
   },
   {
    "zone": "LV",
    "zoneName": "Latvia",
    "country": "Latvia",
-   "averageEurMwh": 135.15,
-   "minEurMwh": 26.47,
-   "minTimeCet": "2026-10-20T22:45",
-   "maxEurMwh": 248.19,
-   "maxTimeCet": "2026-10-20T09:00",
+   "averageEurMwh": 68.59,
+   "minEurMwh": 20.39,
+   "minTimeCet": "2026-10-21T22:45",
+   "maxEurMwh": 188.71,
+   "maxTimeCet": "2026-10-21T15:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T21:00",
-    "averageEurMwh": 34.33,
-    "endCet": "2026-10-21T00:00"
+    "startCet": "2026-10-21T02:30",
+    "averageEurMwh": 37.53,
+    "endCet": "2026-10-21T05:30"
    }
   },
   {
-   "zone": "NL",
-   "zoneName": "Netherlands",
-   "country": "Netherlands",
-   "averageEurMwh": 186.3,
-   "minEurMwh": 92.94,
-   "minTimeCet": "2026-10-20T12:30",
-   "maxEurMwh": 265.94,
-   "maxTimeCet": "2026-10-20T18:45",
+   "zone": "LT",
+   "zoneName": "Lithuania",
+   "country": "Lithuania",
+   "averageEurMwh": 68.59,
+   "minEurMwh": 20.39,
+   "minTimeCet": "2026-10-21T22:45",
+   "maxEurMwh": 188.71,
+   "maxTimeCet": "2026-10-21T15:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T11:15",
-    "averageEurMwh": 105.39,
-    "endCet": "2026-10-20T14:15"
+    "startCet": "2026-10-21T02:30",
+    "averageEurMwh": 37.53,
+    "endCet": "2026-10-21T05:30"
    }
   },
   {
    "zone": "NO2",
    "zoneName": "Norway Kristiansand",
    "country": "Norway",
-   "averageEurMwh": 168.55,
-   "minEurMwh": 147,
-   "minTimeCet": "2026-10-20T12:45",
-   "maxEurMwh": 189.94,
-   "maxTimeCet": "2026-10-20T08:30",
+   "averageEurMwh": 169.04,
+   "minEurMwh": 146.78,
+   "minTimeCet": "2026-10-21T23:45",
+   "maxEurMwh": 175.69,
+   "maxTimeCet": "2026-10-21T09:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T11:45",
-    "averageEurMwh": 151.06,
-    "endCet": "2026-10-20T14:45"
+    "startCet": "2026-10-21T01:15",
+    "averageEurMwh": 162.26,
+    "endCet": "2026-10-21T04:15"
    }
   },
   {
    "zone": "PL",
    "zoneName": "Poland",
    "country": "Poland",
-   "averageEurMwh": 183.56,
-   "minEurMwh": 108.88,
-   "minTimeCet": "2026-10-20T20:45",
-   "maxEurMwh": 285.29,
-   "maxTimeCet": "2026-10-20T09:00",
+   "averageEurMwh": 157.93,
+   "minEurMwh": 115.18,
+   "minTimeCet": "2026-10-21T15:45",
+   "maxEurMwh": 235.33,
+   "maxTimeCet": "2026-10-21T15:15",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T19:45",
-    "averageEurMwh": 140.12,
-    "endCet": "2026-10-20T22:45"
+    "startCet": "2026-10-21T01:30",
+    "averageEurMwh": 135.55,
+    "endCet": "2026-10-21T04:30"
    }
   },
   {
    "zone": "PT",
    "zoneName": "Portugal",
    "country": "Portugal",
-   "averageEurMwh": 194.04,
-   "minEurMwh": 58.1,
-   "minTimeCet": "2026-10-20T15:15",
-   "maxEurMwh": 278.87,
-   "maxTimeCet": "2026-10-20T19:30",
+   "averageEurMwh": 146.97,
+   "minEurMwh": 0.3,
+   "minTimeCet": "2026-10-21T15:30",
+   "maxEurMwh": 299,
+   "maxTimeCet": "2026-10-21T21:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T13:45",
-    "averageEurMwh": 78.73,
-    "endCet": "2026-10-20T16:45"
-   }
-  },
-  {
-   "zone": "RO",
-   "zoneName": "Romania",
-   "country": "Romania",
-   "averageEurMwh": 307.24,
-   "minEurMwh": 200.12,
-   "minTimeCet": "2026-10-20T15:00",
-   "maxEurMwh": 468.45,
-   "maxTimeCet": "2026-10-20T08:00",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T12:15",
-    "averageEurMwh": 217.33,
-    "endCet": "2026-10-20T15:15"
-   }
-  },
-  {
-   "zone": "SK",
-   "zoneName": "Slovakia",
-   "country": "Slovakia",
-   "averageEurMwh": 244.97,
-   "minEurMwh": 183.33,
-   "minTimeCet": "2026-10-20T12:45",
-   "maxEurMwh": 364.19,
-   "maxTimeCet": "2026-10-20T06:30",
-   "negativeHours": 0,
-   "cheapestWindow": {
-    "hours": 3,
-    "startCet": "2026-10-20T12:15",
-    "averageEurMwh": 191.17,
-    "endCet": "2026-10-20T15:15"
+    "startCet": "2026-10-21T13:30",
+    "averageEurMwh": 0.55,
+    "endCet": "2026-10-21T16:30"
    }
   },
   {
    "zone": "SI",
    "zoneName": "Slovenia",
    "country": "Slovenia",
-   "averageEurMwh": 260.99,
-   "minEurMwh": 192.54,
-   "minTimeCet": "2026-10-20T16:00",
-   "maxEurMwh": 327.87,
-   "maxTimeCet": "2026-10-20T07:30",
+   "averageEurMwh": 235.76,
+   "minEurMwh": 163.81,
+   "minTimeCet": "2026-10-21T11:15",
+   "maxEurMwh": 299.89,
+   "maxTimeCet": "2026-10-21T16:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T21:00",
-    "averageEurMwh": 236.33,
-    "endCet": "2026-10-21T00:00"
+    "startCet": "2026-10-21T10:15",
+    "averageEurMwh": 187.28,
+    "endCet": "2026-10-21T13:15"
    }
   },
   {
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 178.04,
-   "minEurMwh": -1.03,
-   "minTimeCet": "2026-10-20T14:30",
-   "maxEurMwh": 265.2,
-   "maxTimeCet": "2026-10-20T18:45",
-   "negativeHours": 1,
+   "averageEurMwh": 146.97,
+   "minEurMwh": 0.3,
+   "minTimeCet": "2026-10-21T15:30",
+   "maxEurMwh": 299,
+   "maxTimeCet": "2026-10-21T21:00",
+   "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T13:45",
-    "averageEurMwh": 7.55,
-    "endCet": "2026-10-20T16:45"
+    "startCet": "2026-10-21T13:30",
+    "averageEurMwh": 0.55,
+    "endCet": "2026-10-21T16:30"
    }
   },
   {
    "zone": "SE3",
    "zoneName": "Sweden Stockholm",
    "country": "Sweden",
-   "averageEurMwh": 117.25,
-   "minEurMwh": 41.92,
-   "minTimeCet": "2026-10-20T23:45",
-   "maxEurMwh": 185.13,
-   "maxTimeCet": "2026-10-20T16:45",
+   "averageEurMwh": 74.73,
+   "minEurMwh": 21.71,
+   "minTimeCet": "2026-10-21T05:00",
+   "maxEurMwh": 140.18,
+   "maxTimeCet": "2026-10-21T15:45",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T21:00",
-    "averageEurMwh": 62.91,
-    "endCet": "2026-10-21T00:00"
+    "startCet": "2026-10-21T02:30",
+    "averageEurMwh": 34.09,
+    "endCet": "2026-10-21T05:30"
    }
   },
   {
    "zone": "SE4",
    "zoneName": "Sweden Malmö",
    "country": "Sweden",
-   "averageEurMwh": 178.67,
-   "minEurMwh": 113.07,
-   "minTimeCet": "2026-10-20T23:45",
-   "maxEurMwh": 241.09,
-   "maxTimeCet": "2026-10-20T09:00",
+   "averageEurMwh": 141.86,
+   "minEurMwh": 22.04,
+   "minTimeCet": "2026-10-21T05:00",
+   "maxEurMwh": 242.82,
+   "maxTimeCet": "2026-10-21T16:30",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T11:45",
-    "averageEurMwh": 144.55,
-    "endCet": "2026-10-20T14:45"
+    "startCet": "2026-10-21T02:30",
+    "averageEurMwh": 43.97,
+    "endCet": "2026-10-21T05:30"
    }
   },
   {
    "zone": "CH",
    "zoneName": "Switzerland",
    "country": "Switzerland",
-   "averageEurMwh": 241.05,
-   "minEurMwh": 219.5,
-   "minTimeCet": "2026-10-20T02:00",
-   "maxEurMwh": 270.23,
-   "maxTimeCet": "2026-10-20T19:00",
+   "averageEurMwh": 240.19,
+   "minEurMwh": 200.92,
+   "minTimeCet": "2026-10-21T03:00",
+   "maxEurMwh": 265,
+   "maxTimeCet": "2026-10-21T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-20T02:00",
-    "averageEurMwh": 219.67,
-    "endCet": "2026-10-20T05:00"
+    "startCet": "2026-10-21T02:00",
+    "averageEurMwh": 203.58,
+    "endCet": "2026-10-21T05:00"
    }
   }
  ]

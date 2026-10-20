@@ -9,28 +9,28 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 |---|---|---|---|---|---|---|
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,399 | 45 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,375 | 30 ct | 1,990 | 1,990 |
-| Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,369 | 30 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,363 | 34 ct | 1,990 | 1,990 |
+| Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,378 | 30 ct | 1,990 | 1,990 |
+| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,351 | 34 ct | 1,990 | 1,990 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,349 | 28 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,321 | 22 ct | 1,990 | 1,990 |
-| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,378 | 25 ct | 1,990 | 1,990 |
-| Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,536 | 63 ct | 1,990 | 2,369 |
-| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,356 | 25 ct | 1,990 | 1,990 |
+| Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,329 | 22 ct | 1,990 | 1,990 |
+| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,368 | 25 ct | 1,990 | 1,990 |
+| Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,526 | 63 ct | 1,990 | 2,223 |
+| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,349 | 25 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 48 Avenue Gustave Delory, Roubaix | 2,348 | 44 ct | 1,990 | 1,990 |
-| Rennes | 2,250 | 19, Bd Leon Bourgeois, Rennes | 2,342 | 25 ct | 1,990 | 1,990 |
-| Reims | 2,250 | 11 Avenue Des Bornes, Gueux | 2,369 | 46 ct | 1,990 | 1,990 |
+| Rennes | 2,225 | Za Du Portail Rn 12, Thorigné-Fouillard | 2,348 | 27 ct | 1,990 | 1,990 |
+| Reims | 2,250 | 11 Avenue Des Bornes, Gueux | 2,369 | 50 ct | 1,990 | 1,990 |
 | Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,356 | 25 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,358 | 32 ct | 1,990 | 1,990 |
-| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,307 | 24 ct | 1,990 | 1,990 |
+| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,357 | 32 ct | 1,990 | 1,990 |
+| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,331 | 24 ct | 1,990 | 1,990 |
 | Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,359 | 30 ct | 1,990 | 1,990 |
-| Dijon | 2,250 | 15 Rue De Mayence, Dijon | 2,399 | 22 ct | 2,081 | 2,206 |
-| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,359 | 55 ct | 1,990 | 1,990 |
-| Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,367 | 27 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | Fontchenille, Gerzat | 2,349 | 24 ct | 1,990 | 1,990 |
+| Dijon | 2,250 | 15 Rue De Mayence, Dijon | 2,389 | 22 ct | 1,990 | 1,990 |
+| Angers | 2,250 | Bd Henri Dunant, Angers | 2,359 | 55 ct | 1,990 | 1,990 |
+| Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,367 | 25 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,349 | 24 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
-- Le gazole le moins cher du jour dans ces villes : 2,250 € le litre, autour de Paris.
+- Le gazole le moins cher du jour dans ces villes : 2,225 € le litre, autour de Rennes.
 - Le plus grand écart entre stations d'un même secteur : 63 centimes par litre autour de Strasbourg ; sur un plein de 50 litres, cela fait 31 €.
 
 ## Les mêmes chiffres pour votre ville
