@@ -7,7 +7,7 @@
   {
    "ville": "Paris",
    "Gazole": {
-    "stations": 121,
+    "stations": 122,
     "cheapest": {
      "price": 2.25,
      "address": "60 AV DE STALINGRAD",
@@ -15,11 +15,11 @@
      "distanceKm": 8,
      "updatedAt": "2026-10-20T00:01:00"
     },
-    "median": 2.399,
+    "median": 2.406,
     "spreadCts": 44.9
    },
    "E10": {
-    "stations": 101,
+    "stations": 104,
     "cheapest": {
      "price": 1.99,
      "address": "60 AV DE STALINGRAD",
@@ -31,15 +31,15 @@
     "spreadCts": 47.9
    },
    "SP98": {
-    "stations": 91,
+    "stations": 88,
     "cheapest": {
      "price": 1.99,
-     "address": "43 QUAI AUGUSTE BLANQUI",
-     "city": "ALFORTVILLE",
-     "distanceKm": 7.3,
-     "updatedAt": "2026-10-20T00:01:00"
+     "address": "59 RUE JEAN BLEUZEN",
+     "city": "VANVES",
+     "distanceKm": 5.6,
+     "updatedAt": "2026-10-20T17:08:58"
     },
-    "median": 2.352,
+    "median": 2.399,
     "spreadCts": 64.9
    }
   },
@@ -58,7 +58,7 @@
     "spreadCts": 29.9
    },
    "E10": {
-    "stations": 45,
+    "stations": 44,
     "cheapest": {
      "price": 1.99,
      "address": "21 BD HENRI BARNIER",
@@ -66,11 +66,11 @@
      "distanceKm": 8.6,
      "updatedAt": "2026-10-19T21:36:10"
     },
-    "median": 2.165,
+    "median": 2.179,
     "spreadCts": 35.9
    },
    "SP98": {
-    "stations": 43,
+    "stations": 42,
     "cheapest": {
      "price": 1.99,
      "address": "21 BD HENRI BARNIER",
@@ -93,11 +93,11 @@
      "distanceKm": 6.3,
      "updatedAt": "2026-10-20T00:01:00"
     },
-    "median": 2.378,
+    "median": 2.379,
     "spreadCts": 29.9
    },
    "E10": {
-    "stations": 70,
+    "stations": 69,
     "cheapest": {
      "price": 1.99,
      "address": "BD LAURENT BONNEVAY",
@@ -105,7 +105,7 @@
      "distanceKm": 6.3,
      "updatedAt": "2026-10-20T00:01:00"
     },
-    "median": 2.168,
+    "median": 2.159,
     "spreadCts": 35.9
    },
    "SP98": {
@@ -124,7 +124,7 @@
   {
    "ville": "Toulouse",
    "Gazole": {
-    "stations": 61,
+    "stations": 62,
     "cheapest": {
      "price": 2.25,
      "address": "55 BOULEVARD DE SUISSE",
@@ -148,22 +148,22 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 47,
+    "stations": 43,
     "cheapest": {
      "price": 1.99,
-     "address": "55 BOULEVARD DE SUISSE",
-     "city": "TOULOUSE",
-     "distanceKm": 2.3,
-     "updatedAt": "2026-10-20T10:12:16"
+     "address": "43 AVENUE DES AEROSTIERS",
+     "city": "BALMA",
+     "distanceKm": 3.7,
+     "updatedAt": "2026-10-20T13:20:03"
     },
-    "median": 2.284,
+    "median": 2.287,
     "spreadCts": 40.9
    }
   },
   {
    "ville": "Nice",
    "Gazole": {
-    "stations": 33,
+    "stations": 32,
     "cheapest": {
      "price": 2.25,
      "address": "93 ROUTE DE TURIN RN 204",
@@ -171,7 +171,7 @@
      "distanceKm": 2.9,
      "updatedAt": "2026-10-20T00:01:00"
     },
-    "median": 2.349,
+    "median": 2.359,
     "spreadCts": 27.9
    },
    "E10": {
@@ -211,10 +211,10 @@
      "updatedAt": "2026-10-20T00:01:00"
     },
     "median": 2.329,
-    "spreadCts": 21.9
+    "spreadCts": 20.9
    },
    "E10": {
-    "stations": 43,
+    "stations": 42,
     "cheapest": {
      "price": 1.99,
      "address": "BOULEVARD DE L'EUROPE",
@@ -226,16 +226,16 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 40,
+    "stations": 42,
     "cheapest": {
      "price": 1.99,
-     "address": "CD 723 - ZI DE CHEVIRE",
-     "city": "BOUGUENAIS",
-     "distanceKm": 5.1,
-     "updatedAt": "2026-10-20T00:01:00"
+     "address": "BOULEVARD DE L'EUROPE",
+     "city": "VERTOU",
+     "distanceKm": 7.9,
+     "updatedAt": "2026-10-20T16:42:28"
     },
     "median": 2.228,
-    "spreadCts": 44.9
+    "spreadCts": 43.9
    }
   },
   {
@@ -280,7 +280,7 @@
   {
    "ville": "Strasbourg",
    "Gazole": {
-    "stations": 32,
+    "stations": 30,
     "cheapest": {
      "price": 2.25,
      "address": "49 RTE DU RHIN",
@@ -288,11 +288,11 @@
      "distanceKm": 2.7,
      "updatedAt": "2026-10-20T11:21:59"
     },
-    "median": 2.526,
+    "median": 2.536,
     "spreadCts": 62.6
    },
    "E10": {
-    "stations": 21,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "145 ROUTE DE LYON",
@@ -304,7 +304,7 @@
     "spreadCts": 50.3
    },
    "SP98": {
-    "stations": 19,
+    "stations": 21,
     "cheapest": {
      "price": 2.223,
      "address": "Route de la Wantzenau",
@@ -312,7 +312,7 @@
      "distanceKm": 4.8,
      "updatedAt": "2026-10-20T12:32:07"
     },
-    "median": 2.46,
+    "median": 2.459,
     "spreadCts": 35.9
    }
   },
@@ -331,7 +331,7 @@
     "spreadCts": 24.9
    },
    "E10": {
-    "stations": 55,
+    "stations": 54,
     "cheapest": {
      "price": 1.99,
      "address": "RN230- AIRE DE LORMONT SENS BAYONNE-PARIS",
@@ -339,11 +339,11 @@
      "distanceKm": 7,
      "updatedAt": "2026-10-20T13:18:57"
     },
-    "median": 2.11,
+    "median": 2.118,
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 49,
+    "stations": 51,
     "cheapest": {
      "price": 1.99,
      "address": "RN230- AIRE DE LORMONT SENS BAYONNE-PARIS",
@@ -351,8 +351,8 @@
      "distanceKm": 7,
      "updatedAt": "2026-10-20T13:18:57"
     },
-    "median": 2.25,
-    "spreadCts": 45.9
+    "median": 2.238,
+    "spreadCts": 44.9
    }
   },
   {
@@ -366,11 +366,11 @@
      "distanceKm": 8.8,
      "updatedAt": "2026-10-20T00:01:00"
     },
-    "median": 2.348,
+    "median": 2.349,
     "spreadCts": 43.8
    },
    "E10": {
-    "stations": 39,
+    "stations": 38,
     "cheapest": {
      "price": 1.99,
      "address": "48 AVENUE GUSTAVE DELORY",
@@ -382,7 +382,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 33,
+    "stations": 31,
     "cheapest": {
      "price": 1.99,
      "address": "RN 356 - VOIE RAPIDE URBAINE",
@@ -405,7 +405,7 @@
      "distanceKm": 8.3,
      "updatedAt": "2026-10-20T13:34:14"
     },
-    "median": 2.348,
+    "median": 2.34,
     "spreadCts": 27.4
    },
    "E10": {
@@ -417,7 +417,7 @@
      "distanceKm": 8.3,
      "updatedAt": "2026-10-20T13:47:59"
     },
-    "median": 2.144,
+    "median": 2.139,
     "spreadCts": 30.9
    },
    "SP98": {
@@ -487,25 +487,25 @@
     "spreadCts": 24.9
    },
    "E10": {
-    "stations": 26,
+    "stations": 25,
     "cheapest": {
      "price": 1.99,
-     "address": "148 RUE ANTOINE DURAFOUR",
+     "address": "94 BOULEVARD MENDES FRANCE",
      "city": "Saint-Étienne",
-     "distanceKm": 2.2,
-     "updatedAt": "2026-10-20T00:01:00"
+     "distanceKm": 0.7,
+     "updatedAt": "2026-10-20T06:57:19"
     },
     "median": 2.159,
     "spreadCts": 27.9
    },
    "SP98": {
-    "stations": 17,
+    "stations": 16,
     "cheapest": {
      "price": 1.99,
-     "address": "148 RUE ANTOINE DURAFOUR",
-     "city": "Saint-Étienne",
-     "distanceKm": 2.2,
-     "updatedAt": "2026-10-20T00:01:00"
+     "address": "1 Rue du Moulin Gillier",
+     "city": "Sorbiers",
+     "distanceKm": 6.3,
+     "updatedAt": "2026-10-20T14:04:50"
     },
     "median": 2.329,
     "spreadCts": 42.9
@@ -526,7 +526,7 @@
     "spreadCts": 31.9
    },
    "E10": {
-    "stations": 26,
+    "stations": 25,
     "cheapest": {
      "price": 1.99,
      "address": "206 PLAGE DE BONNEGRACE - RD559",
@@ -592,7 +592,7 @@
   {
    "ville": "Grenoble",
    "Gazole": {
-    "stations": 27,
+    "stations": 28,
     "cheapest": {
      "price": 2.25,
      "address": "Avenue de Verdun",
@@ -604,7 +604,7 @@
     "spreadCts": 29.9
    },
    "E10": {
-    "stations": 27,
+    "stations": 28,
     "cheapest": {
      "price": 1.99,
      "address": "Avenue de Verdun",
@@ -670,7 +670,7 @@
   {
    "ville": "Angers",
    "Gazole": {
-    "stations": 21,
+    "stations": 22,
     "cheapest": {
      "price": 2.25,
      "address": "BD HENRI DUNANT",
@@ -682,7 +682,7 @@
     "spreadCts": 54.9
    },
    "E10": {
-    "stations": 21,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "BD HENRI DUNANT",
@@ -721,7 +721,7 @@
     "spreadCts": 24.9
    },
    "E10": {
-    "stations": 24,
+    "stations": 23,
     "cheapest": {
      "price": 1.99,
      "address": "2705 RTE DE MONTPELLIER",
@@ -733,7 +733,7 @@
     "spreadCts": 34.9
    },
    "SP98": {
-    "stations": 24,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "2705 RTE DE MONTPELLIER",
@@ -741,14 +741,14 @@
      "distanceKm": 3.9,
      "updatedAt": "2026-10-20T07:26:09"
     },
-    "median": 2.278,
+    "median": 2.279,
     "spreadCts": 51.9
    }
   },
   {
    "ville": "Clermont-Ferrand",
    "Gazole": {
-    "stations": 26,
+    "stations": 27,
     "cheapest": {
      "price": 2.25,
      "address": "Route de Clermont",
@@ -772,7 +772,7 @@
     "spreadCts": 27
    },
    "SP98": {
-    "stations": 21,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "Route de Clermont",
