@@ -46,7 +46,7 @@
   {
    "ville": "Marseille",
    "Gazole": {
-    "stations": 53,
+    "stations": 51,
     "cheapest": {
      "price": 2.25,
      "address": "AVENUE FREDERIC MISTRAL",
@@ -54,7 +54,7 @@
      "distanceKm": 7.5,
      "updatedAt": "2026-10-21T11:28:09"
     },
-    "median": 2.379,
+    "median": 2.38,
     "spreadCts": 29.9
    },
    "E10": {
@@ -109,7 +109,7 @@
     "spreadCts": 34.9
    },
    "SP98": {
-    "stations": 60,
+    "stations": 59,
     "cheapest": {
      "price": 1.99,
      "address": "BD LAURENT BONNEVAY",
@@ -175,7 +175,7 @@
     "spreadCts": 27.9
    },
    "E10": {
-    "stations": 33,
+    "stations": 32,
     "cheapest": {
      "price": 1.99,
      "address": "93 ROUTE DE TURIN RN 204",
@@ -183,11 +183,11 @@
      "distanceKm": 2.9,
      "updatedAt": "2026-10-21T00:01:00"
     },
-    "median": 2.097,
+    "median": 2.102,
     "spreadCts": 47
    },
    "SP98": {
-    "stations": 32,
+    "stations": 33,
     "cheapest": {
      "price": 1.99,
      "address": "217 PROMENADE DES ANGLAIS",
@@ -195,7 +195,7 @@
      "distanceKm": 3,
      "updatedAt": "2026-10-21T00:01:00"
     },
-    "median": 2.284,
+    "median": 2.279,
     "spreadCts": 55
    }
   },
@@ -343,7 +343,7 @@
     "spreadCts": 29.9
    },
    "SP98": {
-    "stations": 50,
+    "stations": 52,
     "cheapest": {
      "price": 1.99,
      "address": "307 AV D'EYSINES",
@@ -351,7 +351,7 @@
      "distanceKm": 3.6,
      "updatedAt": "2026-10-21T10:16:13"
     },
-    "median": 2.231,
+    "median": 2.229,
     "spreadCts": 43.9
    }
   },
@@ -364,31 +364,31 @@
      "address": "48 AVENUE GUSTAVE DELORY",
      "city": "ROUBAIX",
      "distanceKm": 8.8,
-     "updatedAt": "2026-10-21T00:01:00"
+     "updatedAt": "2026-10-21T14:28:42"
     },
     "median": 2.354,
     "spreadCts": 43.8
    },
    "E10": {
-    "stations": 39,
+    "stations": 40,
     "cheapest": {
      "price": 1.99,
      "address": "48 AVENUE GUSTAVE DELORY",
      "city": "ROUBAIX",
      "distanceKm": 8.8,
-     "updatedAt": "2026-10-21T00:01:00"
+     "updatedAt": "2026-10-21T14:28:42"
     },
     "median": 2.135,
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 30,
+    "stations": 31,
     "cheapest": {
      "price": 1.99,
-     "address": "188 AV DU GENERAL DE GAULLE",
-     "city": "HEM",
+     "address": "48 AVENUE GUSTAVE DELORY",
+     "city": "ROUBAIX",
      "distanceKm": 8.8,
-     "updatedAt": "2026-10-21T11:39:17"
+     "updatedAt": "2026-10-21T14:28:42"
     },
     "median": 2.279,
     "spreadCts": 41.9
@@ -397,39 +397,39 @@
   {
    "ville": "Rennes",
    "Gazole": {
-    "stations": 34,
+    "stations": 35,
     "cheapest": {
      "price": 2.25,
-     "address": "19, BD LEON BOURGEOIS",
-     "city": "RENNES",
-     "distanceKm": 2.4,
-     "updatedAt": "2026-10-20T19:32:19"
+     "address": "LA BROSSE",
+     "city": "LA CHAPELLE-DES-FOUGERETZ",
+     "distanceKm": 7.3,
+     "updatedAt": "2026-10-21T14:10:29"
     },
     "median": 2.339,
     "spreadCts": 24.9
    },
    "E10": {
-    "stations": 28,
+    "stations": 29,
     "cheapest": {
      "price": 1.99,
-     "address": "19, BD LEON BOURGEOIS",
-     "city": "RENNES",
-     "distanceKm": 2.4,
-     "updatedAt": "2026-10-20T19:32:19"
+     "address": "LA BROSSE",
+     "city": "LA CHAPELLE-DES-FOUGERETZ",
+     "distanceKm": 7.3,
+     "updatedAt": "2026-10-21T14:10:29"
     },
     "median": 2.129,
     "spreadCts": 29.9
    },
    "SP98": {
-    "stations": 24,
+    "stations": 25,
     "cheapest": {
      "price": 1.99,
-     "address": "19, BD LEON BOURGEOIS",
-     "city": "RENNES",
-     "distanceKm": 2.4,
-     "updatedAt": "2026-10-20T19:32:19"
+     "address": "LA BROSSE",
+     "city": "LA CHAPELLE-DES-FOUGERETZ",
+     "distanceKm": 7.3,
+     "updatedAt": "2026-10-21T14:10:29"
     },
-    "median": 2.24,
+    "median": 2.229,
     "spreadCts": 45.9
    }
   },
@@ -577,7 +577,7 @@
     "spreadCts": 24.5
    },
    "SP98": {
-    "stations": 10,
+    "stations": 9,
     "cheapest": {
      "price": 1.99,
      "address": "BD.CLEMENCEAU",
@@ -592,7 +592,7 @@
   {
    "ville": "Grenoble",
    "Gazole": {
-    "stations": 26,
+    "stations": 27,
     "cheapest": {
      "price": 2.25,
      "address": "Avenue de Verdun",
@@ -604,7 +604,7 @@
     "spreadCts": 29.9
    },
    "E10": {
-    "stations": 27,
+    "stations": 26,
     "cheapest": {
      "price": 1.99,
      "address": "Avenue de Verdun",
@@ -612,7 +612,7 @@
      "distanceKm": 1.4,
      "updatedAt": "2026-10-21T13:16:17"
     },
-    "median": 2.119,
+    "median": 2.128,
     "spreadCts": 31.9
    },
    "SP98": {
@@ -655,16 +655,16 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 20,
+    "stations": 19,
     "cheapest": {
-     "price": 1.99,
-     "address": "Route de Seurre",
-     "city": "LONGVIC",
-     "distanceKm": 4.7,
-     "updatedAt": "2026-10-20T11:11:09"
+     "price": 2.19,
+     "address": "AVENUE DE BOURGOGNE",
+     "city": "QUETIGNY",
+     "distanceKm": 5,
+     "updatedAt": "2026-10-21T05:19:13"
     },
     "median": 2.289,
-    "spreadCts": 40.9
+    "spreadCts": 20.9
    }
   },
   {
@@ -682,15 +682,15 @@
     "spreadCts": 54.9
    },
    "E10": {
-    "stations": 24,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
-     "address": "BD HENRI DUNANT",
-     "city": "ANGERS",
-     "distanceKm": 2.1,
+     "address": "RD 323 - DIRECTION ANGERS",
+     "city": "BEAUCOUZE",
+     "distanceKm": 6.2,
      "updatedAt": "2026-10-21T00:01:00"
     },
-    "median": 2.139,
+    "median": 2.14,
     "spreadCts": 64.9
    },
    "SP98": {
@@ -756,29 +756,29 @@
      "distanceKm": 8,
      "updatedAt": "2026-10-20T13:06:44"
     },
-    "median": 2.364,
+    "median": 2.369,
     "spreadCts": 24
    },
    "E10": {
-    "stations": 25,
+    "stations": 23,
     "cheapest": {
      "price": 1.99,
-     "address": "Route de Clermont",
-     "city": "COURNON-D'AUVERGNE",
-     "distanceKm": 8,
-     "updatedAt": "2026-10-20T13:06:44"
+     "address": "FONTCHENILLE",
+     "city": "GERZAT",
+     "distanceKm": 6.7,
+     "updatedAt": "2026-10-21T05:36:49"
     },
     "median": 2.129,
     "spreadCts": 27
    },
    "SP98": {
-    "stations": 24,
+    "stations": 23,
     "cheapest": {
      "price": 1.99,
-     "address": "Route de Clermont",
-     "city": "COURNON-D'AUVERGNE",
-     "distanceKm": 8,
-     "updatedAt": "2026-10-20T13:06:44"
+     "address": "FONTCHENILLE",
+     "city": "GERZAT",
+     "distanceKm": 6.7,
+     "updatedAt": "2026-10-21T07:11:47"
     },
     "median": 2.268,
     "spreadCts": 43.5
