@@ -1,36 +1,36 @@
 ---
 lang: fr
 ---
-# Carburant le moins cher aujourd'hui dans 20 villes de France (23 octobre 2026)
+# Carburant le moins cher aujourd'hui dans 20 villes de France (24 octobre 2026)
 
-Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 23 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
+Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 24 octobre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,396 | 45 ct | 1,990 | 1,990 |
+| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,388 | 45 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,379 | 30 ct | 1,990 | 1,990 |
 | Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,379 | 30 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,359 | 38 ct | 1,990 | 1,990 |
-| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,359 | 28 ct | 1,990 | 1,990 |
+| Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,361 | 28 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,339 | 21 ct | 1,990 | 1,990 |
-| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,387 | 25 ct | 1,990 | 1,990 |
+| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,388 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,250 | 49 Rte Du Rhin, Strasbourg | 2,529 | 63 ct | 2,205 | 2,259 |
 | Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,348 | 27 ct | 1,990 | 1,990 |
-| Lille | 2,250 | 48 Avenue Gustave Delory, Roubaix | 2,354 | 44 ct | 1,990 | 1,990 |
+| Lille | 2,225 | 48 Avenue Gustave Delory, Roubaix | 2,349 | 47 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,339 | 25 ct | 1,990 | 1,990 |
 | Reims | 2,250 | 12, Avenue Brebant, Reims | 2,375 | 56 ct | 1,990 | 1,990 |
 | Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,359 | 23 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,352 | 32 ct | 1,990 | 1,990 |
-| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,364 | 24 ct | 1,990 | 1,990 |
-| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,381 | 25 ct | 1,990 | 1,990 |
-| Dijon | 2,359 | Avenue De Bourgogne, Quetigny | 2,399 | 12 ct | 1,990 | 2,145 |
+| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,349 | 32 ct | 1,990 | 1,990 |
+| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,334 | 15 ct | 1,990 | 1,990 |
+| Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,378 | 25 ct | 1,990 | 1,990 |
+| Dijon | 2,359 | Avenue De Bourgogne, Quetigny | 2,405 | 12 ct | 1,990 | 2,145 |
 | Angers | 2,250 | 17 Quai Félix Faure, Angers | 2,369 | 55 ct | 1,990 | 1,990 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,369 | 25 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,250 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,369 | 24 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,250 | 108 Bld Etienne Clementel, Clermont-Ferrand | 2,369 | 24 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
-- Le gazole le moins cher du jour dans ces villes : 2,250 € le litre, autour de Paris.
+- Le gazole le moins cher du jour dans ces villes : 2,225 € le litre, autour de Lille.
 - Le plus grand écart entre stations d'un même secteur : 63 centimes par litre autour de Strasbourg ; sur un plein de 50 litres, cela fait 31 €.
 
 ## Les mêmes chiffres pour votre ville
