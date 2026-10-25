@@ -7,20 +7,20 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,407 | 52 ct | 1,990 | 1,990 |
+| Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,408 | 52 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,379 | 30 ct | 1,990 | 1,990 |
 | Lyon | 2,250 | Bd Laurent Bonnevay, Bron | 2,379 | 30 ct | 1,990 | 1,990 |
-| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,368 | 20 ct | 1,990 | 1,990 |
+| Toulouse | 2,250 | 55 Boulevard De Suisse, Toulouse | 2,369 | 20 ct | 1,990 | 1,990 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,361 | 28 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,349 | 21 ct | 1,990 | 1,990 |
 | Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,388 | 25 ct | 1,990 | 1,990 |
 | Strasbourg | 2,425 | 5, Allée Des Forgerons, Entzheim | 2,530 | 50 ct | 2,179 | 2,259 |
-| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,360 | 27 ct | 1,990 | 1,990 |
+| Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,363 | 27 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 48 Avenue Gustave Delory, Roubaix | 2,354 | 44 ct | 1,990 | 1,990 |
 | Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,343 | 25 ct | 1,990 | 1,990 |
 | Reims | 2,250 | 12, Avenue Brebant, Reims | 2,379 | 60 ct | 1,990 | 2,209 |
 | Saint-Étienne | 2,250 | 148 Rue Antoine Durafour, Saint-Étienne | 2,359 | 23 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,348 | 32 ct | 1,990 | 1,990 |
+| Toulon | 2,250 | 206 Plage De Bonnegrace - Rd559, Six-Fours-Les-Plages | 2,349 | 32 ct | 1,990 | 1,990 |
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,334 | 15 ct | 1,990 | 1,990 |
 | Grenoble | 2,319 | 120 Boulevard Paul Langevin, Fontaine | 2,386 | 18 ct | 2,012 | 2,144 |
 | Dijon | 2,359 | Avenue De Bourgogne, Quetigny | 2,405 | 12 ct | 1,990 | 2,145 |
