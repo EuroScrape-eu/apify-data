@@ -1,43 +1,35 @@
 ---
 lang: en
 ---
-# Cheapest electricity hours in Europe: day-ahead prices for 26 October 2026
+# Cheapest electricity hours in Europe: day-ahead prices for 27 October 2026
 
-The three cheapest consecutive hours of electricity on 26 October 2026 in 25 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
+The three cheapest consecutive hours of electricity on 27 October 2026 in 17 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
 
 | Zone | Cheapest 3 hours | Average in that window | Day average | Lowest | Highest | Negative hours |
 |---|---|---|---|---|---|---|
-| Austria (AT) | 09:30–12:30 | 202 | 242 | 128 at 09:45 | 334 at 17:45 | 0 |
-| Belgium (BE) | 02:00–05:00 | 27 | 163 | 18 at 02:45 | 372 at 08:00 | 0 |
-| Bulgaria (BG) | 08:30–11:30 | 225 | 263 | 189 at 10:00 | 388 at 15:45 | 0 |
-| Croatia (HR) | 09:30–12:30 | 190 | 243 | 148 at 09:45 | 359 at 17:45 | 0 |
-| Czechia (CZ) | 02:00–05:00 | 104 | 194 | 92 at 00:30 | 356 at 17:45 | 0 |
-| Denmark West (DK1) | 02:00–05:00 | 18 | 91 | 12 at 02:45 | 182 at 17:45 | 0 |
-| Denmark East (DK2) | 02:00–05:00 | 18 | 90 | 6.7 at 00:00 | 186 at 17:45 | 0 |
-| Estonia (EE) | 01:15–04:15 | 0.3 | 7.2 | 0 at 03:15 | 37 at 15:30 | 0 |
-| Finland (FI) | 01:15–04:15 | 0.3 | 4.7 | 0 at 03:15 | 11 at 15:30 | 0 |
-| Greece (GR) | 08:30–11:30 | 225 | 259 | 189 at 10:00 | 370 at 16:45 | 0 |
-| Hungary (HU) | 09:30–12:30 | 157 | 267 | 77 at 09:45 | 390 at 15:45 | 0 |
-| Ireland (SEM) (IE(SEM)) | 03:00–06:00 | 80 | 168 | 33 at 23:00 | 261 at 00:00 | 0 |
-| Italy North (IT-North) | 11:15–14:15 | 212 | 250 | 200 at 13:15 | 342 at 15:45 | 0 |
-| Latvia (LV) | 01:15–04:15 | 0.3 | 7.4 | 0 at 03:15 | 37 at 15:30 | 0 |
-| Netherlands (NL) | 01:45–04:45 | 23 | 142 | 13 at 02:45 | 324 at 07:45 | 0 |
-| Norway Kristiansand (NO2) | 02:00–05:00 | 19 | 96 | 13 at 02:45 | 170 at 17:45 | 0 |
-| Poland (PL) | 10:15–13:15 | 75 | 211 | 1.1 at 11:45 | 623 at 15:45 | 0 |
-| Portugal (PT) | 11:45–14:45 | 57 | 196 | 55 at 14:15 | 300 at 07:30 | 0 |
-| Romania (RO) | 02:30–05:30 | 232 | 272 | 189 at 10:00 | 390 at 15:45 | 0 |
-| Slovakia (SK) | 00:00–03:00 | 119 | 225 | 104 at 00:30 | 458 at 15:45 | 0 |
-| Slovenia (SI) | 09:30–12:30 | 187 | 239 | 136 at 09:45 | 352 at 17:45 | 0 |
-| Spain (ES) | 12:30–15:30 | 81 | 196 | 65 at 14:15 | 290 at 20:15 | 0 |
-| Sweden Stockholm (SE3) | 04:30–07:30 | 0.2 | 10 | -1.8 at 06:15 | 43 at 19:00 | 1 |
-| Sweden Malmö (SE4) | 02:00–05:00 | 12 | 70 | 4.8 at 00:00 | 155 at 18:00 | 0 |
-| Switzerland (CH) | 11:00–14:00 | 198 | 237 | 194 at 12:00 | 276 at 16:00 | 0 |
+| Austria (AT) | 11:00–14:00 | 206 | 248 | 197 at 12:15 | 301 at 08:00 | 0 |
+| Belgium (BE) | 11:15–14:15 | 64 | 160 | 50 at 12:00 | 290 at 18:45 | 0 |
+| Czechia (CZ) | 10:45–13:45 | 123 | 199 | 115 at 11:45 | 297 at 15:45 | 0 |
+| Denmark West (DK1) | 03:45–06:45 | 33 | 92 | 23 at 06:00 | 156 at 21:00 | 0 |
+| Denmark East (DK2) | 03:45–06:45 | 32 | 92 | 23 at 06:00 | 153 at 19:30 | 0 |
+| Finland (FI) | 00:45–03:45 | 2.5 | 6.8 | 2.0 at 22:45 | 14 at 12:00 | 0 |
+| France (FR) | 10:45–13:45 | 64 | 162 | 50 at 10:45 | 288 at 18:45 | 0 |
+| Germany-Luxembourg (DE-LU) | 10:45–13:45 | 54 | 155 | 39 at 12:00 | 273 at 18:45 | 0 |
+| Latvia (LV) | 20:00–23:00 | 7.3 | 38 | 5.2 at 21:45 | 160 at 06:15 | 0 |
+| Norway Kristiansand (NO2) | 04:45–07:45 | 50 | 109 | 17 at 06:00 | 143 at 19:45 | 0 |
+| Poland (PL) | 10:00–13:00 | 6.0 | 163 | -35 at 11:15 | 418 at 16:00 | 0.75 |
+| Portugal (PT) | 11:45–14:45 | 111 | 207 | 100 at 14:15 | 290 at 18:30 | 0 |
+| Slovenia (SI) | 02:15–05:15 | 196 | 237 | 186 at 03:45 | 300 at 15:45 | 0 |
+| Spain (ES) | 11:45–14:45 | 108 | 207 | 100 at 14:15 | 290 at 18:30 | 0 |
+| Sweden Stockholm (SE3) | 20:00–23:00 | -0.3 | 12 | -2.0 at 21:45 | 45 at 15:15 | 2.5 |
+| Sweden Malmö (SE4) | 03:45–06:45 | 26 | 68 | 17 at 06:00 | 116 at 15:45 | 0 |
+| Switzerland (CH) | 11:00–14:00 | 213 | 244 | 207 at 12:00 | 271 at 19:00 | 0 |
 
 ## What stands out
 
-- In 5 of 25 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
-- Cheapest day on average: Finland (4.7 EUR/MWh). Most expensive: Romania (272 EUR/MWh).
-- Negative prices: Sweden Stockholm.
+- In 9 of 17 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
+- Cheapest day on average: Finland (6.8 EUR/MWh). Most expensive: Austria (248 EUR/MWh).
+- Negative prices: Poland, Sweden Stockholm.
 
 ## Get these numbers yourself
 
