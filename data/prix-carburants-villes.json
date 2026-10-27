@@ -7,7 +7,7 @@
   {
    "ville": "Paris",
    "Gazole": {
-    "stations": 111,
+    "stations": 112,
     "cheapest": {
      "price": 2.25,
      "address": "60 AV DE STALINGRAD",
@@ -19,7 +19,7 @@
     "spreadCts": 51.9
    },
    "E10": {
-    "stations": 90,
+    "stations": 89,
     "cheapest": {
      "price": 1.99,
      "address": "60 AV DE STALINGRAD",
@@ -31,7 +31,7 @@
     "spreadCts": 45.9
    },
    "SP98": {
-    "stations": 78,
+    "stations": 79,
     "cheapest": {
      "price": 1.99,
      "address": "12 Avenue Pierre Brossolette",
@@ -39,14 +39,14 @@
      "distanceKm": 4.9,
      "updatedAt": "2026-10-27T13:14:18"
     },
-    "median": 2.389,
+    "median": 2.379,
     "spreadCts": 62.9
    }
   },
   {
    "ville": "Marseille",
    "Gazole": {
-    "stations": 54,
+    "stations": 55,
     "cheapest": {
      "price": 2.25,
      "address": "21 BD HENRI BARNIER",
@@ -54,7 +54,7 @@
      "distanceKm": 8.6,
      "updatedAt": "2026-10-27T00:01:00"
     },
-    "median": 2.389,
+    "median": 2.388,
     "spreadCts": 29.9
    },
    "E10": {
@@ -70,7 +70,7 @@
     "spreadCts": 34.9
    },
    "SP98": {
-    "stations": 44,
+    "stations": 45,
     "cheapest": {
      "price": 1.99,
      "address": "AVENUE FREDERIC MISTRAL",
@@ -78,7 +78,7 @@
      "distanceKm": 7.5,
      "updatedAt": "2026-10-27T00:01:00"
     },
-    "median": 2.265,
+    "median": 2.238,
     "spreadCts": 51.9
    }
   },
@@ -97,7 +97,7 @@
     "spreadCts": 30.9
    },
    "E10": {
-    "stations": 67,
+    "stations": 66,
     "cheapest": {
      "price": 1.99,
      "address": "BD LAURENT BONNEVAY",
@@ -136,7 +136,7 @@
     "spreadCts": 19.9
    },
    "E10": {
-    "stations": 54,
+    "stations": 53,
     "cheapest": {
      "price": 1.99,
      "address": "6 AVENUE DU GOUPE MORHANGE",
@@ -292,7 +292,7 @@
     "spreadCts": 46.3
    },
    "E10": {
-    "stations": 22,
+    "stations": 21,
     "cheapest": {
      "price": 2.059,
      "address": "1 Boulevard des Enseignes",
@@ -382,7 +382,7 @@
     "spreadCts": 30.9
    },
    "SP98": {
-    "stations": 34,
+    "stations": 35,
     "cheapest": {
      "price": 1.99,
      "address": "331 Rue Charles Saint-Venant",
@@ -421,7 +421,7 @@
     "spreadCts": 27.9
    },
    "SP98": {
-    "stations": 24,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
      "address": "LA BROSSE",
@@ -429,7 +429,7 @@
      "distanceKm": 7.3,
      "updatedAt": "2026-10-26T15:30:18"
     },
-    "median": 2.184,
+    "median": 2.189,
     "spreadCts": 43.9
    }
   },
@@ -484,7 +484,7 @@
      "updatedAt": "2026-10-26T12:42:53"
     },
     "median": 2.371,
-    "spreadCts": 23.9
+    "spreadCts": 24.9
    },
    "E10": {
     "stations": 25,
@@ -514,27 +514,27 @@
   {
    "ville": "Toulon",
    "Gazole": {
-    "stations": 33,
+    "stations": 32,
     "cheapest": {
      "price": 2.25,
-     "address": "AV.DE L'UNIVERSITE",
-     "city": "La Valette-du-Var",
-     "distanceKm": 6.8,
-     "updatedAt": "2026-10-27T12:06:39"
+     "address": "206 PLAGE DE BONNEGRACE - RD559",
+     "city": "Six-Fours-les-Plages",
+     "distanceKm": 9.8,
+     "updatedAt": "2026-10-27T00:01:00"
     },
-    "median": 2.369,
+    "median": 2.37,
     "spreadCts": 31.9
    },
    "E10": {
-    "stations": 23,
+    "stations": 22,
     "cheapest": {
      "price": 1.99,
-     "address": "715 RTE DE LA SEYNE",
-     "city": "OLLIOULES",
-     "distanceKm": 6.7,
-     "updatedAt": "2026-10-27T08:55:57"
+     "address": "322 AV.LE BELLEGOU RODE",
+     "city": "TOULON",
+     "distanceKm": 0.8,
+     "updatedAt": "2026-10-27T00:01:00"
     },
-    "median": 2.063,
+    "median": 2.095,
     "spreadCts": 36.9
    },
    "SP98": {
@@ -733,7 +733,7 @@
     "spreadCts": 33.9
    },
    "SP98": {
-    "stations": 22,
+    "stations": 21,
     "cheapest": {
      "price": 1.99,
      "address": "2705 RTE DE MONTPELLIER",
@@ -748,7 +748,7 @@
   {
    "ville": "Clermont-Ferrand",
    "Gazole": {
-    "stations": 27,
+    "stations": 26,
     "cheapest": {
      "price": 2.25,
      "address": "Route de Clermont",
@@ -760,7 +760,7 @@
     "spreadCts": 24
    },
    "E10": {
-    "stations": 22,
+    "stations": 21,
     "cheapest": {
      "price": 1.99,
      "address": "Route de Clermont",
