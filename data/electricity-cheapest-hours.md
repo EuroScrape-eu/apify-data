@@ -3,7 +3,7 @@ lang: en
 ---
 # Cheapest electricity hours in Europe: day-ahead prices for 28 October 2026
 
-The three cheapest consecutive hours of electricity on 28 October 2026 in 24 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
+The three cheapest consecutive hours of electricity on 28 October 2026 in 28 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
 
 | Zone | Cheapest 3 hours | Average in that window | Day average | Lowest | Highest | Negative hours |
 |---|---|---|---|---|---|---|
@@ -14,12 +14,16 @@ The three cheapest consecutive hours of electricity on 28 October 2026 in 24 Eur
 | Czechia (CZ) | 03:00–06:00 | 200 | 260 | 193 at 05:15 | 348 at 19:00 | 0 |
 | Denmark West (DK1) | 00:00–03:00 | 157 | 208 | 149 at 00:00 | 288 at 20:00 | 0 |
 | Denmark East (DK2) | 00:00–03:00 | 154 | 223 | 147 at 00:00 | 321 at 18:00 | 0 |
+| Estonia (EE) | 10:15–13:15 | 14 | 136 | 5.0 at 01:00 | 342 at 18:00 | 0 |
 | Finland (FI) | 01:45–04:45 | 0.1 | 8.8 | 0 at 02:00 | 25 at 15:00 | 0 |
 | France (FR) | 11:30–14:30 | 191 | 253 | 180 at 12:45 | 353 at 19:00 | 0 |
 | Germany-Luxembourg (DE-LU) | 12:15–15:15 | 190 | 249 | 170 at 15:00 | 347 at 19:00 | 0 |
 | Greece (GR) | 11:15–14:15 | 125 | 232 | 2.0 at 14:00 | 373 at 18:00 | 0 |
 | Hungary (HU) | 10:15–13:15 | 223 | 303 | 200 at 10:45 | 445 at 20:15 | 0 |
+| Ireland (SEM) (IE(SEM)) | 03:00–06:00 | 154 | 237 | 148 at 05:00 | 376 at 18:00 | 0 |
+| Italy North (IT-North) | 02:30–05:30 | 232 | 278 | 225 at 23:45 | 353 at 19:00 | 0 |
 | Latvia (LV) | 00:00–03:00 | 94 | 228 | 11 at 04:00 | 346 at 15:00 | 0 |
+| Lithuania (LT) | 00:00–03:00 | 94 | 228 | 11 at 04:00 | 346 at 15:00 | 0 |
 | Netherlands (NL) | 11:30–14:30 | 183 | 251 | 176 at 15:00 | 355 at 19:00 | 0 |
 | Norway Kristiansand (NO2) | 00:00–03:00 | 147 | 165 | 139 at 00:15 | 180 at 18:00 | 0 |
 | Poland (PL) | 02:30–05:30 | 173 | 259 | 140 at 05:15 | 546 at 14:45 | 0 |
@@ -34,7 +38,7 @@ The three cheapest consecutive hours of electricity on 28 October 2026 in 24 Eur
 
 ## What stands out
 
-- In 8 of 24 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
+- In 9 of 28 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
 - Cheapest day on average: Finland (8.8 EUR/MWh). Most expensive: Romania (314 EUR/MWh).
 - No zone has negative prices that day.
 
