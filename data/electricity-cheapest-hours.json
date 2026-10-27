@@ -44,7 +44,7 @@
    "zone": "BG",
    "zoneName": "Bulgaria",
    "country": "Bulgaria",
-   "averageEurMwh": 255.58,
+   "averageEurMwh": 254.58,
    "minEurMwh": 191.35,
    "minTimeCet": "2026-10-27T04:45",
    "maxEurMwh": 315.11,
@@ -129,7 +129,7 @@
    "zone": "EE",
    "zoneName": "Estonia",
    "country": "Estonia",
-   "averageEurMwh": 33.44,
+   "averageEurMwh": 32.29,
    "minEurMwh": 2.49,
    "minTimeCet": "2026-10-27T01:30",
    "maxEurMwh": 160.01,
@@ -146,17 +146,17 @@
    "zone": "FI",
    "zoneName": "Finland",
    "country": "Finland",
-   "averageEurMwh": 6.77,
-   "minEurMwh": 2,
-   "minTimeCet": "2026-10-27T22:45",
+   "averageEurMwh": 6.55,
+   "minEurMwh": 1,
+   "minTimeCet": "2026-10-27T23:45",
    "maxEurMwh": 14.5,
    "maxTimeCet": "2026-10-27T12:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-27T00:45",
-    "averageEurMwh": 2.51,
-    "endCet": "2026-10-27T03:45"
+    "startCet": "2026-10-27T21:00",
+    "averageEurMwh": 2.5,
+    "endCet": "2026-10-28T00:00"
    }
   },
   {
@@ -197,7 +197,7 @@
    "zone": "GR",
    "zoneName": "Greece",
    "country": "Greece",
-   "averageEurMwh": 224.56,
+   "averageEurMwh": 224.85,
    "minEurMwh": 0.02,
    "minTimeCet": "2026-10-27T11:00",
    "maxEurMwh": 315.11,
@@ -265,7 +265,7 @@
    "zone": "LV",
    "zoneName": "Latvia",
    "country": "Latvia",
-   "averageEurMwh": 37.72,
+   "averageEurMwh": 36.38,
    "minEurMwh": 5.21,
    "minTimeCet": "2026-10-27T21:45",
    "maxEurMwh": 160.01,
@@ -273,9 +273,9 @@
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-27T20:00",
-    "averageEurMwh": 7.32,
-    "endCet": "2026-10-27T23:00"
+    "startCet": "2026-10-27T21:00",
+    "averageEurMwh": 6.24,
+    "endCet": "2026-10-28T00:00"
    }
   },
   {
@@ -333,7 +333,7 @@
    "zone": "PT",
    "zoneName": "Portugal",
    "country": "Portugal",
-   "averageEurMwh": 207.26,
+   "averageEurMwh": 206.59,
    "minEurMwh": 100,
    "minTimeCet": "2026-10-27T14:15",
    "maxEurMwh": 290,
@@ -350,7 +350,7 @@
    "zone": "RO",
    "zoneName": "Romania",
    "country": "Romania",
-   "averageEurMwh": 256.51,
+   "averageEurMwh": 255.49,
    "minEurMwh": 191.64,
    "minTimeCet": "2026-10-27T04:45",
    "maxEurMwh": 315.29,
