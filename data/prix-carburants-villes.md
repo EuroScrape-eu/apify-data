@@ -8,23 +8,23 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,420 | 52 ct | 1,990 | 1,990 |
-| Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,388 | 30 ct | 1,990 | 1,990 |
+| Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,389 | 30 ct | 1,990 | 1,990 |
 | Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,401 | 31 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 6 Avenue Du Goupe Morhange, Toulouse | 2,399 | 20 ct | 1,990 | 1,990 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,396 | 28 ct | 1,990 | 1,990 |
-| Nantes | 2,250 | Rue Bauche Thiraud - Rocade Sud, Reze | 2,359 | 21 ct | 1,990 | 1,990 |
-| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,389 | 25 ct | 1,990 | 1,990 |
-| Strasbourg | 2,429 | Route De La Wantzenau, Strasbourg | 2,539 | 46 ct | 2,059 | 2,259 |
+| Nantes | 2,250 | Rue Bauche Thiraud - Rocade Sud, Reze | 2,359 | 22 ct | 1,990 | 1,990 |
+| Montpellier | 2,250 | A9 - Aire De Fabregues Nord, Fabregues | 2,398 | 25 ct | 1,990 | 1,990 |
+| Strasbourg | 2,429 | Route De La Wantzenau, Strasbourg | 2,546 | 46 ct | 2,059 | 2,259 |
 | Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,379 | 27 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 48 Avenue Gustave Delory, Roubaix | 2,359 | 44 ct | 1,990 | 1,990 |
-| Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,367 | 25 ct | 1,990 | 1,990 |
-| Reims | 2,250 | 12, Avenue Brebant, Reims | 2,389 | 55 ct | 1,990 | 2,209 |
+| Rennes | 2,250 | La Brosse, La Chapelle-Des-Fougeretz | 2,367 | 23 ct | 1,990 | 1,990 |
+| Reims | 2,250 | 11 Avenue Des Bornes, Gueux | 2,389 | 55 ct | 1,990 | 2,209 |
 | Saint-Étienne | 2,250 | 1 Rue Du Moulin Gillier, Sorbiers | 2,371 | 24 ct | 1,990 | 1,990 |
-| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,362 | 32 ct | 1,990 | 1,990 |
+| Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,369 | 32 ct | 1,990 | 1,990 |
 | Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,300 | 18 ct | 1,990 | 1,990 |
 | Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,389 | 28 ct | 1,990 | 1,990 |
 | Dijon | 2,369 | 26, Rue Du Faubourg Saint-Nicolas, Fontaine-Lès-Dijon | 2,419 | 9 ct | 2,064 | 2,188 |
-| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,398 | 55 ct | 1,990 | 2,179 |
+| Angers | 2,250 | 170 Rue Letanduere, Angers | 2,399 | 55 ct | 1,990 | 1,990 |
 | Nîmes | 2,250 | 2705 Rte De Montpellier, Nimes | 2,379 | 25 ct | 1,990 | 1,990 |
 | Clermont-Ferrand | 2,250 | Route De Clermont, Cournon-D'Auvergne | 2,377 | 24 ct | 1,990 | 1,990 |
 
