@@ -9,7 +9,7 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 |---|---|---|---|---|---|---|
 | Paris | 2,250 | 60 Av De Stalingrad, Villejuif | 2,421 | 52 ct | 1,990 | 1,990 |
 | Marseille | 2,250 | 21 Bd Henri Barnier, Marseille | 2,399 | 30 ct | 1,990 | 1,990 |
-| Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,396 | 31 ct | 1,990 | 1,990 |
+| Lyon | 2,240 | Boulevard Des Provinces, Sainte Foy Les Lyon | 2,391 | 31 ct | 1,990 | 1,990 |
 | Toulouse | 2,250 | 43 Avenue Des Aerostiers, Balma | 2,399 | 25 ct | 1,990 | 1,990 |
 | Nice | 2,250 | 93 Route De Turin Rn 204, Nice | 2,390 | 28 ct | 1,990 | 1,990 |
 | Nantes | 2,250 | Boulevard De L'Europe, Vertou | 2,380 | 25 ct | 1,990 | 1,990 |
@@ -17,11 +17,11 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Strasbourg | 2,469 | Route De La Wantzenau, Strasbourg | 2,540 | 41 ct | 1,990 | 2,259 |
 | Bordeaux | 2,250 | 307 Av D'Eysines, Le Bouscat | 2,377 | 27 ct | 1,990 | 1,990 |
 | Lille | 2,250 | 48 Avenue Gustave Delory, Roubaix | 2,381 | 44 ct | 1,990 | 1,990 |
-| Rennes | 2,250 | 19, Bd Leon Bourgeois, Rennes | 2,377 | 22 ct | 1,990 | 1,990 |
+| Rennes | 2,250 | 19, Bd Leon Bourgeois, Rennes | 2,375 | 22 ct | 1,990 | 1,990 |
 | Reims | 2,250 | 12, Avenue Brebant, Reims | 2,399 | 55 ct | 1,990 | 2,209 |
 | Saint-Étienne | 2,250 | 94 Boulevard Mendes France, Saint-Étienne | 2,389 | 25 ct | 1,990 | 1,990 |
 | Toulon | 2,250 | Av.De L'Universite, La Valette-Du-Var | 2,379 | 33 ct | 1,990 | 1,990 |
-| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,300 | 19 ct | 1,990 | 1,990 |
+| Le Havre | 2,250 | Boulevard Clemenceau, Le Havre | 2,366 | 19 ct | 1,990 | 1,990 |
 | Grenoble | 2,250 | Avenue De Verdun, La Tronche | 2,404 | 27 ct | 1,990 | 1,990 |
 | Dijon | 2,250 | 15 Rue De Mayence, Dijon | 2,429 | 22 ct | 1,990 | 2,175 |
 | Angers | 2,250 | 170 Rue Letanduere, Angers | 2,399 | 53 ct | 1,990 | 1,990 |
