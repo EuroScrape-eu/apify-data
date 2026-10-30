@@ -41,6 +41,23 @@
    }
   },
   {
+   "zone": "BG",
+   "zoneName": "Bulgaria",
+   "country": "Bulgaria",
+   "averageEurMwh": 302.2,
+   "minEurMwh": 224.2,
+   "minTimeCet": "2026-10-30T23:45",
+   "maxEurMwh": 399.02,
+   "maxTimeCet": "2026-10-30T15:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T00:00",
+    "averageEurMwh": 247.89,
+    "endCet": "2026-10-30T03:00"
+   }
+  },
+  {
    "zone": "HR",
    "zoneName": "Croatia",
    "country": "Croatia",
@@ -55,6 +72,40 @@
     "startCet": "2026-10-30T00:30",
     "averageEurMwh": 241.51,
     "endCet": "2026-10-30T03:30"
+   }
+  },
+  {
+   "zone": "CZ",
+   "zoneName": "Czechia",
+   "country": "Czechia",
+   "averageEurMwh": 268.67,
+   "minEurMwh": 221.54,
+   "minTimeCet": "2026-10-30T12:00",
+   "maxEurMwh": 348.29,
+   "maxTimeCet": "2026-10-30T16:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T11:30",
+    "averageEurMwh": 230.27,
+    "endCet": "2026-10-30T14:30"
+   }
+  },
+  {
+   "zone": "DK1",
+   "zoneName": "Denmark West",
+   "country": "Denmark",
+   "averageEurMwh": 268.31,
+   "minEurMwh": 211.73,
+   "minTimeCet": "2026-10-30T12:00",
+   "maxEurMwh": 350.86,
+   "maxTimeCet": "2026-10-30T17:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T11:15",
+    "averageEurMwh": 219.73,
+    "endCet": "2026-10-30T14:15"
    }
   },
   {
@@ -78,7 +129,7 @@
    "zone": "EE",
    "zoneName": "Estonia",
    "country": "Estonia",
-   "averageEurMwh": 205.25,
+   "averageEurMwh": 202.62,
    "minEurMwh": 87.13,
    "minTimeCet": "2026-10-30T05:00",
    "maxEurMwh": 298.54,
@@ -95,7 +146,7 @@
    "zone": "FI",
    "zoneName": "Finland",
    "country": "Finland",
-   "averageEurMwh": 154.14,
+   "averageEurMwh": 153.64,
    "minEurMwh": 13.94,
    "minTimeCet": "2026-10-30T00:00",
    "maxEurMwh": 296.93,
@@ -143,6 +194,40 @@
    }
   },
   {
+   "zone": "GR",
+   "zoneName": "Greece",
+   "country": "Greece",
+   "averageEurMwh": 287.75,
+   "minEurMwh": 201.48,
+   "minTimeCet": "2026-10-30T10:30",
+   "maxEurMwh": 399.02,
+   "maxTimeCet": "2026-10-30T15:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T09:45",
+    "averageEurMwh": 211.02,
+    "endCet": "2026-10-30T12:45"
+   }
+  },
+  {
+   "zone": "HU",
+   "zoneName": "Hungary",
+   "country": "Hungary",
+   "averageEurMwh": 306.05,
+   "minEurMwh": 224.2,
+   "minTimeCet": "2026-10-30T23:45",
+   "maxEurMwh": 408.2,
+   "maxTimeCet": "2026-10-30T21:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T00:00",
+    "averageEurMwh": 249.14,
+    "endCet": "2026-10-30T03:00"
+   }
+  },
+  {
    "zone": "IE(SEM)",
    "zoneName": "Ireland (SEM)",
    "country": "Ireland",
@@ -160,10 +245,27 @@
    }
   },
   {
+   "zone": "IT-North",
+   "zoneName": "Italy North",
+   "country": "Italy",
+   "averageEurMwh": 277.95,
+   "minEurMwh": 230.28,
+   "minTimeCet": "2026-10-30T23:45",
+   "maxEurMwh": 351.76,
+   "maxTimeCet": "2026-10-30T08:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T02:45",
+    "averageEurMwh": 239.39,
+    "endCet": "2026-10-30T05:45"
+   }
+  },
+  {
    "zone": "LV",
    "zoneName": "Latvia",
    "country": "Latvia",
-   "averageEurMwh": 219.38,
+   "averageEurMwh": 216.16,
    "minEurMwh": 87.13,
    "minTimeCet": "2026-10-30T05:00",
    "maxEurMwh": 323.86,
@@ -171,9 +273,26 @@
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-30T02:30",
-    "averageEurMwh": 163.21,
-    "endCet": "2026-10-30T05:30"
+    "startCet": "2026-10-30T21:00",
+    "averageEurMwh": 153.31,
+    "endCet": "2026-10-31T00:00"
+   }
+  },
+  {
+   "zone": "NL",
+   "zoneName": "Netherlands",
+   "country": "Netherlands",
+   "averageEurMwh": 265.72,
+   "minEurMwh": 211.49,
+   "minTimeCet": "2026-10-30T12:00",
+   "maxEurMwh": 340.34,
+   "maxTimeCet": "2026-10-30T17:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T11:15",
+    "averageEurMwh": 216.55,
+    "endCet": "2026-10-30T14:15"
    }
   },
   {
@@ -194,12 +313,46 @@
    }
   },
   {
+   "zone": "PL",
+   "zoneName": "Poland",
+   "country": "Poland",
+   "averageEurMwh": 264.77,
+   "minEurMwh": 147.36,
+   "minTimeCet": "2026-10-30T23:45",
+   "maxEurMwh": 347.54,
+   "maxTimeCet": "2026-10-30T16:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T21:00",
+    "averageEurMwh": 206.52,
+    "endCet": "2026-10-31T00:00"
+   }
+  },
+  {
+   "zone": "PT",
+   "zoneName": "Portugal",
+   "country": "Portugal",
+   "averageEurMwh": 249,
+   "minEurMwh": 171.39,
+   "minTimeCet": "2026-10-30T13:15",
+   "maxEurMwh": 324.72,
+   "maxTimeCet": "2026-10-30T18:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-10-30T11:45",
+    "averageEurMwh": 173.95,
+    "endCet": "2026-10-30T14:45"
+   }
+  },
+  {
    "zone": "RO",
    "zoneName": "Romania",
    "country": "Romania",
-   "averageEurMwh": 305.82,
-   "minEurMwh": 230.06,
-   "minTimeCet": "2026-10-30T00:45",
+   "averageEurMwh": 303.56,
+   "minEurMwh": 224.2,
+   "minTimeCet": "2026-10-30T23:45",
    "maxEurMwh": 401.68,
    "maxTimeCet": "2026-10-30T15:45",
    "negativeHours": 0,
@@ -248,17 +401,17 @@
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 244.69,
-   "minEurMwh": 171.39,
-   "minTimeCet": "2026-10-30T13:15",
-   "maxEurMwh": 324.72,
-   "maxTimeCet": "2026-10-30T18:45",
+   "averageEurMwh": 246.11,
+   "minEurMwh": 190.01,
+   "minTimeCet": "2026-10-30T11:15",
+   "maxEurMwh": 332.86,
+   "maxTimeCet": "2026-10-30T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-10-30T11:45",
-    "averageEurMwh": 173.95,
-    "endCet": "2026-10-30T14:45"
+    "startCet": "2026-10-30T11:15",
+    "averageEurMwh": 191.39,
+    "endCet": "2026-10-30T14:15"
    }
   },
   {
