@@ -126,6 +126,23 @@
    }
   },
   {
+   "zone": "EE",
+   "zoneName": "Estonia",
+   "country": "Estonia",
+   "averageEurMwh": 130.01,
+   "minEurMwh": 45.01,
+   "minTimeCet": "2026-11-01T15:00",
+   "maxEurMwh": 263.63,
+   "maxTimeCet": "2026-11-01T14:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-01T18:00",
+    "averageEurMwh": 97.81,
+    "endCet": "2026-11-01T21:00"
+   }
+  },
+  {
    "zone": "FI",
    "zoneName": "Finland",
    "country": "Finland",
@@ -208,6 +225,40 @@
     "startCet": "2026-11-01T00:45",
     "averageEurMwh": 242.29,
     "endCet": "2026-11-01T03:45"
+   }
+  },
+  {
+   "zone": "IE(SEM)",
+   "zoneName": "Ireland (SEM)",
+   "country": "Ireland",
+   "averageEurMwh": 301.78,
+   "minEurMwh": 242.86,
+   "minTimeCet": "2026-11-01T12:00",
+   "maxEurMwh": 437.42,
+   "maxTimeCet": "2026-11-01T22:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-01T11:00",
+    "averageEurMwh": 244.77,
+    "endCet": "2026-11-01T14:00"
+   }
+  },
+  {
+   "zone": "IT-North",
+   "zoneName": "Italy North",
+   "country": "Italy",
+   "averageEurMwh": 265.34,
+   "minEurMwh": 226.38,
+   "minTimeCet": "2026-11-01T23:45",
+   "maxEurMwh": 320.24,
+   "maxTimeCet": "2026-11-01T15:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-01T08:15",
+    "averageEurMwh": 239.63,
+    "endCet": "2026-11-01T11:15"
    }
   },
   {
@@ -350,17 +401,17 @@
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 163.19,
-   "minEurMwh": -0.5,
-   "minTimeCet": "2026-11-01T15:00",
-   "maxEurMwh": 272.04,
-   "maxTimeCet": "2026-11-01T21:00",
-   "negativeHours": 4.5,
+   "averageEurMwh": 152.22,
+   "minEurMwh": -16.42,
+   "minTimeCet": "2026-11-01T10:15",
+   "maxEurMwh": 274.01,
+   "maxTimeCet": "2026-11-01T20:00",
+   "negativeHours": 7.25,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-11-01T12:45",
-    "averageEurMwh": -0.19,
-    "endCet": "2026-11-01T15:45"
+    "startCet": "2026-11-01T09:30",
+    "averageEurMwh": -8.99,
+    "endCet": "2026-11-01T12:30"
    }
   },
   {
