@@ -9,21 +9,21 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 |---|---|---|---|---|---|---|
 | Paris | 2,139 | 2/10 Bld Fort De Vaux, Paris | 2,428 | 63 ct | 1,990 | 1,990 |
 | Marseille | 2,150 | 21 Bd Henri Barnier, Marseille | 2,399 | 40 ct | 1,990 | 1,990 |
-| Lyon | 2,150 | Bd Laurent Bonnevay, Bron | 2,397 | 40 ct | 1,990 | 1,990 |
-| Toulouse | 2,150 | Boulevard Eugene Montel, Colomiers | 2,400 | 35 ct | 1,990 | 2,129 |
-| Nice | 2,150 | 93 Route De Turin Rn 204, Nice | 2,399 | 38 ct | 1,990 | 1,990 |
+| Lyon | 2,150 | Bd Laurent Bonnevay, Bron | 2,399 | 40 ct | 1,990 | 1,990 |
+| Toulouse | 2,150 | Boulevard Eugene Montel, Colomiers | 2,399 | 35 ct | 1,990 | 2,129 |
+| Nice | 2,150 | 93 Route De Turin Rn 204, Nice | 2,389 | 35 ct | 1,990 | 1,990 |
 | Nantes | 2,150 | Boulevard De L'Europe, Vertou | 2,385 | 35 ct | 1,990 | 1,990 |
 | Montpellier | 2,150 | 129 Avenue De Lodeve, Montpellier | 2,399 | 33 ct | 1,990 | 1,990 |
-| Strasbourg | 2,469 | Route De La Wantzenau, Strasbourg | 2,540 | 43 ct | 1,990 | 2,194 |
+| Strasbourg | 2,469 | Route De La Wantzenau, Strasbourg | 2,540 | 43 ct | 2,112 | 2,259 |
 | Bordeaux | 2,150 | 307 Av D'Eysines, Le Bouscat | 2,377 | 36 ct | 1,990 | 1,990 |
-| Lille | 2,150 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,381 | 54 ct | 1,990 | 1,990 |
+| Lille | 2,150 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,384 | 54 ct | 1,990 | 1,990 |
 | Rennes | 2,150 | Centre Commercial Alma, 10 Rue B, Rennes | 2,375 | 32 ct | 1,990 | 1,990 |
 | Reims | 2,150 | 12, Avenue Brebant, Reims | 2,400 | 68 ct | 1,990 | 2,209 |
 | Saint-Étienne | 2,150 | 94 Boulevard Mendes France, Saint-Étienne | 2,383 | 35 ct | 1,990 | 1,990 |
 | Toulon | 2,150 | Av.De L'Universite, La Valette-Du-Var | 2,379 | 43 ct | 1,990 | 1,990 |
-| Le Havre | 2,150 | 600 Rue De Verdun, Le Havre | 2,366 | 29 ct | 1,990 | 1,990 |
-| Grenoble | 2,378 | Zi Les Condamines, Bresson | 2,434 | 14 ct | 1,990 | 1,990 |
-| Dijon | 2,250 | 15 Rue De Mayence, Dijon | 2,429 | 24 ct | 1,990 | 2,175 |
+| Le Havre | 2,150 | 600 Rue De Verdun, Le Havre | 2,395 | 29 ct | 1,990 | 1,990 |
+| Grenoble | 2,378 | Zi Les Condamines, Bresson | 2,434 | 14 ct | 1,990 | 2,140 |
+| Dijon | 2,250 | 15 Rue De Mayence, Dijon | 2,419 | 24 ct | 1,990 | 2,175 |
 | Angers | 2,150 | 170 Rue Letanduere, Angers | 2,399 | 63 ct | 2,059 | 1,990 |
 | Nîmes | 2,150 | 2705 Rte De Montpellier, Nimes | 2,379 | 33 ct | 1,990 | 1,990 |
 | Clermont-Ferrand | 2,150 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,399 | 35 ct | 1,990 | 1,990 |
