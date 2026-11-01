@@ -228,6 +228,40 @@
    }
   },
   {
+   "zone": "IE(SEM)",
+   "zoneName": "Ireland (SEM)",
+   "country": "Ireland",
+   "averageEurMwh": 395.45,
+   "minEurMwh": 241.91,
+   "minTimeCet": "2026-11-02T01:00",
+   "maxEurMwh": 532.61,
+   "maxTimeCet": "2026-11-02T09:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-02T00:00",
+    "averageEurMwh": 245.12,
+    "endCet": "2026-11-02T03:00"
+   }
+  },
+  {
+   "zone": "IT-North",
+   "zoneName": "Italy North",
+   "country": "Italy",
+   "averageEurMwh": 286.21,
+   "minEurMwh": 222.3,
+   "minTimeCet": "2026-11-02T23:45",
+   "maxEurMwh": 361.43,
+   "maxTimeCet": "2026-11-02T20:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-02T02:45",
+    "averageEurMwh": 231.45,
+    "endCet": "2026-11-02T05:45"
+   }
+  },
+  {
    "zone": "LV",
    "zoneName": "Latvia",
    "country": "Latvia",
@@ -367,17 +401,17 @@
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 177.06,
-   "minEurMwh": 0.84,
-   "minTimeCet": "2026-11-02T11:15",
-   "maxEurMwh": 309.1,
+   "averageEurMwh": 163.43,
+   "minEurMwh": -17.93,
+   "minTimeCet": "2026-11-02T11:00",
+   "maxEurMwh": 313.48,
    "maxTimeCet": "2026-11-02T18:30",
-   "negativeHours": 0,
+   "negativeHours": 6.5,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-11-02T10:15",
-    "averageEurMwh": 1.01,
-    "endCet": "2026-11-02T13:15"
+    "startCet": "2026-11-02T10:30",
+    "averageEurMwh": -11.66,
+    "endCet": "2026-11-02T13:30"
    }
   },
   {
