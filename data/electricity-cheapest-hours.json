@@ -279,6 +279,23 @@
    }
   },
   {
+   "zone": "LT",
+   "zoneName": "Lithuania",
+   "country": "Lithuania",
+   "averageEurMwh": 351.53,
+   "minEurMwh": 227.27,
+   "minTimeCet": "2026-11-02T03:45",
+   "maxEurMwh": 483,
+   "maxTimeCet": "2026-11-02T14:45",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-02T02:30",
+    "averageEurMwh": 230.83,
+    "endCet": "2026-11-02T05:30"
+   }
+  },
+  {
    "zone": "NL",
    "zoneName": "Netherlands",
    "country": "Netherlands",

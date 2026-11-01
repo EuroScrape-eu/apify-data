@@ -3,7 +3,7 @@ lang: en
 ---
 # Cheapest electricity hours in Europe: day-ahead prices for 2 November 2026
 
-The three cheapest consecutive hours of electricity on 2 November 2026 in 27 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
+The three cheapest consecutive hours of electricity on 2 November 2026 in 28 European bidding zones, from the day-ahead market, with the average, lowest and highest price of the day. Updated every day after the auction. Wholesale prices in EUR/MWh, before taxes and grid fees; times are CET/CEST.
 
 | Zone | Cheapest 3 hours | Average in that window | Day average | Lowest | Highest | Negative hours |
 |---|---|---|---|---|---|---|
@@ -23,6 +23,7 @@ The three cheapest consecutive hours of electricity on 2 November 2026 in 27 Eur
 | Ireland (SEM) (IE(SEM)) | 00:00–03:00 | 245 | 395 | 242 at 01:00 | 533 at 09:00 | 0 |
 | Italy North (IT-North) | 02:45–05:45 | 231 | 286 | 222 at 23:45 | 361 at 20:00 | 0 |
 | Latvia (LV) | 02:30–05:30 | 231 | 352 | 227 at 03:45 | 483 at 14:45 | 0 |
+| Lithuania (LT) | 02:30–05:30 | 231 | 352 | 227 at 03:45 | 483 at 14:45 | 0 |
 | Netherlands (NL) | 11:45–14:45 | 210 | 251 | 177 at 14:00 | 323 at 08:00 | 0 |
 | Norway Kristiansand (NO2) | 01:15–04:15 | 194 | 208 | 193 at 02:30 | 218 at 18:00 | 0 |
 | Poland (PL) | 01:45–04:45 | 162 | 359 | 150 at 03:45 | 699 at 14:30 | 0 |
@@ -37,7 +38,7 @@ The three cheapest consecutive hours of electricity on 2 November 2026 in 27 Eur
 
 ## What stands out
 
-- In 8 of 27 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
+- In 8 of 28 zones, the cheapest three hours start between 10:00 and 16:00, not at night.
 - Cheapest day on average: Sweden Stockholm (150 EUR/MWh). Most expensive: Ireland (SEM) (395 EUR/MWh).
 - Negative prices: Spain.
 
