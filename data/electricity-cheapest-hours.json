@@ -3,8 +3,7 @@
  "unit": "EUR/MWh",
  "timezone": "CET/CEST",
  "sources": [
-  "Bundesnetzagentur | SMARD.de via api.energy-charts.info (CC BY 4.0)",
-  "Energinet | Energi Data Service (CC BY 4.0)"
+  "Bundesnetzagentur | SMARD.de via api.energy-charts.info (CC BY 4.0)"
  ],
  "zones": [
   {
@@ -39,6 +38,23 @@
     "startCet": "2026-11-03T00:00",
     "averageEurMwh": 212.98,
     "endCet": "2026-11-03T03:00"
+   }
+  },
+  {
+   "zone": "BG",
+   "zoneName": "Bulgaria",
+   "country": "Bulgaria",
+   "averageEurMwh": 298.98,
+   "minEurMwh": 228.93,
+   "minTimeCet": "2026-11-03T00:00",
+   "maxEurMwh": 346.81,
+   "maxTimeCet": "2026-11-03T09:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-03T02:15",
+    "averageEurMwh": 237.32,
+    "endCet": "2026-11-03T05:15"
    }
   },
   {
@@ -161,6 +177,40 @@
    }
   },
   {
+   "zone": "IE(SEM)",
+   "zoneName": "Ireland (SEM)",
+   "country": "Ireland",
+   "averageEurMwh": 488.45,
+   "minEurMwh": 329.69,
+   "minTimeCet": "2026-11-03T23:00",
+   "maxEurMwh": 629.5,
+   "maxTimeCet": "2026-11-03T09:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-03T04:00",
+    "averageEurMwh": 385.53,
+    "endCet": "2026-11-03T07:00"
+   }
+  },
+  {
+   "zone": "IT-North",
+   "zoneName": "Italy North",
+   "country": "Italy",
+   "averageEurMwh": 282.58,
+   "minEurMwh": 232,
+   "minTimeCet": "2026-11-03T00:00",
+   "maxEurMwh": 340,
+   "maxTimeCet": "2026-11-03T09:00",
+   "negativeHours": 0,
+   "cheapestWindow": {
+    "hours": 3,
+    "startCet": "2026-11-03T01:30",
+    "averageEurMwh": 238.09,
+    "endCet": "2026-11-03T04:30"
+   }
+  },
+  {
    "zone": "LV",
    "zoneName": "Latvia",
    "country": "Latvia",
@@ -249,16 +299,16 @@
    "zone": "ES",
    "zoneName": "Spain",
    "country": "Spain",
-   "averageEurMwh": 186.49,
-   "minEurMwh": 2.2,
-   "minTimeCet": "2026-11-03T11:30",
-   "maxEurMwh": 312.58,
+   "averageEurMwh": 182.09,
+   "minEurMwh": -0.81,
+   "minTimeCet": "2026-11-03T11:45",
+   "maxEurMwh": 307.48,
    "maxTimeCet": "2026-11-03T18:45",
-   "negativeHours": 0,
+   "negativeHours": 0.75,
    "cheapestWindow": {
     "hours": 3,
     "startCet": "2026-11-03T10:30",
-    "averageEurMwh": 5.78,
+    "averageEurMwh": 1.82,
     "endCet": "2026-11-03T13:30"
    }
   },
