@@ -1,37 +1,37 @@
 ---
 lang: fr
 ---
-# Carburant le moins cher aujourd'hui dans 20 villes de France (1er novembre 2026)
+# Carburant le moins cher aujourd'hui dans 20 villes de France (2 novembre 2026)
 
-Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 1er novembre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
+Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 2 novembre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
 | Paris | 2,139 | 2 Rue Eugène Hénaff, Vitry-Sur-Seine | 2,271 | 54 ct | 1,990 | 1,990 |
-| Marseille | 2,140 | Chemin Du Roy D'Espagne, Marseille | 2,315 | 34 ct | 1,990 | 1,990 |
-| Lyon | 2,129 | 140 Rue Du Companet, Rillieux-La-Pape | 2,315 | 42 ct | 1,990 | 1,990 |
-| Toulouse | 2,150 | 2 Allée Émile Zola, Blagnac | 2,350 | 35 ct | 1,990 | 2,129 |
-| Nice | 2,150 | 93 Route De Turin Rn 204, Nice | 2,285 | 33 ct | 1,990 | 1,990 |
-| Nantes | 2,150 | Boulevard De L'Europe, Vertou | 2,378 | 35 ct | 1,990 | 1,990 |
-| Montpellier | 2,150 | 129 Avenue De Lodeve, Montpellier | 2,321 | 33 ct | 1,990 | 1,990 |
-| Strasbourg | 2,279 | 4 Rue Du Fort, Geispolsheim | 2,489 | 60 ct | 2,112 | 2,259 |
-| Bordeaux | 2,140 | Rue Pacaris Bp 109, Talence | 2,329 | 30 ct | 1,990 | 1,990 |
-| Lille | 2,150 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,349 | 39 ct | 1,990 | 1,990 |
-| Rennes | 2,150 | Centre Commercial Alma, 10 Rue B, Rennes | 2,349 | 29 ct | 1,990 | 1,990 |
-| Reims | 2,150 | 12, Avenue Brebant, Reims | 2,399 | 54 ct | 1,990 | 2,209 |
-| Saint-Étienne | 2,122 | 68, Boulevard Fayol, Firminy | 2,329 | 38 ct | 1,990 | 1,990 |
-| Toulon | 2,150 | Av.De L'Universite, La Valette-Du-Var | 2,369 | 28 ct | 1,990 | 1,990 |
-| Le Havre | 2,150 | 600 Rue De Verdun, Le Havre | 2,250 | 28 ct | 2,038 | 1,990 |
-| Grenoble | 2,210 | 8 Place Grande Moucherolle, Échirolles | 2,369 | 24 ct | 2,040 | 2,140 |
-| Dijon | 2,209 | 7 Rue De Cracovie, Dijon | 2,399 | 25 ct | 1,990 | 2,175 |
-| Angers | 2,139 | Boulevard Albert Camus, Angers | 2,399 | 49 ct | 1,990 | 1,990 |
-| Nîmes | 2,149 | 120 Chemin Du Mas Fléchier, Nîmes | 2,369 | 33 ct | 1,990 | 1,990 |
-| Clermont-Ferrand | 2,150 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,377 | 35 ct | 1,990 | 2,186 |
+| Marseille | 2,140 | Chemin Du Roy D'Espagne, Marseille | 2,266 | 30 ct | 1,990 | 1,990 |
+| Lyon | 2,125 | 28 Route De Lyon, Chassieu | 2,285 | 40 ct | 1,990 | 1,990 |
+| Toulouse | 2,110 | Boulevard De L'Europe, Portet-Sur-Garonne | 2,276 | 39 ct | 1,990 | 2,138 |
+| Nice | 2,150 | 93 Route De Turin Rn 204, Nice | 2,279 | 33 ct | 1,990 | 1,990 |
+| Nantes | 2,150 | Rue Bauche Thiraud - Rocade Sud, Reze | 2,198 | 35 ct | 1,990 | 1,990 |
+| Montpellier | 2,125 | 790 Route De Montpellier, Grabels | 2,250 | 31 ct | 1,990 | 1,990 |
+| Strasbourg | 2,150 | 142 Route D' Oberhausbergen, Strasbourg | 2,469 | 73 ct | 1,990 | 2,259 |
+| Bordeaux | 2,140 | Rue Pacaris Bp 109, Talence | 2,250 | 30 ct | 1,990 | 1,990 |
+| Lille | 2,139 | 94 Rue De Lannoy, Lille | 2,250 | 40 ct | 1,990 | 1,990 |
+| Rennes | 2,150 | Centre Commercial Alma, 10 Rue B, Rennes | 2,250 | 26 ct | 1,990 | 1,990 |
+| Reims | 2,150 | 12, Avenue Brebant, Reims | 2,379 | 54 ct | 2,052 | 2,180 |
+| Saint-Étienne | 2,122 | 68, Boulevard Fayol, Firminy | 2,289 | 38 ct | 1,990 | 2,135 |
+| Toulon | 2,145 | Avenue De La Mer, Six-Fours-Les-Plages | 2,327 | 28 ct | 1,990 | 1,990 |
+| Le Havre | 2,150 | Boulevard Leningrad, Le Havre | 2,250 | 28 ct | 2,021 | 1,990 |
+| Grenoble | 2,150 | Avenue De Verdun, La Tronche | 2,280 | 30 ct | 1,990 | 1,990 |
+| Dijon | 2,189 | 26, Rue Du Faubourg Saint-Nicolas, Fontaine-Lès-Dijon | 2,249 | 26 ct | 1,990 | 2,147 |
+| Angers | 2,139 | Boulevard Albert Camus, Angers | 2,250 | 49 ct | 1,990 | 2,114 |
+| Nîmes | 2,148 | 405 Chemin Bas De Montpellier, Nîmes | 2,250 | 33 ct | 1,990 | 1,990 |
+| Clermont-Ferrand | 2,143 | Avenue De Royat, Ceyrat | 2,250 | 35 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
-- Le gazole le moins cher du jour dans ces villes : 2,122 € le litre, autour de Saint-Étienne.
-- Le plus grand écart entre stations d'un même secteur : 60 centimes par litre autour de Strasbourg ; sur un plein de 50 litres, cela fait 30 €.
+- Le gazole le moins cher du jour dans ces villes : 2,110 € le litre, autour de Toulouse.
+- Le plus grand écart entre stations d'un même secteur : 73 centimes par litre autour de Strasbourg ; sur un plein de 50 litres, cela fait 36 €.
 
 ## Les mêmes chiffres pour votre ville
 
