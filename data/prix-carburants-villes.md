@@ -10,17 +10,17 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Paris | 2,125 | 60 Av De Stalingrad, Villejuif | 2,280 | 56 ct | 1,990 | 1,990 |
 | Marseille | 2,130 | Chemin Du Roy D'Espagne, Marseille | 2,250 | 31 ct | 1,990 | 1,990 |
 | Lyon | 2,115 | Bd Laurent Bonnevay, Bron | 2,251 | 40 ct | 1,990 | 1,990 |
-| Toulouse | 2,138 | Boulevard De L'Europe, Portet-Sur-Garonne | 2,250 | 33 ct | 1,989 | 1,990 |
+| Toulouse | 2,149 | 2 Allée Émile Zola, Blagnac | 2,250 | 32 ct | 1,990 | 1,990 |
 | Nice | 2,149 | 456 Boulevard Du Mercantour - Quartier Saint Isidore, Nice | 2,279 | 33 ct | 1,990 | 1,990 |
 | Nantes | 2,134 | 1 Impasse Ordronneau, Rezé | 2,179 | 27 ct | 1,990 | 1,990 |
-| Montpellier | 2,090 | 790 Route De Montpellier, Grabels | 2,219 | 35 ct | 1,973 | 1,990 |
+| Montpellier | 2,090 | 790 Route De Montpellier, Grabels | 2,235 | 35 ct | 1,973 | 1,990 |
 | Strasbourg | 2,150 | 142 Route D' Oberhausbergen, Strasbourg | 2,356 | 73 ct | 1,990 | 2,259 |
 | Bordeaux | 2,135 | Rocade Périphérique Exterieur Aire Du Truc, Merignac | 2,197 | 31 ct | 1,989 | 1,990 |
 | Lille | 2,125 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,195 | 38 ct | 1,990 | 1,990 |
-| Rennes | 2,135 | 100-102 Route De Saint-Brieuc, Rennes | 2,250 | 28 ct | 1,990 | 1,990 |
-| Reims | 2,150 | 140 Rue De Louvois, Reims | 2,274 | 40 ct | 2,052 | 2,179 |
-| Saint-Étienne | 2,150 | 11 Av De Verdun, Saint-Étienne | 2,209 | 35 ct | 1,990 | 1,990 |
-| Toulon | 2,133 | Angle Avenue Pasteur Et Rn 97, Toulon La Valette Du Var | 2,186 | 30 ct | 1,990 | 1,990 |
+| Rennes | 2,135 | 100-102 Route De Saint-Brieuc, Rennes | 2,239 | 28 ct | 1,990 | 1,990 |
+| Reims | 2,178 | Route De Louvois, Cormontreuil | 2,309 | 37 ct | 2,052 | 2,179 |
+| Saint-Étienne | 2,150 | 100 Rue De La Montat, Saint-Étienne | 2,199 | 35 ct | 1,990 | 1,990 |
+| Toulon | 2,133 | Angle Avenue Pasteur Et Rn 97, Toulon La Valette Du Var | 2,239 | 30 ct | 1,990 | 1,990 |
 | Le Havre | 2,149 | Parc De L'Estuaire, Gonfreville-L'Orcher | 2,250 | 22 ct | 1,990 | 1,990 |
 | Grenoble | 2,150 | Rn 87, Meylan | 2,230 | 22 ct | 1,990 | 1,990 |
 | Dijon | 2,189 | 26, Rue Du Faubourg Saint-Nicolas, Fontaine-Lès-Dijon | 2,249 | 26 ct | 1,990 | 2,152 |
