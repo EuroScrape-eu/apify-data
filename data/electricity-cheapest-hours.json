@@ -3,6 +3,7 @@
  "unit": "EUR/MWh",
  "timezone": "CET/CEST",
  "sources": [
+  "Bundesnetzagentur | SMARD.de (CC BY 4.0)",
   "Bundesnetzagentur | SMARD.de via api.energy-charts.info (CC BY 4.0)"
  ],
  "zones": [
@@ -44,7 +45,7 @@
    "zone": "BG",
    "zoneName": "Bulgaria",
    "country": "Bulgaria",
-   "averageEurMwh": 298.98,
+   "averageEurMwh": 296.65,
    "minEurMwh": 228.93,
    "minTimeCet": "2026-11-03T00:00",
    "maxEurMwh": 346.81,
@@ -129,7 +130,7 @@
    "zone": "EE",
    "zoneName": "Estonia",
    "country": "Estonia",
-   "averageEurMwh": 195.7,
+   "averageEurMwh": 194.11,
    "minEurMwh": 13.69,
    "minTimeCet": "2026-11-03T11:00",
    "maxEurMwh": 339.96,
@@ -146,7 +147,7 @@
    "zone": "FI",
    "zoneName": "Finland",
    "country": "Finland",
-   "averageEurMwh": 71.98,
+   "averageEurMwh": 74.61,
    "minEurMwh": 4.52,
    "minTimeCet": "2026-11-03T03:45",
    "maxEurMwh": 308.31,
@@ -197,7 +198,7 @@
    "zone": "GR",
    "zoneName": "Greece",
    "country": "Greece",
-   "averageEurMwh": 268.37,
+   "averageEurMwh": 267.32,
    "minEurMwh": 209.71,
    "minTimeCet": "2026-11-03T14:00",
    "maxEurMwh": 343.9,
@@ -265,34 +266,34 @@
    "zone": "LV",
    "zoneName": "Latvia",
    "country": "Latvia",
-   "averageEurMwh": 314.06,
-   "minEurMwh": 160.42,
-   "minTimeCet": "2026-11-03T22:45",
+   "averageEurMwh": 308.34,
+   "minEurMwh": 129.21,
+   "minTimeCet": "2026-11-03T23:45",
    "maxEurMwh": 400.08,
    "maxTimeCet": "2026-11-03T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-11-03T20:00",
-    "averageEurMwh": 264.08,
-    "endCet": "2026-11-03T23:00"
+    "startCet": "2026-11-03T21:00",
+    "averageEurMwh": 220.18,
+    "endCet": "2026-11-04T00:00"
    }
   },
   {
    "zone": "LT",
    "zoneName": "Lithuania",
    "country": "Lithuania",
-   "averageEurMwh": 314.06,
-   "minEurMwh": 160.42,
-   "minTimeCet": "2026-11-03T22:45",
+   "averageEurMwh": 308.34,
+   "minEurMwh": 129.21,
+   "minTimeCet": "2026-11-03T23:45",
    "maxEurMwh": 400.08,
    "maxTimeCet": "2026-11-03T08:00",
    "negativeHours": 0,
    "cheapestWindow": {
     "hours": 3,
-    "startCet": "2026-11-03T20:00",
-    "averageEurMwh": 264.08,
-    "endCet": "2026-11-03T23:00"
+    "startCet": "2026-11-03T21:00",
+    "averageEurMwh": 220.18,
+    "endCet": "2026-11-04T00:00"
    }
   },
   {
@@ -350,7 +351,7 @@
    "zone": "PT",
    "zoneName": "Portugal",
    "country": "Portugal",
-   "averageEurMwh": 186.49,
+   "averageEurMwh": 185.51,
    "minEurMwh": 2.2,
    "minTimeCet": "2026-11-03T11:30",
    "maxEurMwh": 312.58,
@@ -367,7 +368,7 @@
    "zone": "RO",
    "zoneName": "Romania",
    "country": "Romania",
-   "averageEurMwh": 299.34,
+   "averageEurMwh": 297,
    "minEurMwh": 228.95,
    "minTimeCet": "2026-11-03T00:00",
    "maxEurMwh": 347.04,
