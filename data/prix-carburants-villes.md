@@ -7,24 +7,24 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,139 | 2 Rue Eugène Hénaff, Vitry-Sur-Seine | 2,282 | 54 ct | 1,990 | 1,990 |
+| Paris | 2,125 | 60 Av De Stalingrad, Villejuif | 2,281 | 56 ct | 1,990 | 1,990 |
 | Marseille | 2,130 | Chemin Du Roy D'Espagne, Marseille | 2,250 | 31 ct | 1,990 | 1,990 |
-| Lyon | 2,115 | Bd Laurent Bonnevay, Bron | 2,267 | 40 ct | 1,990 | 1,990 |
-| Toulouse | 2,149 | 2 Allée Émile Zola, Blagnac | 2,250 | 32 ct | 1,990 | 1,990 |
-| Nice | 2,149 | 456 Boulevard Du Mercantour - Quartier Saint Isidore, Nice | 2,269 | 33 ct | 1,990 | 1,990 |
-| Nantes | 2,135 | Bd Charles De Gaulle - Cd 17, Saint-Herblain | 2,199 | 31 ct | 1,990 | 1,990 |
+| Lyon | 2,115 | Bd Laurent Bonnevay, Bron | 2,251 | 40 ct | 1,990 | 1,990 |
+| Toulouse | 2,135 | 120 Route De Grenade, Blagnac | 2,250 | 34 ct | 1,989 | 1,990 |
+| Nice | 2,149 | 456 Boulevard Du Mercantour - Quartier Saint Isidore, Nice | 2,279 | 33 ct | 1,990 | 1,990 |
+| Nantes | 2,134 | Zone Atlantis, Saint-Herblain | 2,179 | 27 ct | 1,990 | 1,990 |
 | Montpellier | 2,090 | 790 Route De Montpellier, Grabels | 2,219 | 35 ct | 1,973 | 1,990 |
-| Strasbourg | 2,150 | 49 Rte Du Rhin, Strasbourg | 2,380 | 73 ct | 1,990 | 2,182 |
-| Bordeaux | 2,135 | 80 Avenue De Branne, Tresses | 2,201 | 31 ct | 1,990 | 1,990 |
+| Strasbourg | 2,150 | 49 Rte Du Rhin, Strasbourg | 2,380 | 73 ct | 1,990 | 2,259 |
+| Bordeaux | 2,135 | Rocade Périphérique Exterieur Aire Du Truc, Merignac | 2,197 | 31 ct | 1,989 | 1,990 |
 | Lille | 2,125 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,195 | 38 ct | 1,990 | 1,990 |
 | Rennes | 2,135 | 100-102 Route De Saint-Brieuc, Rennes | 2,250 | 28 ct | 1,990 | 1,990 |
-| Reims | 2,150 | 12, Avenue Brebant, Reims | 2,379 | 47 ct | 1,990 | 2,180 |
-| Saint-Étienne | 2,150 | 94 Boulevard Mendes France, Saint-Étienne | 2,199 | 35 ct | 1,990 | 1,990 |
-| Toulon | 2,135 | Av.De L'Universite, La Valette-Du-Var | 2,199 | 29 ct | 1,990 | 1,990 |
-| Le Havre | 2,149 | Parc De L'Estuaire, Gonfreville-L'Orcher | 2,248 | 22 ct | 1,990 | 1,990 |
-| Grenoble | 2,150 | Avenue De Verdun, La Tronche | 2,250 | 30 ct | 1,990 | 1,990 |
-| Dijon | 2,189 | 26, Rue Du Faubourg Saint-Nicolas, Fontaine-Lès-Dijon | 2,250 | 26 ct | 1,990 | 2,152 |
-| Angers | 2,139 | Boulevard Albert Camus, Angers | 2,210 | 49 ct | 2,026 | 2,130 |
+| Reims | 2,150 | 140 Rue De Louvois, Reims | 2,365 | 40 ct | 1,990 | 2,180 |
+| Saint-Étienne | 2,150 | 11 Av De Verdun, Saint-Étienne | 2,209 | 35 ct | 1,990 | 1,990 |
+| Toulon | 2,133 | Angle Avenue Pasteur Et Rn 97, Toulon La Valette Du Var | 2,186 | 30 ct | 1,990 | 1,990 |
+| Le Havre | 2,149 | Parc De L'Estuaire, Gonfreville-L'Orcher | 2,250 | 22 ct | 1,990 | 1,990 |
+| Grenoble | 2,150 | Rn 87, Meylan | 2,230 | 22 ct | 1,990 | 1,990 |
+| Dijon | 2,189 | 26, Rue Du Faubourg Saint-Nicolas, Fontaine-Lès-Dijon | 2,249 | 26 ct | 1,990 | 2,152 |
+| Angers | 2,125 | 170 Rue Letanduere, Angers | 2,199 | 50 ct | 1,990 | 1,990 |
 | Nîmes | 2,135 | 2705 Rte De Montpellier, Nimes | 2,249 | 26 ct | 1,990 | 1,990 |
 | Clermont-Ferrand | 2,135 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,205 | 36 ct | 1,990 | 1,990 |
 
