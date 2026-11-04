@@ -14,19 +14,19 @@ Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km aut
 | Nice | 2,130 | Rd 6202, Colomars | 2,259 | 35 ct | 1,959 | 1,990 |
 | Nantes | 2,114 | Zone Atlantis, Saint-Herblain | 2,149 | 29 ct | 1,919 | 1,990 |
 | Montpellier | 2,031 | Lieu Dit La Plaine Cd 112, Jacou | 2,208 | 37 ct | 1,963 | 1,990 |
-| Strasbourg | 2,148 | 1 Boulevard Des Enseignes, Mundolsheim | 2,318 | 73 ct | 1,922 | 2,224 |
+| Strasbourg | 2,148 | 1 Boulevard Des Enseignes, Mundolsheim | 2,344 | 73 ct | 1,922 | 2,224 |
 | Bordeaux | 2,134 | Route De Bordeaux, Léognan | 2,191 | 31 ct | 1,939 | 1,990 |
-| Lille | 2,125 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,195 | 38 ct | 1,953 | 1,990 |
-| Rennes | 2,101 | Boulevard Giraudais, Pacé | 2,189 | 31 ct | 1,926 | 1,990 |
-| Reims | 2,135 | Route De Louvois, Cormontreuil | 2,244 | 42 ct | 1,950 | 1,990 |
+| Lille | 2,125 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,189 | 38 ct | 1,953 | 1,990 |
+| Rennes | 2,101 | Boulevard Giraudais, Pacé | 2,189 | 28 ct | 1,926 | 2,047 |
+| Reims | 2,135 | Route De Louvois, Cormontreuil | 2,242 | 42 ct | 1,950 | 1,990 |
 | Saint-Étienne | 2,129 | La Béraudière, La Ricamarie | 2,199 | 27 ct | 1,964 | 1,990 |
-| Toulon | 2,116 | Traverse De Bayle, Six-Fours-Les-Plages | 2,179 | 31 ct | 1,989 | 2,099 |
+| Toulon | 2,116 | Traverse De Bayle, Six-Fours-Les-Plages | 2,179 | 31 ct | 1,989 | 1,990 |
 | Le Havre | 2,134 | Parc De L'Estuaire, Gonfreville-L'Orcher | 2,250 | 23 ct | 1,990 | 1,990 |
-| Grenoble | 2,099 | 112 Rue De La Liberté, Seyssins | 2,249 | 27 ct | 1,951 | 2,064 |
-| Dijon | 2,165 | Avenue De Bourgogne, Quetigny | 2,249 | 20 ct | 1,975 | 2,099 |
+| Grenoble | 2,099 | 112 Rue De La Liberté, Seyssins | 2,209 | 27 ct | 1,951 | 1,990 |
+| Dijon | 2,165 | Avenue De Bourgogne, Quetigny | 2,239 | 20 ct | 1,975 | 2,099 |
 | Angers | 2,125 | Bd Charles Barange, Angers | 2,199 | 50 ct | 1,935 | 2,032 |
-| Nîmes | 2,129 | 200 Avenue Du Docteur Claude Baillet, Nîmes | 2,189 | 33 ct | 1,965 | 1,990 |
-| Clermont-Ferrand | 2,135 | 8 Boulevard Winston Churchill, Clermont-Ferrand | 2,190 | 36 ct | 1,990 | 1,990 |
+| Nîmes | 2,129 | 200 Avenue Du Docteur Claude Baillet, Nîmes | 2,189 | 27 ct | 1,965 | 1,990 |
+| Clermont-Ferrand | 2,109 | Avenue De Royat, Ceyrat | 2,190 | 39 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
 
