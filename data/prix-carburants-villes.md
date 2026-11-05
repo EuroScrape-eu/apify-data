@@ -1,31 +1,31 @@
 ---
 lang: fr
 ---
-# Carburant le moins cher aujourd'hui dans 20 villes de France (4 novembre 2026)
+# Carburant le moins cher aujourd'hui dans 20 villes de France (5 novembre 2026)
 
-Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 4 novembre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
+Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 5 novembre 2026 dans le flux officiel des prix des carburants. Avec, pour le gazole, la station la moins chère, le prix médian des stations du secteur et l'écart entre la plus chère et la moins chère. Prix en euros par litre. Mis à jour chaque jour.
 
 | Ville | Gazole le moins cher | Où | Gazole médian | Écart local | E10 le moins cher | SP98 le moins cher |
 |---|---|---|---|---|---|---|
-| Paris | 2,125 | 60 Av De Stalingrad, Villejuif | 2,275 | 56 ct | 1,989 | 1,990 |
-| Marseille | 2,125 | 32 Boulevard Schloesing, Marseille | 2,240 | 31 ct | 1,990 | 1,990 |
-| Lyon | 2,113 | 261 Quai Pierre Dupont, Rochetaillée-Sur-Saône | 2,250 | 27 ct | 1,949 | 1,990 |
-| Toulouse | 2,119 | Rue Henry Gladi, Cugnaux | 2,190 | 35 ct | 1,967 | 1,990 |
-| Nice | 2,134 | 606 Boulevard Du Mercantour, Nice | 2,259 | 35 ct | 1,959 | 1,990 |
-| Nantes | 2,114 | Zone Atlantis, Saint-Herblain | 2,149 | 29 ct | 1,919 | 1,990 |
-| Montpellier | 2,031 | Lieu Dit La Plaine Cd 112, Jacou | 2,208 | 37 ct | 1,963 | 1,990 |
-| Strasbourg | 2,148 | 1 Boulevard Des Enseignes, Mundolsheim | 2,380 | 73 ct | 1,922 | 2,224 |
-| Bordeaux | 2,134 | Route De Bordeaux, Léognan | 2,191 | 31 ct | 1,939 | 1,990 |
-| Lille | 2,125 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,189 | 38 ct | 1,953 | 1,990 |
-| Rennes | 2,101 | Boulevard Giraudais, Pacé | 2,189 | 28 ct | 1,926 | 2,047 |
-| Reims | 2,135 | Route De Louvois, Cormontreuil | 2,242 | 42 ct | 1,950 | 1,990 |
-| Saint-Étienne | 2,129 | La Béraudière, La Ricamarie | 2,199 | 27 ct | 1,964 | 1,990 |
-| Toulon | 2,116 | Traverse De Bayle, Six-Fours-Les-Plages | 2,179 | 31 ct | 1,989 | 1,990 |
-| Le Havre | 2,134 | Parc De L'Estuaire, Gonfreville-L'Orcher | 2,250 | 23 ct | 1,990 | 1,990 |
-| Grenoble | 2,099 | 112 Rue De La Liberté, Seyssins | 2,209 | 27 ct | 1,951 | 1,990 |
-| Dijon | 2,165 | Avenue De Bourgogne, Quetigny | 2,249 | 20 ct | 1,975 | 2,099 |
-| Angers | 2,125 | Bd Charles Barange, Angers | 2,199 | 50 ct | 1,935 | 2,032 |
-| Nîmes | 2,129 | 200 Avenue Du Docteur Claude Baillet, Nîmes | 2,189 | 27 ct | 1,965 | 1,990 |
+| Paris | 2,104 | 60 Av De Stalingrad, Villejuif | 2,274 | 58 ct | 1,989 | 1,990 |
+| Marseille | 2,095 | 32 Boulevard Schloesing, Marseille | 2,240 | 34 ct | 1,959 | 1,990 |
+| Lyon | 2,095 | Bd Laurent Bonnevay, Bron | 2,249 | 28 ct | 1,969 | 1,990 |
+| Toulouse | 2,089 | 80 Route D Espagne, Toulouse | 2,189 | 38 ct | 1,966 | 1,990 |
+| Nice | 2,100 | Rd 6202, Colomars | 2,250 | 38 ct | 1,959 | 1,990 |
+| Nantes | 2,084 | 57 A 61, Bd Du Tertre, Nantes | 2,149 | 32 ct | 1,956 | 1,990 |
+| Montpellier | 2,031 | Lieu Dit La Plaine Cd 112, Jacou | 2,199 | 37 ct | 1,969 | 1,990 |
+| Strasbourg | 2,148 | 1 Boulevard Des Enseignes, Mundolsheim | 2,344 | 73 ct | 1,922 | 2,224 |
+| Bordeaux | 2,105 | Rocade Périphérique Exterieur Aire Du Truc, Merignac | 2,191 | 34 ct | 1,939 | 1,990 |
+| Lille | 2,109 | 33 Rue Jean Jaures, Villeneuve D'Ascq | 2,187 | 39 ct | 1,964 | 1,990 |
+| Rennes | 2,071 | 100-102 Route De Saint-Brieuc, Rennes | 2,189 | 32 ct | 1,959 | 1,990 |
+| Reims | 2,105 | 2 Rue Albert Thomas Rn 51, Reims | 2,242 | 45 ct | 1,989 | 1,990 |
+| Saint-Étienne | 2,099 | 94 Boulevard Mendes France, Saint-Étienne | 2,190 | 30 ct | 1,964 | 1,990 |
+| Toulon | 2,086 | 206 Plage De Bonnegrace - Rd559, Six-Fours-Les-Plages | 2,166 | 34 ct | 1,955 | 1,990 |
+| Le Havre | 2,104 | Boulevard Leningrad, Le Havre | 2,250 | 26 ct | 1,973 | 1,990 |
+| Grenoble | 2,069 | 96 Cours St Andre, Pont-De-Claix | 2,189 | 30 ct | 1,958 | 1,990 |
+| Dijon | 2,170 | Avenue De Bourgogne, Quetigny | 2,246 | 20 ct | 1,975 | 2,090 |
+| Angers | 2,109 | 170 Rue Letanduere, Angers | 2,199 | 52 ct | 1,963 | 2,082 |
+| Nîmes | 2,099 | 2705 Rte De Montpellier, Nimes | 2,175 | 30 ct | 1,959 | 1,990 |
 | Clermont-Ferrand | 2,109 | Avenue De Royat, Ceyrat | 2,190 | 39 ct | 1,990 | 1,990 |
 
 ## Ce qui ressort
