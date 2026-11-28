@@ -542,5 +542,12 @@
    "titre": "Public tenders in France, by department: contract notices of the last 30 days (28 November 2026)",
    "resume": "Contract notices (calls for tenders), contract award notices and corrections published in the BOAMP, the official French bulletin of public procurement,…"
   }
+ ],
+ "france-energy-ratings-by-department": [
+  {
+   "date": "2026-11-28",
+   "titre": "Energy performance of French homes, by department: share of F and G ratings (28 November 2026)",
+   "resume": "Energy performance certificates (DPE) of existing homes recorded by the ADEME since 1 July 2021, counted per department of the address: 16,091,409…"
+  }
  ]
 }
