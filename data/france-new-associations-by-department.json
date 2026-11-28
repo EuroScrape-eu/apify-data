@@ -1,0 +1,8531 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "Journal officiel des associations (JOAFE, DILA), Licence Ouverte 2.0",
+ "note": "Annonces parues sur les 30 derniers jours, par département du siège (champ departement_code de la source) ; agrégats seulement.",
+ "periode": {
+  "from": "2026-10-29",
+  "to": "2026-11-28"
+ },
+ "creations": 6759,
+ "dissolutions": 1229,
+ "modifications": 2889,
+ "sites": 319,
+ "sansDepartement": 0,
+ "domaines": [
+  [
+   "Culture, pratiques d’activités artistiques, culturelles",
+   1859
+  ],
+  [
+   "Sports, activités de plein air",
+   1158
+  ],
+  [
+   "Clubs de loisirs, relations",
+   800
+  ],
+  [
+   "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+   774
+  ],
+  [
+   "Environnement, cadre de vie",
+   477
+  ],
+  [
+   "Éducation formation",
+   472
+  ],
+  [
+   "Action socio-culturelle",
+   350
+  ],
+  [
+   "Santé",
+   275
+  ],
+  [
+   "Conduite d’activités économiques",
+   267
+  ],
+  [
+   "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+   261
+  ],
+  [
+   "Domaines Divers",
+   191
+  ],
+  [
+   "Interventions sociales",
+   165
+  ],
+  [
+   "Information communication",
+   160
+  ],
+  [
+   "Représentation, promotion et défense d’intérêts économiques",
+   129
+  ],
+  [
+   "Préservation du patrimoine",
+   125
+  ]
+ ],
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "creations": 75,
+   "dissolutions": 12,
+   "modifications": 26,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     23
+    ],
+    [
+     "Clubs de loisirs, relations",
+     21
+    ],
+    [
+     "Sports, activités de plein air",
+     14
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     11
+    ],
+    [
+     "Environnement, cadre de vie",
+     9
+    ],
+    [
+     "Action socio-culturelle",
+     6
+    ],
+    [
+     "Conduite d’activités économiques",
+     6
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     2
+    ],
+    [
+     "Logement",
+     2
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Bourg-En-Bresse",
+     9
+    ],
+    [
+     "Belley",
+     2
+    ],
+    [
+     "Champagne-En-Valromey",
+     2
+    ],
+    [
+     "Châtillon-Sur-Chalaronne",
+     2
+    ],
+    [
+     "Coligny",
+     2
+    ],
+    [
+     "Feillens",
+     2
+    ],
+    [
+     "Ornex",
+     2
+    ],
+    [
+     "Péronnas",
+     2
+    ],
+    [
+     "Ambérieu-En-Bugey",
+     1
+    ]
+   ]
+  },
+  "02": {
+   "nom": "Aisne",
+   "creations": 40,
+   "dissolutions": 7,
+   "modifications": 22,
+   "sites": 1,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     7
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Préservation du patrimoine",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     3
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     2
+    ],
+    [
+     "Interventions sociales",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Quentin",
+     3
+    ],
+    [
+     "Crécy-Sur-Serre",
+     2
+    ],
+    [
+     "Fère-En-Tardenois",
+     2
+    ],
+    [
+     "Tergnier",
+     2
+    ],
+    [
+     "Barenton-Sur-Serre",
+     1
+    ],
+    [
+     "Beautor",
+     1
+    ],
+    [
+     "Bohain-En-Vermandois",
+     1
+    ],
+    [
+     "Bourg-Et-Comin",
+     1
+    ],
+    [
+     "Braine",
+     1
+    ]
+   ]
+  },
+  "03": {
+   "nom": "Allier",
+   "creations": 35,
+   "dissolutions": 11,
+   "modifications": 24,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     10
+    ],
+    [
+     "Sports, activités de plein air",
+     4
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     4
+    ],
+    [
+     "Interventions sociales",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ],
+    [
+     "Chasse pêche",
+     2
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Activités politiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Montluçon",
+     4
+    ],
+    [
+     "Gannat",
+     2
+    ],
+    [
+     "Gipcy",
+     2
+    ],
+    [
+     "Saint-Yorre",
+     2
+    ],
+    [
+     "Besson",
+     1
+    ],
+    [
+     "Bressolles",
+     1
+    ],
+    [
+     "Couleuvre",
+     1
+    ],
+    [
+     "Domérat",
+     1
+    ],
+    [
+     "Désertines",
+     1
+    ],
+    [
+     "Escurolles",
+     1
+    ]
+   ]
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "creations": 21,
+   "dissolutions": 6,
+   "modifications": 11,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Activités politiques",
+     1
+    ],
+    [
+     "Armée (dont préparation militaire, médailles)",
+     1
+    ],
+    [
+     "Services et établissements médico-sociaux",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Digne-Les-Bains",
+     3
+    ],
+    [
+     "L' Escale",
+     2
+    ],
+    [
+     "Mées",
+     2
+    ],
+    [
+     "Aiglun",
+     1
+    ],
+    [
+     "Beauvezer",
+     1
+    ],
+    [
+     "Brillanne",
+     1
+    ],
+    [
+     "Bréole",
+     1
+    ],
+    [
+     "Castellane",
+     1
+    ],
+    [
+     "Cruis",
+     1
+    ],
+    [
+     "Forcalquier",
+     1
+    ]
+   ]
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "creations": 14,
+   "dissolutions": 5,
+   "modifications": 9,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Sports, activités de plein air",
+     4
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ],
+    [
+     "Préservation du patrimoine",
+     1
+    ],
+    [
+     "Éducation formation",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Gap",
+     6
+    ],
+    [
+     "Abriès-Ristolas",
+     1
+    ],
+    [
+     "Briançon",
+     1
+    ],
+    [
+     "Embrun",
+     1
+    ],
+    [
+     "Poligny",
+     1
+    ],
+    [
+     "Risoul",
+     1
+    ],
+    [
+     "Saint-Martin-De-Queyrières",
+     1
+    ],
+    [
+     "Saulce",
+     1
+    ],
+    [
+     "Vallouise-Pelvoux",
+     1
+    ]
+   ]
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "creations": 141,
+   "dissolutions": 21,
+   "modifications": 57,
+   "sites": 12,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     49
+    ],
+    [
+     "Sports, activités de plein air",
+     25
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     24
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Éducation formation",
+     8
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     7
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Conduite d’activités économiques",
+     5
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     4
+    ],
+    [
+     "Interventions sociales",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Nice",
+     48
+    ],
+    [
+     "Cagnes-Sur-Mer",
+     9
+    ],
+    [
+     "Cannes",
+     9
+    ],
+    [
+     "Antibes",
+     7
+    ],
+    [
+     "Mougins",
+     6
+    ],
+    [
+     "Mandelieu-La-Napoule",
+     4
+    ],
+    [
+     "Villeneuve-Loubet",
+     4
+    ],
+    [
+     "Cannes La Bocca",
+     3
+    ],
+    [
+     "Grasse",
+     3
+    ]
+   ]
+  },
+  "07": {
+   "nom": "Ardèche",
+   "creations": 42,
+   "dissolutions": 9,
+   "modifications": 17,
+   "sites": 0,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     17
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     4
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Activités politiques",
+     1
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Aubenas",
+     2
+    ],
+    [
+     "Lamastre",
+     2
+    ],
+    [
+     "Privas",
+     2
+    ],
+    [
+     "Teil",
+     2
+    ],
+    [
+     "Alba-La-Romaine",
+     1
+    ],
+    [
+     "Annonay",
+     1
+    ],
+    [
+     "Ardoix",
+     1
+    ],
+    [
+     "Beauchastel",
+     1
+    ],
+    [
+     "Beauvène",
+     1
+    ]
+   ]
+  },
+  "08": {
+   "nom": "Ardennes",
+   "creations": 19,
+   "dissolutions": 1,
+   "modifications": 9,
+   "sites": 1,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     10
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Information communication",
+     1
+    ],
+    [
+     "Santé",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Charleville-Mézières",
+     3
+    ],
+    [
+     "Sapogne-Et-Feuchères",
+     2
+    ],
+    [
+     "Sedan",
+     2
+    ],
+    [
+     "Berlière",
+     1
+    ],
+    [
+     "Bogny-Sur-Meuse",
+     1
+    ],
+    [
+     "Harcy",
+     1
+    ],
+    [
+     "Marby",
+     1
+    ],
+    [
+     "Mouzon",
+     1
+    ],
+    [
+     "Neufmanil",
+     1
+    ],
+    [
+     "Nouzonville",
+     1
+    ]
+   ]
+  },
+  "09": {
+   "nom": "Ariège",
+   "creations": 33,
+   "dissolutions": 4,
+   "modifications": 3,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     9
+    ],
+    [
+     "Clubs de loisirs, relations",
+     8
+    ],
+    [
+     "Sports, activités de plein air",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Chasse pêche",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Santé",
+     2
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Girons",
+     3
+    ],
+    [
+     "Foix",
+     2
+    ],
+    [
+     "Mas-D'Azil",
+     2
+    ],
+    [
+     "Pamiers",
+     2
+    ],
+    [
+     "Varilhes",
+     2
+    ],
+    [
+     "Verniolle",
+     2
+    ],
+    [
+     "Arignac",
+     1
+    ],
+    [
+     "Aucazein",
+     1
+    ],
+    [
+     "Bordes-Uchentein",
+     1
+    ],
+    [
+     "Brassac",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "nom": "Aube",
+   "creations": 31,
+   "dissolutions": 6,
+   "modifications": 14,
+   "sites": 6,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     12
+    ],
+    [
+     "Sports, activités de plein air",
+     7
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     3
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ],
+    [
+     "Information communication",
+     1
+    ],
+    [
+     "Recherche",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Julien-Les-Villas",
+     3
+    ],
+    [
+     "Saint-Parres-Aux-Tertres",
+     3
+    ],
+    [
+     "Chapelle-Saint-Luc",
+     2
+    ],
+    [
+     "Rouilly-Saint-Loup",
+     2
+    ],
+    [
+     "Saint-André-Les-Vergers",
+     2
+    ],
+    [
+     "Troyes",
+     2
+    ],
+    [
+     "Beurey",
+     1
+    ],
+    [
+     "Dierrey-Saint-Julien",
+     1
+    ],
+    [
+     "Essoyes",
+     1
+    ],
+    [
+     "Estissac",
+     1
+    ]
+   ]
+  },
+  "11": {
+   "nom": "Aude",
+   "creations": 61,
+   "dissolutions": 10,
+   "modifications": 38,
+   "sites": 4,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     17
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     14
+    ],
+    [
+     "Clubs de loisirs, relations",
+     11
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     4
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     3
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Carcassonne",
+     6
+    ],
+    [
+     "Narbonne",
+     6
+    ],
+    [
+     "Castelnaudary",
+     5
+    ],
+    [
+     "Saint-Papoul",
+     3
+    ],
+    [
+     "Lagrasse",
+     2
+    ],
+    [
+     "Argeliers",
+     1
+    ],
+    [
+     "Argens-Minervois",
+     1
+    ],
+    [
+     "Bages",
+     1
+    ],
+    [
+     "Berriac",
+     1
+    ]
+   ]
+  },
+  "12": {
+   "nom": "Aveyron",
+   "creations": 26,
+   "dissolutions": 7,
+   "modifications": 21,
+   "sites": 2,
+   "domaines": [
+    [
+     "Environnement, cadre de vie",
+     6
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     2
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     2
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     2
+    ],
+    [
+     "Domaines Divers",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Rodez",
+     7
+    ],
+    [
+     "Aubin",
+     1
+    ],
+    [
+     "Baraqueville",
+     1
+    ],
+    [
+     "Boisse-Penchot",
+     1
+    ],
+    [
+     "Camboulazet",
+     1
+    ],
+    [
+     "Clairvaux-D'Aveyron",
+     1
+    ],
+    [
+     "La Fouillade",
+     1
+    ],
+    [
+     "Millau",
+     1
+    ],
+    [
+     "Monastère",
+     1
+    ],
+    [
+     "Montlaur",
+     1
+    ]
+   ]
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "creations": 222,
+   "dissolutions": 18,
+   "modifications": 59,
+   "sites": 6,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     69
+    ],
+    [
+     "Sports, activités de plein air",
+     46
+    ],
+    [
+     "Éducation formation",
+     33
+    ],
+    [
+     "Clubs de loisirs, relations",
+     27
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     26
+    ],
+    [
+     "Information communication",
+     15
+    ],
+    [
+     "Environnement, cadre de vie",
+     14
+    ],
+    [
+     "Interventions sociales",
+     13
+    ],
+    [
+     "Santé",
+     13
+    ],
+    [
+     "Conduite d’activités économiques",
+     9
+    ]
+   ],
+   "communes": [
+    [
+     "Marseille 1",
+     16
+    ],
+    [
+     "Marseille 5",
+     14
+    ],
+    [
+     "Marseille",
+     12
+    ],
+    [
+     "Marseille 8",
+     11
+    ],
+    [
+     "Aix-En-Provence",
+     10
+    ],
+    [
+     "Marseille 12",
+     10
+    ],
+    [
+     "Marseille 13",
+     10
+    ],
+    [
+     "Marseille 14",
+     8
+    ],
+    [
+     "Marseille 9",
+     8
+    ],
+    [
+     "Marseille 3",
+     7
+    ]
+   ]
+  },
+  "14": {
+   "nom": "Calvados",
+   "creations": 89,
+   "dissolutions": 10,
+   "modifications": 37,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     24
+    ],
+    [
+     "Sports, activités de plein air",
+     17
+    ],
+    [
+     "Clubs de loisirs, relations",
+     12
+    ],
+    [
+     "Environnement, cadre de vie",
+     10
+    ],
+    [
+     "Action socio-culturelle",
+     7
+    ],
+    [
+     "Conduite d’activités économiques",
+     7
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Caen",
+     12
+    ],
+    [
+     "Hérouville-Saint-Clair",
+     4
+    ],
+    [
+     "Falaise",
+     3
+    ],
+    [
+     "Monts-D'Aunay",
+     3
+    ],
+    [
+     "Biéville-Beuville",
+     2
+    ],
+    [
+     "Courseulles-Sur-Mer",
+     2
+    ],
+    [
+     "Démouville",
+     2
+    ],
+    [
+     "Fresney-Le-Vieux",
+     2
+    ],
+    [
+     "Ouistreham",
+     2
+    ]
+   ]
+  },
+  "15": {
+   "nom": "Cantal",
+   "creations": 19,
+   "dissolutions": 7,
+   "modifications": 6,
+   "sites": 0,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     2
+    ],
+    [
+     "Domaines Divers",
+     1
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     1
+    ],
+    [
+     "Préservation du patrimoine",
+     1
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Aurillac",
+     4
+    ],
+    [
+     "Pleaux",
+     2
+    ],
+    [
+     "Cassaniouze",
+     1
+    ],
+    [
+     "Champs-Sur-Tarentaine-Marchal",
+     1
+    ],
+    [
+     "Chaudes-Aigues",
+     1
+    ],
+    [
+     "Crandelles",
+     1
+    ],
+    [
+     "Lascelle",
+     1
+    ],
+    [
+     "Le Vigean",
+     1
+    ],
+    [
+     "Maurs",
+     1
+    ],
+    [
+     "Montvert",
+     1
+    ]
+   ]
+  },
+  "16": {
+   "nom": "Charente",
+   "creations": 18,
+   "dissolutions": 2,
+   "modifications": 13,
+   "sites": 2,
+   "domaines": [
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     3
+    ],
+    [
+     "Domaines Divers",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Sports, activités de plein air",
+     1
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     1
+    ],
+    [
+     "Interventions sociales",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Cognac",
+     3
+    ],
+    [
+     "Angoulême",
+     2
+    ],
+    [
+     "Bazac",
+     1
+    ],
+    [
+     "Chasseneuil-Sur-Bonnieure",
+     1
+    ],
+    [
+     "Chèvrerie",
+     1
+    ],
+    [
+     "Gond-Pontouvre",
+     1
+    ],
+    [
+     "Houlette",
+     1
+    ],
+    [
+     "Jarnac",
+     1
+    ],
+    [
+     "L'Isle-D'Espagnac",
+     1
+    ],
+    [
+     "La Rochefoucauld-En-Angoumois",
+     1
+    ]
+   ]
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "creations": 84,
+   "dissolutions": 14,
+   "modifications": 40,
+   "sites": 4,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     26
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     26
+    ],
+    [
+     "Sports, activités de plein air",
+     15
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Conduite d’activités économiques",
+     8
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Information communication",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Saintes",
+     5
+    ],
+    [
+     "La Rochelle",
+     4
+    ],
+    [
+     "Rochefort",
+     3
+    ],
+    [
+     "Rochelle",
+     3
+    ],
+    [
+     "Saint-Palais-Sur-Mer",
+     3
+    ],
+    [
+     "Vaux-Sur-Mer",
+     3
+    ],
+    [
+     "Chenac-Saint-Seurin-D'Uzet",
+     2
+    ],
+    [
+     "Châtelaillon-Plage",
+     2
+    ],
+    [
+     "Marennes",
+     2
+    ]
+   ]
+  },
+  "18": {
+   "nom": "Cher",
+   "creations": 39,
+   "dissolutions": 3,
+   "modifications": 14,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     8
+    ],
+    [
+     "Sports, activités de plein air",
+     6
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Interventions sociales",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Information communication",
+     3
+    ],
+    [
+     "Santé",
+     2
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Bourges",
+     8
+    ],
+    [
+     "Saint-Amand-Montrond",
+     4
+    ],
+    [
+     "Méreau",
+     2
+    ],
+    [
+     "Argenvières",
+     1
+    ],
+    [
+     "Aubigny-Sur-Nère",
+     1
+    ],
+    [
+     "Brécy",
+     1
+    ],
+    [
+     "Charentonnay",
+     1
+    ],
+    [
+     "Civray",
+     1
+    ],
+    [
+     "Colombiers",
+     1
+    ]
+   ]
+  },
+  "19": {
+   "nom": "Corrèze",
+   "creations": 22,
+   "dissolutions": 5,
+   "modifications": 6,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Sports, activités de plein air",
+     4
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Armée (dont préparation militaire, médailles)",
+     1
+    ],
+    [
+     "Santé",
+     1
+    ],
+    [
+     "Éducation formation",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Brive-La-Gaillarde",
+     3
+    ],
+    [
+     "Saint-Pantaléon-De-Larche",
+     3
+    ],
+    [
+     "Tulle",
+     2
+    ],
+    [
+     "Argentat-Sur-Dordogne",
+     1
+    ],
+    [
+     "Arnac-Pompadour",
+     1
+    ],
+    [
+     "Bassignac-Le-Haut",
+     1
+    ],
+    [
+     "Champagnac-La-Prune",
+     1
+    ],
+    [
+     "Chanac-Les-Mines",
+     1
+    ],
+    [
+     "Corrèze",
+     1
+    ]
+   ]
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "creations": 62,
+   "dissolutions": 14,
+   "modifications": 13,
+   "sites": 5,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     17
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     12
+    ],
+    [
+     "Éducation formation",
+     11
+    ],
+    [
+     "Environnement, cadre de vie",
+     9
+    ],
+    [
+     "Sports, activités de plein air",
+     9
+    ],
+    [
+     "Action socio-culturelle",
+     6
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     6
+    ],
+    [
+     "Santé",
+     5
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     4
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Dijon",
+     23
+    ],
+    [
+     "Beaune",
+     4
+    ],
+    [
+     "Chenôve",
+     2
+    ],
+    [
+     "Quetigny",
+     2
+    ],
+    [
+     "Rouvray",
+     2
+    ],
+    [
+     "Semur-En-Auxois",
+     2
+    ],
+    [
+     "Aignay-Le-Duc",
+     1
+    ],
+    [
+     "Alise-Sainte-Reine",
+     1
+    ],
+    [
+     "Asnières-Lès-Dijon",
+     1
+    ]
+   ]
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "creations": 79,
+   "dissolutions": 22,
+   "modifications": 52,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     17
+    ],
+    [
+     "Sports, activités de plein air",
+     15
+    ],
+    [
+     "Clubs de loisirs, relations",
+     10
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     9
+    ],
+    [
+     "Environnement, cadre de vie",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     4
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     3
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Plérin",
+     4
+    ],
+    [
+     "Saint-Brieuc",
+     3
+    ],
+    [
+     "Saint-Quay-Portrieux",
+     3
+    ],
+    [
+     "Caulnes",
+     2
+    ],
+    [
+     "Hillion",
+     2
+    ],
+    [
+     "Lamballe-Armor",
+     2
+    ],
+    [
+     "Pleubian",
+     2
+    ],
+    [
+     "Plouha",
+     2
+    ],
+    [
+     "Plémet",
+     2
+    ]
+   ]
+  },
+  "23": {
+   "nom": "Creuse",
+   "creations": 15,
+   "dissolutions": 11,
+   "modifications": 7,
+   "sites": 0,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     8
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     8
+    ],
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Interventions sociales",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Information communication",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Guéret",
+     3
+    ],
+    [
+     "Aubusson",
+     1
+    ],
+    [
+     "Bonnat",
+     1
+    ],
+    [
+     "Boussac",
+     1
+    ],
+    [
+     "Domeyrot",
+     1
+    ],
+    [
+     "La Souterraine",
+     1
+    ],
+    [
+     "Lavaveix-Les-Mines",
+     1
+    ],
+    [
+     "Saint-Agnant-De-Versillat",
+     1
+    ],
+    [
+     "Saint-Georges-La-Pouge",
+     1
+    ],
+    [
+     "Saint-Julien-La-Genête",
+     1
+    ]
+   ]
+  },
+  "24": {
+   "nom": "Dordogne",
+   "creations": 61,
+   "dissolutions": 12,
+   "modifications": 20,
+   "sites": 3,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     16
+    ],
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Action socio-culturelle",
+     7
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     7
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Interventions sociales",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Bergerac",
+     4
+    ],
+    [
+     "Périgueux",
+     4
+    ],
+    [
+     "Grand-Brassac",
+     3
+    ],
+    [
+     "Chancelade",
+     2
+    ],
+    [
+     "Montpon-Ménestérol",
+     2
+    ],
+    [
+     "Ménesplet",
+     2
+    ],
+    [
+     "Négrondes",
+     2
+    ],
+    [
+     "Sarlat-La-Canéda",
+     2
+    ],
+    [
+     "Terrasson-Lavilledieu",
+     2
+    ],
+    [
+     "Annesse-Et-Beaulieu",
+     1
+    ]
+   ]
+  },
+  "25": {
+   "nom": "Doubs",
+   "creations": 79,
+   "dissolutions": 7,
+   "modifications": 19,
+   "sites": 5,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     21
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     14
+    ],
+    [
+     "Éducation formation",
+     9
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Besançon",
+     24
+    ],
+    [
+     "Montbéliard",
+     5
+    ],
+    [
+     "Pontarlier",
+     5
+    ],
+    [
+     "Fesches-Le-Châtel",
+     2
+    ],
+    [
+     "Fins",
+     2
+    ],
+    [
+     "Montperreux",
+     2
+    ],
+    [
+     "Valentigney",
+     2
+    ],
+    [
+     "École-Valentin",
+     2
+    ],
+    [
+     "Audincourt",
+     1
+    ],
+    [
+     "Bethoncourt",
+     1
+    ]
+   ]
+  },
+  "26": {
+   "nom": "Drôme",
+   "creations": 65,
+   "dissolutions": 19,
+   "modifications": 47,
+   "sites": 2,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     14
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     12
+    ],
+    [
+     "Action socio-culturelle",
+     10
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Conduite d’activités économiques",
+     4
+    ],
+    [
+     "Préservation du patrimoine",
+     4
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Valence",
+     12
+    ],
+    [
+     "Crest",
+     5
+    ],
+    [
+     "Montélimar",
+     4
+    ],
+    [
+     "Romans-Sur-Isère",
+     3
+    ],
+    [
+     "Anneyron",
+     2
+    ],
+    [
+     "Livron-Sur-Drôme",
+     2
+    ],
+    [
+     "Lus-La-Croix-Haute",
+     2
+    ],
+    [
+     "Manthes",
+     2
+    ],
+    [
+     "Parnans",
+     2
+    ]
+   ]
+  },
+  "27": {
+   "nom": "Eure",
+   "creations": 41,
+   "dissolutions": 13,
+   "modifications": 10,
+   "sites": 2,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     11
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Chasse pêche",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     2
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Igoville",
+     3
+    ],
+    [
+     "Évreux",
+     3
+    ],
+    [
+     "Grand Bourgtheroulde",
+     2
+    ],
+    [
+     "Amécourt",
+     1
+    ],
+    [
+     "Authevernes",
+     1
+    ],
+    [
+     "Baux-De-Breteuil",
+     1
+    ],
+    [
+     "Bernay",
+     1
+    ],
+    [
+     "Bois-Le-Roi",
+     1
+    ],
+    [
+     "Boisney",
+     1
+    ]
+   ]
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "creations": 26,
+   "dissolutions": 6,
+   "modifications": 18,
+   "sites": 3,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     2
+    ],
+    [
+     "Domaines Divers",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Dreux",
+     3
+    ],
+    [
+     "Chapelle-Guillaume",
+     2
+    ],
+    [
+     "Chartres",
+     2
+    ],
+    [
+     "Châteaudun",
+     2
+    ],
+    [
+     "Chapelle-Royale",
+     1
+    ],
+    [
+     "Chartainvilliers",
+     1
+    ],
+    [
+     "Fruncé",
+     1
+    ],
+    [
+     "Gasville-Oisème",
+     1
+    ],
+    [
+     "Louvilliers-Lès-Perche",
+     1
+    ],
+    [
+     "Lucé",
+     1
+    ]
+   ]
+  },
+  "29": {
+   "nom": "Finistère",
+   "creations": 114,
+   "dissolutions": 17,
+   "modifications": 49,
+   "sites": 3,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     43
+    ],
+    [
+     "Environnement, cadre de vie",
+     18
+    ],
+    [
+     "Sports, activités de plein air",
+     17
+    ],
+    [
+     "Santé",
+     11
+    ],
+    [
+     "Clubs de loisirs, relations",
+     9
+    ],
+    [
+     "Conduite d’activités économiques",
+     9
+    ],
+    [
+     "Action socio-culturelle",
+     8
+    ],
+    [
+     "Préservation du patrimoine",
+     8
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     6
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Brest",
+     14
+    ],
+    [
+     "Concarneau",
+     7
+    ],
+    [
+     "Morlaix",
+     5
+    ],
+    [
+     "Quimper",
+     5
+    ],
+    [
+     "Landerneau",
+     3
+    ],
+    [
+     "Saint-Pol-De-Léon",
+     3
+    ],
+    [
+     "Botmeur",
+     2
+    ],
+    [
+     "Crozon",
+     2
+    ],
+    [
+     "Douarnenez",
+     2
+    ]
+   ]
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "creations": 29,
+   "dissolutions": 3,
+   "modifications": 10,
+   "sites": 0,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Chasse pêche",
+     1
+    ]
+   ],
+   "communes": []
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "creations": 17,
+   "dissolutions": 4,
+   "modifications": 9,
+   "sites": 2,
+   "domaines": [
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Sports, activités de plein air",
+     2
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     2
+    ],
+    [
+     "Interventions sociales",
+     2
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Armée (dont préparation militaire, médailles)",
+     1
+    ]
+   ],
+   "communes": []
+  },
+  "30": {
+   "nom": "Gard",
+   "creations": 109,
+   "dissolutions": 26,
+   "modifications": 56,
+   "sites": 6,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     32
+    ],
+    [
+     "Clubs de loisirs, relations",
+     23
+    ],
+    [
+     "Environnement, cadre de vie",
+     22
+    ],
+    [
+     "Action socio-culturelle",
+     17
+    ],
+    [
+     "Sports, activités de plein air",
+     16
+    ],
+    [
+     "Conduite d’activités économiques",
+     10
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Information communication",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Nîmes",
+     15
+    ],
+    [
+     "Alès",
+     7
+    ],
+    [
+     "Sommières",
+     4
+    ],
+    [
+     "Bagnols-Sur-Cèze",
+     2
+    ],
+    [
+     "Cabrières",
+     2
+    ],
+    [
+     "Gallargues-Le-Montueux",
+     2
+    ],
+    [
+     "Garons",
+     2
+    ],
+    [
+     "Marguerittes",
+     2
+    ],
+    [
+     "Montfrin",
+     2
+    ]
+   ]
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "creations": 176,
+   "dissolutions": 71,
+   "modifications": 146,
+   "sites": 10,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     55
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     29
+    ],
+    [
+     "Sports, activités de plein air",
+     28
+    ],
+    [
+     "Environnement, cadre de vie",
+     23
+    ],
+    [
+     "Conduite d’activités économiques",
+     19
+    ],
+    [
+     "Clubs de loisirs, relations",
+     16
+    ],
+    [
+     "Éducation formation",
+     14
+    ],
+    [
+     "Santé",
+     11
+    ],
+    [
+     "Action socio-culturelle",
+     4
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Toulouse",
+     70
+    ],
+    [
+     "Colomiers",
+     3
+    ],
+    [
+     "Escalquens",
+     3
+    ],
+    [
+     "Fenouillet",
+     3
+    ],
+    [
+     "Labège",
+     3
+    ],
+    [
+     "Plaisance-Du-Touch",
+     3
+    ],
+    [
+     "Tournefeuille",
+     3
+    ],
+    [
+     "Verfeil",
+     3
+    ],
+    [
+     "Balma",
+     2
+    ]
+   ]
+  },
+  "32": {
+   "nom": "Gers",
+   "creations": 30,
+   "dissolutions": 4,
+   "modifications": 9,
+   "sites": 2,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     9
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Domaines Divers",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     1
+    ],
+    [
+     "Conduite d’activités économiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Auch",
+     3
+    ],
+    [
+     "Isle-Jourdain",
+     2
+    ],
+    [
+     "Saramon",
+     2
+    ],
+    [
+     "Aignan",
+     1
+    ],
+    [
+     "Arblade-Le-Haut",
+     1
+    ],
+    [
+     "Auradé",
+     1
+    ],
+    [
+     "Ayguetinte",
+     1
+    ],
+    [
+     "Bars",
+     1
+    ],
+    [
+     "Castelnau D'Auzan Labarrère",
+     1
+    ]
+   ]
+  },
+  "33": {
+   "nom": "Gironde",
+   "creations": 208,
+   "dissolutions": 51,
+   "modifications": 117,
+   "sites": 8,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     60
+    ],
+    [
+     "Clubs de loisirs, relations",
+     40
+    ],
+    [
+     "Conduite d’activités économiques",
+     38
+    ],
+    [
+     "Environnement, cadre de vie",
+     31
+    ],
+    [
+     "Sports, activités de plein air",
+     29
+    ],
+    [
+     "Éducation formation",
+     21
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     16
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     13
+    ],
+    [
+     "Santé",
+     11
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Bordeaux",
+     44
+    ],
+    [
+     "Pessac",
+     12
+    ],
+    [
+     "Talence",
+     10
+    ],
+    [
+     "Lormont",
+     6
+    ],
+    [
+     "Villenave-D'Ornon",
+     5
+    ],
+    [
+     "Cestas",
+     4
+    ],
+    [
+     "Eysines",
+     4
+    ],
+    [
+     "Arcachon",
+     3
+    ],
+    [
+     "Bouscat",
+     3
+    ]
+   ]
+  },
+  "34": {
+   "nom": "Hérault",
+   "creations": 133,
+   "dissolutions": 29,
+   "modifications": 69,
+   "sites": 7,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     47
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     19
+    ],
+    [
+     "Sports, activités de plein air",
+     18
+    ],
+    [
+     "Action socio-culturelle",
+     16
+    ],
+    [
+     "Clubs de loisirs, relations",
+     15
+    ],
+    [
+     "Domaines Divers",
+     13
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Conduite d’activités économiques",
+     4
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Montpellier",
+     41
+    ],
+    [
+     "Sète",
+     5
+    ],
+    [
+     "Béziers",
+     4
+    ],
+    [
+     "Castelnau-Le-Lez",
+     4
+    ],
+    [
+     "Mauguio",
+     4
+    ],
+    [
+     "Cers",
+     3
+    ],
+    [
+     "Mèze",
+     3
+    ],
+    [
+     "Villeneuve-Lès-Maguelone",
+     3
+    ],
+    [
+     "Boisseron",
+     2
+    ]
+   ]
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "creations": 107,
+   "dissolutions": 12,
+   "modifications": 35,
+   "sites": 4,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     32
+    ],
+    [
+     "Sports, activités de plein air",
+     15
+    ],
+    [
+     "Clubs de loisirs, relations",
+     14
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     13
+    ],
+    [
+     "Environnement, cadre de vie",
+     9
+    ],
+    [
+     "Éducation formation",
+     8
+    ],
+    [
+     "Conduite d’activités économiques",
+     6
+    ],
+    [
+     "Information communication",
+     6
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Santé",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Rennes",
+     30
+    ],
+    [
+     "Saint-Malo",
+     7
+    ],
+    [
+     "Sixt-Sur-Aff",
+     4
+    ],
+    [
+     "Bruz",
+     3
+    ],
+    [
+     "Châteaugiron",
+     3
+    ],
+    [
+     "Bourgbarré",
+     2
+    ],
+    [
+     "Grand-Fougeray",
+     2
+    ],
+    [
+     "Mordelles",
+     2
+    ],
+    [
+     "Portes Du Coglais",
+     2
+    ]
+   ]
+  },
+  "36": {
+   "nom": "Indre",
+   "creations": 23,
+   "dissolutions": 3,
+   "modifications": 6,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     10
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     2
+    ],
+    [
+     "Santé",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Éducation formation",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Châteauroux",
+     7
+    ],
+    [
+     "Aigurande",
+     1
+    ],
+    [
+     "Argenton-Sur-Creuse",
+     1
+    ],
+    [
+     "Baudres",
+     1
+    ],
+    [
+     "Celon",
+     1
+    ],
+    [
+     "Chabris",
+     1
+    ],
+    [
+     "Déols",
+     1
+    ],
+    [
+     "Le Poinçonnet",
+     1
+    ],
+    [
+     "Le Blanc",
+     1
+    ],
+    [
+     "Mers-Sur-Indre",
+     1
+    ]
+   ]
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "creations": 56,
+   "dissolutions": 14,
+   "modifications": 21,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     16
+    ],
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Domaines Divers",
+     3
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Information communication",
+     2
+    ],
+    [
+     "Activités politiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Tours",
+     18
+    ],
+    [
+     "Saint-Avertin",
+     3
+    ],
+    [
+     "Bourgueil",
+     2
+    ],
+    [
+     "Joué-Lès-Tours",
+     2
+    ],
+    [
+     "Montlouis-Sur-Loire",
+     2
+    ],
+    [
+     "Athée-Sur-Cher",
+     1
+    ],
+    [
+     "Avoine",
+     1
+    ],
+    [
+     "Ballan-Miré",
+     1
+    ],
+    [
+     "Champigny-Sur-Veude",
+     1
+    ]
+   ]
+  },
+  "38": {
+   "nom": "Isère",
+   "creations": 127,
+   "dissolutions": 51,
+   "modifications": 74,
+   "sites": 6,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     37
+    ],
+    [
+     "Éducation formation",
+     25
+    ],
+    [
+     "Sports, activités de plein air",
+     17
+    ],
+    [
+     "Clubs de loisirs, relations",
+     15
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     11
+    ],
+    [
+     "Environnement, cadre de vie",
+     9
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     8
+    ],
+    [
+     "Santé",
+     8
+    ],
+    [
+     "Conduite d’activités économiques",
+     6
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     5
+    ]
+   ],
+   "communes": [
+    [
+     "Grenoble",
+     34
+    ],
+    [
+     "Saint-Martin-D'Hères",
+     5
+    ],
+    [
+     "Échirolles",
+     5
+    ],
+    [
+     "Salaise-Sur-Sanne",
+     3
+    ],
+    [
+     "Tronche",
+     3
+    ],
+    [
+     "Voiron",
+     3
+    ],
+    [
+     "Saint-Nazaire-Les-Eymes",
+     2
+    ],
+    [
+     "Saint-Étienne-De-Saint-Geoirs",
+     2
+    ],
+    [
+     "Seyssinet-Pariset",
+     2
+    ]
+   ]
+  },
+  "39": {
+   "nom": "Jura",
+   "creations": 31,
+   "dissolutions": 8,
+   "modifications": 16,
+   "sites": 0,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Chasse pêche",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Dole",
+     4
+    ],
+    [
+     "Lons-Le-Saunier",
+     2
+    ],
+    [
+     "Saint-Aubin",
+     2
+    ],
+    [
+     "Saint-Claude",
+     2
+    ],
+    [
+     "Arbois",
+     1
+    ],
+    [
+     "Balanod",
+     1
+    ],
+    [
+     "Bletterans",
+     1
+    ],
+    [
+     "Bois-D'Amont",
+     1
+    ],
+    [
+     "Chaussin",
+     1
+    ],
+    [
+     "Chevigny",
+     1
+    ]
+   ]
+  },
+  "40": {
+   "nom": "Landes",
+   "creations": 49,
+   "dissolutions": 20,
+   "modifications": 21,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     14
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     8
+    ],
+    [
+     "Environnement, cadre de vie",
+     7
+    ],
+    [
+     "Clubs de loisirs, relations",
+     7
+    ],
+    [
+     "Conduite d’activités économiques",
+     7
+    ],
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Domaines Divers",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Armée (dont préparation militaire, médailles)",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Tosse",
+     3
+    ],
+    [
+     "Dax",
+     2
+    ],
+    [
+     "Mont-De-Marsan",
+     2
+    ],
+    [
+     "Sainte-Eulalie-En-Born",
+     2
+    ],
+    [
+     "Soorts-Hossegor",
+     2
+    ],
+    [
+     "Soustons",
+     2
+    ],
+    [
+     "Aire-Sur-L'Adour",
+     1
+    ],
+    [
+     "Azur",
+     1
+    ],
+    [
+     "Capbreton",
+     1
+    ]
+   ]
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "creations": 28,
+   "dissolutions": 7,
+   "modifications": 11,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Chasse pêche",
+     1
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     1
+    ],
+    [
+     "Recherche",
+     1
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Blois",
+     5
+    ],
+    [
+     "Couffy",
+     2
+    ],
+    [
+     "Sougé",
+     2
+    ],
+    [
+     "Azé",
+     1
+    ],
+    [
+     "Chailles",
+     1
+    ],
+    [
+     "Chambord",
+     1
+    ],
+    [
+     "Champigny-En-Beauce",
+     1
+    ],
+    [
+     "Chapelle-Vendômoise",
+     1
+    ],
+    [
+     "Controis-En-Sologne",
+     1
+    ],
+    [
+     "Fresnes",
+     1
+    ]
+   ]
+  },
+  "42": {
+   "nom": "Loire",
+   "creations": 90,
+   "dissolutions": 14,
+   "modifications": 19,
+   "sites": 4,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     35
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     30
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     9
+    ],
+    [
+     "Clubs de loisirs, relations",
+     9
+    ],
+    [
+     "Action socio-culturelle",
+     8
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     8
+    ],
+    [
+     "Environnement, cadre de vie",
+     6
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     4
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Étienne",
+     14
+    ],
+    [
+     "Roanne",
+     5
+    ],
+    [
+     "Firminy",
+     4
+    ],
+    [
+     "Saint-Chamond",
+     4
+    ],
+    [
+     "Lentigny",
+     3
+    ],
+    [
+     "Saint-Just-Saint-Rambert",
+     3
+    ],
+    [
+     "Andrézieux-Bouthéon",
+     2
+    ],
+    [
+     "Chirassimont",
+     2
+    ],
+    [
+     "Feurs",
+     2
+    ],
+    [
+     "Pélussin",
+     2
+    ]
+   ]
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "creations": 36,
+   "dissolutions": 9,
+   "modifications": 8,
+   "sites": 1,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     11
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     8
+    ],
+    [
+     "Sports, activités de plein air",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Interventions sociales",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Santé",
+     1
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Coubon",
+     4
+    ],
+    [
+     "Chambon-Sur-Lignon",
+     2
+    ],
+    [
+     "Espaly-Saint-Marcel",
+     2
+    ],
+    [
+     "Le Puy-En-Velay",
+     2
+    ],
+    [
+     "Mazet-Saint-Voy",
+     2
+    ],
+    [
+     "Monistrol-Sur-Loire",
+     2
+    ],
+    [
+     "Yssingeaux",
+     2
+    ],
+    [
+     "Araules",
+     1
+    ],
+    [
+     "Arsac-En-Velay",
+     1
+    ],
+    [
+     "Beaumont",
+     1
+    ]
+   ]
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "creations": 138,
+   "dissolutions": 25,
+   "modifications": 63,
+   "sites": 7,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     40
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     29
+    ],
+    [
+     "Sports, activités de plein air",
+     27
+    ],
+    [
+     "Clubs de loisirs, relations",
+     18
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     14
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Éducation formation",
+     7
+    ],
+    [
+     "Santé",
+     5
+    ],
+    [
+     "Information communication",
+     4
+    ],
+    [
+     "Interventions sociales",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Nantes",
+     37
+    ],
+    [
+     "Saint-Nazaire",
+     5
+    ],
+    [
+     "La Baule-Escoublac",
+     4
+    ],
+    [
+     "Les Sorinières",
+     4
+    ],
+    [
+     "Saint-Herblain",
+     4
+    ],
+    [
+     "Sainte-Pazanne",
+     4
+    ],
+    [
+     "Bouguenais",
+     3
+    ],
+    [
+     "Aigrefeuille-Sur-Maine",
+     2
+    ],
+    [
+     "Bouaye",
+     2
+    ],
+    [
+     "Carquefou",
+     2
+    ]
+   ]
+  },
+  "45": {
+   "nom": "Loiret",
+   "creations": 68,
+   "dissolutions": 10,
+   "modifications": 25,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     23
+    ],
+    [
+     "Sports, activités de plein air",
+     10
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     4
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     4
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     3
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Orléans",
+     18
+    ],
+    [
+     "Olivet",
+     4
+    ],
+    [
+     "Marcilly-En-Villette",
+     3
+    ],
+    [
+     "Cepoy",
+     2
+    ],
+    [
+     "Montargis",
+     2
+    ],
+    [
+     "Saint-Jean-De-Braye",
+     2
+    ],
+    [
+     "Sully-Sur-Loire",
+     2
+    ],
+    [
+     "Amilly",
+     1
+    ],
+    [
+     "Baccon",
+     1
+    ]
+   ]
+  },
+  "46": {
+   "nom": "Lot",
+   "creations": 24,
+   "dissolutions": 5,
+   "modifications": 5,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Santé",
+     2
+    ],
+    [
+     "Activités politiques",
+     1
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ],
+    [
+     "Conduite d’activités économiques",
+     1
+    ],
+    [
+     "Préservation du patrimoine",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Cahors",
+     2
+    ],
+    [
+     "Figeac",
+     2
+    ],
+    [
+     "Pradines",
+     2
+    ],
+    [
+     "Assier",
+     1
+    ],
+    [
+     "Cajarc",
+     1
+    ],
+    [
+     "Caniac-Du-Causse",
+     1
+    ],
+    [
+     "Cardaillac",
+     1
+    ],
+    [
+     "Girac",
+     1
+    ],
+    [
+     "Lalbenque",
+     1
+    ]
+   ]
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "creations": 27,
+   "dissolutions": 6,
+   "modifications": 18,
+   "sites": 1,
+   "domaines": [
+    [
+     "Environnement, cadre de vie",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     4
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     4
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Chasse pêche",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Clairac",
+     3
+    ],
+    [
+     "Villeneuve-Sur-Lot",
+     3
+    ],
+    [
+     "Bon-Encontre",
+     2
+    ],
+    [
+     "Damazan",
+     2
+    ],
+    [
+     "Marmande",
+     2
+    ],
+    [
+     "Allemans-Du-Dropt",
+     1
+    ],
+    [
+     "Argenton",
+     1
+    ],
+    [
+     "Bajamont",
+     1
+    ],
+    [
+     "Bouglon",
+     1
+    ],
+    [
+     "Ferrensac",
+     1
+    ]
+   ]
+  },
+  "48": {
+   "nom": "Lozère",
+   "creations": 10,
+   "dissolutions": 5,
+   "modifications": 6,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     4
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Interventions sociales",
+     1
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Meyrueis",
+     2
+    ],
+    [
+     "Canourgue",
+     1
+    ],
+    [
+     "Grandrieu",
+     1
+    ],
+    [
+     "Langogne",
+     1
+    ],
+    [
+     "Mont Lozere Et Goulet",
+     1
+    ],
+    [
+     "Recoules-De-Fumas",
+     1
+    ],
+    [
+     "Vebron",
+     1
+    ]
+   ]
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "creations": 55,
+   "dissolutions": 9,
+   "modifications": 35,
+   "sites": 3,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     17
+    ],
+    [
+     "Sports, activités de plein air",
+     14
+    ],
+    [
+     "Action socio-culturelle",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     7
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     6
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Information communication",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Angers",
+     10
+    ],
+    [
+     "Avrillé",
+     2
+    ],
+    [
+     "Brissac-Loire-Aubance",
+     2
+    ],
+    [
+     "Cholet",
+     2
+    ],
+    [
+     "Erdre-En-Anjou",
+     2
+    ],
+    [
+     "Lion-D'Angers",
+     2
+    ],
+    [
+     "Montreuil-Bellay",
+     2
+    ],
+    [
+     "Saumur",
+     2
+    ],
+    [
+     "Segré En Anjou Bleu",
+     2
+    ]
+   ]
+  },
+  "50": {
+   "nom": "Manche",
+   "creations": 39,
+   "dissolutions": 6,
+   "modifications": 14,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     12
+    ],
+    [
+     "Sports, activités de plein air",
+     11
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Préservation du patrimoine",
+     3
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Granville",
+     3
+    ],
+    [
+     "Coutances",
+     2
+    ],
+    [
+     "Avranches",
+     1
+    ],
+    [
+     "Beaumont-Hague",
+     1
+    ],
+    [
+     "Blosville",
+     1
+    ],
+    [
+     "Bricquebec En Cotentin",
+     1
+    ],
+    [
+     "Canisy",
+     1
+    ],
+    [
+     "Carolles",
+     1
+    ],
+    [
+     "Cherbourg-En-Cotentin",
+     1
+    ]
+   ]
+  },
+  "51": {
+   "nom": "Marne",
+   "creations": 58,
+   "dissolutions": 11,
+   "modifications": 22,
+   "sites": 6,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     13
+    ],
+    [
+     "Sports, activités de plein air",
+     11
+    ],
+    [
+     "Clubs de loisirs, relations",
+     10
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     2
+    ],
+    [
+     "Interventions sociales",
+     2
+    ],
+    [
+     "Domaines Divers",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Reims",
+     14
+    ],
+    [
+     "Vitry-Le-François",
+     5
+    ],
+    [
+     "Blancs-Coteaux",
+     2
+    ],
+    [
+     "Châlons-En-Champagne",
+     2
+    ],
+    [
+     "Tinqueux",
+     2
+    ],
+    [
+     "Anglure",
+     1
+    ],
+    [
+     "Aÿ Champagne",
+     1
+    ],
+    [
+     "Bazancourt",
+     1
+    ],
+    [
+     "Bezannes",
+     1
+    ]
+   ]
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "creations": 7,
+   "dissolutions": 1,
+   "modifications": 4,
+   "sites": 1,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     2
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Clubs de loisirs, relations",
+     1
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Chaumont",
+     4
+    ],
+    [
+     "Eurville-Bienville",
+     1
+    ],
+    [
+     "Giey-Sur-Aujon",
+     1
+    ],
+    [
+     "Saint-Dizier",
+     1
+    ]
+   ]
+  },
+  "53": {
+   "nom": "Mayenne",
+   "creations": 41,
+   "dissolutions": 6,
+   "modifications": 10,
+   "sites": 1,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     13
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     11
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     2
+    ],
+    [
+     "Santé",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Activités politiques",
+     1
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Laval",
+     9
+    ],
+    [
+     "Château-Gontier-Sur-Mayenne",
+     4
+    ],
+    [
+     "Argentré",
+     3
+    ],
+    [
+     "Mayenne",
+     2
+    ],
+    [
+     "Bonchamp-Lès-Laval",
+     1
+    ],
+    [
+     "Châtillon-Sur-Colmont",
+     1
+    ],
+    [
+     "Courbeveille",
+     1
+    ],
+    [
+     "Entrammes",
+     1
+    ],
+    [
+     "Ernée",
+     1
+    ],
+    [
+     "Fontaine-Couverte",
+     1
+    ]
+   ]
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "creations": 71,
+   "dissolutions": 14,
+   "modifications": 39,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     22
+    ],
+    [
+     "Sports, activités de plein air",
+     14
+    ],
+    [
+     "Environnement, cadre de vie",
+     9
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Nancy",
+     10
+    ],
+    [
+     "Maxéville",
+     4
+    ],
+    [
+     "Longuyon",
+     3
+    ],
+    [
+     "Neuves-Maisons",
+     3
+    ],
+    [
+     "Pont-À-Mousson",
+     3
+    ],
+    [
+     "Villers-Lès-Nancy",
+     3
+    ],
+    [
+     "Champigneulles",
+     2
+    ],
+    [
+     "Faulx",
+     2
+    ],
+    [
+     "Homécourt",
+     2
+    ]
+   ]
+  },
+  "55": {
+   "nom": "Meuse",
+   "creations": 13,
+   "dissolutions": 0,
+   "modifications": 7,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     7
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Commercy",
+     2
+    ],
+    [
+     "Ancemont",
+     1
+    ],
+    [
+     "Aulnois-En-Perthois",
+     1
+    ],
+    [
+     "Charny-Sur-Meuse",
+     1
+    ],
+    [
+     "Doncourt-Aux-Templiers",
+     1
+    ],
+    [
+     "Les Islettes",
+     1
+    ],
+    [
+     "Longeville-En-Barrois",
+     1
+    ],
+    [
+     "Neuvilly-En-Argonne",
+     1
+    ],
+    [
+     "Saint-Mihiel",
+     1
+    ],
+    [
+     "Tronville-En-Barrois",
+     1
+    ]
+   ]
+  },
+  "56": {
+   "nom": "Morbihan",
+   "creations": 115,
+   "dissolutions": 20,
+   "modifications": 43,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     22
+    ],
+    [
+     "Sports, activités de plein air",
+     19
+    ],
+    [
+     "Clubs de loisirs, relations",
+     19
+    ],
+    [
+     "Environnement, cadre de vie",
+     11
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     9
+    ],
+    [
+     "Domaines Divers",
+     8
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     7
+    ],
+    [
+     "Conduite d’activités économiques",
+     7
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Pontivy",
+     8
+    ],
+    [
+     "Vannes",
+     8
+    ],
+    [
+     "Lorient",
+     5
+    ],
+    [
+     "Baud",
+     4
+    ],
+    [
+     "Damgan",
+     3
+    ],
+    [
+     "Hennebont",
+     3
+    ],
+    [
+     "Josselin",
+     3
+    ],
+    [
+     "Pluvigner",
+     3
+    ],
+    [
+     "Arzon",
+     2
+    ]
+   ]
+  },
+  "57": {
+   "nom": "Moselle",
+   "creations": 1,
+   "dissolutions": 0,
+   "modifications": 2,
+   "sites": 0,
+   "domaines": [],
+   "communes": []
+  },
+  "58": {
+   "nom": "Nièvre",
+   "creations": 28,
+   "dissolutions": 6,
+   "modifications": 16,
+   "sites": 0,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Préservation du patrimoine",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     3
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     2
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Cosne-Cours-Sur-Loire",
+     2
+    ],
+    [
+     "Nevers",
+     2
+    ],
+    [
+     "Saint-Amand-En-Puisaye",
+     2
+    ],
+    [
+     "Saint-Jean-Aux-Amognes",
+     2
+    ],
+    [
+     "Arbourse",
+     1
+    ],
+    [
+     "Bitry",
+     1
+    ],
+    [
+     "Celle-Sur-Nièvre",
+     1
+    ],
+    [
+     "Clamecy",
+     1
+    ],
+    [
+     "Corancy",
+     1
+    ],
+    [
+     "Corbigny",
+     1
+    ]
+   ]
+  },
+  "59": {
+   "nom": "Nord",
+   "creations": 212,
+   "dissolutions": 40,
+   "modifications": 78,
+   "sites": 12,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     65
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     34
+    ],
+    [
+     "Éducation formation",
+     34
+    ],
+    [
+     "Sports, activités de plein air",
+     32
+    ],
+    [
+     "Clubs de loisirs, relations",
+     17
+    ],
+    [
+     "Environnement, cadre de vie",
+     11
+    ],
+    [
+     "Santé",
+     11
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     8
+    ],
+    [
+     "Conduite d’activités économiques",
+     8
+    ],
+    [
+     "Interventions sociales",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Lille",
+     37
+    ],
+    [
+     "Roubaix",
+     11
+    ],
+    [
+     "Maubeuge",
+     7
+    ],
+    [
+     "Tourcoing",
+     6
+    ],
+    [
+     "Villeneuve-D'Ascq",
+     6
+    ],
+    [
+     "Dunkerque",
+     4
+    ],
+    [
+     "Loos",
+     4
+    ],
+    [
+     "Marcq-En-Baroeul",
+     4
+    ],
+    [
+     "Valenciennes",
+     4
+    ]
+   ]
+  },
+  "60": {
+   "nom": "Oise",
+   "creations": 64,
+   "dissolutions": 13,
+   "modifications": 33,
+   "sites": 1,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     15
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     15
+    ],
+    [
+     "Clubs de loisirs, relations",
+     8
+    ],
+    [
+     "Action socio-culturelle",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Activités politiques",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Beauvais",
+     5
+    ],
+    [
+     "Compiègne",
+     5
+    ],
+    [
+     "Cauffry",
+     4
+    ],
+    [
+     "Creil",
+     3
+    ],
+    [
+     "Fitz-James",
+     2
+    ],
+    [
+     "Méru",
+     2
+    ],
+    [
+     "Nogent-Sur-Oise",
+     2
+    ],
+    [
+     "Pontpoint",
+     2
+    ],
+    [
+     "Précy-Sur-Oise",
+     2
+    ],
+    [
+     "Auneuil",
+     1
+    ]
+   ]
+  },
+  "61": {
+   "nom": "Orne",
+   "creations": 25,
+   "dissolutions": 4,
+   "modifications": 10,
+   "sites": 0,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Clubs de loisirs, relations",
+     7
+    ],
+    [
+     "Action socio-culturelle",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Alençon",
+     2
+    ],
+    [
+     "Argentan",
+     2
+    ],
+    [
+     "Bailleul",
+     1
+    ],
+    [
+     "Bazoches-Sur-Hoëne",
+     1
+    ],
+    [
+     "Champcerie",
+     1
+    ],
+    [
+     "Courtomer",
+     1
+    ],
+    [
+     "Damigny",
+     1
+    ],
+    [
+     "Domfront En Poiraie",
+     1
+    ],
+    [
+     "La Chapelle-Près-Sées",
+     1
+    ],
+    [
+     "La Lande-De-Goult",
+     1
+    ]
+   ]
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "creations": 91,
+   "dissolutions": 23,
+   "modifications": 24,
+   "sites": 4,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     23
+    ],
+    [
+     "Clubs de loisirs, relations",
+     14
+    ],
+    [
+     "Éducation formation",
+     11
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     9
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     8
+    ],
+    [
+     "Environnement, cadre de vie",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     6
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Chasse pêche",
+     3
+    ],
+    [
+     "Information communication",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Boulogne-Sur-Mer",
+     4
+    ],
+    [
+     "Calais",
+     4
+    ],
+    [
+     "Hénin-Beaumont",
+     4
+    ],
+    [
+     "Lens",
+     3
+    ],
+    [
+     "Ardres",
+     2
+    ],
+    [
+     "Auchel",
+     2
+    ],
+    [
+     "Avion",
+     2
+    ],
+    [
+     "Berck",
+     2
+    ],
+    [
+     "Béthune",
+     2
+    ],
+    [
+     "Liévin",
+     2
+    ]
+   ]
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "creations": 76,
+   "dissolutions": 18,
+   "modifications": 35,
+   "sites": 5,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     15
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     15
+    ],
+    [
+     "Clubs de loisirs, relations",
+     13
+    ],
+    [
+     "Santé",
+     8
+    ],
+    [
+     "Éducation formation",
+     7
+    ],
+    [
+     "Environnement, cadre de vie",
+     6
+    ],
+    [
+     "Préservation du patrimoine",
+     4
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Clermont-Ferrand",
+     12
+    ],
+    [
+     "Issoire",
+     4
+    ],
+    [
+     "Riom",
+     3
+    ],
+    [
+     "Sayat",
+     3
+    ],
+    [
+     "Beaumont",
+     2
+    ],
+    [
+     "Chamalières",
+     2
+    ],
+    [
+     "Lempdes",
+     2
+    ],
+    [
+     "Saint-Jean-D'Heurs",
+     2
+    ],
+    [
+     "Artonne",
+     1
+    ]
+   ]
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "creations": 83,
+   "dissolutions": 15,
+   "modifications": 26,
+   "sites": 2,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     23
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     20
+    ],
+    [
+     "Sports, activités de plein air",
+     16
+    ],
+    [
+     "Éducation formation",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Bayonne",
+     15
+    ],
+    [
+     "Biarritz",
+     7
+    ],
+    [
+     "Pau",
+     7
+    ],
+    [
+     "Anglet",
+     4
+    ],
+    [
+     "Boucau",
+     3
+    ],
+    [
+     "Bidart",
+     2
+    ],
+    [
+     "Hendaye",
+     2
+    ],
+    [
+     "Lons",
+     2
+    ],
+    [
+     "Monein",
+     2
+    ]
+   ]
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "creations": 30,
+   "dissolutions": 5,
+   "modifications": 13,
+   "sites": 2,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     4
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     3
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Tarbes",
+     6
+    ],
+    [
+     "Aureilhan",
+     2
+    ],
+    [
+     "Soues",
+     2
+    ],
+    [
+     "Andrest",
+     1
+    ],
+    [
+     "Arcizans-Dessus",
+     1
+    ],
+    [
+     "Asté",
+     1
+    ],
+    [
+     "Aurensan",
+     1
+    ],
+    [
+     "Bagnères-De-Bigorre",
+     1
+    ],
+    [
+     "Barry",
+     1
+    ]
+   ]
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "creations": 63,
+   "dissolutions": 15,
+   "modifications": 13,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     17
+    ],
+    [
+     "Sports, activités de plein air",
+     11
+    ],
+    [
+     "Clubs de loisirs, relations",
+     11
+    ],
+    [
+     "Environnement, cadre de vie",
+     6
+    ],
+    [
+     "Santé",
+     5
+    ],
+    [
+     "Éducation formation",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Interventions sociales",
+     3
+    ],
+    [
+     "Préservation du patrimoine",
+     3
+    ],
+    [
+     "Domaines Divers",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Perpignan",
+     16
+    ],
+    [
+     "Saint-Cyprien",
+     3
+    ],
+    [
+     "Sainte-Marie-La-Mer",
+     3
+    ],
+    [
+     "Argelès-Sur-Mer",
+     2
+    ],
+    [
+     "Banyuls-Sur-Mer",
+     2
+    ],
+    [
+     "Bompas",
+     2
+    ],
+    [
+     "Canet-En-Roussillon",
+     2
+    ],
+    [
+     "Font-Romeu-Odeillo-Via",
+     2
+    ],
+    [
+     "La Llagonne",
+     2
+    ],
+    [
+     "Rivesaltes",
+     2
+    ]
+   ]
+  },
+  "69": {
+   "nom": "Rhône",
+   "creations": 153,
+   "dissolutions": 20,
+   "modifications": 69,
+   "sites": 7,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     47
+    ],
+    [
+     "Sports, activités de plein air",
+     26
+    ],
+    [
+     "Clubs de loisirs, relations",
+     23
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     15
+    ],
+    [
+     "Domaines Divers",
+     12
+    ],
+    [
+     "Environnement, cadre de vie",
+     9
+    ],
+    [
+     "Action socio-culturelle",
+     6
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Conduite d’activités économiques",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Villeurbanne",
+     23
+    ],
+    [
+     "Lyon 7",
+     8
+    ],
+    [
+     "Lyon 8",
+     8
+    ],
+    [
+     "Lyon",
+     6
+    ],
+    [
+     "Lyon 1",
+     6
+    ],
+    [
+     "Lyon 2",
+     5
+    ],
+    [
+     "Lyon 9",
+     5
+    ],
+    [
+     "Lyon 5",
+     4
+    ],
+    [
+     "Vaulx-En-Velin",
+     4
+    ]
+   ]
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "creations": 25,
+   "dissolutions": 10,
+   "modifications": 10,
+   "sites": 1,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     6
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     4
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Préservation du patrimoine",
+     1
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     1
+    ],
+    [
+     "Santé",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Fresne-Saint-Mamès",
+     2
+    ],
+    [
+     "Colombier",
+     1
+    ],
+    [
+     "Dambenoît-Lès-Colombe",
+     1
+    ],
+    [
+     "Esmoulins",
+     1
+    ],
+    [
+     "Fougerolles",
+     1
+    ],
+    [
+     "Froideconche",
+     1
+    ],
+    [
+     "Frotey-Lès-Vesoul",
+     1
+    ],
+    [
+     "Granges-Le-Bourg",
+     1
+    ],
+    [
+     "Gy",
+     1
+    ],
+    [
+     "Héricourt",
+     1
+    ]
+   ]
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "creations": 64,
+   "dissolutions": 8,
+   "modifications": 26,
+   "sites": 3,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     17
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     10
+    ],
+    [
+     "Clubs de loisirs, relations",
+     9
+    ],
+    [
+     "Chasse pêche",
+     6
+    ],
+    [
+     "Logement",
+     5
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Chalon-Sur-Saône",
+     6
+    ],
+    [
+     "Charolles",
+     3
+    ],
+    [
+     "Montceau-Les-Mines",
+     3
+    ],
+    [
+     "Autun",
+     2
+    ],
+    [
+     "Bissy-Sur-Fley",
+     2
+    ],
+    [
+     "Blanzy",
+     2
+    ],
+    [
+     "Bourbon-Lancy",
+     2
+    ],
+    [
+     "Martigny-Le-Comte",
+     2
+    ],
+    [
+     "Paray-Le-Monial",
+     2
+    ],
+    [
+     "Saint-Laurent-D'Andenay",
+     2
+    ]
+   ]
+  },
+  "72": {
+   "nom": "Sarthe",
+   "creations": 36,
+   "dissolutions": 9,
+   "modifications": 23,
+   "sites": 1,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     13
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     4
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     4
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Préservation du patrimoine",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Clubs de loisirs, relations",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Interventions sociales",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Mans",
+     10
+    ],
+    [
+     "Flèche",
+     2
+    ],
+    [
+     "Notre-Dame-Du-Pé",
+     2
+    ],
+    [
+     "Saint-Calais",
+     2
+    ],
+    [
+     "Ballon-Saint Mars",
+     1
+    ],
+    [
+     "Château-L'Hermitage",
+     1
+    ],
+    [
+     "Coulaines",
+     1
+    ],
+    [
+     "Degré",
+     1
+    ],
+    [
+     "Laigne-Saint-Gervais",
+     1
+    ]
+   ]
+  },
+  "73": {
+   "nom": "Savoie",
+   "creations": 53,
+   "dissolutions": 3,
+   "modifications": 20,
+   "sites": 4,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     16
+    ],
+    [
+     "Action socio-culturelle",
+     8
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     8
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Conduite d’activités économiques",
+     2
+    ],
+    [
+     "Interventions sociales",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Chambéry",
+     8
+    ],
+    [
+     "Aix-Les-Bains",
+     5
+    ],
+    [
+     "Albertville",
+     2
+    ],
+    [
+     "Déserts",
+     2
+    ],
+    [
+     "Aime-La-Plagne",
+     1
+    ],
+    [
+     "Albiez-Montrond",
+     1
+    ],
+    [
+     "Barberaz",
+     1
+    ],
+    [
+     "Bourget-Du-Lac",
+     1
+    ],
+    [
+     "Brison-Saint-Innocent",
+     1
+    ]
+   ]
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "creations": 102,
+   "dissolutions": 14,
+   "modifications": 42,
+   "sites": 4,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     32
+    ],
+    [
+     "Sports, activités de plein air",
+     30
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     27
+    ],
+    [
+     "Clubs de loisirs, relations",
+     25
+    ],
+    [
+     "Environnement, cadre de vie",
+     12
+    ],
+    [
+     "Éducation formation",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Annecy",
+     12
+    ],
+    [
+     "Thonon-Les-Bains",
+     5
+    ],
+    [
+     "Annemasse",
+     4
+    ],
+    [
+     "Chamonix-Mont-Blanc",
+     4
+    ],
+    [
+     "Taninges",
+     4
+    ],
+    [
+     "Cranves-Sales",
+     3
+    ],
+    [
+     "Mont-Saxonnex",
+     3
+    ],
+    [
+     "Viry",
+     3
+    ],
+    [
+     "Demi-Quartier",
+     2
+    ]
+   ]
+  },
+  "75": {
+   "nom": "Paris",
+   "creations": 422,
+   "dissolutions": 42,
+   "modifications": 198,
+   "sites": 37,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     219
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     46
+    ],
+    [
+     "Information communication",
+     36
+    ],
+    [
+     "Sports, activités de plein air",
+     32
+    ],
+    [
+     "Clubs de loisirs, relations",
+     32
+    ],
+    [
+     "Éducation formation",
+     32
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     18
+    ],
+    [
+     "Interventions sociales",
+     17
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     16
+    ],
+    [
+     "Environnement, cadre de vie",
+     14
+    ]
+   ],
+   "communes": [
+    [
+     "Paris",
+     325
+    ],
+    [
+     "Paris 10E",
+     9
+    ],
+    [
+     "Paris 19E",
+     9
+    ],
+    [
+     "Paris 18E",
+     8
+    ],
+    [
+     "Paris 11E",
+     7
+    ],
+    [
+     "Paris 7E",
+     7
+    ],
+    [
+     "Paris 12E",
+     5
+    ],
+    [
+     "Paris 14E",
+     5
+    ],
+    [
+     "Paris 16E",
+     5
+    ]
+   ]
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "creations": 104,
+   "dissolutions": 13,
+   "modifications": 38,
+   "sites": 4,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     33
+    ],
+    [
+     "Sports, activités de plein air",
+     18
+    ],
+    [
+     "Clubs de loisirs, relations",
+     11
+    ],
+    [
+     "Santé",
+     10
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     8
+    ],
+    [
+     "Éducation formation",
+     7
+    ],
+    [
+     "Domaines Divers",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     6
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Havre",
+     14
+    ],
+    [
+     "Rouen",
+     9
+    ],
+    [
+     "Le Havre",
+     5
+    ],
+    [
+     "Déville-Lès-Rouen",
+     3
+    ],
+    [
+     "Sotteville-Lès-Rouen",
+     3
+    ],
+    [
+     "Canteleu",
+     2
+    ],
+    [
+     "Fécamp",
+     2
+    ],
+    [
+     "Lillebonne",
+     2
+    ],
+    [
+     "Mont-Saint-Aignan",
+     2
+    ],
+    [
+     "Montivilliers",
+     2
+    ]
+   ]
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "creations": 148,
+   "dissolutions": 19,
+   "modifications": 51,
+   "sites": 5,
+   "domaines": [
+    [
+     "Domaines Divers",
+     85
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     28
+    ],
+    [
+     "Sports, activités de plein air",
+     12
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Conduite d’activités économiques",
+     7
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     2
+    ],
+    [
+     "Logement",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Meaux",
+     10
+    ],
+    [
+     "Chelles",
+     5
+    ],
+    [
+     "Avon",
+     4
+    ],
+    [
+     "Moret Loing Et Orvanne",
+     4
+    ],
+    [
+     "Bailly-Romainvilliers",
+     3
+    ],
+    [
+     "Bussy-Saint-Georges",
+     3
+    ],
+    [
+     "Dammarie-Les-Lys",
+     3
+    ],
+    [
+     "Fontainebleau",
+     3
+    ],
+    [
+     "Ozoir-La-Ferrière",
+     3
+    ]
+   ]
+  },
+  "78": {
+   "nom": "Yvelines",
+   "creations": 93,
+   "dissolutions": 17,
+   "modifications": 38,
+   "sites": 3,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     20
+    ],
+    [
+     "Sports, activités de plein air",
+     15
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     13
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Santé",
+     6
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     4
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     4
+    ],
+    [
+     "Domaines Divers",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Mantes-La-Jolie",
+     10
+    ],
+    [
+     "Mureaux",
+     6
+    ],
+    [
+     "Guyancourt",
+     5
+    ],
+    [
+     "Maisons-Laffitte",
+     4
+    ],
+    [
+     "Carrières-Sous-Poissy",
+     3
+    ],
+    [
+     "Chatou",
+     3
+    ],
+    [
+     "Chesnay",
+     3
+    ],
+    [
+     "Limay",
+     3
+    ],
+    [
+     "Mantes-La-Ville",
+     3
+    ],
+    [
+     "Saint-Germain-En-Laye",
+     3
+    ]
+   ]
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "creations": 43,
+   "dissolutions": 4,
+   "modifications": 11,
+   "sites": 1,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     11
+    ],
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Éducation formation",
+     4
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Interventions sociales",
+     3
+    ],
+    [
+     "Préservation du patrimoine",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Niort",
+     10
+    ],
+    [
+     "Chauray",
+     2
+    ],
+    [
+     "Crèche",
+     2
+    ],
+    [
+     "Aiffres",
+     1
+    ],
+    [
+     "Amuré",
+     1
+    ],
+    [
+     "Ardin",
+     1
+    ],
+    [
+     "Avon",
+     1
+    ],
+    [
+     "Azay-Le-Brûlé",
+     1
+    ],
+    [
+     "Celles-Sur-Belle",
+     1
+    ],
+    [
+     "Cerizay",
+     1
+    ]
+   ]
+  },
+  "80": {
+   "nom": "Somme",
+   "creations": 36,
+   "dissolutions": 4,
+   "modifications": 6,
+   "sites": 3,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     13
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     5
+    ],
+    [
+     "Clubs de loisirs, relations",
+     4
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Éducation formation",
+     4
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ],
+    [
+     "Information communication",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Amiens",
+     2
+    ],
+    [
+     "Camon",
+     2
+    ],
+    [
+     "Crécy-En-Ponthieu",
+     2
+    ],
+    [
+     "Montdidier",
+     2
+    ],
+    [
+     "Ailly-Sur-Noye",
+     1
+    ],
+    [
+     "Albert",
+     1
+    ],
+    [
+     "Andechy",
+     1
+    ],
+    [
+     "Boves",
+     1
+    ],
+    [
+     "Béhen",
+     1
+    ],
+    [
+     "Cahon",
+     1
+    ]
+   ]
+  },
+  "81": {
+   "nom": "Tarn",
+   "creations": 50,
+   "dissolutions": 10,
+   "modifications": 17,
+   "sites": 4,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     10
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     10
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     4
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     4
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     3
+    ],
+    [
+     "Information communication",
+     3
+    ],
+    [
+     "Préservation du patrimoine",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Albi",
+     7
+    ],
+    [
+     "Saint-Sulpice-La-Pointe",
+     4
+    ],
+    [
+     "Castres",
+     3
+    ],
+    [
+     "Labastide-Saint-Georges",
+     2
+    ],
+    [
+     "Lempaut",
+     2
+    ],
+    [
+     "Lisle-Sur-Tarn",
+     2
+    ],
+    [
+     "Mazamet",
+     2
+    ],
+    [
+     "Andillac",
+     1
+    ],
+    [
+     "Beauvais-Sur-Tescou",
+     1
+    ],
+    [
+     "Brens",
+     1
+    ]
+   ]
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "creations": 21,
+   "dissolutions": 7,
+   "modifications": 17,
+   "sites": 1,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     3
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Sports, activités de plein air",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     1
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Montauban",
+     9
+    ],
+    [
+     "Albefeuille-Lagarde",
+     1
+    ],
+    [
+     "Aucamville",
+     1
+    ],
+    [
+     "Barthes",
+     1
+    ],
+    [
+     "Bruniquel",
+     1
+    ],
+    [
+     "Castelmayran",
+     1
+    ],
+    [
+     "Caylus",
+     1
+    ],
+    [
+     "Lamagistère",
+     1
+    ],
+    [
+     "Larrazet",
+     1
+    ],
+    [
+     "Savenès",
+     1
+    ]
+   ]
+  },
+  "83": {
+   "nom": "Var",
+   "creations": 112,
+   "dissolutions": 24,
+   "modifications": 72,
+   "sites": 7,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     31
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     26
+    ],
+    [
+     "Sports, activités de plein air",
+     18
+    ],
+    [
+     "Clubs de loisirs, relations",
+     11
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Conduite d’activités économiques",
+     7
+    ],
+    [
+     "Préservation du patrimoine",
+     3
+    ],
+    [
+     "Domaines Divers",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Toulon",
+     18
+    ],
+    [
+     "La Seyne-Sur-Mer",
+     7
+    ],
+    [
+     "Fréjus",
+     6
+    ],
+    [
+     "Saint-Raphaël",
+     5
+    ],
+    [
+     "La Londe-Les-Maures",
+     4
+    ],
+    [
+     "Saint-Maximin-La-Sainte-Baume",
+     4
+    ],
+    [
+     "Montauroux",
+     3
+    ],
+    [
+     "Roquebrune-Sur-Argens",
+     3
+    ],
+    [
+     "Sanary-Sur-Mer",
+     3
+    ]
+   ]
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "creations": 58,
+   "dissolutions": 16,
+   "modifications": 39,
+   "sites": 3,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     16
+    ],
+    [
+     "Sports, activités de plein air",
+     13
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     10
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     4
+    ],
+    [
+     "Conduite d’activités économiques",
+     3
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Avignon",
+     9
+    ],
+    [
+     "Pertuis",
+     5
+    ],
+    [
+     "Carpentras",
+     3
+    ],
+    [
+     "Isle-Sur-La-Sorgue",
+     3
+    ],
+    [
+     "Orange",
+     3
+    ],
+    [
+     "Bédarrides",
+     2
+    ],
+    [
+     "Cadenet",
+     2
+    ],
+    [
+     "Grambois",
+     2
+    ],
+    [
+     "Monteux",
+     2
+    ],
+    [
+     "Morières-Lès-Avignon",
+     2
+    ]
+   ]
+  },
+  "85": {
+   "nom": "Vendée",
+   "creations": 60,
+   "dissolutions": 8,
+   "modifications": 19,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     14
+    ],
+    [
+     "Environnement, cadre de vie",
+     6
+    ],
+    [
+     "Sports, activités de plein air",
+     6
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Domaines Divers",
+     5
+    ],
+    [
+     "Conduite d’activités économiques",
+     5
+    ],
+    [
+     "Santé",
+     5
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Roche-Sur-Yon",
+     4
+    ],
+    [
+     "Les Sables-D'Olonne",
+     3
+    ],
+    [
+     "Chantonnay",
+     2
+    ],
+    [
+     "Fontenay-Le-Comte",
+     2
+    ],
+    [
+     "Montaigu-Vendée",
+     2
+    ],
+    [
+     "Pineaux",
+     2
+    ],
+    [
+     "Saint-Gilles-Croix-De-Vie",
+     2
+    ],
+    [
+     "Talmont-Saint-Hilaire",
+     2
+    ],
+    [
+     "Aizenay",
+     1
+    ]
+   ]
+  },
+  "86": {
+   "nom": "Vienne",
+   "creations": 50,
+   "dissolutions": 10,
+   "modifications": 19,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     10
+    ],
+    [
+     "Domaines Divers",
+     9
+    ],
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Éducation formation",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Chasse pêche",
+     2
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Poitiers",
+     19
+    ],
+    [
+     "Châtellerault",
+     2
+    ],
+    [
+     "Ligugé",
+     2
+    ],
+    [
+     "Saint-Pierre-De-Maillé",
+     2
+    ],
+    [
+     "Chauvigny",
+     1
+    ],
+    [
+     "Chouppes",
+     1
+    ],
+    [
+     "Couhé",
+     1
+    ],
+    [
+     "Croutelle",
+     1
+    ],
+    [
+     "Ferrière-Airoux",
+     1
+    ],
+    [
+     "Jaunay-Clan",
+     1
+    ]
+   ]
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "creations": 38,
+   "dissolutions": 11,
+   "modifications": 17,
+   "sites": 5,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     13
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Santé",
+     5
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ],
+    [
+     "Information communication",
+     2
+    ],
+    [
+     "Préservation du patrimoine",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Activités politiques",
+     1
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Limoges",
+     14
+    ],
+    [
+     "Panazol",
+     2
+    ],
+    [
+     "Vigen",
+     2
+    ],
+    [
+     "Ambazac",
+     1
+    ],
+    [
+     "Bersac-Sur-Rivalier",
+     1
+    ],
+    [
+     "Blond",
+     1
+    ],
+    [
+     "Bussière-Galant",
+     1
+    ],
+    [
+     "Châlus",
+     1
+    ],
+    [
+     "Chéronnac",
+     1
+    ],
+    [
+     "Cieux",
+     1
+    ]
+   ]
+  },
+  "88": {
+   "nom": "Vosges",
+   "creations": 34,
+   "dissolutions": 10,
+   "modifications": 13,
+   "sites": 2,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     12
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Sports, activités de plein air",
+     4
+    ],
+    [
+     "Chasse pêche",
+     3
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Épinal",
+     4
+    ],
+    [
+     "Plombières-Les-Bains",
+     2
+    ],
+    [
+     "Ban-De-Laveline",
+     1
+    ],
+    [
+     "Bellefontaine",
+     1
+    ],
+    [
+     "Beulay",
+     1
+    ],
+    [
+     "Brantigny",
+     1
+    ],
+    [
+     "Bruyères",
+     1
+    ],
+    [
+     "Chamagne",
+     1
+    ],
+    [
+     "Chantraine",
+     1
+    ],
+    [
+     "Cheniménil",
+     1
+    ]
+   ]
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "creations": 15,
+   "dissolutions": 2,
+   "modifications": 4,
+   "sites": 1,
+   "domaines": [
+    [
+     "Sports, activités de plein air",
+     5
+    ],
+    [
+     "Environnement, cadre de vie",
+     2
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     1
+    ],
+    [
+     "Clubs de loisirs, relations",
+     1
+    ],
+    [
+     "Conduite d’activités économiques",
+     1
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     1
+    ],
+    [
+     "Information communication",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Belfort",
+     6
+    ],
+    [
+     "Cunelières",
+     1
+    ],
+    [
+     "Delle",
+     1
+    ],
+    [
+     "Grandvillars",
+     1
+    ],
+    [
+     "Méziré",
+     1
+    ],
+    [
+     "Phaffans",
+     1
+    ],
+    [
+     "Sevenans",
+     1
+    ],
+    [
+     "Trévenans",
+     1
+    ],
+    [
+     "Vescemont",
+     1
+    ]
+   ]
+  },
+  "91": {
+   "nom": "Essonne",
+   "creations": 63,
+   "dissolutions": 16,
+   "modifications": 14,
+   "sites": 2,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     16
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     10
+    ],
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Clubs de loisirs, relations",
+     5
+    ],
+    [
+     "Éducation formation",
+     4
+    ],
+    [
+     "Domaines Divers",
+     3
+    ],
+    [
+     "Environnement, cadre de vie",
+     3
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     3
+    ],
+    [
+     "Action socio-culturelle",
+     2
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Palaiseau",
+     5
+    ],
+    [
+     "Villebon-Sur-Yvette",
+     5
+    ],
+    [
+     "Brunoy",
+     4
+    ],
+    [
+     "Grigny",
+     4
+    ],
+    [
+     "Corbeil-Essonnes",
+     3
+    ],
+    [
+     "Mennecy",
+     3
+    ],
+    [
+     "Athis-Mons",
+     2
+    ],
+    [
+     "Ballainvilliers",
+     2
+    ],
+    [
+     "Fleury-Mérogis",
+     2
+    ],
+    [
+     "Gif-Sur-Yvette",
+     2
+    ]
+   ]
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "creations": 170,
+   "dissolutions": 19,
+   "modifications": 56,
+   "sites": 15,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     50
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     44
+    ],
+    [
+     "Sports, activités de plein air",
+     22
+    ],
+    [
+     "Clubs de loisirs, relations",
+     20
+    ],
+    [
+     "Information communication",
+     14
+    ],
+    [
+     "Éducation formation",
+     14
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     5
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     5
+    ],
+    [
+     "Santé",
+     5
+    ]
+   ],
+   "communes": [
+    [
+     "Nanterre",
+     17
+    ],
+    [
+     "Issy-Les-Moulineaux",
+     12
+    ],
+    [
+     "Boulogne-Billancourt",
+     10
+    ],
+    [
+     "Courbevoie",
+     10
+    ],
+    [
+     "Asnières-Sur-Seine",
+     9
+    ],
+    [
+     "Malakoff",
+     9
+    ],
+    [
+     "Suresnes",
+     8
+    ],
+    [
+     "Rueil-Malmaison",
+     7
+    ],
+    [
+     "Bagneux",
+     6
+    ],
+    [
+     "Puteaux",
+     6
+    ]
+   ]
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "creations": 166,
+   "dissolutions": 15,
+   "modifications": 55,
+   "sites": 11,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     48
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     34
+    ],
+    [
+     "Action socio-culturelle",
+     23
+    ],
+    [
+     "Interventions sociales",
+     15
+    ],
+    [
+     "Sports, activités de plein air",
+     12
+    ],
+    [
+     "Défense de droits fondamentaux, activités civiques",
+     10
+    ],
+    [
+     "Éducation formation",
+     9
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Information communication",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Denis",
+     20
+    ],
+    [
+     "Montreuil",
+     18
+    ],
+    [
+     "Saint-Ouen-Sur-Seine",
+     10
+    ],
+    [
+     "Aubervilliers",
+     9
+    ],
+    [
+     "Aulnay-Sous-Bois",
+     8
+    ],
+    [
+     "Blanc-Mesnil",
+     8
+    ],
+    [
+     "Noisy-Le-Grand",
+     8
+    ],
+    [
+     "Pantin",
+     8
+    ],
+    [
+     "Stains",
+     6
+    ],
+    [
+     "Tremblay-En-France",
+     6
+    ]
+   ]
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "creations": 169,
+   "dissolutions": 18,
+   "modifications": 58,
+   "sites": 7,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     49
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     30
+    ],
+    [
+     "Sports, activités de plein air",
+     19
+    ],
+    [
+     "Action socio-culturelle",
+     14
+    ],
+    [
+     "Clubs de loisirs, relations",
+     12
+    ],
+    [
+     "Éducation formation",
+     11
+    ],
+    [
+     "Interventions sociales",
+     7
+    ],
+    [
+     "Santé",
+     7
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Information communication",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Créteil",
+     17
+    ],
+    [
+     "Ivry-Sur-Seine",
+     13
+    ],
+    [
+     "Vitry-Sur-Seine",
+     13
+    ],
+    [
+     "Fontenay-Sous-Bois",
+     11
+    ],
+    [
+     "Alfortville",
+     10
+    ],
+    [
+     "Saint-Maur-Des-Fossés",
+     9
+    ],
+    [
+     "Villeneuve-Saint-Georges",
+     8
+    ],
+    [
+     "Thiais",
+     7
+    ],
+    [
+     "Champigny-Sur-Marne",
+     6
+    ],
+    [
+     "Bonneuil-Sur-Marne",
+     5
+    ]
+   ]
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "creations": 83,
+   "dissolutions": 19,
+   "modifications": 34,
+   "sites": 5,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     22
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     16
+    ],
+    [
+     "Éducation formation",
+     12
+    ],
+    [
+     "Sports, activités de plein air",
+     8
+    ],
+    [
+     "Clubs de loisirs, relations",
+     8
+    ],
+    [
+     "Associations caritatives, humanitaires, aide au développement, développement du bénévolat",
+     6
+    ],
+    [
+     "Interventions sociales",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Santé",
+     4
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Cergy",
+     10
+    ],
+    [
+     "Sarcelles",
+     6
+    ],
+    [
+     "Argenteuil",
+     5
+    ],
+    [
+     "Osny",
+     4
+    ],
+    [
+     "Vauréal",
+     4
+    ],
+    [
+     "Franconville",
+     3
+    ],
+    [
+     "Saint-Ouen-L'Aumône",
+     3
+    ],
+    [
+     "Arnouville",
+     2
+    ],
+    [
+     "Groslay",
+     2
+    ]
+   ]
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "creations": 33,
+   "dissolutions": 3,
+   "modifications": 10,
+   "sites": 0,
+   "domaines": [
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     6
+    ],
+    [
+     "Environnement, cadre de vie",
+     5
+    ],
+    [
+     "Conduite d’activités économiques",
+     5
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     4
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     4
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Clubs, cercles de réflexion",
+     3
+    ],
+    [
+     "Sports, activités de plein air",
+     2
+    ],
+    [
+     "Santé",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Gosier",
+     6
+    ],
+    [
+     "Saint-Barthélemy",
+     4
+    ],
+    [
+     "Abymes",
+     3
+    ],
+    [
+     "Lamentin",
+     3
+    ],
+    [
+     "Petit-Bourg",
+     2
+    ],
+    [
+     "Saint-Claude",
+     2
+    ],
+    [
+     "Anse-Bertrand",
+     1
+    ],
+    [
+     "Basse-Terre",
+     1
+    ],
+    [
+     "Goyave",
+     1
+    ]
+   ]
+  },
+  "972": {
+   "nom": "Martinique",
+   "creations": 45,
+   "dissolutions": 1,
+   "modifications": 14,
+   "sites": 0,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     18
+    ],
+    [
+     "Domaines Divers",
+     9
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Santé",
+     3
+    ],
+    [
+     "Interventions sociales",
+     2
+    ],
+    [
+     "Services familiaux, services aux personnes âgées",
+     2
+    ],
+    [
+     "Éducation formation",
+     2
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ],
+    [
+     "Clubs de loisirs, relations",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Fort-De-France",
+     9
+    ],
+    [
+     "Sainte-Marie",
+     3
+    ],
+    [
+     "Anses-D'Arlet",
+     2
+    ],
+    [
+     "Ducos",
+     2
+    ],
+    [
+     "Fort-De-France",
+     2
+    ],
+    [
+     "Lamentin",
+     2
+    ],
+    [
+     "Robert",
+     2
+    ],
+    [
+     "Saint-Joseph",
+     2
+    ],
+    [
+     "Saint-Joseph",
+     2
+    ],
+    [
+     "Schoelcher",
+     2
+    ]
+   ]
+  },
+  "973": {
+   "nom": "Guyane",
+   "creations": 25,
+   "dissolutions": 4,
+   "modifications": 19,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     6
+    ],
+    [
+     "Sports, activités de plein air",
+     3
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     3
+    ],
+    [
+     "Clubs de loisirs, relations",
+     3
+    ],
+    [
+     "Représentation, promotion et défense d’intérêts économiques",
+     2
+    ],
+    [
+     "Domaines Divers",
+     1
+    ],
+    [
+     "Environnement, cadre de vie",
+     1
+    ],
+    [
+     "Action socio-culturelle",
+     1
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Cayenne",
+     7
+    ],
+    [
+     "Matoury",
+     5
+    ],
+    [
+     "Remire-Montjoly",
+     4
+    ],
+    [
+     "Macouria",
+     3
+    ],
+    [
+     "Mana",
+     2
+    ],
+    [
+     "Kourou",
+     1
+    ],
+    [
+     "Montsinéry-Tonnegrande",
+     1
+    ],
+    [
+     "Saint-Georges",
+     1
+    ],
+    [
+     "Saint-Laurent-Du-Maroni",
+     1
+    ]
+   ]
+  },
+  "974": {
+   "nom": "La Réunion",
+   "creations": 108,
+   "dissolutions": 11,
+   "modifications": 44,
+   "sites": 2,
+   "domaines": [
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     33
+    ],
+    [
+     "Sports, activités de plein air",
+     20
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     11
+    ],
+    [
+     "Environnement, cadre de vie",
+     8
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     6
+    ],
+    [
+     "Clubs de loisirs, relations",
+     6
+    ],
+    [
+     "Interventions sociales",
+     5
+    ],
+    [
+     "Éducation formation",
+     5
+    ],
+    [
+     "Action socio-culturelle",
+     3
+    ],
+    [
+     "Aide à l'emploi, développement local, promotion de solidarités économiques, vie locale",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Denis",
+     13
+    ],
+    [
+     "Saint-Pierre",
+     13
+    ],
+    [
+     "Tampon",
+     10
+    ],
+    [
+     "Saint-André",
+     9
+    ],
+    [
+     "Saint-Paul",
+     9
+    ],
+    [
+     "Le Tampon",
+     5
+    ],
+    [
+     "Saint-Louis",
+     5
+    ],
+    [
+     "Petite-Île",
+     4
+    ],
+    [
+     "Possession",
+     4
+    ],
+    [
+     "Sainte-Marie",
+     4
+    ]
+   ]
+  },
+  "975": {
+   "nom": "Saint-Pierre-et-Miquelon",
+   "creations": 1,
+   "dissolutions": 0,
+   "modifications": 2,
+   "sites": 0,
+   "domaines": [
+    [
+     "Clubs de loisirs, relations",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Saint-Pierre",
+     1
+    ]
+   ]
+  },
+  "976": {
+   "nom": "Mayotte",
+   "creations": 18,
+   "dissolutions": 0,
+   "modifications": 5,
+   "sites": 1,
+   "domaines": [
+    [
+     "Éducation formation",
+     7
+    ],
+    [
+     "Action socio-culturelle",
+     5
+    ],
+    [
+     "Culture, pratiques d’activités artistiques, culturelles",
+     5
+    ],
+    [
+     "Sports, activités de plein air",
+     4
+    ],
+    [
+     "Santé",
+     2
+    ],
+    [
+     "Activités religieuses, spirituelles ou philosophiques",
+     1
+    ],
+    [
+     "Amicales, groupements affinitaires, groupements d'entraide (hors défense de droits fondamentaux",
+     1
+    ],
+    [
+     "Clubs de loisirs, relations",
+     1
+    ],
+    [
+     "Interventions sociales",
+     1
+    ],
+    [
+     "Services et établissements médico-sociaux",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Mamoudzou",
+     4
+    ],
+    [
+     "Chirongui",
+     2
+    ],
+    [
+     "Koungou",
+     2
+    ],
+    [
+     "M Tsamboro",
+     2
+    ],
+    [
+     "Tsingoni",
+     2
+    ],
+    [
+     "Bandraboua",
+     1
+    ],
+    [
+     "Bandrele",
+     1
+    ],
+    [
+     "Bouéni",
+     1
+    ],
+    [
+     "Dembeni",
+     1
+    ],
+    [
+     "Dzaoudzi",
+     1
+    ]
+   ]
+  }
+ }
+}
