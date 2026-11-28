@@ -1,0 +1,7182 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "Annuaire de l'éducation (ministère de l'Éducation nationale, data.education.gouv.fr), Licence Ouverte 2.0",
+ "note": "Établissements ouverts (écoles, collèges, lycées, EREA) par département ; agrégats seulement.",
+ "total": 63233,
+ "types": {
+  "Ecole": 48328,
+  "Collège": 9178,
+  "Lycée": 5647,
+  "EREA": 80
+ },
+ "public": 52892,
+ "prive": 10335,
+ "options": {
+  "restauration": 59035,
+  "internat": 4299,
+  "ulis": 10435,
+  "segpa": 1552,
+  "apprentissage": 2589,
+  "section_internationale": 328,
+  "section_europeenne": 2430,
+  "maternelle": 35241,
+  "elementaire": 36265
+ },
+ "prioritaire": 7664,
+ "mail": 63021,
+ "web": 10918,
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "total": 608,
+   "types": {
+    "Ecole": 486,
+    "Collège": 77,
+    "Lycée": 44,
+    "EREA": 1
+   },
+   "public": 529,
+   "prive": 79,
+   "options": {
+    "restauration": 578,
+    "internat": 41,
+    "ulis": 135,
+    "segpa": 10,
+    "apprentissage": 19,
+    "section_internationale": 5,
+    "section_europeenne": 18,
+    "maternelle": 389,
+    "elementaire": 409
+   },
+   "prioritaire": 29,
+   "mail": 603,
+   "web": 98,
+   "communes": [
+    [
+     "Bourg-en-Bresse",
+     39
+    ],
+    [
+     "Oyonnax",
+     25
+    ],
+    [
+     "Valserhône",
+     13
+    ],
+    [
+     "Belley",
+     12
+    ],
+    [
+     "Ambérieu-en-Bugey",
+     11
+    ],
+    [
+     "Miribel",
+     11
+    ],
+    [
+     "Saint-Genis-Pouilly",
+     10
+    ],
+    [
+     "Meximieux",
+     9
+    ],
+    [
+     "Châtillon-sur-Chalaronne",
+     8
+    ],
+    [
+     "Divonne-les-Bains",
+     8
+    ]
+   ]
+  },
+  "02": {
+   "nom": "Aisne",
+   "total": 614,
+   "types": {
+    "Ecole": 470,
+    "Collège": 92,
+    "Lycée": 51,
+    "EREA": 1
+   },
+   "public": 556,
+   "prive": 58,
+   "options": {
+    "restauration": 555,
+    "internat": 56,
+    "ulis": 109,
+    "segpa": 18,
+    "apprentissage": 36,
+    "section_internationale": 3,
+    "section_europeenne": 14,
+    "maternelle": 364,
+    "elementaire": 388
+   },
+   "prioritaire": 110,
+   "mail": 613,
+   "web": 92,
+   "communes": [
+    [
+     "Saint-Quentin",
+     45
+    ],
+    [
+     "Laon",
+     28
+    ],
+    [
+     "Soissons",
+     27
+    ],
+    [
+     "Château-Thierry",
+     23
+    ],
+    [
+     "Chauny",
+     19
+    ],
+    [
+     "Tergnier",
+     16
+    ],
+    [
+     "Hirson",
+     14
+    ],
+    [
+     "Villers-Cotterêts",
+     12
+    ],
+    [
+     "Bohain-en-Vermandois",
+     11
+    ],
+    [
+     "Guise",
+     9
+    ]
+   ]
+  },
+  "03": {
+   "nom": "Allier",
+   "total": 399,
+   "types": {
+    "Ecole": 316,
+    "Collège": 51,
+    "Lycée": 32,
+    "EREA": 0
+   },
+   "public": 364,
+   "prive": 35,
+   "options": {
+    "restauration": 382,
+    "internat": 30,
+    "ulis": 69,
+    "segpa": 6,
+    "apprentissage": 16,
+    "section_internationale": 1,
+    "section_europeenne": 13,
+    "maternelle": 215,
+    "elementaire": 251
+   },
+   "prioritaire": 36,
+   "mail": 397,
+   "web": 65,
+   "communes": [
+    [
+     "Montluçon",
+     33
+    ],
+    [
+     "Moulins",
+     21
+    ],
+    [
+     "Vichy",
+     15
+    ],
+    [
+     "Cusset",
+     14
+    ],
+    [
+     "Yzeure",
+     11
+    ],
+    [
+     "Commentry",
+     9
+    ],
+    [
+     "Gannat",
+     8
+    ],
+    [
+     "Domérat",
+     7
+    ],
+    [
+     "Saint-Pourçain-sur-Sioule",
+     7
+    ],
+    [
+     "Bellerive-sur-Allier",
+     5
+    ]
+   ]
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "total": 201,
+   "types": {
+    "Ecole": 160,
+    "Collège": 23,
+    "Lycée": 17,
+    "EREA": 1
+   },
+   "public": 191,
+   "prive": 10,
+   "options": {
+    "restauration": 194,
+    "internat": 26,
+    "ulis": 28,
+    "segpa": 3,
+    "apprentissage": 9,
+    "section_internationale": 3,
+    "section_europeenne": 7,
+    "maternelle": 120,
+    "elementaire": 130
+   },
+   "prioritaire": 6,
+   "mail": 201,
+   "web": 33,
+   "communes": [
+    [
+     "Manosque",
+     26
+    ],
+    [
+     "Digne-les-Bains",
+     20
+    ],
+    [
+     "Sisteron",
+     9
+    ],
+    [
+     "Barcelonnette",
+     6
+    ],
+    [
+     "Château-Arnoux-Saint-Auban",
+     6
+    ],
+    [
+     "Forcalquier",
+     4
+    ],
+    [
+     "Sainte-Tulle",
+     4
+    ],
+    [
+     "Castellane",
+     3
+    ],
+    [
+     "Les Mées",
+     3
+    ],
+    [
+     "Oraison",
+     3
+    ]
+   ]
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "total": 164,
+   "types": {
+    "Ecole": 134,
+    "Collège": 18,
+    "Lycée": 12,
+    "EREA": 0
+   },
+   "public": 154,
+   "prive": 10,
+   "options": {
+    "restauration": 150,
+    "internat": 20,
+    "ulis": 21,
+    "segpa": 3,
+    "apprentissage": 9,
+    "section_internationale": 2,
+    "section_europeenne": 7,
+    "maternelle": 111,
+    "elementaire": 123
+   },
+   "prioritaire": 6,
+   "mail": 163,
+   "web": 26,
+   "communes": [
+    [
+     "Gap",
+     36
+    ],
+    [
+     "Briançon",
+     14
+    ],
+    [
+     "Embrun",
+     6
+    ],
+    [
+     "L'Argentière-la-Bessée",
+     4
+    ],
+    [
+     "Guillestre",
+     3
+    ],
+    [
+     "Tallard",
+     3
+    ],
+    [
+     "Veynes",
+     3
+    ],
+    [
+     "Dévoluy",
+     2
+    ],
+    [
+     "La Bâtie-Neuve",
+     2
+    ],
+    [
+     "Laragne-Montéglin",
+     2
+    ]
+   ]
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "total": 803,
+   "types": {
+    "Ecole": 603,
+    "Collège": 122,
+    "Lycée": 78,
+    "EREA": 0
+   },
+   "public": 674,
+   "prive": 129,
+   "options": {
+    "restauration": 749,
+    "internat": 44,
+    "ulis": 158,
+    "segpa": 20,
+    "apprentissage": 29,
+    "section_internationale": 11,
+    "section_europeenne": 27,
+    "maternelle": 389,
+    "elementaire": 415
+   },
+   "prioritaire": 62,
+   "mail": 803,
+   "web": 138,
+   "communes": [
+    [
+     "Nice",
+     255
+    ],
+    [
+     "Cannes",
+     53
+    ],
+    [
+     "Antibes",
+     49
+    ],
+    [
+     "Grasse",
+     41
+    ],
+    [
+     "Cagnes-sur-Mer",
+     28
+    ],
+    [
+     "Menton",
+     23
+    ],
+    [
+     "Saint-Laurent-du-Var",
+     22
+    ],
+    [
+     "Le Cannet",
+     17
+    ],
+    [
+     "Mougins",
+     15
+    ],
+    [
+     "Carros",
+     13
+    ]
+   ]
+  },
+  "07": {
+   "nom": "Ardèche",
+   "total": 414,
+   "types": {
+    "Ecole": 342,
+    "Collège": 48,
+    "Lycée": 24,
+    "EREA": 0
+   },
+   "public": 311,
+   "prive": 103,
+   "options": {
+    "restauration": 378,
+    "internat": 35,
+    "ulis": 50,
+    "segpa": 6,
+    "apprentissage": 19,
+    "section_internationale": 1,
+    "section_europeenne": 13,
+    "maternelle": 292,
+    "elementaire": 304
+   },
+   "prioritaire": 9,
+   "mail": 414,
+   "web": 61,
+   "communes": [
+    [
+     "Annonay",
+     23
+    ],
+    [
+     "Tournon-sur-Rhône",
+     18
+    ],
+    [
+     "Aubenas",
+     15
+    ],
+    [
+     "Le Teil",
+     12
+    ],
+    [
+     "Privas",
+     12
+    ],
+    [
+     "Bourg-Saint-Andéol",
+     11
+    ],
+    [
+     "Guilherand-Granges",
+     10
+    ],
+    [
+     "Saint-Péray",
+     7
+    ],
+    [
+     "La Voulte-sur-Rhône",
+     6
+    ],
+    [
+     "Le Cheylard",
+     6
+    ]
+   ]
+  },
+  "08": {
+   "nom": "Ardennes",
+   "total": 265,
+   "types": {
+    "Ecole": 192,
+    "Collège": 49,
+    "Lycée": 24,
+    "EREA": 0
+   },
+   "public": 243,
+   "prive": 21,
+   "options": {
+    "restauration": 250,
+    "internat": 25,
+    "ulis": 49,
+    "segpa": 10,
+    "apprentissage": 14,
+    "section_internationale": 0,
+    "section_europeenne": 8,
+    "maternelle": 167,
+    "elementaire": 168
+   },
+   "prioritaire": 47,
+   "mail": 265,
+   "web": 55,
+   "communes": [
+    [
+     "Charleville-Mézières",
+     50
+    ],
+    [
+     "Sedan",
+     21
+    ],
+    [
+     "Rethel",
+     12
+    ],
+    [
+     "Revin",
+     7
+    ],
+    [
+     "Vouziers",
+     7
+    ],
+    [
+     "Givet",
+     6
+    ],
+    [
+     "Nouzonville",
+     6
+    ],
+    [
+     "Bogny-sur-Meuse",
+     5
+    ],
+    [
+     "Fumay",
+     4
+    ],
+    [
+     "Rimogne",
+     4
+    ]
+   ]
+  },
+  "09": {
+   "nom": "Ariège",
+   "total": 210,
+   "types": {
+    "Ecole": 167,
+    "Collège": 24,
+    "Lycée": 18,
+    "EREA": 1
+   },
+   "public": 187,
+   "prive": 23,
+   "options": {
+    "restauration": 198,
+    "internat": 19,
+    "ulis": 30,
+    "segpa": 3,
+    "apprentissage": 12,
+    "section_internationale": 0,
+    "section_europeenne": 5,
+    "maternelle": 120,
+    "elementaire": 144
+   },
+   "prioritaire": 10,
+   "mail": 210,
+   "web": 31,
+   "communes": [
+    [
+     "Pamiers",
+     22
+    ],
+    [
+     "Saint-Girons",
+     12
+    ],
+    [
+     "Foix",
+     8
+    ],
+    [
+     "Lavelanet",
+     8
+    ],
+    [
+     "Mirepoix",
+     6
+    ],
+    [
+     "Saverdun",
+     6
+    ],
+    [
+     "Moulis",
+     4
+    ],
+    [
+     "Tarascon-sur-Ariège",
+     4
+    ],
+    [
+     "Ax-les-Thermes",
+     3
+    ],
+    [
+     "Campagne-sur-Arize",
+     3
+    ]
+   ]
+  },
+  "10": {
+   "nom": "Aube",
+   "total": 302,
+   "types": {
+    "Ecole": 233,
+    "Collège": 43,
+    "Lycée": 26,
+    "EREA": 0
+   },
+   "public": 267,
+   "prive": 35,
+   "options": {
+    "restauration": 288,
+    "internat": 26,
+    "ulis": 53,
+    "segpa": 12,
+    "apprentissage": 12,
+    "section_internationale": 2,
+    "section_europeenne": 8,
+    "maternelle": 179,
+    "elementaire": 193
+   },
+   "prioritaire": 39,
+   "mail": 301,
+   "web": 53,
+   "communes": [
+    [
+     "Troyes",
+     60
+    ],
+    [
+     "Romilly-sur-Seine",
+     15
+    ],
+    [
+     "La Chapelle-Saint-Luc",
+     12
+    ],
+    [
+     "Sainte-Savine",
+     12
+    ],
+    [
+     "Bar-sur-Aube",
+     8
+    ],
+    [
+     "Bar-sur-Seine",
+     7
+    ],
+    [
+     "Saint-André-les-Vergers",
+     7
+    ],
+    [
+     "Arcis-sur-Aube",
+     4
+    ],
+    [
+     "Nogent-sur-Seine",
+     4
+    ],
+    [
+     "Pont-Sainte-Marie",
+     4
+    ]
+   ]
+  },
+  "11": {
+   "nom": "Aude",
+   "total": 434,
+   "types": {
+    "Ecole": 355,
+    "Collège": 44,
+    "Lycée": 35,
+    "EREA": 0
+   },
+   "public": 386,
+   "prive": 48,
+   "options": {
+    "restauration": 379,
+    "internat": 36,
+    "ulis": 54,
+    "segpa": 8,
+    "apprentissage": 16,
+    "section_internationale": 1,
+    "section_europeenne": 11,
+    "maternelle": 258,
+    "elementaire": 281
+   },
+   "prioritaire": 12,
+   "mail": 434,
+   "web": 52,
+   "communes": [
+    [
+     "Narbonne",
+     54
+    ],
+    [
+     "Carcassonne",
+     52
+    ],
+    [
+     "Castelnaudary",
+     15
+    ],
+    [
+     "Limoux",
+     14
+    ],
+    [
+     "Lézignan-Corbières",
+     13
+    ],
+    [
+     "Quillan",
+     6
+    ],
+    [
+     "Coursan",
+     5
+    ],
+    [
+     "Trèbes",
+     5
+    ],
+    [
+     "Bram",
+     4
+    ],
+    [
+     "Montréal",
+     4
+    ]
+   ]
+  },
+  "12": {
+   "nom": "Aveyron",
+   "total": 388,
+   "types": {
+    "Ecole": 307,
+    "Collège": 47,
+    "Lycée": 33,
+    "EREA": 1
+   },
+   "public": 292,
+   "prive": 96,
+   "options": {
+    "restauration": 380,
+    "internat": 51,
+    "ulis": 55,
+    "segpa": 6,
+    "apprentissage": 22,
+    "section_internationale": 0,
+    "section_europeenne": 16,
+    "maternelle": 270,
+    "elementaire": 288
+   },
+   "prioritaire": 15,
+   "mail": 388,
+   "web": 71,
+   "communes": [
+    [
+     "Rodez",
+     28
+    ],
+    [
+     "Millau",
+     19
+    ],
+    [
+     "Villefranche-de-Rouergue",
+     15
+    ],
+    [
+     "Saint-Affrique",
+     11
+    ],
+    [
+     "Decazeville",
+     10
+    ],
+    [
+     "Onet-le-Château",
+     9
+    ],
+    [
+     "Baraqueville",
+     7
+    ],
+    [
+     "Espalion",
+     7
+    ],
+    [
+     "Sévérac d'Aveyron",
+     7
+    ],
+    [
+     "Aubin",
+     5
+    ]
+   ]
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "total": 1654,
+   "types": {
+    "Ecole": 1239,
+    "Collège": 242,
+    "Lycée": 172,
+    "EREA": 1
+   },
+   "public": 1362,
+   "prive": 292,
+   "options": {
+    "restauration": 1557,
+    "internat": 52,
+    "ulis": 278,
+    "segpa": 31,
+    "apprentissage": 86,
+    "section_internationale": 18,
+    "section_europeenne": 74,
+    "maternelle": 750,
+    "elementaire": 731
+   },
+   "prioritaire": 369,
+   "mail": 1632,
+   "web": 324,
+   "communes": [
+    [
+     "Marseille",
+     168
+    ],
+    [
+     "Aix-en-Provence",
+     127
+    ],
+    [
+     "Marseille 15e Arrondissement",
+     69
+    ],
+    [
+     "Marseille 13e Arrondissement",
+     65
+    ],
+    [
+     "Arles",
+     56
+    ],
+    [
+     "Marseille 8e Arrondissement",
+     46
+    ],
+    [
+     "Marseille 14e Arrondissement",
+     46
+    ],
+    [
+     "Marseille 9e Arrondissement",
+     44
+    ],
+    [
+     "Marseille 12e Arrondissement",
+     43
+    ],
+    [
+     "Salon-de-Provence",
+     43
+    ]
+   ]
+  },
+  "14": {
+   "nom": "Calvados",
+   "total": 516,
+   "types": {
+    "Ecole": 366,
+    "Collège": 88,
+    "Lycée": 61,
+    "EREA": 1
+   },
+   "public": 427,
+   "prive": 89,
+   "options": {
+    "restauration": 506,
+    "internat": 56,
+    "ulis": 119,
+    "segpa": 11,
+    "apprentissage": 32,
+    "section_internationale": 2,
+    "section_europeenne": 31,
+    "maternelle": 334,
+    "elementaire": 336
+   },
+   "prioritaire": 24,
+   "mail": 515,
+   "web": 120,
+   "communes": [
+    [
+     "Caen",
+     76
+    ],
+    [
+     "Lisieux",
+     22
+    ],
+    [
+     "Hérouville-Saint-Clair",
+     17
+    ],
+    [
+     "Bayeux",
+     16
+    ],
+    [
+     "Vire Normandie",
+     15
+    ],
+    [
+     "Mézidon Vallée d'Auge",
+     10
+    ],
+    [
+     "Condé-en-Normandie",
+     8
+    ],
+    [
+     "Douvres-la-Délivrande",
+     8
+    ],
+    [
+     "Falaise",
+     8
+    ],
+    [
+     "Ifs",
+     8
+    ]
+   ]
+  },
+  "15": {
+   "nom": "Cantal",
+   "total": 191,
+   "types": {
+    "Ecole": 147,
+    "Collège": 27,
+    "Lycée": 16,
+    "EREA": 1
+   },
+   "public": 173,
+   "prive": 18,
+   "options": {
+    "restauration": 187,
+    "internat": 33,
+    "ulis": 23,
+    "segpa": 4,
+    "apprentissage": 10,
+    "section_internationale": 0,
+    "section_europeenne": 8,
+    "maternelle": 128,
+    "elementaire": 140
+   },
+   "prioritaire": 0,
+   "mail": 190,
+   "web": 35,
+   "communes": [
+    [
+     "Aurillac",
+     29
+    ],
+    [
+     "Saint-Flour",
+     13
+    ],
+    [
+     "Mauriac",
+     6
+    ],
+    [
+     "Murat",
+     4
+    ],
+    [
+     "Massiac",
+     3
+    ],
+    [
+     "Pleaux",
+     3
+    ],
+    [
+     "Riom-ès-Montagnes",
+     3
+    ],
+    [
+     "Vic-sur-Cère",
+     3
+    ],
+    [
+     "Allanche",
+     2
+    ],
+    [
+     "Arpajon-sur-Cère",
+     2
+    ]
+   ]
+  },
+  "16": {
+   "nom": "Charente",
+   "total": 385,
+   "types": {
+    "Ecole": 294,
+    "Collège": 60,
+    "Lycée": 30,
+    "EREA": 1
+   },
+   "public": 337,
+   "prive": 48,
+   "options": {
+    "restauration": 369,
+    "internat": 32,
+    "ulis": 50,
+    "segpa": 9,
+    "apprentissage": 18,
+    "section_internationale": 0,
+    "section_europeenne": 14,
+    "maternelle": 205,
+    "elementaire": 229
+   },
+   "prioritaire": 26,
+   "mail": 385,
+   "web": 71,
+   "communes": [
+    [
+     "Angoulême",
+     46
+    ],
+    [
+     "Cognac",
+     18
+    ],
+    [
+     "Soyaux",
+     15
+    ],
+    [
+     "Barbezieux-Saint-Hilaire",
+     9
+    ],
+    [
+     "Ruffec",
+     8
+    ],
+    [
+     "Confolens",
+     6
+    ],
+    [
+     "Jarnac",
+     6
+    ],
+    [
+     "La Couronne",
+     6
+    ],
+    [
+     "La Rochefoucauld-en-Angoumois",
+     6
+    ],
+    [
+     "Ruelle-sur-Touvre",
+     6
+    ]
+   ]
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "total": 596,
+   "types": {
+    "Ecole": 474,
+    "Collège": 76,
+    "Lycée": 45,
+    "EREA": 1
+   },
+   "public": 543,
+   "prive": 52,
+   "options": {
+    "restauration": 575,
+    "internat": 46,
+    "ulis": 91,
+    "segpa": 10,
+    "apprentissage": 24,
+    "section_internationale": 2,
+    "section_europeenne": 25,
+    "maternelle": 316,
+    "elementaire": 363
+   },
+   "prioritaire": 16,
+   "mail": 595,
+   "web": 93,
+   "communes": [
+    [
+     "La Rochelle",
+     60
+    ],
+    [
+     "Saintes",
+     33
+    ],
+    [
+     "Rochefort",
+     23
+    ],
+    [
+     "Royan",
+     13
+    ],
+    [
+     "Saint-Jean-d'Angély",
+     11
+    ],
+    [
+     "Surgères",
+     11
+    ],
+    [
+     "Aytré",
+     6
+    ],
+    [
+     "Jonzac",
+     6
+    ],
+    [
+     "Montendre",
+     6
+    ],
+    [
+     "Pons",
+     6
+    ]
+   ]
+  },
+  "18": {
+   "nom": "Cher",
+   "total": 372,
+   "types": {
+    "Ecole": 301,
+    "Collège": 44,
+    "Lycée": 27,
+    "EREA": 0
+   },
+   "public": 347,
+   "prive": 25,
+   "options": {
+    "restauration": 359,
+    "internat": 31,
+    "ulis": 55,
+    "segpa": 14,
+    "apprentissage": 13,
+    "section_internationale": 2,
+    "section_europeenne": 12,
+    "maternelle": 197,
+    "elementaire": 239
+   },
+   "prioritaire": 22,
+   "mail": 371,
+   "web": 48,
+   "communes": [
+    [
+     "Bourges",
+     63
+    ],
+    [
+     "Vierzon",
+     31
+    ],
+    [
+     "Saint-Amand-Montrond",
+     13
+    ],
+    [
+     "Mehun-sur-Yèvre",
+     6
+    ],
+    [
+     "Saint-Doulchard",
+     6
+    ],
+    [
+     "Saint-Florent-sur-Cher",
+     6
+    ],
+    [
+     "Aubigny-sur-Nère",
+     5
+    ],
+    [
+     "Saint-Germain-du-Puy",
+     5
+    ],
+    [
+     "Trouy",
+     5
+    ],
+    [
+     "Dun-sur-Auron",
+     4
+    ]
+   ]
+  },
+  "19": {
+   "nom": "Corrèze",
+   "total": 284,
+   "types": {
+    "Ecole": 217,
+    "Collège": 36,
+    "Lycée": 30,
+    "EREA": 1
+   },
+   "public": 256,
+   "prive": 28,
+   "options": {
+    "restauration": 268,
+    "internat": 40,
+    "ulis": 33,
+    "segpa": 6,
+    "apprentissage": 14,
+    "section_internationale": 0,
+    "section_europeenne": 10,
+    "maternelle": 154,
+    "elementaire": 185
+   },
+   "prioritaire": 7,
+   "mail": 283,
+   "web": 51,
+   "communes": [
+    [
+     "Brive-la-Gaillarde",
+     52
+    ],
+    [
+     "Tulle",
+     13
+    ],
+    [
+     "Ussel",
+     11
+    ],
+    [
+     "Argentat-sur-Dordogne",
+     6
+    ],
+    [
+     "Neuvic",
+     6
+    ],
+    [
+     "Meymac",
+     5
+    ],
+    [
+     "Bort-les-Orgues",
+     4
+    ],
+    [
+     "Egletons",
+     4
+    ],
+    [
+     "Allassac",
+     3
+    ],
+    [
+     "Corrèze",
+     3
+    ]
+   ]
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "total": 620,
+   "types": {
+    "Ecole": 507,
+    "Collège": 74,
+    "Lycée": 38,
+    "EREA": 1
+   },
+   "public": 556,
+   "prive": 64,
+   "options": {
+    "restauration": 553,
+    "internat": 42,
+    "ulis": 84,
+    "segpa": 13,
+    "apprentissage": 19,
+    "section_internationale": 3,
+    "section_europeenne": 20,
+    "maternelle": 289,
+    "elementaire": 340
+   },
+   "prioritaire": 33,
+   "mail": 619,
+   "web": 80,
+   "communes": [
+    [
+     "Dijon",
+     125
+    ],
+    [
+     "Beaune",
+     21
+    ],
+    [
+     "Chenôve",
+     17
+    ],
+    [
+     "Châtillon-sur-Seine",
+     13
+    ],
+    [
+     "Quetigny",
+     12
+    ],
+    [
+     "Chevigny-Saint-Sauveur",
+     10
+    ],
+    [
+     "Semur-en-Auxois",
+     9
+    ],
+    [
+     "Talant",
+     9
+    ],
+    [
+     "Auxonne",
+     8
+    ],
+    [
+     "Fontaine-lès-Dijon",
+     7
+    ]
+   ]
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "total": 630,
+   "types": {
+    "Ecole": 489,
+    "Collège": 90,
+    "Lycée": 51,
+    "EREA": 0
+   },
+   "public": 428,
+   "prive": 201,
+   "options": {
+    "restauration": 611,
+    "internat": 58,
+    "ulis": 76,
+    "segpa": 11,
+    "apprentissage": 31,
+    "section_internationale": 1,
+    "section_europeenne": 26,
+    "maternelle": 453,
+    "elementaire": 458
+   },
+   "prioritaire": 14,
+   "mail": 628,
+   "web": 109,
+   "communes": [
+    [
+     "Saint-Brieuc",
+     51
+    ],
+    [
+     "Lannion",
+     20
+    ],
+    [
+     "Lamballe-Armor",
+     19
+    ],
+    [
+     "Dinan",
+     17
+    ],
+    [
+     "Loudéac",
+     14
+    ],
+    [
+     "Guingamp",
+     13
+    ],
+    [
+     "Paimpol",
+     9
+    ],
+    [
+     "Ploufragan",
+     9
+    ],
+    [
+     "Plérin",
+     8
+    ],
+    [
+     "Quintin",
+     7
+    ]
+   ]
+  },
+  "23": {
+   "nom": "Creuse",
+   "total": 185,
+   "types": {
+    "Ecole": 150,
+    "Collège": 24,
+    "Lycée": 11,
+    "EREA": 0
+   },
+   "public": 180,
+   "prive": 5,
+   "options": {
+    "restauration": 179,
+    "internat": 15,
+    "ulis": 17,
+    "segpa": 5,
+    "apprentissage": 6,
+    "section_internationale": 0,
+    "section_europeenne": 4,
+    "maternelle": 129,
+    "elementaire": 119
+   },
+   "prioritaire": 13,
+   "mail": 185,
+   "web": 27,
+   "communes": [
+    [
+     "Guéret",
+     15
+    ],
+    [
+     "Aubusson",
+     7
+    ],
+    [
+     "La Souterraine",
+     7
+    ],
+    [
+     "Bourganeuf",
+     6
+    ],
+    [
+     "Felletin",
+     5
+    ],
+    [
+     "Saint-Vaury",
+     4
+    ],
+    [
+     "Ahun",
+     3
+    ],
+    [
+     "Auzances",
+     3
+    ],
+    [
+     "Bonnat",
+     3
+    ],
+    [
+     "Boussac",
+     3
+    ]
+   ]
+  },
+  "24": {
+   "nom": "Dordogne",
+   "total": 476,
+   "types": {
+    "Ecole": 378,
+    "Collège": 65,
+    "Lycée": 32,
+    "EREA": 1
+   },
+   "public": 428,
+   "prive": 48,
+   "options": {
+    "restauration": 453,
+    "internat": 51,
+    "ulis": 63,
+    "segpa": 13,
+    "apprentissage": 18,
+    "section_internationale": 0,
+    "section_europeenne": 18,
+    "maternelle": 271,
+    "elementaire": 326
+   },
+   "prioritaire": 54,
+   "mail": 473,
+   "web": 73,
+   "communes": [
+    [
+     "Périgueux",
+     36
+    ],
+    [
+     "Bergerac",
+     29
+    ],
+    [
+     "Sarlat-la-Canéda",
+     13
+    ],
+    [
+     "Ribérac",
+     8
+    ],
+    [
+     "Terrasson-Lavilledieu",
+     8
+    ],
+    [
+     "Boulazac Isle Manoire",
+     7
+    ],
+    [
+     "Coulounieix-Chamiers",
+     6
+    ],
+    [
+     "Nontron",
+     6
+    ],
+    [
+     "Trélissac",
+     6
+    ],
+    [
+     "Bassillac et Auberoche",
+     5
+    ]
+   ]
+  },
+  "25": {
+   "nom": "Doubs",
+   "total": 552,
+   "types": {
+    "Ecole": 429,
+    "Collège": 76,
+    "Lycée": 46,
+    "EREA": 1
+   },
+   "public": 488,
+   "prive": 64,
+   "options": {
+    "restauration": 491,
+    "internat": 35,
+    "ulis": 89,
+    "segpa": 13,
+    "apprentissage": 24,
+    "section_internationale": 0,
+    "section_europeenne": 17,
+    "maternelle": 318,
+    "elementaire": 311
+   },
+   "prioritaire": 47,
+   "mail": 552,
+   "web": 92,
+   "communes": [
+    [
+     "Besançon",
+     110
+    ],
+    [
+     "Montbéliard",
+     30
+    ],
+    [
+     "Pontarlier",
+     20
+    ],
+    [
+     "Audincourt",
+     16
+    ],
+    [
+     "Morteau",
+     11
+    ],
+    [
+     "Valentigney",
+     11
+    ],
+    [
+     "Baume-les-Dames",
+     7
+    ],
+    [
+     "Mandeure",
+     7
+    ],
+    [
+     "Bethoncourt",
+     6
+    ],
+    [
+     "Pont-de-Roide-Vermondans",
+     6
+    ]
+   ]
+  },
+  "26": {
+   "nom": "Drôme",
+   "total": 565,
+   "types": {
+    "Ecole": 461,
+    "Collège": 64,
+    "Lycée": 39,
+    "EREA": 1
+   },
+   "public": 476,
+   "prive": 89,
+   "options": {
+    "restauration": 534,
+    "internat": 32,
+    "ulis": 74,
+    "segpa": 10,
+    "apprentissage": 22,
+    "section_internationale": 0,
+    "section_europeenne": 22,
+    "maternelle": 366,
+    "elementaire": 341
+   },
+   "prioritaire": 38,
+   "mail": 565,
+   "web": 86,
+   "communes": [
+    [
+     "Valence",
+     67
+    ],
+    [
+     "Romans-sur-Isère",
+     36
+    ],
+    [
+     "Montélimar",
+     32
+    ],
+    [
+     "Bourg-lès-Valence",
+     19
+    ],
+    [
+     "Pierrelatte",
+     15
+    ],
+    [
+     "Crest",
+     12
+    ],
+    [
+     "Saint-Paul-Trois-Châteaux",
+     9
+    ],
+    [
+     "Bourg-de-Péage",
+     8
+    ],
+    [
+     "Livron-sur-Drôme",
+     8
+    ],
+    [
+     "Portes-lès-Valence",
+     8
+    ]
+   ]
+  },
+  "27": {
+   "nom": "Eure",
+   "total": 631,
+   "types": {
+    "Ecole": 503,
+    "Collège": 82,
+    "Lycée": 46,
+    "EREA": 0
+   },
+   "public": 581,
+   "prive": 49,
+   "options": {
+    "restauration": 622,
+    "internat": 46,
+    "ulis": 121,
+    "segpa": 15,
+    "apprentissage": 26,
+    "section_internationale": 2,
+    "section_europeenne": 23,
+    "maternelle": 366,
+    "elementaire": 412
+   },
+   "prioritaire": 36,
+   "mail": 631,
+   "web": 98,
+   "communes": [
+    [
+     "Evreux",
+     37
+    ],
+    [
+     "Vernon",
+     27
+    ],
+    [
+     "Louviers",
+     20
+    ],
+    [
+     "Bernay",
+     16
+    ],
+    [
+     "Évreux",
+     16
+    ],
+    [
+     "Val-de-Reuil",
+     14
+    ],
+    [
+     "Pont-Audemer",
+     13
+    ],
+    [
+     "Gisors",
+     11
+    ],
+    [
+     "Verneuil d'Avre et d'Iton",
+     11
+    ],
+    [
+     "Les Andelys",
+     9
+    ]
+   ]
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "total": 426,
+   "types": {
+    "Ecole": 329,
+    "Collège": 60,
+    "Lycée": 36,
+    "EREA": 1
+   },
+   "public": 369,
+   "prive": 57,
+   "options": {
+    "restauration": 415,
+    "internat": 35,
+    "ulis": 82,
+    "segpa": 11,
+    "apprentissage": 20,
+    "section_internationale": 2,
+    "section_europeenne": 14,
+    "maternelle": 236,
+    "elementaire": 246
+   },
+   "prioritaire": 45,
+   "mail": 425,
+   "web": 76,
+   "communes": [
+    [
+     "Dreux",
+     39
+    ],
+    [
+     "Chartres",
+     37
+    ],
+    [
+     "Châteaudun",
+     19
+    ],
+    [
+     "Nogent-le-Rotrou",
+     16
+    ],
+    [
+     "Lucé",
+     13
+    ],
+    [
+     "Vernouillet",
+     10
+    ],
+    [
+     "Auneau-Bleury-Saint-Symphorien",
+     9
+    ],
+    [
+     "Luisant",
+     8
+    ],
+    [
+     "Maintenon",
+     6
+    ],
+    [
+     "Brou",
+     5
+    ]
+   ]
+  },
+  "29": {
+   "nom": "Finistère",
+   "total": 792,
+   "types": {
+    "Ecole": 580,
+    "Collège": 130,
+    "Lycée": 81,
+    "EREA": 1
+   },
+   "public": 490,
+   "prive": 302,
+   "options": {
+    "restauration": 759,
+    "internat": 86,
+    "ulis": 114,
+    "segpa": 17,
+    "apprentissage": 40,
+    "section_internationale": 7,
+    "section_europeenne": 47,
+    "maternelle": 544,
+    "elementaire": 530
+   },
+   "prioritaire": 15,
+   "mail": 787,
+   "web": 173,
+   "communes": [
+    [
+     "Brest",
+     102
+    ],
+    [
+     "Quimper",
+     54
+    ],
+    [
+     "Morlaix",
+     20
+    ],
+    [
+     "Landerneau",
+     18
+    ],
+    [
+     "Concarneau",
+     17
+    ],
+    [
+     "Quimperlé",
+     17
+    ],
+    [
+     "Carhaix-Plouguer",
+     13
+    ],
+    [
+     "Douarnenez",
+     13
+    ],
+    [
+     "Châteaulin",
+     12
+    ],
+    [
+     "Pont-l'Abbé",
+     12
+    ]
+   ]
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "total": 140,
+   "types": {
+    "Ecole": 106,
+    "Collège": 21,
+    "Lycée": 12,
+    "EREA": 1
+   },
+   "public": 129,
+   "prive": 11,
+   "options": {
+    "restauration": 122,
+    "internat": 10,
+    "ulis": 14,
+    "segpa": 4,
+    "apprentissage": 8,
+    "section_internationale": 0,
+    "section_europeenne": 5,
+    "maternelle": 92,
+    "elementaire": 86
+   },
+   "prioritaire": 29,
+   "mail": 140,
+   "web": 23,
+   "communes": [
+    [
+     "Ajaccio",
+     43
+    ],
+    [
+     "Porto-Vecchio",
+     13
+    ],
+    [
+     "Sartène",
+     6
+    ],
+    [
+     "Sarrola-Carcopino",
+     5
+    ],
+    [
+     "Propriano",
+     4
+    ],
+    [
+     "Alata",
+     3
+    ],
+    [
+     "Bonifacio",
+     3
+    ],
+    [
+     "Grosseto-Prugna",
+     3
+    ],
+    [
+     "Vico",
+     3
+    ],
+    [
+     "Appietto",
+     2
+    ]
+   ]
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "total": 183,
+   "types": {
+    "Ecole": 145,
+    "Collège": 25,
+    "Lycée": 13,
+    "EREA": 0
+   },
+   "public": 175,
+   "prive": 8,
+   "options": {
+    "restauration": 153,
+    "internat": 9,
+    "ulis": 26,
+    "segpa": 8,
+    "apprentissage": 7,
+    "section_internationale": 0,
+    "section_europeenne": 2,
+    "maternelle": 112,
+    "elementaire": 113
+   },
+   "prioritaire": 53,
+   "mail": 183,
+   "web": 25,
+   "communes": [
+    [
+     "Bastia",
+     37
+    ],
+    [
+     "Corte",
+     8
+    ],
+    [
+     "Biguglia",
+     7
+    ],
+    [
+     "Borgo",
+     7
+    ],
+    [
+     "Calvi",
+     5
+    ],
+    [
+     "L'Ile-Rousse",
+     5
+    ],
+    [
+     "Cervione",
+     4
+    ],
+    [
+     "Lucciana",
+     4
+    ],
+    [
+     "Penta-di-Casinca",
+     4
+    ],
+    [
+     "Prunelli-di-Fiumorbo",
+     4
+    ]
+   ]
+  },
+  "30": {
+   "nom": "Gard",
+   "total": 741,
+   "types": {
+    "Ecole": 585,
+    "Collège": 102,
+    "Lycée": 54,
+    "EREA": 0
+   },
+   "public": 625,
+   "prive": 116,
+   "options": {
+    "restauration": 707,
+    "internat": 46,
+    "ulis": 121,
+    "segpa": 18,
+    "apprentissage": 27,
+    "section_internationale": 1,
+    "section_europeenne": 19,
+    "maternelle": 383,
+    "elementaire": 413
+   },
+   "prioritaire": 94,
+   "mail": 740,
+   "web": 103,
+   "communes": [
+    [
+     "Nîmes",
+     140
+    ],
+    [
+     "Alès",
+     44
+    ],
+    [
+     "Beaucaire",
+     18
+    ],
+    [
+     "Bagnols-sur-Cèze",
+     17
+    ],
+    [
+     "Uzès",
+     13
+    ],
+    [
+     "Saint-Gilles",
+     11
+    ],
+    [
+     "Vauvert",
+     11
+    ],
+    [
+     "Pont-Saint-Esprit",
+     9
+    ],
+    [
+     "Villeneuve-lès-Avignon",
+     9
+    ],
+    [
+     "La Grand-Combe",
+     8
+    ]
+   ]
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "total": 1156,
+   "types": {
+    "Ecole": 868,
+    "Collège": 162,
+    "Lycée": 125,
+    "EREA": 1
+   },
+   "public": 982,
+   "prive": 174,
+   "options": {
+    "restauration": 1049,
+    "internat": 68,
+    "ulis": 218,
+    "segpa": 22,
+    "apprentissage": 46,
+    "section_internationale": 6,
+    "section_europeenne": 54,
+    "maternelle": 561,
+    "elementaire": 601
+   },
+   "prioritaire": 67,
+   "mail": 1155,
+   "web": 200,
+   "communes": [
+    [
+     "Toulouse",
+     336
+    ],
+    [
+     "Colomiers",
+     33
+    ],
+    [
+     "Muret",
+     24
+    ],
+    [
+     "Saint-Gaudens",
+     18
+    ],
+    [
+     "Blagnac",
+     16
+    ],
+    [
+     "Tournefeuille",
+     16
+    ],
+    [
+     "Ramonville-Saint-Agne",
+     12
+    ],
+    [
+     "Cugnaux",
+     11
+    ],
+    [
+     "Auterive",
+     10
+    ],
+    [
+     "Balma",
+     10
+    ]
+   ]
+  },
+  "32": {
+   "nom": "Gers",
+   "total": 258,
+   "types": {
+    "Ecole": 197,
+    "Collège": 37,
+    "Lycée": 24,
+    "EREA": 0
+   },
+   "public": 228,
+   "prive": 30,
+   "options": {
+    "restauration": 245,
+    "internat": 30,
+    "ulis": 38,
+    "segpa": 6,
+    "apprentissage": 11,
+    "section_internationale": 0,
+    "section_europeenne": 10,
+    "maternelle": 136,
+    "elementaire": 150
+   },
+   "prioritaire": 2,
+   "mail": 258,
+   "web": 47,
+   "communes": [
+    [
+     "Auch",
+     29
+    ],
+    [
+     "L'Isle-Jourdain",
+     11
+    ],
+    [
+     "Condom",
+     9
+    ],
+    [
+     "Lectoure",
+     9
+    ],
+    [
+     "Mirande",
+     7
+    ],
+    [
+     "Nogaro",
+     7
+    ],
+    [
+     "Fleurance",
+     6
+    ],
+    [
+     "Masseube",
+     6
+    ],
+    [
+     "Samatan",
+     6
+    ],
+    [
+     "Eauze",
+     5
+    ]
+   ]
+  },
+  "33": {
+   "nom": "Gironde",
+   "total": 1301,
+   "types": {
+    "Ecole": 991,
+    "Collège": 191,
+    "Lycée": 117,
+    "EREA": 2
+   },
+   "public": 1117,
+   "prive": 184,
+   "options": {
+    "restauration": 1235,
+    "internat": 114,
+    "ulis": 228,
+    "segpa": 29,
+    "apprentissage": 52,
+    "section_internationale": 10,
+    "section_europeenne": 68,
+    "maternelle": 683,
+    "elementaire": 704
+   },
+   "prioritaire": 172,
+   "mail": 1301,
+   "web": 233,
+   "communes": [
+    [
+     "Bordeaux",
+     197
+    ],
+    [
+     "Pessac",
+     40
+    ],
+    [
+     "Mérignac",
+     36
+    ],
+    [
+     "Talence",
+     27
+    ],
+    [
+     "Libourne",
+     26
+    ],
+    [
+     "Villenave-d'Ornon",
+     24
+    ],
+    [
+     "Bègles",
+     23
+    ],
+    [
+     "Lormont",
+     23
+    ],
+    [
+     "Cenon",
+     20
+    ],
+    [
+     "Blanquefort",
+     19
+    ]
+   ]
+  },
+  "34": {
+   "nom": "Hérault",
+   "total": 924,
+   "types": {
+    "Ecole": 680,
+    "Collège": 142,
+    "Lycée": 101,
+    "EREA": 1
+   },
+   "public": 764,
+   "prive": 160,
+   "options": {
+    "restauration": 857,
+    "internat": 71,
+    "ulis": 173,
+    "segpa": 27,
+    "apprentissage": 46,
+    "section_internationale": 11,
+    "section_europeenne": 29,
+    "maternelle": 464,
+    "elementaire": 485
+   },
+   "prioritaire": 79,
+   "mail": 920,
+   "web": 160,
+   "communes": [
+    [
+     "Montpellier",
+     200
+    ],
+    [
+     "Béziers",
+     69
+    ],
+    [
+     "Sète",
+     36
+    ],
+    [
+     "Agde",
+     23
+    ],
+    [
+     "Lunel",
+     23
+    ],
+    [
+     "Castelnau-le-Lez",
+     17
+    ],
+    [
+     "Frontignan",
+     16
+    ],
+    [
+     "Pézenas",
+     13
+    ],
+    [
+     "Lodève",
+     11
+    ],
+    [
+     "Mauguio",
+     11
+    ]
+   ]
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "total": 897,
+   "types": {
+    "Ecole": 674,
+    "Collège": 135,
+    "Lycée": 86,
+    "EREA": 2
+   },
+   "public": 532,
+   "prive": 365,
+   "options": {
+    "restauration": 870,
+    "internat": 74,
+    "ulis": 125,
+    "segpa": 19,
+    "apprentissage": 25,
+    "section_internationale": 11,
+    "section_europeenne": 49,
+    "maternelle": 565,
+    "elementaire": 573
+   },
+   "prioritaire": 54,
+   "mail": 895,
+   "web": 174,
+   "communes": [
+    [
+     "Rennes",
+     154
+    ],
+    [
+     "Saint-Malo",
+     36
+    ],
+    [
+     "Fougères",
+     23
+    ],
+    [
+     "Vitré",
+     20
+    ],
+    [
+     "Redon",
+     18
+    ],
+    [
+     "Cesson-Sévigné",
+     12
+    ],
+    [
+     "Bruz",
+     11
+    ],
+    [
+     "Montauban-de-Bretagne",
+     11
+    ],
+    [
+     "Saint-Grégoire",
+     10
+    ],
+    [
+     "Betton",
+     9
+    ]
+   ]
+  },
+  "36": {
+   "nom": "Indre",
+   "total": 272,
+   "types": {
+    "Ecole": 210,
+    "Collège": 39,
+    "Lycée": 22,
+    "EREA": 1
+   },
+   "public": 248,
+   "prive": 24,
+   "options": {
+    "restauration": 264,
+    "internat": 24,
+    "ulis": 42,
+    "segpa": 8,
+    "apprentissage": 10,
+    "section_internationale": 0,
+    "section_europeenne": 8,
+    "maternelle": 131,
+    "elementaire": 161
+   },
+   "prioritaire": 9,
+   "mail": 269,
+   "web": 42,
+   "communes": [
+    [
+     "Châteauroux",
+     49
+    ],
+    [
+     "Issoudun",
+     17
+    ],
+    [
+     "Argenton-sur-Creuse",
+     9
+    ],
+    [
+     "Le Blanc",
+     9
+    ],
+    [
+     "La Châtre",
+     8
+    ],
+    [
+     "Déols",
+     7
+    ],
+    [
+     "Buzançais",
+     6
+    ],
+    [
+     "Chabris",
+     4
+    ],
+    [
+     "Levroux",
+     4
+    ],
+    [
+     "Montierchaume",
+     4
+    ]
+   ]
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "total": 559,
+   "types": {
+    "Ecole": 427,
+    "Collège": 86,
+    "Lycée": 46,
+    "EREA": 0
+   },
+   "public": 490,
+   "prive": 69,
+   "options": {
+    "restauration": 549,
+    "internat": 40,
+    "ulis": 88,
+    "segpa": 13,
+    "apprentissage": 21,
+    "section_internationale": 4,
+    "section_europeenne": 22,
+    "maternelle": 274,
+    "elementaire": 307
+   },
+   "prioritaire": 21,
+   "mail": 558,
+   "web": 100,
+   "communes": [
+    [
+     "Tours",
+     116
+    ],
+    [
+     "Joué-lès-Tours",
+     29
+    ],
+    [
+     "Amboise",
+     18
+    ],
+    [
+     "Saint-Pierre-des-Corps",
+     18
+    ],
+    [
+     "Chinon",
+     12
+    ],
+    [
+     "Loches",
+     12
+    ],
+    [
+     "Chambray-lès-Tours",
+     10
+    ],
+    [
+     "Fondettes",
+     9
+    ],
+    [
+     "Saint-Cyr-sur-Loire",
+     9
+    ],
+    [
+     "Château-Renault",
+     7
+    ]
+   ]
+  },
+  "38": {
+   "nom": "Isère",
+   "total": 1178,
+   "types": {
+    "Ecole": 944,
+    "Collège": 148,
+    "Lycée": 85,
+    "EREA": 1
+   },
+   "public": 1028,
+   "prive": 150,
+   "options": {
+    "restauration": 1080,
+    "internat": 54,
+    "ulis": 192,
+    "segpa": 24,
+    "apprentissage": 51,
+    "section_internationale": 6,
+    "section_europeenne": 40,
+    "maternelle": 917,
+    "elementaire": 711
+   },
+   "prioritaire": 95,
+   "mail": 1178,
+   "web": 192,
+   "communes": [
+    [
+     "Grenoble",
+     99
+    ],
+    [
+     "Vienne",
+     31
+    ],
+    [
+     "Saint-Martin-d'Hères",
+     25
+    ],
+    [
+     "Bourgoin-Jallieu",
+     23
+    ],
+    [
+     "Echirolles",
+     22
+    ],
+    [
+     "Fontaine",
+     20
+    ],
+    [
+     "Voiron",
+     19
+    ],
+    [
+     "L'Isle-d'Abeau",
+     17
+    ],
+    [
+     "Villefontaine",
+     16
+    ],
+    [
+     "Meylan",
+     15
+    ]
+   ]
+  },
+  "39": {
+   "nom": "Jura",
+   "total": 317,
+   "types": {
+    "Ecole": 240,
+    "Collège": 44,
+    "Lycée": 32,
+    "EREA": 1
+   },
+   "public": 277,
+   "prive": 40,
+   "options": {
+    "restauration": 277,
+    "internat": 30,
+    "ulis": 53,
+    "segpa": 7,
+    "apprentissage": 23,
+    "section_internationale": 0,
+    "section_europeenne": 17,
+    "maternelle": 210,
+    "elementaire": 203
+   },
+   "prioritaire": 9,
+   "mail": 315,
+   "web": 61,
+   "communes": [
+    [
+     "Dole",
+     27
+    ],
+    [
+     "Lons-le-Saunier",
+     22
+    ],
+    [
+     "Saint-Claude",
+     13
+    ],
+    [
+     "Champagnole",
+     11
+    ],
+    [
+     "Hauts de Bienne",
+     9
+    ],
+    [
+     "Poligny",
+     8
+    ],
+    [
+     "Salins-les-Bains",
+     6
+    ],
+    [
+     "Moirans-en-Montagne",
+     5
+    ],
+    [
+     "Arbois",
+     4
+    ],
+    [
+     "Coteaux du Lizon",
+     4
+    ]
+   ]
+  },
+  "40": {
+   "nom": "Landes",
+   "total": 450,
+   "types": {
+    "Ecole": 359,
+    "Collège": 58,
+    "Lycée": 32,
+    "EREA": 1
+   },
+   "public": 398,
+   "prive": 52,
+   "options": {
+    "restauration": 435,
+    "internat": 46,
+    "ulis": 77,
+    "segpa": 6,
+    "apprentissage": 18,
+    "section_internationale": 0,
+    "section_europeenne": 15,
+    "maternelle": 244,
+    "elementaire": 293
+   },
+   "prioritaire": 24,
+   "mail": 447,
+   "web": 72,
+   "communes": [
+    [
+     "Mont-de-Marsan",
+     27
+    ],
+    [
+     "Dax",
+     17
+    ],
+    [
+     "Tarnos",
+     14
+    ],
+    [
+     "Saint-Paul-lès-Dax",
+     11
+    ],
+    [
+     "Saint-Pierre-du-Mont",
+     10
+    ],
+    [
+     "Aire-sur-l'Adour",
+     8
+    ],
+    [
+     "Biscarrosse",
+     8
+    ],
+    [
+     "Capbreton",
+     7
+    ],
+    [
+     "Mimizan",
+     7
+    ],
+    [
+     "Morcenx-la-Nouvelle",
+     7
+    ]
+   ]
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "total": 385,
+   "types": {
+    "Ecole": 308,
+    "Collège": 49,
+    "Lycée": 28,
+    "EREA": 0
+   },
+   "public": 331,
+   "prive": 54,
+   "options": {
+    "restauration": 368,
+    "internat": 31,
+    "ulis": 66,
+    "segpa": 10,
+    "apprentissage": 10,
+    "section_internationale": 1,
+    "section_europeenne": 10,
+    "maternelle": 209,
+    "elementaire": 235
+   },
+   "prioritaire": 21,
+   "mail": 384,
+   "web": 57,
+   "communes": [
+    [
+     "Blois",
+     65
+    ],
+    [
+     "Vendôme",
+     22
+    ],
+    [
+     "Romorantin-Lanthenay",
+     17
+    ],
+    [
+     "Le Controis-en-Sologne",
+     9
+    ],
+    [
+     "Montoire-sur-le-Loir",
+     8
+    ],
+    [
+     "Salbris",
+     7
+    ],
+    [
+     "Vineuil",
+     7
+    ],
+    [
+     "Mer",
+     6
+    ],
+    [
+     "Saint-Aignan",
+     6
+    ],
+    [
+     "Saint-Laurent-Nouan",
+     6
+    ]
+   ]
+  },
+  "42": {
+   "nom": "Loire",
+   "total": 755,
+   "types": {
+    "Ecole": 577,
+    "Collège": 97,
+    "Lycée": 80,
+    "EREA": 1
+   },
+   "public": 565,
+   "prive": 190,
+   "options": {
+    "restauration": 703,
+    "internat": 71,
+    "ulis": 129,
+    "segpa": 17,
+    "apprentissage": 49,
+    "section_internationale": 3,
+    "section_europeenne": 30,
+    "maternelle": 469,
+    "elementaire": 486
+   },
+   "prioritaire": 82,
+   "mail": 750,
+   "web": 144,
+   "communes": [
+    [
+     "Saint-Etienne",
+     102
+    ],
+    [
+     "Saint-Chamond",
+     38
+    ],
+    [
+     "Saint-Étienne",
+     36
+    ],
+    [
+     "Roanne",
+     33
+    ],
+    [
+     "Firminy",
+     18
+    ],
+    [
+     "Montbrison",
+     16
+    ],
+    [
+     "Le Chambon-Feugerolles",
+     15
+    ],
+    [
+     "Rive-de-Gier",
+     15
+    ],
+    [
+     "Saint-Just-Saint-Rambert",
+     11
+    ],
+    [
+     "Mably",
+     10
+    ]
+   ]
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "total": 305,
+   "types": {
+    "Ecole": 229,
+    "Collège": 48,
+    "Lycée": 27,
+    "EREA": 1
+   },
+   "public": 205,
+   "prive": 100,
+   "options": {
+    "restauration": 286,
+    "internat": 38,
+    "ulis": 43,
+    "segpa": 6,
+    "apprentissage": 16,
+    "section_internationale": 1,
+    "section_europeenne": 10,
+    "maternelle": 202,
+    "elementaire": 211
+   },
+   "prioritaire": 0,
+   "mail": 302,
+   "web": 60,
+   "communes": [
+    [
+     "Le Puy-en-Velay",
+     25
+    ],
+    [
+     "Yssingeaux",
+     11
+    ],
+    [
+     "Brives-Charensac",
+     10
+    ],
+    [
+     "Le Chambon-sur-Lignon",
+     10
+    ],
+    [
+     "Monistrol-sur-Loire",
+     10
+    ],
+    [
+     "Brioude",
+     9
+    ],
+    [
+     "Langeac",
+     6
+    ],
+    [
+     "Sainte-Florine",
+     6
+    ],
+    [
+     "Aurec-sur-Loire",
+     5
+    ],
+    [
+     "Craponne-sur-Arzon",
+     5
+    ]
+   ]
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "total": 1108,
+   "types": {
+    "Ecole": 806,
+    "Collège": 176,
+    "Lycée": 125,
+    "EREA": 1
+   },
+   "public": 702,
+   "prive": 405,
+   "options": {
+    "restauration": 1045,
+    "internat": 74,
+    "ulis": 177,
+    "segpa": 26,
+    "apprentissage": 60,
+    "section_internationale": 9,
+    "section_europeenne": 48,
+    "maternelle": 655,
+    "elementaire": 655
+   },
+   "prioritaire": 77,
+   "mail": 1108,
+   "web": 237,
+   "communes": [
+    [
+     "Nantes",
+     225
+    ],
+    [
+     "Saint-Nazaire",
+     55
+    ],
+    [
+     "Saint-Herblain",
+     37
+    ],
+    [
+     "Rezé",
+     30
+    ],
+    [
+     "Châteaubriant",
+     19
+    ],
+    [
+     "Orvault",
+     19
+    ],
+    [
+     "Saint-Sébastien-sur-Loire",
+     19
+    ],
+    [
+     "Bouguenais",
+     16
+    ],
+    [
+     "Couëron",
+     16
+    ],
+    [
+     "Ancenis-Saint-Géréon",
+     15
+    ]
+   ]
+  },
+  "45": {
+   "nom": "Loiret",
+   "total": 621,
+   "types": {
+    "Ecole": 475,
+    "Collège": 90,
+    "Lycée": 55,
+    "EREA": 1
+   },
+   "public": 550,
+   "prive": 71,
+   "options": {
+    "restauration": 601,
+    "internat": 52,
+    "ulis": 129,
+    "segpa": 17,
+    "apprentissage": 24,
+    "section_internationale": 2,
+    "section_europeenne": 23,
+    "maternelle": 309,
+    "elementaire": 334
+   },
+   "prioritaire": 62,
+   "mail": 620,
+   "web": 101,
+   "communes": [
+    [
+     "Orléans",
+     104
+    ],
+    [
+     "Montargis",
+     19
+    ],
+    [
+     "Saint-Jean-de-Braye",
+     18
+    ],
+    [
+     "Saint-Jean-de-la-Ruelle",
+     18
+    ],
+    [
+     "Fleury-les-Aubrais",
+     17
+    ],
+    [
+     "Gien",
+     16
+    ],
+    [
+     "Olivet",
+     16
+    ],
+    [
+     "Pithiviers",
+     16
+    ],
+    [
+     "Châlette-sur-Loing",
+     14
+    ],
+    [
+     "Beaugency",
+     12
+    ]
+   ]
+  },
+  "46": {
+   "nom": "Lot",
+   "total": 223,
+   "types": {
+    "Ecole": 174,
+    "Collège": 28,
+    "Lycée": 21,
+    "EREA": 0
+   },
+   "public": 204,
+   "prive": 19,
+   "options": {
+    "restauration": 212,
+    "internat": 31,
+    "ulis": 26,
+    "segpa": 4,
+    "apprentissage": 11,
+    "section_internationale": 0,
+    "section_europeenne": 10,
+    "maternelle": 112,
+    "elementaire": 144
+   },
+   "prioritaire": 0,
+   "mail": 223,
+   "web": 38,
+   "communes": [
+    [
+     "Cahors",
+     23
+    ],
+    [
+     "Figeac",
+     16
+    ],
+    [
+     "Souillac",
+     7
+    ],
+    [
+     "Gourdon",
+     6
+    ],
+    [
+     "Gramat",
+     5
+    ],
+    [
+     "Saint-Céré",
+     5
+    ],
+    [
+     "Cajarc",
+     3
+    ],
+    [
+     "Lacapelle-Marival",
+     3
+    ],
+    [
+     "Lalbenque",
+     3
+    ],
+    [
+     "Latronquière",
+     3
+    ]
+   ]
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "total": 401,
+   "types": {
+    "Ecole": 322,
+    "Collège": 52,
+    "Lycée": 26,
+    "EREA": 1
+   },
+   "public": 356,
+   "prive": 45,
+   "options": {
+    "restauration": 386,
+    "internat": 37,
+    "ulis": 54,
+    "segpa": 9,
+    "apprentissage": 16,
+    "section_internationale": 0,
+    "section_europeenne": 13,
+    "maternelle": 196,
+    "elementaire": 244
+   },
+   "prioritaire": 36,
+   "mail": 400,
+   "web": 58,
+   "communes": [
+    [
+     "Agen",
+     35
+    ],
+    [
+     "Villeneuve-sur-Lot",
+     27
+    ],
+    [
+     "Marmande",
+     20
+    ],
+    [
+     "Tonneins",
+     11
+    ],
+    [
+     "Nérac",
+     9
+    ],
+    [
+     "Le Passage",
+     8
+    ],
+    [
+     "Sainte-Bazeille",
+     7
+    ],
+    [
+     "Sainte-Livrade-sur-Lot",
+     7
+    ],
+    [
+     "Casseneuil",
+     6
+    ],
+    [
+     "Fumel",
+     6
+    ]
+   ]
+  },
+  "48": {
+   "nom": "Lozère",
+   "total": 138,
+   "types": {
+    "Ecole": 103,
+    "Collège": 19,
+    "Lycée": 16,
+    "EREA": 0
+   },
+   "public": 101,
+   "prive": 37,
+   "options": {
+    "restauration": 131,
+    "internat": 34,
+    "ulis": 14,
+    "segpa": 2,
+    "apprentissage": 9,
+    "section_internationale": 0,
+    "section_europeenne": 6,
+    "maternelle": 98,
+    "elementaire": 96
+   },
+   "prioritaire": 0,
+   "mail": 135,
+   "web": 28,
+   "communes": [
+    [
+     "Mende",
+     18
+    ],
+    [
+     "Saint-Chély-d'Apcher",
+     10
+    ],
+    [
+     "Marvejols",
+     8
+    ],
+    [
+     "Langogne",
+     7
+    ],
+    [
+     "La Canourgue",
+     5
+    ],
+    [
+     "Meyrueis",
+     4
+    ],
+    [
+     "Peyre en Aubrac",
+     4
+    ],
+    [
+     "Bourgs sur Colagne",
+     3
+    ],
+    [
+     "Florac Trois Rivières",
+     3
+    ],
+    [
+     "Mont Lozère et Goulet",
+     3
+    ]
+   ]
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "total": 829,
+   "types": {
+    "Ecole": 643,
+    "Collège": 115,
+    "Lycée": 70,
+    "EREA": 1
+   },
+   "public": 503,
+   "prive": 326,
+   "options": {
+    "restauration": 782,
+    "internat": 55,
+    "ulis": 93,
+    "segpa": 18,
+    "apprentissage": 28,
+    "section_internationale": 3,
+    "section_europeenne": 30,
+    "maternelle": 553,
+    "elementaire": 567
+   },
+   "prioritaire": 42,
+   "mail": 829,
+   "web": 141,
+   "communes": [
+    [
+     "Angers",
+     121
+    ],
+    [
+     "Cholet",
+     58
+    ],
+    [
+     "Saumur",
+     38
+    ],
+    [
+     "Segré-en-Anjou Bleu",
+     29
+    ],
+    [
+     "Chemillé-en-Anjou",
+     24
+    ],
+    [
+     "Beaupréau-en-Mauges",
+     23
+    ],
+    [
+     "Sèvremoine",
+     23
+    ],
+    [
+     "Mauges-sur-Loire",
+     21
+    ],
+    [
+     "Orée d'Anjou",
+     18
+    ],
+    [
+     "Brissac Loire Aubance",
+     15
+    ]
+   ]
+  },
+  "50": {
+   "nom": "Manche",
+   "total": 471,
+   "types": {
+    "Ecole": 346,
+    "Collège": 83,
+    "Lycée": 41,
+    "EREA": 1
+   },
+   "public": 388,
+   "prive": 82,
+   "options": {
+    "restauration": 464,
+    "internat": 56,
+    "ulis": 104,
+    "segpa": 12,
+    "apprentissage": 27,
+    "section_internationale": 2,
+    "section_europeenne": 21,
+    "maternelle": 307,
+    "elementaire": 313
+   },
+   "prioritaire": 32,
+   "mail": 471,
+   "web": 102,
+   "communes": [
+    [
+     "Cherbourg-en-Cotentin",
+     70
+    ],
+    [
+     "Saint-Lô",
+     18
+    ],
+    [
+     "Granville",
+     13
+    ],
+    [
+     "Coutances",
+     12
+    ],
+    [
+     "La Hague",
+     12
+    ],
+    [
+     "Avranches",
+     11
+    ],
+    [
+     "Saint-Hilaire-du-Harcouët",
+     11
+    ],
+    [
+     "Bricquebec-en-Cotentin",
+     8
+    ],
+    [
+     "Carentan-les-Marais",
+     8
+    ],
+    [
+     "Valognes",
+     8
+    ]
+   ]
+  },
+  "51": {
+   "nom": "Marne",
+   "total": 534,
+   "types": {
+    "Ecole": 411,
+    "Collège": 76,
+    "Lycée": 46,
+    "EREA": 1
+   },
+   "public": 472,
+   "prive": 62,
+   "options": {
+    "restauration": 511,
+    "internat": 44,
+    "ulis": 105,
+    "segpa": 19,
+    "apprentissage": 18,
+    "section_internationale": 4,
+    "section_europeenne": 18,
+    "maternelle": 285,
+    "elementaire": 287
+   },
+   "prioritaire": 59,
+   "mail": 534,
+   "web": 88,
+   "communes": [
+    [
+     "Reims",
+     152
+    ],
+    [
+     "Châlons-en-Champagne",
+     36
+    ],
+    [
+     "Epernay",
+     20
+    ],
+    [
+     "Vitry-le-François",
+     18
+    ],
+    [
+     "Sézanne",
+     10
+    ],
+    [
+     "Fismes",
+     7
+    ],
+    [
+     "Tinqueux",
+     7
+    ],
+    [
+     "Épernay",
+     7
+    ],
+    [
+     "Bétheny",
+     6
+    ],
+    [
+     "Sainte-Menehould",
+     6
+    ]
+   ]
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "total": 196,
+   "types": {
+    "Ecole": 147,
+    "Collège": 29,
+    "Lycée": 19,
+    "EREA": 1
+   },
+   "public": 186,
+   "prive": 10,
+   "options": {
+    "restauration": 185,
+    "internat": 25,
+    "ulis": 36,
+    "segpa": 6,
+    "apprentissage": 11,
+    "section_internationale": 0,
+    "section_europeenne": 9,
+    "maternelle": 117,
+    "elementaire": 122
+   },
+   "prioritaire": 16,
+   "mail": 196,
+   "web": 33,
+   "communes": [
+    [
+     "Chaumont",
+     24
+    ],
+    [
+     "Saint-Dizier",
+     24
+    ],
+    [
+     "Langres",
+     12
+    ],
+    [
+     "Joinville",
+     5
+    ],
+    [
+     "Fayl-Billot",
+     4
+    ],
+    [
+     "La Porte du Der",
+     4
+    ],
+    [
+     "Nogent",
+     4
+    ],
+    [
+     "Rives Dervoises",
+     4
+    ],
+    [
+     "Val-de-Meuse",
+     4
+    ],
+    [
+     "Wassy",
+     4
+    ]
+   ]
+  },
+  "53": {
+   "nom": "Mayenne",
+   "total": 372,
+   "types": {
+    "Ecole": 291,
+    "Collège": 51,
+    "Lycée": 30,
+    "EREA": 0
+   },
+   "public": 246,
+   "prive": 126,
+   "options": {
+    "restauration": 352,
+    "internat": 26,
+    "ulis": 62,
+    "segpa": 9,
+    "apprentissage": 20,
+    "section_internationale": 2,
+    "section_europeenne": 12,
+    "maternelle": 242,
+    "elementaire": 263
+   },
+   "prioritaire": 5,
+   "mail": 372,
+   "web": 65,
+   "communes": [
+    [
+     "Laval",
+     62
+    ],
+    [
+     "Château-Gontier-sur-Mayenne",
+     19
+    ],
+    [
+     "Mayenne",
+     18
+    ],
+    [
+     "Ernée",
+     6
+    ],
+    [
+     "Evron",
+     6
+    ],
+    [
+     "Cossé-le-Vivien",
+     5
+    ],
+    [
+     "Craon",
+     5
+    ],
+    [
+     "Gorron",
+     5
+    ],
+    [
+     "Meslay-du-Maine",
+     5
+    ],
+    [
+     "Montsûrs",
+     5
+    ]
+   ]
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "total": 687,
+   "types": {
+    "Ecole": 532,
+    "Collège": 96,
+    "Lycée": 57,
+    "EREA": 2
+   },
+   "public": 626,
+   "prive": 61,
+   "options": {
+    "restauration": 629,
+    "internat": 49,
+    "ulis": 121,
+    "segpa": 14,
+    "apprentissage": 27,
+    "section_internationale": 3,
+    "section_europeenne": 21,
+    "maternelle": 362,
+    "elementaire": 372
+   },
+   "prioritaire": 63,
+   "mail": 687,
+   "web": 127,
+   "communes": [
+    [
+     "Nancy",
+     82
+    ],
+    [
+     "Toul",
+     23
+    ],
+    [
+     "Lunéville",
+     21
+    ],
+    [
+     "Vandoeuvre-lès-Nancy",
+     19
+    ],
+    [
+     "Longwy",
+     18
+    ],
+    [
+     "Pont-à-Mousson",
+     16
+    ],
+    [
+     "Laxou",
+     15
+    ],
+    [
+     "Val de Briey",
+     13
+    ],
+    [
+     "Jarny",
+     12
+    ],
+    [
+     "Jarville-la-Malgrange",
+     10
+    ]
+   ]
+  },
+  "55": {
+   "nom": "Meuse",
+   "total": 194,
+   "types": {
+    "Ecole": 143,
+    "Collège": 33,
+    "Lycée": 18,
+    "EREA": 0
+   },
+   "public": 176,
+   "prive": 18,
+   "options": {
+    "restauration": 181,
+    "internat": 24,
+    "ulis": 38,
+    "segpa": 6,
+    "apprentissage": 10,
+    "section_internationale": 0,
+    "section_europeenne": 7,
+    "maternelle": 115,
+    "elementaire": 119
+   },
+   "prioritaire": 10,
+   "mail": 194,
+   "web": 41,
+   "communes": [
+    [
+     "Verdun",
+     20
+    ],
+    [
+     "Bar-le-Duc",
+     18
+    ],
+    [
+     "Commercy",
+     10
+    ],
+    [
+     "Ligny-en-Barrois",
+     8
+    ],
+    [
+     "Stenay",
+     7
+    ],
+    [
+     "Saint-Mihiel",
+     4
+    ],
+    [
+     "Thierville-sur-Meuse",
+     4
+    ],
+    [
+     "Ancerville",
+     3
+    ],
+    [
+     "Bouligny",
+     3
+    ],
+    [
+     "Clermont-en-Argonne",
+     3
+    ]
+   ]
+  },
+  "56": {
+   "nom": "Morbihan",
+   "total": 698,
+   "types": {
+    "Ecole": 528,
+    "Collège": 109,
+    "Lycée": 60,
+    "EREA": 1
+   },
+   "public": 364,
+   "prive": 334,
+   "options": {
+    "restauration": 658,
+    "internat": 63,
+    "ulis": 88,
+    "segpa": 18,
+    "apprentissage": 30,
+    "section_internationale": 4,
+    "section_europeenne": 26,
+    "maternelle": 490,
+    "elementaire": 495
+   },
+   "prioritaire": 10,
+   "mail": 692,
+   "web": 123,
+   "communes": [
+    [
+     "Vannes",
+     49
+    ],
+    [
+     "Lorient",
+     42
+    ],
+    [
+     "Hennebont",
+     20
+    ],
+    [
+     "Pontivy",
+     20
+    ],
+    [
+     "Lanester",
+     18
+    ],
+    [
+     "Ploemeur",
+     14
+    ],
+    [
+     "Auray",
+     13
+    ],
+    [
+     "Ploërmel",
+     12
+    ],
+    [
+     "Questembert",
+     10
+    ],
+    [
+     "Gourin",
+     8
+    ]
+   ]
+  },
+  "57": {
+   "nom": "Moselle",
+   "total": 1087,
+   "types": {
+    "Ecole": 868,
+    "Collège": 133,
+    "Lycée": 86,
+    "EREA": 0
+   },
+   "public": 1011,
+   "prive": 76,
+   "options": {
+    "restauration": 948,
+    "internat": 74,
+    "ulis": 183,
+    "segpa": 24,
+    "apprentissage": 36,
+    "section_internationale": 2,
+    "section_europeenne": 38,
+    "maternelle": 615,
+    "elementaire": 612
+   },
+   "prioritaire": 103,
+   "mail": 1081,
+   "web": 169,
+   "communes": [
+    [
+     "Metz",
+     99
+    ],
+    [
+     "Thionville",
+     37
+    ],
+    [
+     "Sarreguemines",
+     28
+    ],
+    [
+     "Saint-Avold",
+     25
+    ],
+    [
+     "Forbach",
+     18
+    ],
+    [
+     "Sarrebourg",
+     17
+    ],
+    [
+     "Freyming-Merlebach",
+     16
+    ],
+    [
+     "Fameck",
+     15
+    ],
+    [
+     "Woippy",
+     13
+    ],
+    [
+     "Creutzwald",
+     11
+    ]
+   ]
+  },
+  "58": {
+   "nom": "Nièvre",
+   "total": 264,
+   "types": {
+    "Ecole": 196,
+    "Collège": 45,
+    "Lycée": 23,
+    "EREA": 0
+   },
+   "public": 236,
+   "prive": 28,
+   "options": {
+    "restauration": 249,
+    "internat": 29,
+    "ulis": 41,
+    "segpa": 7,
+    "apprentissage": 14,
+    "section_internationale": 0,
+    "section_europeenne": 9,
+    "maternelle": 136,
+    "elementaire": 160
+   },
+   "prioritaire": 27,
+   "mail": 263,
+   "web": 54,
+   "communes": [
+    [
+     "Nevers",
+     32
+    ],
+    [
+     "Cosne-Cours-sur-Loire",
+     14
+    ],
+    [
+     "Varennes-Vauzelles",
+     9
+    ],
+    [
+     "Decize",
+     8
+    ],
+    [
+     "Fourchambault",
+     5
+    ],
+    [
+     "Imphy",
+     5
+    ],
+    [
+     "La Charité-sur-Loire",
+     5
+    ],
+    [
+     "Varzy",
+     5
+    ],
+    [
+     "Brassy",
+     4
+    ],
+    [
+     "Clamecy",
+     4
+    ]
+   ]
+  },
+  "59": {
+   "nom": "Nord",
+   "total": 2334,
+   "types": {
+    "Ecole": 1774,
+    "Collège": 372,
+    "Lycée": 185,
+    "EREA": 3
+   },
+   "public": 1908,
+   "prive": 426,
+   "options": {
+    "restauration": 2249,
+    "internat": 133,
+    "ulis": 457,
+    "segpa": 85,
+    "apprentissage": 130,
+    "section_internationale": 15,
+    "section_europeenne": 106,
+    "maternelle": 1366,
+    "elementaire": 1310
+   },
+   "prioritaire": 541,
+   "mail": 2332,
+   "web": 443,
+   "communes": [
+    [
+     "Lille",
+     159
+    ],
+    [
+     "Roubaix",
+     89
+    ],
+    [
+     "Tourcoing",
+     83
+    ],
+    [
+     "Dunkerque",
+     77
+    ],
+    [
+     "Villeneuve-d'Ascq",
+     58
+    ],
+    [
+     "Douai",
+     46
+    ],
+    [
+     "Valenciennes",
+     39
+    ],
+    [
+     "Cambrai",
+     37
+    ],
+    [
+     "Grande-Synthe",
+     30
+    ],
+    [
+     "Maubeuge",
+     30
+    ]
+   ]
+  },
+  "60": {
+   "nom": "Oise",
+   "total": 997,
+   "types": {
+    "Ecole": 830,
+    "Collège": 109,
+    "Lycée": 57,
+    "EREA": 1
+   },
+   "public": 926,
+   "prive": 71,
+   "options": {
+    "restauration": 903,
+    "internat": 54,
+    "ulis": 152,
+    "segpa": 22,
+    "apprentissage": 38,
+    "section_internationale": 3,
+    "section_europeenne": 31,
+    "maternelle": 538,
+    "elementaire": 618
+   },
+   "prioritaire": 107,
+   "mail": 996,
+   "web": 114,
+   "communes": [
+    [
+     "Beauvais",
+     63
+    ],
+    [
+     "Compiègne",
+     50
+    ],
+    [
+     "Creil",
+     44
+    ],
+    [
+     "Montataire",
+     19
+    ],
+    [
+     "Nogent-sur-Oise",
+     18
+    ],
+    [
+     "Noyon",
+     18
+    ],
+    [
+     "Méru",
+     16
+    ],
+    [
+     "Senlis",
+     15
+    ],
+    [
+     "Crépy-en-Valois",
+     14
+    ],
+    [
+     "Pont-Sainte-Maxence",
+     14
+    ]
+   ]
+  },
+  "61": {
+   "nom": "Orne",
+   "total": 282,
+   "types": {
+    "Ecole": 193,
+    "Collège": 53,
+    "Lycée": 35,
+    "EREA": 1
+   },
+   "public": 220,
+   "prive": 62,
+   "options": {
+    "restauration": 276,
+    "internat": 43,
+    "ulis": 37,
+    "segpa": 8,
+    "apprentissage": 17,
+    "section_internationale": 1,
+    "section_europeenne": 14,
+    "maternelle": 176,
+    "elementaire": 183
+   },
+   "prioritaire": 9,
+   "mail": 282,
+   "web": 62,
+   "communes": [
+    [
+     "Alençon",
+     31
+    ],
+    [
+     "Flers",
+     17
+    ],
+    [
+     "Argentan",
+     16
+    ],
+    [
+     "Sées",
+     12
+    ],
+    [
+     "L'Aigle",
+     10
+    ],
+    [
+     "La Ferté Macé",
+     8
+    ],
+    [
+     "Mortagne-au-Perche",
+     8
+    ],
+    [
+     "Domfront en Poiraie",
+     7
+    ],
+    [
+     "Athis-Val de Rouvre",
+     6
+    ],
+    [
+     "Tinchebray-Bocage",
+     6
+    ]
+   ]
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "total": 1555,
+   "types": {
+    "Ecole": 1249,
+    "Collège": 214,
+    "Lycée": 89,
+    "EREA": 3
+   },
+   "public": 1398,
+   "prive": 157,
+   "options": {
+    "restauration": 1507,
+    "internat": 79,
+    "ulis": 218,
+    "segpa": 56,
+    "apprentissage": 74,
+    "section_internationale": 8,
+    "section_europeenne": 57,
+    "maternelle": 851,
+    "elementaire": 935
+   },
+   "prioritaire": 285,
+   "mail": 1555,
+   "web": 240,
+   "communes": [
+    [
+     "Calais",
+     56
+    ],
+    [
+     "Arras",
+     40
+    ],
+    [
+     "Boulogne-sur-Mer",
+     36
+    ],
+    [
+     "Lens",
+     33
+    ],
+    [
+     "Liévin",
+     31
+    ],
+    [
+     "Béthune",
+     26
+    ],
+    [
+     "Bruay-la-Buissière",
+     22
+    ],
+    [
+     "Saint-Omer",
+     22
+    ],
+    [
+     "Hénin-Beaumont",
+     21
+    ],
+    [
+     "Avion",
+     17
+    ]
+   ]
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "total": 665,
+   "types": {
+    "Ecole": 521,
+    "Collège": 87,
+    "Lycée": 56,
+    "EREA": 1
+   },
+   "public": 588,
+   "prive": 77,
+   "options": {
+    "restauration": 649,
+    "internat": 65,
+    "ulis": 95,
+    "segpa": 12,
+    "apprentissage": 27,
+    "section_internationale": 6,
+    "section_europeenne": 31,
+    "maternelle": 357,
+    "elementaire": 398
+   },
+   "prioritaire": 39,
+   "mail": 664,
+   "web": 118,
+   "communes": [
+    [
+     "Clermont-Ferrand",
+     110
+    ],
+    [
+     "Riom",
+     20
+    ],
+    [
+     "Issoire",
+     18
+    ],
+    [
+     "Thiers",
+     15
+    ],
+    [
+     "Chamalières",
+     13
+    ],
+    [
+     "Cournon-d'Auvergne",
+     12
+    ],
+    [
+     "Pont-du-Château",
+     11
+    ],
+    [
+     "Gerzat",
+     9
+    ],
+    [
+     "Ambert",
+     8
+    ],
+    [
+     "Aubière",
+     8
+    ]
+   ]
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "total": 789,
+   "types": {
+    "Ecole": 606,
+    "Collège": 107,
+    "Lycée": 76,
+    "EREA": 0
+   },
+   "public": 582,
+   "prive": 207,
+   "options": {
+    "restauration": 735,
+    "internat": 104,
+    "ulis": 93,
+    "segpa": 13,
+    "apprentissage": 42,
+    "section_internationale": 4,
+    "section_europeenne": 32,
+    "maternelle": 464,
+    "elementaire": 512
+   },
+   "prioritaire": 22,
+   "mail": 784,
+   "web": 148,
+   "communes": [
+    [
+     "Pau",
+     58
+    ],
+    [
+     "Bayonne",
+     50
+    ],
+    [
+     "Anglet",
+     27
+    ],
+    [
+     "Biarritz",
+     19
+    ],
+    [
+     "Orthez",
+     19
+    ],
+    [
+     "Oloron-Sainte-Marie",
+     17
+    ],
+    [
+     "Hendaye",
+     15
+    ],
+    [
+     "Saint-Jean-de-Luz",
+     15
+    ],
+    [
+     "Billère",
+     11
+    ],
+    [
+     "Lescar",
+     11
+    ]
+   ]
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "total": 288,
+   "types": {
+    "Ecole": 223,
+    "Collège": 35,
+    "Lycée": 30,
+    "EREA": 0
+   },
+   "public": 247,
+   "prive": 41,
+   "options": {
+    "restauration": 256,
+    "internat": 29,
+    "ulis": 35,
+    "segpa": 5,
+    "apprentissage": 15,
+    "section_internationale": 1,
+    "section_europeenne": 11,
+    "maternelle": 160,
+    "elementaire": 178
+   },
+   "prioritaire": 6,
+   "mail": 288,
+   "web": 48,
+   "communes": [
+    [
+     "Tarbes",
+     49
+    ],
+    [
+     "Lourdes",
+     14
+    ],
+    [
+     "Bagnères-de-Bigorre",
+     10
+    ],
+    [
+     "Vic-en-Bigorre",
+     9
+    ],
+    [
+     "Lannemezan",
+     8
+    ],
+    [
+     "Argelès-Gazost",
+     5
+    ],
+    [
+     "Monléon-Magnoac",
+     5
+    ],
+    [
+     "Pierrefitte-Nestalas",
+     5
+    ],
+    [
+     "Aureilhan",
+     4
+    ],
+    [
+     "Barbazan-Debat",
+     4
+    ]
+   ]
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "total": 402,
+   "types": {
+    "Ecole": 312,
+    "Collège": 54,
+    "Lycée": 35,
+    "EREA": 1
+   },
+   "public": 350,
+   "prive": 52,
+   "options": {
+    "restauration": 380,
+    "internat": 32,
+    "ulis": 67,
+    "segpa": 13,
+    "apprentissage": 16,
+    "section_internationale": 1,
+    "section_europeenne": 11,
+    "maternelle": 199,
+    "elementaire": 202
+   },
+   "prioritaire": 47,
+   "mail": 401,
+   "web": 60,
+   "communes": [
+    [
+     "Perpignan",
+     105
+    ],
+    [
+     "Prades",
+     11
+    ],
+    [
+     "Argelès-sur-Mer",
+     9
+    ],
+    [
+     "Cabestany",
+     9
+    ],
+    [
+     "Céret",
+     9
+    ],
+    [
+     "Saint-Cyprien",
+     8
+    ],
+    [
+     "Saint-Estève",
+     8
+    ],
+    [
+     "Canet-en-Roussillon",
+     7
+    ],
+    [
+     "Rivesaltes",
+     7
+    ],
+    [
+     "Elne",
+     6
+    ]
+   ]
+  },
+  "67": {
+   "nom": "Bas-Rhin",
+   "total": 973,
+   "types": {
+    "Ecole": 742,
+    "Collège": 144,
+    "Lycée": 86,
+    "EREA": 1
+   },
+   "public": 874,
+   "prive": 99,
+   "options": {
+    "restauration": 795,
+    "internat": 54,
+    "ulis": 202,
+    "segpa": 27,
+    "apprentissage": 30,
+    "section_internationale": 5,
+    "section_europeenne": 43,
+    "maternelle": 504,
+    "elementaire": 529
+   },
+   "prioritaire": 76,
+   "mail": 970,
+   "web": 134,
+   "communes": [
+    [
+     "Strasbourg",
+     209
+    ],
+    [
+     "Haguenau",
+     31
+    ],
+    [
+     "Schiltigheim",
+     23
+    ],
+    [
+     "Illkirch-Graffenstaden",
+     20
+    ],
+    [
+     "Sélestat",
+     15
+    ],
+    [
+     "Saverne",
+     14
+    ],
+    [
+     "Bischheim",
+     13
+    ],
+    [
+     "Lingolsheim",
+     12
+    ],
+    [
+     "Molsheim",
+     12
+    ],
+    [
+     "Bischwiller",
+     11
+    ]
+   ]
+  },
+  "68": {
+   "nom": "Haut-Rhin",
+   "total": 667,
+   "types": {
+    "Ecole": 510,
+    "Collège": 97,
+    "Lycée": 60,
+    "EREA": 0
+   },
+   "public": 598,
+   "prive": 69,
+   "options": {
+    "restauration": 571,
+    "internat": 31,
+    "ulis": 140,
+    "segpa": 20,
+    "apprentissage": 18,
+    "section_internationale": 2,
+    "section_europeenne": 33,
+    "maternelle": 386,
+    "elementaire": 362
+   },
+   "prioritaire": 63,
+   "mail": 667,
+   "web": 84,
+   "communes": [
+    [
+     "Mulhouse",
+     84
+    ],
+    [
+     "Colmar",
+     49
+    ],
+    [
+     "Saint-Louis",
+     21
+    ],
+    [
+     "Illzach",
+     16
+    ],
+    [
+     "Wittenheim",
+     15
+    ],
+    [
+     "Guebwiller",
+     14
+    ],
+    [
+     "Wittelsheim",
+     12
+    ],
+    [
+     "Riedisheim",
+     9
+    ],
+    [
+     "Thann",
+     9
+    ],
+    [
+     "Cernay",
+     8
+    ]
+   ]
+  },
+  "69": {
+   "nom": "Rhône",
+   "total": 1427,
+   "types": {
+    "Ecole": 1029,
+    "Collège": 234,
+    "Lycée": 163,
+    "EREA": 1
+   },
+   "public": 1075,
+   "prive": 352,
+   "options": {
+    "restauration": 1345,
+    "internat": 78,
+    "ulis": 298,
+    "segpa": 34,
+    "apprentissage": 73,
+    "section_internationale": 13,
+    "section_europeenne": 76,
+    "maternelle": 775,
+    "elementaire": 772
+   },
+   "prioritaire": 238,
+   "mail": 1424,
+   "web": 295,
+   "communes": [
+    [
+     "Lyon",
+     106
+    ],
+    [
+     "Villeurbanne",
+     90
+    ],
+    [
+     "Vénissieux",
+     55
+    ],
+    [
+     "Vaulx-en-Velin",
+     43
+    ],
+    [
+     "Lyon 7e Arrondissement",
+     39
+    ],
+    [
+     "Lyon 8e Arrondissement",
+     39
+    ],
+    [
+     "Lyon 3e Arrondissement",
+     37
+    ],
+    [
+     "Villefranche-sur-Saône",
+     35
+    ],
+    [
+     "Saint-Priest",
+     33
+    ],
+    [
+     "Oullins-Pierre-Bénite",
+     32
+    ]
+   ]
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "total": 255,
+   "types": {
+    "Ecole": 198,
+    "Collège": 35,
+    "Lycée": 21,
+    "EREA": 1
+   },
+   "public": 236,
+   "prive": 19,
+   "options": {
+    "restauration": 221,
+    "internat": 14,
+    "ulis": 34,
+    "segpa": 8,
+    "apprentissage": 13,
+    "section_internationale": 0,
+    "section_europeenne": 10,
+    "maternelle": 164,
+    "elementaire": 174
+   },
+   "prioritaire": 14,
+   "mail": 255,
+   "web": 44,
+   "communes": [
+    [
+     "Vesoul",
+     21
+    ],
+    [
+     "Héricourt",
+     14
+    ],
+    [
+     "Lure",
+     13
+    ],
+    [
+     "Gray",
+     12
+    ],
+    [
+     "Luxeuil-les-Bains",
+     10
+    ],
+    [
+     "Saint-Loup-sur-Semouse",
+     5
+    ],
+    [
+     "Champagney",
+     4
+    ],
+    [
+     "Gy",
+     4
+    ],
+    [
+     "Villersexel",
+     4
+    ],
+    [
+     "Echenoz-la-Méline",
+     3
+    ]
+   ]
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "total": 638,
+   "types": {
+    "Ecole": 520,
+    "Collège": 78,
+    "Lycée": 39,
+    "EREA": 1
+   },
+   "public": 584,
+   "prive": 54,
+   "options": {
+    "restauration": 617,
+    "internat": 44,
+    "ulis": 102,
+    "segpa": 12,
+    "apprentissage": 26,
+    "section_internationale": 0,
+    "section_europeenne": 22,
+    "maternelle": 361,
+    "elementaire": 416
+   },
+   "prioritaire": 22,
+   "mail": 638,
+   "web": 94,
+   "communes": [
+    [
+     "Chalon-sur-Saône",
+     44
+    ],
+    [
+     "Mâcon",
+     38
+    ],
+    [
+     "Le Creusot",
+     16
+    ],
+    [
+     "Montceau-les-Mines",
+     16
+    ],
+    [
+     "Paray-le-Monial",
+     13
+    ],
+    [
+     "Autun",
+     12
+    ],
+    [
+     "Digoin",
+     9
+    ],
+    [
+     "Louhans-Châteaurenaud",
+     9
+    ],
+    [
+     "Gueugnon",
+     7
+    ],
+    [
+     "Saint-Vallier",
+     7
+    ]
+   ]
+  },
+  "72": {
+   "nom": "Sarthe",
+   "total": 609,
+   "types": {
+    "Ecole": 465,
+    "Collège": 94,
+    "Lycée": 49,
+    "EREA": 1
+   },
+   "public": 497,
+   "prive": 112,
+   "options": {
+    "restauration": 583,
+    "internat": 30,
+    "ulis": 86,
+    "segpa": 15,
+    "apprentissage": 22,
+    "section_internationale": 0,
+    "section_europeenne": 18,
+    "maternelle": 353,
+    "elementaire": 369
+   },
+   "prioritaire": 43,
+   "mail": 609,
+   "web": 108,
+   "communes": [
+    [
+     "Le Mans",
+     132
+    ],
+    [
+     "La Flèche",
+     18
+    ],
+    [
+     "Sablé-sur-Sarthe",
+     18
+    ],
+    [
+     "Allonnes",
+     16
+    ],
+    [
+     "La Ferté-Bernard",
+     14
+    ],
+    [
+     "Montval-sur-Loir",
+     12
+    ],
+    [
+     "Mamers",
+     10
+    ],
+    [
+     "Saint-Calais",
+     7
+    ],
+    [
+     "Arnage",
+     6
+    ],
+    [
+     "Pruillé-le-Chétif",
+     6
+    ]
+   ]
+  },
+  "73": {
+   "nom": "Savoie",
+   "total": 495,
+   "types": {
+    "Ecole": 409,
+    "Collège": 56,
+    "Lycée": 28,
+    "EREA": 2
+   },
+   "public": 448,
+   "prive": 47,
+   "options": {
+    "restauration": 478,
+    "internat": 41,
+    "ulis": 70,
+    "segpa": 10,
+    "apprentissage": 21,
+    "section_internationale": 2,
+    "section_europeenne": 18,
+    "maternelle": 304,
+    "elementaire": 319
+   },
+   "prioritaire": 20,
+   "mail": 495,
+   "web": 71,
+   "communes": [
+    [
+     "Chambéry",
+     53
+    ],
+    [
+     "Aix-les-Bains",
+     24
+    ],
+    [
+     "Albertville",
+     19
+    ],
+    [
+     "La Motte-Servolex",
+     15
+    ],
+    [
+     "La Ravoire",
+     12
+    ],
+    [
+     "Bourg-Saint-Maurice",
+     10
+    ],
+    [
+     "Saint-Jean-de-Maurienne",
+     9
+    ],
+    [
+     "Aime-la-Plagne",
+     8
+    ],
+    [
+     "Cognin",
+     8
+    ],
+    [
+     "Ugine",
+     8
+    ]
+   ]
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "total": 670,
+   "types": {
+    "Ecole": 518,
+    "Collège": 99,
+    "Lycée": 53,
+    "EREA": 0
+   },
+   "public": 533,
+   "prive": 137,
+   "options": {
+    "restauration": 606,
+    "internat": 57,
+    "ulis": 117,
+    "segpa": 14,
+    "apprentissage": 33,
+    "section_internationale": 0,
+    "section_europeenne": 23,
+    "maternelle": 408,
+    "elementaire": 445
+   },
+   "prioritaire": 22,
+   "mail": 668,
+   "web": 118,
+   "communes": [
+    [
+     "Annecy",
+     86
+    ],
+    [
+     "Thonon-les-Bains",
+     28
+    ],
+    [
+     "Annemasse",
+     18
+    ],
+    [
+     "Rumilly",
+     17
+    ],
+    [
+     "Saint-Julien-en-Genevois",
+     13
+    ],
+    [
+     "Cluses",
+     12
+    ],
+    [
+     "Fillière",
+     11
+    ],
+    [
+     "La Roche-sur-Foron",
+     11
+    ],
+    [
+     "Sallanches",
+     11
+    ],
+    [
+     "Bonneville",
+     10
+    ]
+   ]
+  },
+  "75": {
+   "nom": "Paris",
+   "total": 1309,
+   "types": {
+    "Ecole": 833,
+    "Collège": 230,
+    "Lycée": 243,
+    "EREA": 3
+   },
+   "public": 868,
+   "prive": 441,
+   "options": {
+    "restauration": 1119,
+    "internat": 21,
+    "ulis": 196,
+    "segpa": 16,
+    "apprentissage": 62,
+    "section_internationale": 24,
+    "section_europeenne": 73,
+    "maternelle": 535,
+    "elementaire": 523
+   },
+   "prioritaire": 239,
+   "mail": 1306,
+   "web": 334,
+   "communes": [
+    [
+     "Paris",
+     344
+    ],
+    [
+     "Paris 19e Arrondissement",
+     102
+    ],
+    [
+     "Paris 15e Arrondissement",
+     97
+    ],
+    [
+     "Paris 20e Arrondissement",
+     91
+    ],
+    [
+     "Paris 17e Arrondissement",
+     78
+    ],
+    [
+     "Paris 18e Arrondissement",
+     78
+    ],
+    [
+     "Paris 13e Arrondissement",
+     74
+    ],
+    [
+     "Paris 16e Arrondissement",
+     70
+    ],
+    [
+     "Paris 11e Arrondissement",
+     66
+    ],
+    [
+     "Paris 12e Arrondissement",
+     56
+    ]
+   ]
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "total": 1264,
+   "types": {
+    "Ecole": 986,
+    "Collège": 170,
+    "Lycée": 106,
+    "EREA": 2
+   },
+   "public": 1149,
+   "prive": 115,
+   "options": {
+    "restauration": 1247,
+    "internat": 86,
+    "ulis": 203,
+    "segpa": 38,
+    "apprentissage": 57,
+    "section_internationale": 7,
+    "section_europeenne": 49,
+    "maternelle": 636,
+    "elementaire": 690
+   },
+   "prioritaire": 208,
+   "mail": 1260,
+   "web": 207,
+   "communes": [
+    [
+     "Le Havre",
+     146
+    ],
+    [
+     "Rouen",
+     92
+    ],
+    [
+     "Dieppe",
+     32
+    ],
+    [
+     "Saint-Etienne-du-Rouvray",
+     22
+    ],
+    [
+     "Elbeuf",
+     20
+    ],
+    [
+     "Le Grand-Quevilly",
+     20
+    ],
+    [
+     "Le Petit-Quevilly",
+     20
+    ],
+    [
+     "Sotteville-lès-Rouen",
+     20
+    ],
+    [
+     "Fécamp",
+     18
+    ],
+    [
+     "Bolbec",
+     17
+    ]
+   ]
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "total": 1403,
+   "types": {
+    "Ecole": 1104,
+    "Collège": 192,
+    "Lycée": 106,
+    "EREA": 1
+   },
+   "public": 1302,
+   "prive": 101,
+   "options": {
+    "restauration": 1345,
+    "internat": 44,
+    "ulis": 202,
+    "segpa": 29,
+    "apprentissage": 24,
+    "section_internationale": 4,
+    "section_europeenne": 39,
+    "maternelle": 668,
+    "elementaire": 742
+   },
+   "prioritaire": 104,
+   "mail": 1399,
+   "web": 154,
+   "communes": [
+    [
+     "Chelles",
+     51
+    ],
+    [
+     "Meaux",
+     50
+    ],
+    [
+     "Melun",
+     38
+    ],
+    [
+     "Savigny-le-Temple",
+     30
+    ],
+    [
+     "Bussy-Saint-Georges",
+     28
+    ],
+    [
+     "Montereau-Fault-Yonne",
+     27
+    ],
+    [
+     "Champs-sur-Marne",
+     26
+    ],
+    [
+     "Dammarie-les-Lys",
+     23
+    ],
+    [
+     "Torcy",
+     23
+    ],
+    [
+     "Provins",
+     22
+    ]
+   ]
+  },
+  "78": {
+   "nom": "Yvelines",
+   "total": 1313,
+   "types": {
+    "Ecole": 1008,
+    "Collège": 188,
+    "Lycée": 117,
+    "EREA": 0
+   },
+   "public": 1123,
+   "prive": 190,
+   "options": {
+    "restauration": 1260,
+    "internat": 38,
+    "ulis": 177,
+    "segpa": 24,
+    "apprentissage": 36,
+    "section_internationale": 14,
+    "section_europeenne": 48,
+    "maternelle": 627,
+    "elementaire": 627
+   },
+   "prioritaire": 163,
+   "mail": 1313,
+   "web": 218,
+   "communes": [
+    [
+     "Versailles",
+     67
+    ],
+    [
+     "Mantes-la-Jolie",
+     50
+    ],
+    [
+     "Saint-Germain-en-Laye",
+     50
+    ],
+    [
+     "Trappes",
+     42
+    ],
+    [
+     "Sartrouville",
+     41
+    ],
+    [
+     "Montigny-le-Bretonneux",
+     37
+    ],
+    [
+     "Poissy",
+     35
+    ],
+    [
+     "Guyancourt",
+     31
+    ],
+    [
+     "Les Mureaux",
+     30
+    ],
+    [
+     "Plaisir",
+     27
+    ]
+   ]
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "total": 423,
+   "types": {
+    "Ecole": 330,
+    "Collège": 63,
+    "Lycée": 29,
+    "EREA": 1
+   },
+   "public": 330,
+   "prive": 93,
+   "options": {
+    "restauration": 406,
+    "internat": 32,
+    "ulis": 58,
+    "segpa": 8,
+    "apprentissage": 17,
+    "section_internationale": 1,
+    "section_europeenne": 9,
+    "maternelle": 315,
+    "elementaire": 274
+   },
+   "prioritaire": 16,
+   "mail": 423,
+   "web": 71,
+   "communes": [
+    [
+     "Niort",
+     60
+    ],
+    [
+     "Bressuire",
+     29
+    ],
+    [
+     "Thouars",
+     14
+    ],
+    [
+     "Parthenay",
+     13
+    ],
+    [
+     "Mauléon",
+     12
+    ],
+    [
+     "Melle",
+     11
+    ],
+    [
+     "Saint-Maixent-l'Ecole",
+     8
+    ],
+    [
+     "Moncoutant-sur-Sèvre",
+     7
+    ],
+    [
+     "Cerizay",
+     6
+    ],
+    [
+     "Airvault",
+     5
+    ]
+   ]
+  },
+  "80": {
+   "nom": "Somme",
+   "total": 632,
+   "types": {
+    "Ecole": 492,
+    "Collège": 86,
+    "Lycée": 54,
+    "EREA": 0
+   },
+   "public": 560,
+   "prive": 72,
+   "options": {
+    "restauration": 584,
+    "internat": 59,
+    "ulis": 123,
+    "segpa": 18,
+    "apprentissage": 32,
+    "section_internationale": 3,
+    "section_europeenne": 19,
+    "maternelle": 383,
+    "elementaire": 398
+   },
+   "prioritaire": 119,
+   "mail": 632,
+   "web": 93,
+   "communes": [
+    [
+     "Amiens",
+     134
+    ],
+    [
+     "Abbeville",
+     29
+    ],
+    [
+     "Albert",
+     13
+    ],
+    [
+     "Péronne",
+     12
+    ],
+    [
+     "Montdidier",
+     10
+    ],
+    [
+     "Doullens",
+     9
+    ],
+    [
+     "Friville-Escarbotin",
+     9
+    ],
+    [
+     "Ham",
+     9
+    ],
+    [
+     "Roye",
+     8
+    ],
+    [
+     "Corbie",
+     7
+    ]
+   ]
+  },
+  "81": {
+   "nom": "Tarn",
+   "total": 409,
+   "types": {
+    "Ecole": 312,
+    "Collège": 57,
+    "Lycée": 40,
+    "EREA": 0
+   },
+   "public": 334,
+   "prive": 75,
+   "options": {
+    "restauration": 391,
+    "internat": 45,
+    "ulis": 51,
+    "segpa": 11,
+    "apprentissage": 21,
+    "section_internationale": 0,
+    "section_europeenne": 19,
+    "maternelle": 304,
+    "elementaire": 272
+   },
+   "prioritaire": 21,
+   "mail": 409,
+   "web": 72,
+   "communes": [
+    [
+     "Castres",
+     46
+    ],
+    [
+     "Albi",
+     39
+    ],
+    [
+     "Gaillac",
+     17
+    ],
+    [
+     "Mazamet",
+     17
+    ],
+    [
+     "Lavaur",
+     13
+    ],
+    [
+     "Carmaux",
+     10
+    ],
+    [
+     "Graulhet",
+     10
+    ],
+    [
+     "Labruguière",
+     6
+    ],
+    [
+     "Saint-Juéry",
+     6
+    ],
+    [
+     "Saint-Sulpice-la-Pointe",
+     6
+    ]
+   ]
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "total": 281,
+   "types": {
+    "Ecole": 224,
+    "Collège": 32,
+    "Lycée": 25,
+    "EREA": 0
+   },
+   "public": 245,
+   "prive": 36,
+   "options": {
+    "restauration": 266,
+    "internat": 24,
+    "ulis": 52,
+    "segpa": 7,
+    "apprentissage": 10,
+    "section_internationale": 0,
+    "section_europeenne": 4,
+    "maternelle": 181,
+    "elementaire": 178
+   },
+   "prioritaire": 19,
+   "mail": 281,
+   "web": 39,
+   "communes": [
+    [
+     "Montauban",
+     63
+    ],
+    [
+     "Castelsarrasin",
+     17
+    ],
+    [
+     "Moissac",
+     14
+    ],
+    [
+     "Caussade",
+     10
+    ],
+    [
+     "Valence",
+     8
+    ],
+    [
+     "Beaumont-de-Lomagne",
+     6
+    ],
+    [
+     "Montech",
+     6
+    ],
+    [
+     "Lafrançaise",
+     4
+    ],
+    [
+     "Nègrepelisse",
+     4
+    ],
+    [
+     "Verdun-sur-Garonne",
+     4
+    ]
+   ]
+  },
+  "83": {
+   "nom": "Var",
+   "total": 738,
+   "types": {
+    "Ecole": 560,
+    "Collège": 115,
+    "Lycée": 63,
+    "EREA": 0
+   },
+   "public": 642,
+   "prive": 96,
+   "options": {
+    "restauration": 697,
+    "internat": 33,
+    "ulis": 138,
+    "segpa": 19,
+    "apprentissage": 26,
+    "section_internationale": 5,
+    "section_europeenne": 25,
+    "maternelle": 525,
+    "elementaire": 350
+   },
+   "prioritaire": 48,
+   "mail": 737,
+   "web": 125,
+   "communes": [
+    [
+     "Toulon",
+     131
+    ],
+    [
+     "Hyères",
+     42
+    ],
+    [
+     "La Seyne-sur-Mer",
+     42
+    ],
+    [
+     "Draguignan",
+     39
+    ],
+    [
+     "Fréjus",
+     32
+    ],
+    [
+     "Saint-Raphaël",
+     24
+    ],
+    [
+     "Brignoles",
+     19
+    ],
+    [
+     "Six-Fours-les-Plages",
+     17
+    ],
+    [
+     "La Valette-du-Var",
+     16
+    ],
+    [
+     "Saint-Maximin-la-Sainte-Baume",
+     15
+    ]
+   ]
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "total": 507,
+   "types": {
+    "Ecole": 390,
+    "Collège": 69,
+    "Lycée": 47,
+    "EREA": 1
+   },
+   "public": 438,
+   "prive": 69,
+   "options": {
+    "restauration": 491,
+    "internat": 47,
+    "ulis": 90,
+    "segpa": 11,
+    "apprentissage": 24,
+    "section_internationale": 4,
+    "section_europeenne": 22,
+    "maternelle": 250,
+    "elementaire": 266
+   },
+   "prioritaire": 70,
+   "mail": 503,
+   "web": 88,
+   "communes": [
+    [
+     "Avignon",
+     91
+    ],
+    [
+     "Carpentras",
+     34
+    ],
+    [
+     "Orange",
+     30
+    ],
+    [
+     "Sorgues",
+     21
+    ],
+    [
+     "Cavaillon",
+     20
+    ],
+    [
+     "Pertuis",
+     18
+    ],
+    [
+     "L'Isle-sur-la-Sorgue",
+     17
+    ],
+    [
+     "Bollène",
+     14
+    ],
+    [
+     "Apt",
+     12
+    ],
+    [
+     "Le Pontet",
+     12
+    ]
+   ]
+  },
+  "85": {
+   "nom": "Vendée",
+   "total": 653,
+   "types": {
+    "Ecole": 507,
+    "Collège": 88,
+    "Lycée": 58,
+    "EREA": 0
+   },
+   "public": 363,
+   "prive": 290,
+   "options": {
+    "restauration": 619,
+    "internat": 41,
+    "ulis": 82,
+    "segpa": 17,
+    "apprentissage": 29,
+    "section_internationale": 2,
+    "section_europeenne": 22,
+    "maternelle": 449,
+    "elementaire": 459
+   },
+   "prioritaire": 18,
+   "mail": 653,
+   "web": 100,
+   "communes": [
+    [
+     "La Roche-sur-Yon",
+     63
+    ],
+    [
+     "Les Sables-d'Olonne",
+     33
+    ],
+    [
+     "Montaigu-Vendée",
+     21
+    ],
+    [
+     "Challans",
+     18
+    ],
+    [
+     "Fontenay-le-Comte",
+     18
+    ],
+    [
+     "Chantonnay",
+     15
+    ],
+    [
+     "Les Herbiers",
+     15
+    ],
+    [
+     "Saint-Gilles-Croix-de-Vie",
+     11
+    ],
+    [
+     "Luçon",
+     10
+    ],
+    [
+     "Aizenay",
+     7
+    ]
+   ]
+  },
+  "86": {
+   "nom": "Vienne",
+   "total": 429,
+   "types": {
+    "Ecole": 334,
+    "Collège": 60,
+    "Lycée": 34,
+    "EREA": 1
+   },
+   "public": 368,
+   "prive": 61,
+   "options": {
+    "restauration": 419,
+    "internat": 37,
+    "ulis": 66,
+    "segpa": 10,
+    "apprentissage": 23,
+    "section_internationale": 0,
+    "section_europeenne": 19,
+    "maternelle": 251,
+    "elementaire": 261
+   },
+   "prioritaire": 20,
+   "mail": 429,
+   "web": 76,
+   "communes": [
+    [
+     "Poitiers",
+     77
+    ],
+    [
+     "Châtellerault",
+     29
+    ],
+    [
+     "Jaunay-Marigny",
+     9
+    ],
+    [
+     "Loudun",
+     9
+    ],
+    [
+     "Montmorillon",
+     9
+    ],
+    [
+     "Chauvigny",
+     7
+    ],
+    [
+     "Civray",
+     7
+    ],
+    [
+     "Migné-Auxances",
+     7
+    ],
+    [
+     "Saint-Benoît",
+     7
+    ],
+    [
+     "Dangé-Saint-Romain",
+     6
+    ]
+   ]
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "total": 338,
+   "types": {
+    "Ecole": 252,
+    "Collège": 51,
+    "Lycée": 35,
+    "EREA": 0
+   },
+   "public": 307,
+   "prive": 31,
+   "options": {
+    "restauration": 317,
+    "internat": 37,
+    "ulis": 52,
+    "segpa": 7,
+    "apprentissage": 19,
+    "section_internationale": 2,
+    "section_europeenne": 12,
+    "maternelle": 168,
+    "elementaire": 189
+   },
+   "prioritaire": 24,
+   "mail": 337,
+   "web": 66,
+   "communes": [
+    [
+     "Limoges",
+     106
+    ],
+    [
+     "Saint-Junien",
+     12
+    ],
+    [
+     "Saint-Yrieix-la-Perche",
+     8
+    ],
+    [
+     "Bellac",
+     6
+    ],
+    [
+     "Isle",
+     6
+    ],
+    [
+     "Aixe-sur-Vienne",
+     5
+    ],
+    [
+     "Ambazac",
+     4
+    ],
+    [
+     "Le Dorat",
+     4
+    ],
+    [
+     "Le Palais-sur-Vienne",
+     4
+    ],
+    [
+     "Le Vigen",
+     4
+    ]
+   ]
+  },
+  "88": {
+   "nom": "Vosges",
+   "total": 416,
+   "types": {
+    "Ecole": 315,
+    "Collège": 61,
+    "Lycée": 39,
+    "EREA": 1
+   },
+   "public": 374,
+   "prive": 42,
+   "options": {
+    "restauration": 383,
+    "internat": 50,
+    "ulis": 85,
+    "segpa": 11,
+    "apprentissage": 16,
+    "section_internationale": 0,
+    "section_europeenne": 14,
+    "maternelle": 249,
+    "elementaire": 269
+   },
+   "prioritaire": 29,
+   "mail": 415,
+   "web": 77,
+   "communes": [
+    [
+     "Epinal",
+     24
+    ],
+    [
+     "Saint-Dié-des-Vosges",
+     23
+    ],
+    [
+     "Remiremont",
+     14
+    ],
+    [
+     "Neufchâteau",
+     11
+    ],
+    [
+     "Épinal",
+     11
+    ],
+    [
+     "Gérardmer",
+     10
+    ],
+    [
+     "Bruyères",
+     8
+    ],
+    [
+     "Rambervillers",
+     8
+    ],
+    [
+     "Charmes",
+     6
+    ],
+    [
+     "Golbey",
+     6
+    ]
+   ]
+  },
+  "89": {
+   "nom": "Yonne",
+   "total": 426,
+   "types": {
+    "Ecole": 360,
+    "Collège": 46,
+    "Lycée": 19,
+    "EREA": 1
+   },
+   "public": 399,
+   "prive": 27,
+   "options": {
+    "restauration": 397,
+    "internat": 22,
+    "ulis": 53,
+    "segpa": 9,
+    "apprentissage": 9,
+    "section_internationale": 1,
+    "section_europeenne": 10,
+    "maternelle": 225,
+    "elementaire": 287
+   },
+   "prioritaire": 39,
+   "mail": 425,
+   "web": 52,
+   "communes": [
+    [
+     "Auxerre",
+     34
+    ],
+    [
+     "Sens",
+     27
+    ],
+    [
+     "Joigny",
+     14
+    ],
+    [
+     "Avallon",
+     11
+    ],
+    [
+     "Migennes",
+     7
+    ],
+    [
+     "Tonnerre",
+     7
+    ],
+    [
+     "Charny Orée de Puisaye",
+     6
+    ],
+    [
+     "Paron",
+     6
+    ],
+    [
+     "Villeneuve-sur-Yonne",
+     6
+    ],
+    [
+     "Montholon",
+     5
+    ]
+   ]
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "total": 167,
+   "types": {
+    "Ecole": 134,
+    "Collège": 20,
+    "Lycée": 13,
+    "EREA": 0
+   },
+   "public": 151,
+   "prive": 16,
+   "options": {
+    "restauration": 143,
+    "internat": 4,
+    "ulis": 23,
+    "segpa": 3,
+    "apprentissage": 8,
+    "section_internationale": 2,
+    "section_europeenne": 5,
+    "maternelle": 79,
+    "elementaire": 97
+   },
+   "prioritaire": 15,
+   "mail": 167,
+   "web": 26,
+   "communes": [
+    [
+     "Belfort",
+     47
+    ],
+    [
+     "Delle",
+     7
+    ],
+    [
+     "Beaucourt",
+     5
+    ],
+    [
+     "Valdoie",
+     5
+    ],
+    [
+     "Bavilliers",
+     4
+    ],
+    [
+     "Danjoutin",
+     4
+    ],
+    [
+     "Offemont",
+     4
+    ],
+    [
+     "Chèvremont",
+     3
+    ],
+    [
+     "Giromagny",
+     3
+    ],
+    [
+     "Grandvillars",
+     3
+    ]
+   ]
+  },
+  "91": {
+   "nom": "Essonne",
+   "total": 1088,
+   "types": {
+    "Ecole": 851,
+    "Collège": 156,
+    "Lycée": 79,
+    "EREA": 2
+   },
+   "public": 994,
+   "prive": 94,
+   "options": {
+    "restauration": 1067,
+    "internat": 25,
+    "ulis": 185,
+    "segpa": 26,
+    "apprentissage": 29,
+    "section_internationale": 2,
+    "section_europeenne": 37,
+    "maternelle": 517,
+    "elementaire": 488
+   },
+   "prioritaire": 195,
+   "mail": 1087,
+   "web": 180,
+   "communes": [
+    [
+     "Evry-Courcouronnes",
+     48
+    ],
+    [
+     "Corbeil-Essonnes",
+     46
+    ],
+    [
+     "Massy",
+     40
+    ],
+    [
+     "Grigny",
+     31
+    ],
+    [
+     "Palaiseau",
+     31
+    ],
+    [
+     "Viry-Châtillon",
+     27
+    ],
+    [
+     "Athis-Mons",
+     26
+    ],
+    [
+     "Savigny-sur-Orge",
+     26
+    ],
+    [
+     "Les Ulis",
+     25
+    ],
+    [
+     "Sainte-Geneviève-des-Bois",
+     25
+    ]
+   ]
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "total": 960,
+   "types": {
+    "Ecole": 681,
+    "Collège": 172,
+    "Lycée": 102,
+    "EREA": 5
+   },
+   "public": 763,
+   "prive": 197,
+   "options": {
+    "restauration": 904,
+    "internat": 28,
+    "ulis": 159,
+    "segpa": 19,
+    "apprentissage": 31,
+    "section_internationale": 13,
+    "section_europeenne": 54,
+    "maternelle": 450,
+    "elementaire": 410
+   },
+   "prioritaire": 139,
+   "mail": 957,
+   "web": 208,
+   "communes": [
+    [
+     "Nanterre",
+     65
+    ],
+    [
+     "Boulogne-Billancourt",
+     55
+    ],
+    [
+     "Colombes",
+     54
+    ],
+    [
+     "Asnières-sur-Seine",
+     53
+    ],
+    [
+     "Courbevoie",
+     53
+    ],
+    [
+     "Rueil-Malmaison",
+     47
+    ],
+    [
+     "Clichy",
+     40
+    ],
+    [
+     "Issy-les-Moulineaux",
+     35
+    ],
+    [
+     "Gennevilliers",
+     34
+    ],
+    [
+     "Levallois-Perret",
+     34
+    ]
+   ]
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "total": 1272,
+   "types": {
+    "Ecole": 919,
+    "Collège": 207,
+    "Lycée": 146,
+    "EREA": 0
+   },
+   "public": 1131,
+   "prive": 141,
+   "options": {
+    "restauration": 1214,
+    "internat": 13,
+    "ulis": 207,
+    "segpa": 36,
+    "apprentissage": 23,
+    "section_internationale": 7,
+    "section_europeenne": 41,
+    "maternelle": 504,
+    "elementaire": 519
+   },
+   "prioritaire": 588,
+   "mail": 1268,
+   "web": 216,
+   "communes": [
+    [
+     "Saint-Denis",
+     119
+    ],
+    [
+     "Montreuil",
+     82
+    ],
+    [
+     "Aulnay-sous-Bois",
+     75
+    ],
+    [
+     "Noisy-le-Grand",
+     61
+    ],
+    [
+     "Aubervilliers",
+     57
+    ],
+    [
+     "Drancy",
+     51
+    ],
+    [
+     "Bobigny",
+     47
+    ],
+    [
+     "Le Blanc-Mesnil",
+     47
+    ],
+    [
+     "Bondy",
+     44
+    ],
+    [
+     "Sevran",
+     43
+    ]
+   ]
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "total": 940,
+   "types": {
+    "Ecole": 669,
+    "Collège": 164,
+    "Lycée": 105,
+    "EREA": 2
+   },
+   "public": 817,
+   "prive": 123,
+   "options": {
+    "restauration": 903,
+    "internat": 14,
+    "ulis": 160,
+    "segpa": 23,
+    "apprentissage": 24,
+    "section_internationale": 4,
+    "section_europeenne": 31,
+    "maternelle": 399,
+    "elementaire": 360
+   },
+   "prioritaire": 243,
+   "mail": 938,
+   "web": 199,
+   "communes": [
+    [
+     "Créteil",
+     68
+    ],
+    [
+     "Vitry-sur-Seine",
+     60
+    ],
+    [
+     "Champigny-sur-Marne",
+     54
+    ],
+    [
+     "Saint-Maur-des-Fossés",
+     49
+    ],
+    [
+     "Ivry-sur-Seine",
+     41
+    ],
+    [
+     "Maisons-Alfort",
+     36
+    ],
+    [
+     "Villejuif",
+     33
+    ],
+    [
+     "Fontenay-sous-Bois",
+     31
+    ],
+    [
+     "Vincennes",
+     30
+    ],
+    [
+     "Choisy-le-Roi",
+     28
+    ]
+   ]
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "total": 1087,
+   "types": {
+    "Ecole": 813,
+    "Collège": 181,
+    "Lycée": 91,
+    "EREA": 2
+   },
+   "public": 980,
+   "prive": 107,
+   "options": {
+    "restauration": 1052,
+    "internat": 26,
+    "ulis": 187,
+    "segpa": 28,
+    "apprentissage": 29,
+    "section_internationale": 2,
+    "section_europeenne": 43,
+    "maternelle": 515,
+    "elementaire": 516
+   },
+   "prioritaire": 252,
+   "mail": 1084,
+   "web": 202,
+   "communes": [
+    [
+     "Argenteuil",
+     86
+    ],
+    [
+     "Cergy",
+     67
+    ],
+    [
+     "Sarcelles",
+     66
+    ],
+    [
+     "Garges-lès-Gonesse",
+     37
+    ],
+    [
+     "Pontoise",
+     34
+    ],
+    [
+     "Villiers-le-Bel",
+     32
+    ],
+    [
+     "Franconville",
+     28
+    ],
+    [
+     "Goussainville",
+     25
+    ],
+    [
+     "Taverny",
+     25
+    ],
+    [
+     "Gonesse",
+     24
+    ]
+   ]
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "total": 396,
+   "types": {
+    "Ecole": 276,
+    "Collège": 71,
+    "Lycée": 49,
+    "EREA": 0
+   },
+   "public": 334,
+   "prive": 62,
+   "options": {
+    "restauration": 327,
+    "internat": 10,
+    "ulis": 87,
+    "segpa": 16,
+    "apprentissage": 16,
+    "section_internationale": 3,
+    "section_europeenne": 20,
+    "maternelle": 258,
+    "elementaire": 180
+   },
+   "prioritaire": 86,
+   "mail": 396,
+   "web": 72,
+   "communes": [
+    [
+     "Les Abymes",
+     59
+    ],
+    [
+     "Baie-Mahault",
+     34
+    ],
+    [
+     "Pointe-à-Pitre",
+     25
+    ],
+    [
+     "Capesterre-Belle-Eau",
+     22
+    ],
+    [
+     "Le Gosier",
+     21
+    ],
+    [
+     "Basse-Terre",
+     19
+    ],
+    [
+     "Le Moule",
+     19
+    ],
+    [
+     "Sainte-Rose",
+     19
+    ],
+    [
+     "Sainte-Anne",
+     18
+    ],
+    [
+     "Morne-à-l'Eau",
+     17
+    ]
+   ]
+  },
+  "972": {
+   "nom": "Martinique",
+   "total": 370,
+   "types": {
+    "Ecole": 246,
+    "Collège": 77,
+    "Lycée": 47,
+    "EREA": 0
+   },
+   "public": 307,
+   "prive": 63,
+   "options": {
+    "restauration": 313,
+    "internat": 17,
+    "ulis": 74,
+    "segpa": 19,
+    "apprentissage": 3,
+    "section_internationale": 0,
+    "section_europeenne": 13,
+    "maternelle": 171,
+    "elementaire": 181
+   },
+   "prioritaire": 133,
+   "mail": 370,
+   "web": 83,
+   "communes": [
+    [
+     "Fort-de-France",
+     90
+    ],
+    [
+     "Le Lamentin",
+     27
+    ],
+    [
+     "Sainte-Marie",
+     20
+    ],
+    [
+     "Le Robert",
+     19
+    ],
+    [
+     "Le François",
+     18
+    ],
+    [
+     "Saint-Joseph",
+     18
+    ],
+    [
+     "Ducos",
+     17
+    ],
+    [
+     "Rivière-Salée",
+     17
+    ],
+    [
+     "La Trinité",
+     14
+    ],
+    [
+     "Schoelcher",
+     13
+    ]
+   ]
+  },
+  "973": {
+   "nom": "Guyane",
+   "total": 286,
+   "types": {
+    "Ecole": 193,
+    "Collège": 61,
+    "Lycée": 32,
+    "EREA": 0
+   },
+   "public": 265,
+   "prive": 21,
+   "options": {
+    "restauration": 226,
+    "internat": 14,
+    "ulis": 97,
+    "segpa": 20,
+    "apprentissage": 8,
+    "section_internationale": 1,
+    "section_europeenne": 12,
+    "maternelle": 129,
+    "elementaire": 142
+   },
+   "prioritaire": 210,
+   "mail": 284,
+   "web": 52,
+   "communes": [
+    [
+     "Cayenne",
+     53
+    ],
+    [
+     "Saint-Laurent-du-Maroni",
+     52
+    ],
+    [
+     "Matoury",
+     30
+    ],
+    [
+     "Kourou",
+     27
+    ],
+    [
+     "Remire-Montjoly",
+     23
+    ],
+    [
+     "Macouria",
+     15
+    ],
+    [
+     "Maripasoula",
+     14
+    ],
+    [
+     "Mana",
+     13
+    ],
+    [
+     "Apatou",
+     9
+    ],
+    [
+     "Saint-Georges",
+     8
+    ]
+   ]
+  },
+  "974": {
+   "nom": "La Réunion",
+   "total": 749,
+   "types": {
+    "Ecole": 545,
+    "Collège": 122,
+    "Lycée": 82,
+    "EREA": 0
+   },
+   "public": 668,
+   "prive": 81,
+   "options": {
+    "restauration": 720,
+    "internat": 51,
+    "ulis": 235,
+    "segpa": 27,
+    "apprentissage": 28,
+    "section_internationale": 7,
+    "section_europeenne": 42,
+    "maternelle": 400,
+    "elementaire": 386
+   },
+   "prioritaire": 330,
+   "mail": 749,
+   "web": 137,
+   "communes": [
+    [
+     "Saint-Denis",
+     119
+    ],
+    [
+     "Saint-Paul",
+     93
+    ],
+    [
+     "Saint-Pierre",
+     73
+    ],
+    [
+     "Le Tampon",
+     58
+    ],
+    [
+     "Saint-Louis",
+     45
+    ],
+    [
+     "Saint-André",
+     42
+    ],
+    [
+     "Saint-Benoît",
+     41
+    ],
+    [
+     "Le Port",
+     39
+    ],
+    [
+     "Saint-Joseph",
+     36
+    ],
+    [
+     "La Possession",
+     34
+    ]
+   ]
+  },
+  "975": {
+   "nom": "Saint-Pierre-et-Miquelon",
+   "total": 11,
+   "types": {
+    "Ecole": 6,
+    "Collège": 3,
+    "Lycée": 2,
+    "EREA": 0
+   },
+   "public": 7,
+   "prive": 4,
+   "options": {
+    "restauration": 0,
+    "internat": 0,
+    "ulis": 3,
+    "segpa": 1,
+    "apprentissage": 0,
+    "section_internationale": 0,
+    "section_europeenne": 1,
+    "maternelle": 2,
+    "elementaire": 4
+   },
+   "prioritaire": 0,
+   "mail": 11,
+   "web": 4,
+   "communes": [
+    [
+     "Saint pierre",
+     4
+    ],
+    [
+     "Saint-Pierre",
+     4
+    ],
+    [
+     "Miquelon-langlade",
+     2
+    ],
+    [
+     "Miquelon-Langlade",
+     1
+    ]
+   ]
+  },
+  "976": {
+   "nom": "Mayotte",
+   "total": 303,
+   "types": {
+    "Ecole": 246,
+    "Collège": 35,
+    "Lycée": 21,
+    "EREA": 1
+   },
+   "public": 275,
+   "prive": 28,
+   "options": {
+    "restauration": 211,
+    "internat": 1,
+    "ulis": 42,
+    "segpa": 10,
+    "apprentissage": 10,
+    "section_internationale": 0,
+    "section_europeenne": 0,
+    "maternelle": 132,
+    "elementaire": 172
+   },
+   "prioritaire": 243,
+   "mail": 299,
+   "web": 33,
+   "communes": [
+    [
+     "Mamoudzou",
+     75
+    ],
+    [
+     "Koungou",
+     30
+    ],
+    [
+     "Tsingoni",
+     19
+    ],
+    [
+     "Dembeni",
+     17
+    ],
+    [
+     "Dzaoudzi",
+     17
+    ],
+    [
+     "Bandraboua",
+     16
+    ],
+    [
+     "Ouangani",
+     16
+    ],
+    [
+     "Sada",
+     16
+    ],
+    [
+     "Bandrele",
+     14
+    ],
+    [
+     "Chirongui",
+     14
+    ]
+   ]
+  },
+  "977": {
+   "nom": "Saint-Barthélemy",
+   "total": 8,
+   "types": {
+    "Ecole": 5,
+    "Collège": 2,
+    "Lycée": 1,
+    "EREA": 0
+   },
+   "public": 3,
+   "prive": 5,
+   "options": {
+    "restauration": 3,
+    "internat": 0,
+    "ulis": 2,
+    "segpa": 0,
+    "apprentissage": 0,
+    "section_internationale": 0,
+    "section_europeenne": 0,
+    "maternelle": 3,
+    "elementaire": 5
+   },
+   "prioritaire": 0,
+   "mail": 8,
+   "web": 2,
+   "communes": [
+    [
+     "Saint-Barthélemy",
+     8
+    ]
+   ]
+  },
+  "978": {
+   "nom": "Saint-Martin",
+   "total": 34,
+   "types": {
+    "Ecole": 24,
+    "Collège": 5,
+    "Lycée": 5,
+    "EREA": 0
+   },
+   "public": 21,
+   "prive": 13,
+   "options": {
+    "restauration": 15,
+    "internat": 0,
+    "ulis": 10,
+    "segpa": 1,
+    "apprentissage": 2,
+    "section_internationale": 2,
+    "section_europeenne": 2,
+    "maternelle": 23,
+    "elementaire": 13
+   },
+   "prioritaire": 13,
+   "mail": 34,
+   "web": 3,
+   "communes": [
+    [
+     "Saint-Martin",
+     34
+    ]
+   ]
+  },
+  "986": {
+   "nom": "Wallis-et-Futuna",
+   "total": 19,
+   "types": {
+    "Ecole": 10,
+    "Collège": 6,
+    "Lycée": 3,
+    "EREA": 0
+   },
+   "public": 19,
+   "prive": 0,
+   "options": {
+    "restauration": 1,
+    "internat": 1,
+    "ulis": 1,
+    "segpa": 0,
+    "apprentissage": 0,
+    "section_internationale": 0,
+    "section_europeenne": 0,
+    "maternelle": 10,
+    "elementaire": 9
+   },
+   "prioritaire": 0,
+   "mail": 9,
+   "web": 8,
+   "communes": [
+    [
+     "Uvea",
+     14
+    ],
+    [
+     "Alo",
+     3
+    ],
+    [
+     "Sigave",
+     2
+    ]
+   ]
+  },
+  "987": {
+   "nom": "Polynésie française",
+   "total": 276,
+   "types": {
+    "Ecole": 189,
+    "Collège": 58,
+    "Lycée": 29,
+    "EREA": 0
+   },
+   "public": 235,
+   "prive": 41,
+   "options": {
+    "restauration": 226,
+    "internat": 38,
+    "ulis": 33,
+    "segpa": 6,
+    "apprentissage": 0,
+    "section_internationale": 1,
+    "section_europeenne": 10,
+    "maternelle": 157,
+    "elementaire": 160
+   },
+   "prioritaire": 33,
+   "mail": 271,
+   "web": 45,
+   "communes": [
+    [
+     "Papeete",
+     25
+    ],
+    [
+     "Faaa",
+     16
+    ],
+    [
+     "Punaauia",
+     16
+    ],
+    [
+     "Moorea",
+     12
+    ],
+    [
+     "Mahina",
+     10
+    ],
+    [
+     "Uturoa",
+     10
+    ],
+    [
+     "Huahine",
+     9
+    ],
+    [
+     "Papara",
+     9
+    ],
+    [
+     "Pirae",
+     9
+    ],
+    [
+     "Paea",
+     8
+    ]
+   ]
+  },
+  "988": {
+   "nom": "Nouvelle-Calédonie",
+   "total": 359,
+   "types": {
+    "Ecole": 261,
+    "Collège": 67,
+    "Lycée": 31,
+    "EREA": 0
+   },
+   "public": 246,
+   "prive": 113,
+   "options": {
+    "restauration": 145,
+    "internat": 25,
+    "ulis": 15,
+    "segpa": 15,
+    "apprentissage": 1,
+    "section_internationale": 3,
+    "section_europeenne": 8,
+    "maternelle": 186,
+    "elementaire": 201
+   },
+   "prioritaire": 0,
+   "mail": 311,
+   "web": 66,
+   "communes": [
+    [
+     "Nouméa",
+     73
+    ],
+    [
+     "Lifou",
+     41
+    ],
+    [
+     "Dumbea",
+     25
+    ],
+    [
+     "Maré",
+     23
+    ],
+    [
+     "Mont-dore",
+     17
+    ],
+    [
+     "Paita",
+     14
+    ],
+    [
+     "Kone",
+     13
+    ],
+    [
+     "Houailou",
+     11
+    ],
+    [
+     "Ouvéa",
+     11
+    ],
+    [
+     "Poindimie",
+     9
+    ]
+   ]
+  }
+ }
+}
