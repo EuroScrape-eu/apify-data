@@ -528,5 +528,12 @@
    "titre": "Schools in France, by department: primary schools, collèges and lycées (28 November 2026)",
    "resume": "Open schools listed in the official directory of the French Ministry of Education, counted per department: 63,233 establishments on 28 November 2026, of…"
   }
+ ],
+ "france-rge-companies-by-department": [
+  {
+   "date": "2026-11-28",
+   "titre": "RGE-certified energy-renovation contractors in France, by department (28 November 2026)",
+   "resume": "Companies holding at least one current RGE qualification (\"Reconnu Garant de l'Environnement\", the French label a contractor needs for its customers to…"
+  }
  ]
 }
