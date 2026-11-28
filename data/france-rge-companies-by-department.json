@@ -1,0 +1,13870 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "Liste des entreprises RGE (ADEME, data.ademe.fr), Licence Ouverte 2.0",
+ "note": "Entreprises (SIRET) ayant au moins une qualification RGE en cours, par département du code postal ; agrégats seulement.",
+ "entreprises": 58632,
+ "qualifications": 155857,
+ "familles": {
+  "pac": 15698,
+  "isolation": 13173,
+  "fenetres": 12910,
+  "ventilation": 6042,
+  "bois": 5874,
+  "solaire": 5690,
+  "gaz": 4760,
+  "etudes": 4517,
+  "audit": 3825
+ },
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "entreprises": 664,
+   "qualifications": 1495,
+   "familles": {
+    "pac": 197,
+    "fenetres": 152,
+    "isolation": 118,
+    "solaire": 96,
+    "bois": 76,
+    "ventilation": 49,
+    "gaz": 40,
+    "etudes": 32,
+    "audit": 28,
+    "globale": 5
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     197
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     195
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     152
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     118
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     96
+    ],
+    [
+     "Poêle ou insert bois",
+     76
+    ],
+    [
+     "Isolation des combles perdus",
+     73
+    ],
+    [
+     "Chaudière bois",
+     59
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     55
+    ],
+    [
+     "Ventilation mécanique",
+     49
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     46
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     40
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     336
+    ],
+    [
+     "Qualitenr",
+     257
+    ],
+    [
+     "Qualifelec",
+     35
+    ],
+    [
+     "Cnoa",
+     32
+    ],
+    [
+     "Opqibi",
+     24
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Bourg En Bresse",
+     38
+    ],
+    [
+     "Peronnas",
+     15
+    ],
+    [
+     "Viriat",
+     15
+    ],
+    [
+     "Beynost",
+     13
+    ],
+    [
+     "Replonges",
+     12
+    ],
+    [
+     "Oyonnax",
+     12
+    ],
+    [
+     "Valserhone",
+     11
+    ],
+    [
+     "Lagnieu",
+     9
+    ],
+    [
+     "Plateau D'Hauteville",
+     8
+    ],
+    [
+     "Amberieu En Bugey",
+     8
+    ]
+   ]
+  },
+  "02": {
+   "nom": "Aisne",
+   "entreprises": 400,
+   "qualifications": 1295,
+   "familles": {
+    "isolation": 144,
+    "fenetres": 126,
+    "pac": 125,
+    "bois": 51,
+    "gaz": 50,
+    "ventilation": 50,
+    "solaire": 16,
+    "audit": 14,
+    "etudes": 10,
+    "globale": 3
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     144
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     126
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     125
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     125
+    ],
+    [
+     "Isolation des combles perdus",
+     87
+    ],
+    [
+     "Fenêtres de toit",
+     62
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     53
+    ],
+    [
+     "Poêle ou insert bois",
+     51
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     50
+    ],
+    [
+     "Ventilation mécanique",
+     50
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     48
+    ],
+    [
+     "Chaudière bois",
+     38
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     282
+    ],
+    [
+     "Qualitenr",
+     115
+    ],
+    [
+     "Cnoa",
+     11
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Qualifelec",
+     11
+    ],
+    [
+     "Cerqual",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Saint Quentin",
+     40
+    ],
+    [
+     "Laon",
+     18
+    ],
+    [
+     "Chauny",
+     17
+    ],
+    [
+     "Soissons",
+     16
+    ],
+    [
+     "Brasles",
+     6
+    ],
+    [
+     "Tergnier",
+     5
+    ],
+    [
+     "La Flamengrie",
+     4
+    ],
+    [
+     "Amigny Rouy",
+     4
+    ],
+    [
+     "Bezu Saint Germain",
+     4
+    ],
+    [
+     "Guise",
+     4
+    ]
+   ]
+  },
+  "03": {
+   "nom": "Allier",
+   "entreprises": 335,
+   "qualifications": 861,
+   "familles": {
+    "fenetres": 96,
+    "pac": 91,
+    "isolation": 79,
+    "bois": 52,
+    "ventilation": 41,
+    "solaire": 38,
+    "gaz": 27,
+    "audit": 10,
+    "etudes": 8,
+    "globale": 4
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     96
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     91
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     91
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     79
+    ],
+    [
+     "Poêle ou insert bois",
+     52
+    ],
+    [
+     "Isolation des combles perdus",
+     46
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     43
+    ],
+    [
+     "Ventilation mécanique",
+     41
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     38
+    ],
+    [
+     "Chaudière bois",
+     34
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     27
+    ],
+    [
+     "Fenêtres de toit",
+     25
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     220
+    ],
+    [
+     "Qualitenr",
+     97
+    ],
+    [
+     "Qualifelec",
+     16
+    ],
+    [
+     "Cnoa",
+     8
+    ],
+    [
+     "Opqibi",
+     7
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Montlucon",
+     42
+    ],
+    [
+     "Cusset",
+     24
+    ],
+    [
+     "Yzeure",
+     17
+    ],
+    [
+     "Moulins",
+     14
+    ],
+    [
+     "Montmarault",
+     9
+    ],
+    [
+     "Domerat",
+     9
+    ],
+    [
+     "Avermes",
+     8
+    ],
+    [
+     "Lapalisse",
+     6
+    ],
+    [
+     "Gannat",
+     5
+    ],
+    [
+     "Malicorne",
+     5
+    ]
+   ]
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "entreprises": 191,
+   "qualifications": 440,
+   "familles": {
+    "pac": 54,
+    "isolation": 40,
+    "fenetres": 38,
+    "solaire": 35,
+    "bois": 20,
+    "etudes": 12,
+    "audit": 10,
+    "ventilation": 10,
+    "gaz": 5
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     54
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     53
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     40
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     38
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     35
+    ],
+    [
+     "Isolation des combles perdus",
+     31
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     24
+    ],
+    [
+     "Poêle ou insert bois",
+     20
+    ],
+    [
+     "Chaudière bois",
+     16
+    ],
+    [
+     "Isolation des planchers bas",
+     16
+    ],
+    [
+     "Chauffage et/ou eau chaude solaire",
+     14
+    ],
+    [
+     "Architecte",
+     12
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     93
+    ],
+    [
+     "Qualitenr",
+     79
+    ],
+    [
+     "Cnoa",
+     13
+    ],
+    [
+     "Qualifelec",
+     9
+    ],
+    [
+     "Opqibi",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Manosque",
+     26
+    ],
+    [
+     "Digne Les Bains",
+     18
+    ],
+    [
+     "Sisteron",
+     10
+    ],
+    [
+     "Oraison",
+     10
+    ],
+    [
+     "Forcalquier",
+     7
+    ],
+    [
+     "Aiglun",
+     7
+    ],
+    [
+     "Les Mees",
+     6
+    ],
+    [
+     "Volx",
+     6
+    ],
+    [
+     "Peipin",
+     5
+    ],
+    [
+     "Castellane",
+     5
+    ]
+   ]
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "entreprises": 222,
+   "qualifications": 516,
+   "familles": {
+    "isolation": 55,
+    "pac": 47,
+    "fenetres": 46,
+    "bois": 26,
+    "solaire": 24,
+    "audit": 13,
+    "etudes": 13,
+    "ventilation": 9,
+    "gaz": 6
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     55
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     48
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     47
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     46
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     46
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     39
+    ],
+    [
+     "Fenêtres de toit",
+     27
+    ],
+    [
+     "Poêle ou insert bois",
+     26
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     24
+    ],
+    [
+     "Isolation des combles perdus",
+     23
+    ],
+    [
+     "Chaudière bois",
+     19
+    ],
+    [
+     "Chauffage et/ou eau chaude solaire",
+     14
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     134
+    ],
+    [
+     "Qualitenr",
+     62
+    ],
+    [
+     "Cnoa",
+     14
+    ],
+    [
+     "Qualifelec",
+     7
+    ],
+    [
+     "Opqibi",
+     5
+    ],
+    [
+     "Afnor",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Gap",
+     51
+    ],
+    [
+     "Embrun",
+     15
+    ],
+    [
+     "Chorges",
+     13
+    ],
+    [
+     "Briancon",
+     9
+    ],
+    [
+     "L'Argentiere La Bessee",
+     9
+    ],
+    [
+     "La Batie Neuve",
+     7
+    ],
+    [
+     "Crots",
+     6
+    ],
+    [
+     "Serres",
+     5
+    ],
+    [
+     "Tallard",
+     4
+    ],
+    [
+     "Saint Martin De Queyrieres",
+     4
+    ]
+   ]
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "entreprises": 573,
+   "qualifications": 1161,
+   "familles": {
+    "pac": 151,
+    "fenetres": 134,
+    "isolation": 62,
+    "etudes": 58,
+    "solaire": 51,
+    "gaz": 45,
+    "audit": 42,
+    "ventilation": 36,
+    "bois": 19
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     151
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     151
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     134
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     62
+    ],
+    [
+     "Architecte",
+     58
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     52
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     51
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     45
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     42
+    ],
+    [
+     "Isolation des combles perdus",
+     42
+    ],
+    [
+     "Ventilation mécanique",
+     36
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     35
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     325
+    ],
+    [
+     "Qualitenr",
+     146
+    ],
+    [
+     "Cnoa",
+     59
+    ],
+    [
+     "Opqibi",
+     38
+    ],
+    [
+     "Qualifelec",
+     16
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Nice",
+     159
+    ],
+    [
+     "Grasse",
+     39
+    ],
+    [
+     "Antibes",
+     27
+    ],
+    [
+     "Cagnes Sur Mer",
+     24
+    ],
+    [
+     "Cannes",
+     23
+    ],
+    [
+     "Le Cannet",
+     20
+    ],
+    [
+     "Mouans Sartoux",
+     19
+    ],
+    [
+     "Saint Laurent Du Var",
+     19
+    ],
+    [
+     "Mougins",
+     18
+    ],
+    [
+     "Mandelieu La Napoule",
+     18
+    ]
+   ]
+  },
+  "07": {
+   "nom": "Ardèche",
+   "entreprises": 543,
+   "qualifications": 1499,
+   "familles": {
+    "isolation": 150,
+    "pac": 146,
+    "fenetres": 141,
+    "solaire": 86,
+    "bois": 79,
+    "ventilation": 46,
+    "etudes": 30,
+    "gaz": 17,
+    "audit": 15,
+    "globale": 2
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     150
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     146
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     143
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     141
+    ],
+    [
+     "Isolation des combles perdus",
+     91
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     86
+    ],
+    [
+     "Poêle ou insert bois",
+     79
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     71
+    ],
+    [
+     "Isolation des planchers bas",
+     59
+    ],
+    [
+     "Chaudière bois",
+     57
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     54
+    ],
+    [
+     "Fenêtres de toit",
+     46
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     303
+    ],
+    [
+     "Qualitenr",
+     207
+    ],
+    [
+     "Cnoa",
+     31
+    ],
+    [
+     "Qualifelec",
+     18
+    ],
+    [
+     "Opqibi",
+     7
+    ],
+    [
+     "Cerqual",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Annonay",
+     27
+    ],
+    [
+     "Aubenas",
+     26
+    ],
+    [
+     "Privas",
+     16
+    ],
+    [
+     "Tournon Sur Rhone",
+     13
+    ],
+    [
+     "Le Teil",
+     11
+    ],
+    [
+     "Guilherand Granges",
+     10
+    ],
+    [
+     "Davezieux",
+     8
+    ],
+    [
+     "Rosieres",
+     8
+    ],
+    [
+     "Lamastre",
+     7
+    ],
+    [
+     "Lablachere",
+     7
+    ]
+   ]
+  },
+  "08": {
+   "nom": "Ardennes",
+   "entreprises": 251,
+   "qualifications": 768,
+   "familles": {
+    "isolation": 87,
+    "fenetres": 80,
+    "pac": 57,
+    "bois": 37,
+    "ventilation": 34,
+    "gaz": 29,
+    "audit": 8,
+    "solaire": 8,
+    "etudes": 5
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     87
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     80
+    ],
+    [
+     "Isolation des combles perdus",
+     62
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     57
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     57
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     48
+    ],
+    [
+     "Poêle ou insert bois",
+     37
+    ],
+    [
+     "Isolation des planchers bas",
+     35
+    ],
+    [
+     "Ventilation mécanique",
+     34
+    ],
+    [
+     "Fenêtres de toit",
+     33
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     29
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     28
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     186
+    ],
+    [
+     "Qualitenr",
+     57
+    ],
+    [
+     "Qualifelec",
+     10
+    ],
+    [
+     "Opqibi",
+     5
+    ],
+    [
+     "Cnoa",
+     5
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Charleville Mezieres",
+     20
+    ],
+    [
+     "Sedan",
+     15
+    ],
+    [
+     "Vivier Au Court",
+     9
+    ],
+    [
+     "Tournes",
+     7
+    ],
+    [
+     "Rethel",
+     6
+    ],
+    [
+     "Vrigne Aux Bois",
+     6
+    ],
+    [
+     "Boulzicourt",
+     5
+    ],
+    [
+     "Vouziers",
+     5
+    ],
+    [
+     "La Francheville",
+     4
+    ],
+    [
+     "Attigny",
+     4
+    ]
+   ]
+  },
+  "09": {
+   "nom": "Ariège",
+   "entreprises": 209,
+   "qualifications": 598,
+   "familles": {
+    "pac": 57,
+    "fenetres": 57,
+    "isolation": 51,
+    "bois": 36,
+    "solaire": 31,
+    "ventilation": 29,
+    "gaz": 21,
+    "etudes": 14,
+    "audit": 11
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     57
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     57
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     57
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     51
+    ],
+    [
+     "Isolation des combles perdus",
+     42
+    ],
+    [
+     "Poêle ou insert bois",
+     36
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     31
+    ],
+    [
+     "Isolation des planchers bas",
+     30
+    ],
+    [
+     "Ventilation mécanique",
+     29
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     26
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     21
+    ],
+    [
+     "Chaudière bois",
+     18
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     127
+    ],
+    [
+     "Qualitenr",
+     73
+    ],
+    [
+     "Cnoa",
+     14
+    ],
+    [
+     "Qualifelec",
+     9
+    ],
+    [
+     "Opqibi",
+     4
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Pamiers",
+     29
+    ],
+    [
+     "Foix",
+     16
+    ],
+    [
+     "Saint Girons",
+     14
+    ],
+    [
+     "Lavelanet",
+     8
+    ],
+    [
+     "Mazeres",
+     7
+    ],
+    [
+     "Saverdun",
+     6
+    ],
+    [
+     "Lorp Sentaraille",
+     6
+    ],
+    [
+     "Tarascon Sur Ariege",
+     6
+    ],
+    [
+     "Saint Jean De Verges",
+     5
+    ],
+    [
+     "Mirepoix",
+     5
+    ]
+   ]
+  },
+  "10": {
+   "nom": "Aube",
+   "entreprises": 336,
+   "qualifications": 952,
+   "familles": {
+    "pac": 105,
+    "fenetres": 91,
+    "isolation": 89,
+    "bois": 38,
+    "ventilation": 34,
+    "solaire": 25,
+    "gaz": 23,
+    "etudes": 14,
+    "audit": 13
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     105
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     104
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     91
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     89
+    ],
+    [
+     "Isolation des combles perdus",
+     74
+    ],
+    [
+     "Poêle ou insert bois",
+     38
+    ],
+    [
+     "Isolation des planchers bas",
+     38
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     35
+    ],
+    [
+     "Ventilation mécanique",
+     34
+    ],
+    [
+     "Fenêtres de toit",
+     32
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     26
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     25
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     198
+    ],
+    [
+     "Qualitenr",
+     121
+    ],
+    [
+     "Cnoa",
+     14
+    ],
+    [
+     "Opqibi",
+     10
+    ],
+    [
+     "Qualifelec",
+     10
+    ]
+   ],
+   "communes": [
+    [
+     "Troyes",
+     30
+    ],
+    [
+     "La Chapelle Saint Luc",
+     20
+    ],
+    [
+     "Romilly Sur Seine",
+     20
+    ],
+    [
+     "Saint Andre Les Vergers",
+     11
+    ],
+    [
+     "Sainte Savine",
+     10
+    ],
+    [
+     "Breviandes",
+     8
+    ],
+    [
+     "Brienne Le Chateau",
+     8
+    ],
+    [
+     "Pont Sainte Marie",
+     8
+    ],
+    [
+     "Villechetif",
+     6
+    ],
+    [
+     "Lavau",
+     5
+    ]
+   ]
+  },
+  "11": {
+   "nom": "Aude",
+   "entreprises": 328,
+   "qualifications": 754,
+   "familles": {
+    "pac": 100,
+    "fenetres": 66,
+    "isolation": 59,
+    "solaire": 56,
+    "ventilation": 34,
+    "etudes": 27,
+    "bois": 21,
+    "gaz": 16,
+    "audit": 11,
+    "globale": 4
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     100
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     100
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     66
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     59
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     56
+    ],
+    [
+     "Isolation des combles perdus",
+     47
+    ],
+    [
+     "Ventilation mécanique",
+     34
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     31
+    ],
+    [
+     "Isolation des planchers bas",
+     31
+    ],
+    [
+     "Architecte",
+     27
+    ],
+    [
+     "Fenêtres de toit",
+     23
+    ],
+    [
+     "Poêle ou insert bois",
+     21
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     173
+    ],
+    [
+     "Qualitenr",
+     126
+    ],
+    [
+     "Cnoa",
+     27
+    ],
+    [
+     "Qualifelec",
+     15
+    ],
+    [
+     "Opqibi",
+     6
+    ],
+    [
+     "Cerqual",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Carcassonne",
+     50
+    ],
+    [
+     "Narbonne",
+     39
+    ],
+    [
+     "Castelnaudary",
+     26
+    ],
+    [
+     "Limoux",
+     12
+    ],
+    [
+     "Lezignan Corbieres",
+     11
+    ],
+    [
+     "Sigean",
+     9
+    ],
+    [
+     "Coursan",
+     8
+    ],
+    [
+     "Quillan",
+     5
+    ],
+    [
+     "Trebes",
+     5
+    ],
+    [
+     "Fendeille",
+     4
+    ]
+   ]
+  },
+  "12": {
+   "nom": "Aveyron",
+   "entreprises": 459,
+   "qualifications": 1236,
+   "familles": {
+    "pac": 151,
+    "isolation": 103,
+    "fenetres": 98,
+    "bois": 81,
+    "ventilation": 60,
+    "solaire": 40,
+    "gaz": 33,
+    "etudes": 25,
+    "audit": 19
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     151
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     150
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     103
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     98
+    ],
+    [
+     "Poêle ou insert bois",
+     81
+    ],
+    [
+     "Isolation des combles perdus",
+     70
+    ],
+    [
+     "Chaudière bois",
+     67
+    ],
+    [
+     "Ventilation mécanique",
+     60
+    ],
+    [
+     "Isolation des planchers bas",
+     59
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     43
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     40
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     40
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     246
+    ],
+    [
+     "Qualitenr",
+     177
+    ],
+    [
+     "Cnoa",
+     26
+    ],
+    [
+     "Qualifelec",
+     17
+    ],
+    [
+     "Opqibi",
+     12
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Millau",
+     36
+    ],
+    [
+     "Rodez",
+     28
+    ],
+    [
+     "Onet Le Chateau",
+     19
+    ],
+    [
+     "Saint Affrique",
+     17
+    ],
+    [
+     "Espalion",
+     12
+    ],
+    [
+     "Luc La Primaube",
+     12
+    ],
+    [
+     "Baraqueville",
+     9
+    ],
+    [
+     "Olemps",
+     9
+    ],
+    [
+     "Villefranche De Rouergue",
+     8
+    ],
+    [
+     "Bozouls",
+     7
+    ]
+   ]
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "entreprises": 1095,
+   "qualifications": 2256,
+   "familles": {
+    "pac": 246,
+    "fenetres": 196,
+    "etudes": 168,
+    "isolation": 134,
+    "solaire": 132,
+    "audit": 128,
+    "ventilation": 66,
+    "gaz": 54,
+    "bois": 37
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     246
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     241
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     196
+    ],
+    [
+     "Architecte",
+     168
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     134
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     132
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     128
+    ],
+    [
+     "Isolation des combles perdus",
+     101
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     86
+    ],
+    [
+     "Ventilation mécanique",
+     66
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     64
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     58
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     509
+    ],
+    [
+     "Qualitenr",
+     285
+    ],
+    [
+     "Cnoa",
+     173
+    ],
+    [
+     "Opqibi",
+     98
+    ],
+    [
+     "Qualifelec",
+     48
+    ],
+    [
+     "Cerqual",
+     12
+    ],
+    [
+     "Afnor",
+     5
+    ],
+    [
+     "Certibat",
+     5
+    ]
+   ],
+   "communes": [
+    [
+     "Marseille",
+     365
+    ],
+    [
+     "Aix En Provence",
+     102
+    ],
+    [
+     "Aubagne",
+     47
+    ],
+    [
+     "Arles",
+     30
+    ],
+    [
+     "Salon De Provence",
+     25
+    ],
+    [
+     "La Ciotat",
+     20
+    ],
+    [
+     "Martigues",
+     18
+    ],
+    [
+     "Gardanne",
+     18
+    ],
+    [
+     "Vitrolles",
+     18
+    ],
+    [
+     "Eguilles",
+     17
+    ]
+   ]
+  },
+  "14": {
+   "nom": "Calvados",
+   "entreprises": 666,
+   "qualifications": 1902,
+   "familles": {
+    "isolation": 191,
+    "fenetres": 187,
+    "pac": 154,
+    "ventilation": 93,
+    "gaz": 61,
+    "bois": 57,
+    "audit": 42,
+    "solaire": 37,
+    "etudes": 30
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     191
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     187
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     154
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     152
+    ],
+    [
+     "Isolation des combles perdus",
+     126
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     123
+    ],
+    [
+     "Ventilation mécanique",
+     93
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     70
+    ],
+    [
+     "Isolation des planchers bas",
+     64
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     63
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     61
+    ],
+    [
+     "Fenêtres de toit",
+     57
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     458
+    ],
+    [
+     "Qualitenr",
+     127
+    ],
+    [
+     "Opqibi",
+     40
+    ],
+    [
+     "Cnoa",
+     31
+    ],
+    [
+     "Qualifelec",
+     31
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Caen",
+     44
+    ],
+    [
+     "Ifs",
+     25
+    ],
+    [
+     "Bretteville Sur Odon",
+     22
+    ],
+    [
+     "Vire Normandie",
+     20
+    ],
+    [
+     "Lisieux",
+     17
+    ],
+    [
+     "Colombelles",
+     16
+    ],
+    [
+     "Thue Et Mue",
+     15
+    ],
+    [
+     "Mondeville",
+     12
+    ],
+    [
+     "Moult Chicheboville",
+     11
+    ],
+    [
+     "Verson",
+     10
+    ]
+   ]
+  },
+  "15": {
+   "nom": "Cantal",
+   "entreprises": 229,
+   "qualifications": 670,
+   "familles": {
+    "fenetres": 74,
+    "isolation": 61,
+    "pac": 57,
+    "bois": 43,
+    "ventilation": 34,
+    "gaz": 24,
+    "solaire": 18,
+    "etudes": 8,
+    "audit": 6,
+    "globale": 3
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     74
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     61
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     57
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     57
+    ],
+    [
+     "Poêle ou insert bois",
+     43
+    ],
+    [
+     "Isolation des combles perdus",
+     36
+    ],
+    [
+     "Ventilation mécanique",
+     34
+    ],
+    [
+     "Chaudière bois",
+     32
+    ],
+    [
+     "Isolation des planchers bas",
+     27
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     26
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     24
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     21
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     174
+    ],
+    [
+     "Qualitenr",
+     47
+    ],
+    [
+     "Cnoa",
+     8
+    ],
+    [
+     "Qualifelec",
+     7
+    ],
+    [
+     "Opqibi",
+     4
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Aurillac",
+     38
+    ],
+    [
+     "Arpajon Sur Cere",
+     11
+    ],
+    [
+     "Mauriac",
+     11
+    ],
+    [
+     "Ytrac",
+     9
+    ],
+    [
+     "Murat",
+     8
+    ],
+    [
+     "Saint Flour",
+     8
+    ],
+    [
+     "Maurs",
+     5
+    ],
+    [
+     "Naucelles",
+     5
+    ],
+    [
+     "Saint Mamet La Salvetat",
+     4
+    ],
+    [
+     "Velzic",
+     4
+    ]
+   ]
+  },
+  "16": {
+   "nom": "Charente",
+   "entreprises": 351,
+   "qualifications": 1015,
+   "familles": {
+    "pac": 137,
+    "fenetres": 89,
+    "isolation": 78,
+    "bois": 65,
+    "solaire": 57,
+    "ventilation": 39,
+    "gaz": 30,
+    "etudes": 11,
+    "audit": 10,
+    "globale": 5
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     137
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     135
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     89
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     78
+    ],
+    [
+     "Poêle ou insert bois",
+     65
+    ],
+    [
+     "Isolation des combles perdus",
+     60
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     57
+    ],
+    [
+     "Chaudière bois",
+     42
+    ],
+    [
+     "Ventilation mécanique",
+     39
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     30
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     28
+    ],
+    [
+     "Isolation des planchers bas",
+     17
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     184
+    ],
+    [
+     "Qualitenr",
+     160
+    ],
+    [
+     "Cnoa",
+     11
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Qualifelec",
+     9
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Angouleme",
+     38
+    ],
+    [
+     "Champniers",
+     14
+    ],
+    [
+     "Gond Pontouvre",
+     11
+    ],
+    [
+     "Cognac",
+     10
+    ],
+    [
+     "L'Isle D'Espagnac",
+     10
+    ],
+    [
+     "L Isle D Espagnac",
+     8
+    ],
+    [
+     "Soyaux",
+     7
+    ],
+    [
+     "Jarnac",
+     7
+    ],
+    [
+     "Barbezieux Saint Hilaire",
+     6
+    ],
+    [
+     "Ruffec",
+     6
+    ]
+   ]
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "entreprises": 653,
+   "qualifications": 1551,
+   "familles": {
+    "pac": 245,
+    "fenetres": 125,
+    "solaire": 101,
+    "isolation": 95,
+    "bois": 87,
+    "ventilation": 59,
+    "etudes": 51,
+    "gaz": 39,
+    "audit": 34
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     245
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     245
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     125
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     101
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     95
+    ],
+    [
+     "Poêle ou insert bois",
+     87
+    ],
+    [
+     "Isolation des combles perdus",
+     77
+    ],
+    [
+     "Ventilation mécanique",
+     59
+    ],
+    [
+     "Architecte",
+     51
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     46
+    ],
+    [
+     "Chaudière bois",
+     43
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     39
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualitenr",
+     307
+    ],
+    [
+     "Qualibat",
+     272
+    ],
+    [
+     "Cnoa",
+     51
+    ],
+    [
+     "Opqibi",
+     27
+    ],
+    [
+     "Qualifelec",
+     25
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "La Rochelle",
+     54
+    ],
+    [
+     "Saintes",
+     30
+    ],
+    [
+     "Perigny",
+     24
+    ],
+    [
+     "Rochefort",
+     23
+    ],
+    [
+     "Aytre",
+     17
+    ],
+    [
+     "Dompierre Sur Mer",
+     14
+    ],
+    [
+     "Royan",
+     13
+    ],
+    [
+     "Puilboreau",
+     11
+    ],
+    [
+     "Lagord",
+     9
+    ],
+    [
+     "Jonzac",
+     9
+    ]
+   ]
+  },
+  "18": {
+   "nom": "Cher",
+   "entreprises": 260,
+   "qualifications": 639,
+   "familles": {
+    "fenetres": 78,
+    "pac": 76,
+    "isolation": 53,
+    "bois": 33,
+    "ventilation": 26,
+    "gaz": 21,
+    "audit": 15,
+    "solaire": 14,
+    "etudes": 10
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     78
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     76
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     76
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     53
+    ],
+    [
+     "Poêle ou insert bois",
+     33
+    ],
+    [
+     "Isolation des combles perdus",
+     32
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     26
+    ],
+    [
+     "Ventilation mécanique",
+     26
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     21
+    ],
+    [
+     "Chaudière bois",
+     18
+    ],
+    [
+     "Fenêtres de toit",
+     15
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     15
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     153
+    ],
+    [
+     "Qualitenr",
+     92
+    ],
+    [
+     "Opqibi",
+     12
+    ],
+    [
+     "Cnoa",
+     10
+    ],
+    [
+     "Qualifelec",
+     10
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Bourges",
+     53
+    ],
+    [
+     "Vierzon",
+     17
+    ],
+    [
+     "Saint Doulchard",
+     16
+    ],
+    [
+     "Saint Amand Montrond",
+     9
+    ],
+    [
+     "Dun Sur Auron",
+     8
+    ],
+    [
+     "Sancoins",
+     4
+    ],
+    [
+     "Orval",
+     4
+    ],
+    [
+     "Saint Eloy De Gy",
+     4
+    ],
+    [
+     "Sancerre",
+     4
+    ],
+    [
+     "Argent Sur Sauldre",
+     3
+    ]
+   ]
+  },
+  "19": {
+   "nom": "Corrèze",
+   "entreprises": 341,
+   "qualifications": 935,
+   "familles": {
+    "pac": 113,
+    "fenetres": 79,
+    "isolation": 74,
+    "bois": 73,
+    "ventilation": 41,
+    "solaire": 35,
+    "gaz": 21,
+    "audit": 13,
+    "etudes": 11
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     113
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     111
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     79
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     74
+    ],
+    [
+     "Poêle ou insert bois",
+     73
+    ],
+    [
+     "Isolation des combles perdus",
+     49
+    ],
+    [
+     "Isolation des planchers bas",
+     49
+    ],
+    [
+     "Ventilation mécanique",
+     41
+    ],
+    [
+     "Chaudière bois",
+     38
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     35
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     35
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     21
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     181
+    ],
+    [
+     "Qualitenr",
+     142
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Cnoa",
+     11
+    ],
+    [
+     "Qualifelec",
+     11
+    ]
+   ],
+   "communes": [
+    [
+     "Brive La Gaillarde",
+     66
+    ],
+    [
+     "Malemort",
+     20
+    ],
+    [
+     "Tulle",
+     17
+    ],
+    [
+     "Ussel",
+     15
+    ],
+    [
+     "Objat",
+     11
+    ],
+    [
+     "Ussac",
+     11
+    ],
+    [
+     "Allassac",
+     6
+    ],
+    [
+     "Egletons",
+     6
+    ],
+    [
+     "Uzerche",
+     5
+    ],
+    [
+     "Saint Pantaleon De Larche",
+     5
+    ]
+   ]
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "entreprises": 558,
+   "qualifications": 1463,
+   "familles": {
+    "pac": 149,
+    "fenetres": 133,
+    "isolation": 131,
+    "bois": 82,
+    "gaz": 49,
+    "ventilation": 48,
+    "solaire": 44,
+    "audit": 24,
+    "etudes": 22
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     149
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     146
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     133
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     131
+    ],
+    [
+     "Isolation des combles perdus",
+     91
+    ],
+    [
+     "Poêle ou insert bois",
+     82
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     64
+    ],
+    [
+     "Fenêtres de toit",
+     63
+    ],
+    [
+     "Chaudière bois",
+     61
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     57
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     49
+    ],
+    [
+     "Ventilation mécanique",
+     48
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     359
+    ],
+    [
+     "Qualitenr",
+     159
+    ],
+    [
+     "Opqibi",
+     29
+    ],
+    [
+     "Cnoa",
+     22
+    ],
+    [
+     "Qualifelec",
+     13
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Certibat",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Dijon",
+     88
+    ],
+    [
+     "Longvic",
+     18
+    ],
+    [
+     "Chenove",
+     18
+    ],
+    [
+     "Saint Apollinaire",
+     16
+    ],
+    [
+     "Marsannay La Cote",
+     14
+    ],
+    [
+     "Quetigny",
+     14
+    ],
+    [
+     "Chevigny Saint Sauveur",
+     13
+    ],
+    [
+     "Beaune",
+     13
+    ],
+    [
+     "Chatillon Sur Seine",
+     8
+    ],
+    [
+     "Genlis",
+     8
+    ]
+   ]
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "entreprises": 829,
+   "qualifications": 2433,
+   "familles": {
+    "isolation": 274,
+    "pac": 258,
+    "fenetres": 237,
+    "ventilation": 104,
+    "bois": 81,
+    "gaz": 66,
+    "solaire": 40,
+    "etudes": 27,
+    "audit": 25
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     274
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     258
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     250
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     237
+    ],
+    [
+     "Isolation des combles perdus",
+     171
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     167
+    ],
+    [
+     "Isolation des planchers bas",
+     119
+    ],
+    [
+     "Ventilation mécanique",
+     104
+    ],
+    [
+     "Fenêtres de toit",
+     88
+    ],
+    [
+     "Poêle ou insert bois",
+     81
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     66
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     62
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     553
+    ],
+    [
+     "Qualitenr",
+     246
+    ],
+    [
+     "Cnoa",
+     30
+    ],
+    [
+     "Qualifelec",
+     26
+    ],
+    [
+     "Opqibi",
+     16
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Tregueux",
+     33
+    ],
+    [
+     "Saint Brieuc",
+     32
+    ],
+    [
+     "Plerin",
+     25
+    ],
+    [
+     "Quessoy",
+     20
+    ],
+    [
+     "Lannion",
+     19
+    ],
+    [
+     "Loudeac",
+     17
+    ],
+    [
+     "Lamballe Armor",
+     17
+    ],
+    [
+     "Taden",
+     16
+    ],
+    [
+     "Quevert",
+     16
+    ],
+    [
+     "Langueux",
+     15
+    ]
+   ]
+  },
+  "23": {
+   "nom": "Creuse",
+   "entreprises": 149,
+   "qualifications": 459,
+   "familles": {
+    "fenetres": 45,
+    "bois": 44,
+    "pac": 42,
+    "isolation": 41,
+    "solaire": 11,
+    "gaz": 11,
+    "ventilation": 7,
+    "audit": 5,
+    "etudes": 5
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     45
+    ],
+    [
+     "Poêle ou insert bois",
+     44
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     42
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     42
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     41
+    ],
+    [
+     "Isolation des combles perdus",
+     34
+    ],
+    [
+     "Chaudière bois",
+     32
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     27
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     16
+    ],
+    [
+     "Fenêtres de toit",
+     13
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     11
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     11
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     100
+    ],
+    [
+     "Qualitenr",
+     45
+    ],
+    [
+     "Cnoa",
+     5
+    ],
+    [
+     "Opqibi",
+     5
+    ],
+    [
+     "Qualifelec",
+     2
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Gueret",
+     16
+    ],
+    [
+     "La Souterraine",
+     11
+    ],
+    [
+     "Gouzon",
+     5
+    ],
+    [
+     "Bourganeuf",
+     4
+    ],
+    [
+     "Saint Agnant De Versillat",
+     3
+    ],
+    [
+     "Chenerailles",
+     3
+    ],
+    [
+     "Ajain",
+     3
+    ],
+    [
+     "Saint Sulpice Le Gueretois",
+     3
+    ],
+    [
+     "Merinchal",
+     3
+    ],
+    [
+     "Saint Fiel",
+     3
+    ]
+   ]
+  },
+  "24": {
+   "nom": "Dordogne",
+   "entreprises": 469,
+   "qualifications": 1145,
+   "familles": {
+    "pac": 179,
+    "fenetres": 93,
+    "isolation": 92,
+    "bois": 81,
+    "solaire": 63,
+    "ventilation": 51,
+    "gaz": 34,
+    "etudes": 15,
+    "audit": 13
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     179
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     179
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     93
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     92
+    ],
+    [
+     "Poêle ou insert bois",
+     81
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     63
+    ],
+    [
+     "Isolation des combles perdus",
+     61
+    ],
+    [
+     "Chaudière bois",
+     53
+    ],
+    [
+     "Ventilation mécanique",
+     51
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     34
+    ],
+    [
+     "Isolation des planchers bas",
+     25
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     24
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     242
+    ],
+    [
+     "Qualitenr",
+     210
+    ],
+    [
+     "Qualifelec",
+     19
+    ],
+    [
+     "Opqibi",
+     15
+    ],
+    [
+     "Cnoa",
+     15
+    ],
+    [
+     "Cerqual",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Bergerac",
+     27
+    ],
+    [
+     "Boulazac Isle Manoire",
+     22
+    ],
+    [
+     "Perigueux",
+     21
+    ],
+    [
+     "Coulounieix Chamiers",
+     17
+    ],
+    [
+     "Sarlat La Caneda",
+     15
+    ],
+    [
+     "Trelissac",
+     9
+    ],
+    [
+     "Nontron",
+     7
+    ],
+    [
+     "Prigonrieux",
+     7
+    ],
+    [
+     "Neuvic",
+     7
+    ],
+    [
+     "Sanilhac",
+     6
+    ]
+   ]
+  },
+  "25": {
+   "nom": "Doubs",
+   "entreprises": 514,
+   "qualifications": 1543,
+   "familles": {
+    "isolation": 146,
+    "fenetres": 137,
+    "pac": 111,
+    "bois": 85,
+    "solaire": 53,
+    "ventilation": 46,
+    "gaz": 39,
+    "audit": 28,
+    "etudes": 17
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     146
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     137
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     122
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     111
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     110
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     87
+    ],
+    [
+     "Poêle ou insert bois",
+     85
+    ],
+    [
+     "Chaudière bois",
+     81
+    ],
+    [
+     "Isolation des combles perdus",
+     77
+    ],
+    [
+     "Fenêtres de toit",
+     75
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     53
+    ],
+    [
+     "Ventilation mécanique",
+     46
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     330
+    ],
+    [
+     "Qualitenr",
+     146
+    ],
+    [
+     "Opqibi",
+     23
+    ],
+    [
+     "Cnoa",
+     18
+    ],
+    [
+     "Qualifelec",
+     15
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Besancon",
+     53
+    ],
+    [
+     "Pontarlier",
+     15
+    ],
+    [
+     "Montbeliard",
+     13
+    ],
+    [
+     "Audincourt",
+     11
+    ],
+    [
+     "Valentigney",
+     9
+    ],
+    [
+     "Etupes",
+     8
+    ],
+    [
+     "Baume Les Dames",
+     7
+    ],
+    [
+     "Ornans",
+     6
+    ],
+    [
+     "Seloncourt",
+     6
+    ],
+    [
+     "Valdahon",
+     6
+    ]
+   ]
+  },
+  "26": {
+   "nom": "Drôme",
+   "entreprises": 770,
+   "qualifications": 2102,
+   "familles": {
+    "pac": 202,
+    "isolation": 183,
+    "fenetres": 170,
+    "solaire": 120,
+    "ventilation": 110,
+    "bois": 72,
+    "gaz": 58,
+    "etudes": 40,
+    "audit": 38
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     202
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     194
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     183
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     170
+    ],
+    [
+     "Isolation des combles perdus",
+     129
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     120
+    ],
+    [
+     "Ventilation mécanique",
+     110
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     97
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     73
+    ],
+    [
+     "Poêle ou insert bois",
+     72
+    ],
+    [
+     "Isolation des planchers bas",
+     68
+    ],
+    [
+     "Fenêtres de toit",
+     60
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     455
+    ],
+    [
+     "Qualitenr",
+     264
+    ],
+    [
+     "Cnoa",
+     41
+    ],
+    [
+     "Opqibi",
+     31
+    ],
+    [
+     "Qualifelec",
+     30
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Valence",
+     68
+    ],
+    [
+     "Montelimar",
+     56
+    ],
+    [
+     "Romans Sur Isere",
+     48
+    ],
+    [
+     "Bourg Les Valence",
+     26
+    ],
+    [
+     "Crest",
+     20
+    ],
+    [
+     "Die",
+     19
+    ],
+    [
+     "Chabeuil",
+     19
+    ],
+    [
+     "Bourg De Peage",
+     18
+    ],
+    [
+     "Nyons",
+     12
+    ],
+    [
+     "Mours Saint Eusebe",
+     10
+    ]
+   ]
+  },
+  "27": {
+   "nom": "Eure",
+   "entreprises": 509,
+   "qualifications": 1353,
+   "familles": {
+    "fenetres": 159,
+    "pac": 143,
+    "isolation": 121,
+    "bois": 64,
+    "ventilation": 51,
+    "gaz": 33,
+    "etudes": 24,
+    "solaire": 22,
+    "audit": 19,
+    "globale": 5
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     159
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     143
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     143
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     121
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     97
+    ],
+    [
+     "Isolation des combles perdus",
+     79
+    ],
+    [
+     "Poêle ou insert bois",
+     64
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     53
+    ],
+    [
+     "Ventilation mécanique",
+     51
+    ],
+    [
+     "Isolation des planchers bas",
+     39
+    ],
+    [
+     "Fenêtres de toit",
+     37
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     33
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     308
+    ],
+    [
+     "Qualitenr",
+     169
+    ],
+    [
+     "Cnoa",
+     24
+    ],
+    [
+     "Qualifelec",
+     12
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Evreux",
+     30
+    ],
+    [
+     "Vernon",
+     17
+    ],
+    [
+     "Val De Reuil",
+     15
+    ],
+    [
+     "Bernay",
+     14
+    ],
+    [
+     "Louviers",
+     13
+    ],
+    [
+     "Pont Audemer",
+     12
+    ],
+    [
+     "Guichainville",
+     9
+    ],
+    [
+     "Verneuil D'Avre Et D'Iton",
+     8
+    ],
+    [
+     "Brionne",
+     6
+    ],
+    [
+     "Bourg Achard",
+     6
+    ]
+   ]
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "entreprises": 367,
+   "qualifications": 875,
+   "familles": {
+    "pac": 116,
+    "fenetres": 88,
+    "isolation": 71,
+    "bois": 40,
+    "gaz": 32,
+    "ventilation": 31,
+    "etudes": 19,
+    "audit": 18,
+    "solaire": 18
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     116
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     116
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     88
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     71
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     48
+    ],
+    [
+     "Isolation des combles perdus",
+     44
+    ],
+    [
+     "Poêle ou insert bois",
+     40
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     33
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     32
+    ],
+    [
+     "Ventilation mécanique",
+     31
+    ],
+    [
+     "Fenêtres de toit",
+     27
+    ],
+    [
+     "Architecte",
+     19
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     210
+    ],
+    [
+     "Qualitenr",
+     132
+    ],
+    [
+     "Cnoa",
+     20
+    ],
+    [
+     "Qualifelec",
+     11
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Chartres",
+     23
+    ],
+    [
+     "Dreux",
+     23
+    ],
+    [
+     "Chateaudun",
+     13
+    ],
+    [
+     "Mainvilliers",
+     12
+    ],
+    [
+     "Luce",
+     9
+    ],
+    [
+     "Leves",
+     9
+    ],
+    [
+     "Cloyes Les Trois Rivieres",
+     7
+    ],
+    [
+     "Nogent Le Rotrou",
+     6
+    ],
+    [
+     "Mignieres",
+     6
+    ],
+    [
+     "Luisant",
+     6
+    ]
+   ]
+  },
+  "29": {
+   "nom": "Finistère",
+   "entreprises": 961,
+   "qualifications": 2643,
+   "familles": {
+    "pac": 284,
+    "isolation": 261,
+    "fenetres": 241,
+    "bois": 99,
+    "ventilation": 94,
+    "gaz": 88,
+    "etudes": 58,
+    "audit": 53,
+    "solaire": 51
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     284
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     279
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     261
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     241
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     171
+    ],
+    [
+     "Isolation des combles perdus",
+     147
+    ],
+    [
+     "Fenêtres de toit",
+     109
+    ],
+    [
+     "Poêle ou insert bois",
+     99
+    ],
+    [
+     "Isolation des planchers bas",
+     98
+    ],
+    [
+     "Ventilation mécanique",
+     94
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     88
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     86
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     607
+    ],
+    [
+     "Qualitenr",
+     267
+    ],
+    [
+     "Cnoa",
+     58
+    ],
+    [
+     "Opqibi",
+     37
+    ],
+    [
+     "Qualifelec",
+     34
+    ],
+    [
+     "Cerqual",
+     6
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Brest",
+     75
+    ],
+    [
+     "Quimper",
+     74
+    ],
+    [
+     "Guipavas",
+     37
+    ],
+    [
+     "Concarneau",
+     34
+    ],
+    [
+     "Gouesnou",
+     24
+    ],
+    [
+     "Plouigneau",
+     15
+    ],
+    [
+     "Douarnenez",
+     14
+    ],
+    [
+     "Quimperle",
+     14
+    ],
+    [
+     "Guilers",
+     14
+    ],
+    [
+     "Plabennec",
+     13
+    ]
+   ]
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "entreprises": 180,
+   "qualifications": 389,
+   "familles": {
+    "pac": 50,
+    "fenetres": 34,
+    "isolation": 33,
+    "solaire": 25,
+    "etudes": 16,
+    "audit": 14,
+    "ventilation": 14,
+    "bois": 10,
+    "gaz": 5
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     50
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     49
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     34
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     33
+    ],
+    [
+     "Isolation des combles perdus",
+     26
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     25
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     22
+    ],
+    [
+     "Isolation des planchers bas",
+     21
+    ],
+    [
+     "Architecte",
+     16
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     14
+    ],
+    [
+     "Ventilation mécanique",
+     14
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     12
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     91
+    ],
+    [
+     "Qualitenr",
+     69
+    ],
+    [
+     "Cnoa",
+     16
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Qualifelec",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Ajaccio",
+     66
+    ],
+    [
+     "Porto Vecchio",
+     28
+    ],
+    [
+     "Sarrola Carcopino",
+     13
+    ],
+    [
+     "Afa",
+     7
+    ],
+    [
+     "Alata",
+     6
+    ],
+    [
+     "Lecci",
+     6
+    ],
+    [
+     "Bastelicaccia",
+     4
+    ],
+    [
+     "Propriano",
+     4
+    ],
+    [
+     "Viggianello",
+     4
+    ],
+    [
+     "Peri",
+     3
+    ]
+   ]
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "entreprises": 193,
+   "qualifications": 457,
+   "familles": {
+    "pac": 67,
+    "isolation": 42,
+    "fenetres": 29,
+    "ventilation": 27,
+    "solaire": 26,
+    "bois": 14,
+    "audit": 13,
+    "etudes": 11,
+    "gaz": 1
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     67
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     67
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     42
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     29
+    ],
+    [
+     "Ventilation mécanique",
+     27
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     26
+    ],
+    [
+     "Isolation des combles perdus",
+     26
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     26
+    ],
+    [
+     "Isolation des planchers bas",
+     21
+    ],
+    [
+     "Poêle ou insert bois",
+     14
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     13
+    ],
+    [
+     "Architecte",
+     11
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualitenr",
+     88
+    ],
+    [
+     "Qualibat",
+     85
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Cnoa",
+     11
+    ],
+    [
+     "Qualifelec",
+     4
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Bastia",
+     42
+    ],
+    [
+     "Borgo",
+     26
+    ],
+    [
+     "Biguglia",
+     24
+    ],
+    [
+     "Corte",
+     12
+    ],
+    [
+     "Furiani",
+     12
+    ],
+    [
+     "Ghisonaccia",
+     7
+    ],
+    [
+     "Vescovato",
+     5
+    ],
+    [
+     "Aleria",
+     4
+    ],
+    [
+     "Castello Di Rostino",
+     3
+    ],
+    [
+     "Lucciana",
+     3
+    ]
+   ]
+  },
+  "30": {
+   "nom": "Gard",
+   "entreprises": 622,
+   "qualifications": 1353,
+   "familles": {
+    "pac": 206,
+    "solaire": 162,
+    "fenetres": 102,
+    "isolation": 99,
+    "ventilation": 61,
+    "bois": 45,
+    "etudes": 41,
+    "audit": 31,
+    "gaz": 22
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     206
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     205
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     162
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     102
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     99
+    ],
+    [
+     "Isolation des combles perdus",
+     73
+    ],
+    [
+     "Ventilation mécanique",
+     61
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     45
+    ],
+    [
+     "Poêle ou insert bois",
+     45
+    ],
+    [
+     "Architecte",
+     41
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     39
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     31
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     286
+    ],
+    [
+     "Qualitenr",
+     283
+    ],
+    [
+     "Cnoa",
+     42
+    ],
+    [
+     "Qualifelec",
+     31
+    ],
+    [
+     "Opqibi",
+     14
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Nimes",
+     111
+    ],
+    [
+     "Ales",
+     38
+    ],
+    [
+     "Marguerittes",
+     12
+    ],
+    [
+     "Bouillargues",
+     12
+    ],
+    [
+     "Les Angles",
+     11
+    ],
+    [
+     "Manduel",
+     11
+    ],
+    [
+     "Vauvert",
+     9
+    ],
+    [
+     "Calvisson",
+     8
+    ],
+    [
+     "Caveirac",
+     8
+    ],
+    [
+     "Saint Gilles",
+     8
+    ]
+   ]
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "entreprises": 1366,
+   "qualifications": 3182,
+   "familles": {
+    "pac": 387,
+    "isolation": 218,
+    "solaire": 207,
+    "fenetres": 192,
+    "etudes": 192,
+    "audit": 161,
+    "ventilation": 119,
+    "gaz": 94,
+    "bois": 68
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     387
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     386
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     218
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     207
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     192
+    ],
+    [
+     "Architecte",
+     192
+    ],
+    [
+     "Isolation des combles perdus",
+     165
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     161
+    ],
+    [
+     "Ventilation mécanique",
+     119
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     94
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     92
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     85
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     644
+    ],
+    [
+     "Qualitenr",
+     423
+    ],
+    [
+     "Cnoa",
+     196
+    ],
+    [
+     "Opqibi",
+     105
+    ],
+    [
+     "Qualifelec",
+     58
+    ],
+    [
+     "Cerqual",
+     9
+    ],
+    [
+     "Certibat",
+     9
+    ],
+    [
+     "Afnor",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Toulouse",
+     359
+    ],
+    [
+     "Colomiers",
+     38
+    ],
+    [
+     "Muret",
+     25
+    ],
+    [
+     "Balma",
+     23
+    ],
+    [
+     "Cugnaux",
+     23
+    ],
+    [
+     "Tournefeuille",
+     20
+    ],
+    [
+     "L'Union",
+     17
+    ],
+    [
+     "Auterive",
+     16
+    ],
+    [
+     "Seysses",
+     16
+    ],
+    [
+     "Pechbonnieu",
+     13
+    ]
+   ]
+  },
+  "32": {
+   "nom": "Gers",
+   "entreprises": 254,
+   "qualifications": 581,
+   "familles": {
+    "pac": 87,
+    "isolation": 54,
+    "fenetres": 42,
+    "solaire": 37,
+    "bois": 34,
+    "ventilation": 23,
+    "etudes": 15,
+    "gaz": 13,
+    "audit": 7,
+    "globale": 3
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     87
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     86
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     54
+    ],
+    [
+     "Isolation des combles perdus",
+     52
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     42
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     37
+    ],
+    [
+     "Poêle ou insert bois",
+     34
+    ],
+    [
+     "Isolation des planchers bas",
+     24
+    ],
+    [
+     "Ventilation mécanique",
+     23
+    ],
+    [
+     "Chaudière bois",
+     20
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     17
+    ],
+    [
+     "Architecte",
+     15
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     135
+    ],
+    [
+     "Qualitenr",
+     96
+    ],
+    [
+     "Cnoa",
+     15
+    ],
+    [
+     "Qualifelec",
+     12
+    ],
+    [
+     "Opqibi",
+     5
+    ],
+    [
+     "Cerqual",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Auch",
+     27
+    ],
+    [
+     "Fleurance",
+     10
+    ],
+    [
+     "Gimont",
+     8
+    ],
+    [
+     "Eauze",
+     8
+    ],
+    [
+     "Mirande",
+     7
+    ],
+    [
+     "Nogaro",
+     7
+    ],
+    [
+     "Lectoure",
+     6
+    ],
+    [
+     "L Isle Jourdain",
+     6
+    ],
+    [
+     "Condom",
+     6
+    ],
+    [
+     "L'Isle Jourdain",
+     5
+    ]
+   ]
+  },
+  "33": {
+   "nom": "Gironde",
+   "entreprises": 1436,
+   "qualifications": 3284,
+   "familles": {
+    "pac": 374,
+    "solaire": 206,
+    "fenetres": 201,
+    "isolation": 195,
+    "etudes": 194,
+    "audit": 172,
+    "ventilation": 116,
+    "bois": 108,
+    "gaz": 97
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     374
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     372
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     206
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     201
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     195
+    ],
+    [
+     "Architecte",
+     194
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     172
+    ],
+    [
+     "Isolation des combles perdus",
+     162
+    ],
+    [
+     "Ventilation mécanique",
+     116
+    ],
+    [
+     "Poêle ou insert bois",
+     108
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     97
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     95
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     612
+    ],
+    [
+     "Qualitenr",
+     475
+    ],
+    [
+     "Cnoa",
+     200
+    ],
+    [
+     "Opqibi",
+     132
+    ],
+    [
+     "Qualifelec",
+     59
+    ],
+    [
+     "Certibat",
+     10
+    ],
+    [
+     "Cerqual",
+     9
+    ],
+    [
+     "Afnor",
+     5
+    ]
+   ],
+   "communes": [
+    [
+     "Bordeaux",
+     213
+    ],
+    [
+     "Merignac",
+     80
+    ],
+    [
+     "Begles",
+     36
+    ],
+    [
+     "Pessac",
+     36
+    ],
+    [
+     "Eysines",
+     29
+    ],
+    [
+     "Floirac",
+     25
+    ],
+    [
+     "Le Haillan",
+     24
+    ],
+    [
+     "Lormont",
+     24
+    ],
+    [
+     "La Teste De Buch",
+     20
+    ],
+    [
+     "Blanquefort",
+     16
+    ]
+   ]
+  },
+  "34": {
+   "nom": "Hérault",
+   "entreprises": 1055,
+   "qualifications": 2326,
+   "familles": {
+    "pac": 284,
+    "solaire": 214,
+    "isolation": 173,
+    "fenetres": 159,
+    "etudes": 133,
+    "audit": 83,
+    "ventilation": 81,
+    "gaz": 47,
+    "bois": 36
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     284
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     282
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     214
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     173
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     159
+    ],
+    [
+     "Architecte",
+     133
+    ],
+    [
+     "Isolation des combles perdus",
+     115
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     95
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     83
+    ],
+    [
+     "Ventilation mécanique",
+     81
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     66
+    ],
+    [
+     "Isolation des planchers bas",
+     65
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     482
+    ],
+    [
+     "Qualitenr",
+     345
+    ],
+    [
+     "Cnoa",
+     134
+    ],
+    [
+     "Opqibi",
+     71
+    ],
+    [
+     "Qualifelec",
+     53
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Montpellier",
+     188
+    ],
+    [
+     "Beziers",
+     65
+    ],
+    [
+     "Mauguio",
+     36
+    ],
+    [
+     "Lunel",
+     25
+    ],
+    [
+     "Castelnau Le Lez",
+     19
+    ],
+    [
+     "Lattes",
+     17
+    ],
+    [
+     "Sete",
+     16
+    ],
+    [
+     "Frontignan",
+     16
+    ],
+    [
+     "Castries",
+     15
+    ],
+    [
+     "Fabregues",
+     14
+    ]
+   ]
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "entreprises": 1099,
+   "qualifications": 2888,
+   "familles": {
+    "isolation": 293,
+    "pac": 286,
+    "fenetres": 195,
+    "ventilation": 129,
+    "gaz": 110,
+    "etudes": 104,
+    "bois": 91,
+    "audit": 88,
+    "solaire": 61
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     293
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     286
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     273
+    ],
+    [
+     "Isolation des combles perdus",
+     201
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     195
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     150
+    ],
+    [
+     "Ventilation mécanique",
+     129
+    ],
+    [
+     "Isolation des planchers bas",
+     114
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     110
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     105
+    ],
+    [
+     "Architecte",
+     104
+    ],
+    [
+     "Fenêtres de toit",
+     96
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     657
+    ],
+    [
+     "Qualitenr",
+     253
+    ],
+    [
+     "Cnoa",
+     104
+    ],
+    [
+     "Opqibi",
+     68
+    ],
+    [
+     "Qualifelec",
+     58
+    ],
+    [
+     "Cerqual",
+     10
+    ],
+    [
+     "Certibat",
+     5
+    ],
+    [
+     "Afnor",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Rennes",
+     130
+    ],
+    [
+     "Saint Malo",
+     35
+    ],
+    [
+     "Vitre",
+     26
+    ],
+    [
+     "Fougeres",
+     20
+    ],
+    [
+     "Le Rheu",
+     19
+    ],
+    [
+     "Vern Sur Seiche",
+     16
+    ],
+    [
+     "La Meziere",
+     15
+    ],
+    [
+     "Cesson Sevigne",
+     14
+    ],
+    [
+     "Liffre",
+     14
+    ],
+    [
+     "Redon",
+     13
+    ]
+   ]
+  },
+  "36": {
+   "nom": "Indre",
+   "entreprises": 218,
+   "qualifications": 659,
+   "familles": {
+    "pac": 83,
+    "fenetres": 66,
+    "isolation": 62,
+    "bois": 36,
+    "ventilation": 23,
+    "gaz": 16,
+    "solaire": 13,
+    "etudes": 4,
+    "audit": 4
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     83
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     83
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     66
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     62
+    ],
+    [
+     "Isolation des combles perdus",
+     49
+    ],
+    [
+     "Poêle ou insert bois",
+     36
+    ],
+    [
+     "Ventilation mécanique",
+     23
+    ],
+    [
+     "Fenêtres de toit",
+     21
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     21
+    ],
+    [
+     "Isolation des planchers bas",
+     20
+    ],
+    [
+     "Chaudière bois",
+     20
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     19
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     127
+    ],
+    [
+     "Qualitenr",
+     79
+    ],
+    [
+     "Qualifelec",
+     13
+    ],
+    [
+     "Opqibi",
+     5
+    ],
+    [
+     "Cnoa",
+     4
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Chateauroux",
+     31
+    ],
+    [
+     "Ardentes",
+     12
+    ],
+    [
+     "Deols",
+     12
+    ],
+    [
+     "Issoudun",
+     9
+    ],
+    [
+     "Chabris",
+     9
+    ],
+    [
+     "Saint Maur",
+     9
+    ],
+    [
+     "Le Blanc",
+     8
+    ],
+    [
+     "Le Poinconnet",
+     8
+    ],
+    [
+     "La Chatre",
+     6
+    ],
+    [
+     "Valencay",
+     5
+    ]
+   ]
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "entreprises": 563,
+   "qualifications": 1280,
+   "familles": {
+    "pac": 169,
+    "isolation": 117,
+    "fenetres": 117,
+    "bois": 42,
+    "ventilation": 41,
+    "gaz": 39,
+    "solaire": 39,
+    "audit": 37,
+    "etudes": 32
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     169
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     169
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     117
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     117
+    ],
+    [
+     "Isolation des combles perdus",
+     67
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     53
+    ],
+    [
+     "Poêle ou insert bois",
+     42
+    ],
+    [
+     "Fenêtres de toit",
+     41
+    ],
+    [
+     "Ventilation mécanique",
+     41
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     39
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     39
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     39
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     329
+    ],
+    [
+     "Qualitenr",
+     175
+    ],
+    [
+     "Cnoa",
+     32
+    ],
+    [
+     "Opqibi",
+     29
+    ],
+    [
+     "Qualifelec",
+     20
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Afnor",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Tours",
+     66
+    ],
+    [
+     "Joue Les Tours",
+     29
+    ],
+    [
+     "Chambray Les Tours",
+     22
+    ],
+    [
+     "Fondettes",
+     13
+    ],
+    [
+     "Esvres",
+     12
+    ],
+    [
+     "Monts",
+     11
+    ],
+    [
+     "La Ville Aux Dames",
+     10
+    ],
+    [
+     "Montlouis Sur Loire",
+     10
+    ],
+    [
+     "Saint Avertin",
+     8
+    ],
+    [
+     "Sorigny",
+     8
+    ]
+   ]
+  },
+  "38": {
+   "nom": "Isère",
+   "entreprises": 1512,
+   "qualifications": 3750,
+   "familles": {
+    "pac": 398,
+    "fenetres": 341,
+    "isolation": 303,
+    "bois": 167,
+    "solaire": 149,
+    "ventilation": 117,
+    "etudes": 88,
+    "audit": 84,
+    "gaz": 73
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     398
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     387
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     341
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     303
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     195
+    ],
+    [
+     "Isolation des combles perdus",
+     191
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     173
+    ],
+    [
+     "Poêle ou insert bois",
+     167
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     149
+    ],
+    [
+     "Fenêtres de toit",
+     137
+    ],
+    [
+     "Ventilation mécanique",
+     117
+    ],
+    [
+     "Chaudière bois",
+     113
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     850
+    ],
+    [
+     "Qualitenr",
+     496
+    ],
+    [
+     "Cnoa",
+     89
+    ],
+    [
+     "Opqibi",
+     72
+    ],
+    [
+     "Qualifelec",
+     53
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Grenoble",
+     87
+    ],
+    [
+     "Bourgoin Jallieu",
+     31
+    ],
+    [
+     "Saint Martin D'Heres",
+     27
+    ],
+    [
+     "Voiron",
+     24
+    ],
+    [
+     "Fontaine",
+     22
+    ],
+    [
+     "Claix",
+     22
+    ],
+    [
+     "Echirolles",
+     21
+    ],
+    [
+     "Eybens",
+     20
+    ],
+    [
+     "Vienne",
+     20
+    ],
+    [
+     "Meylan",
+     18
+    ]
+   ]
+  },
+  "39": {
+   "nom": "Jura",
+   "entreprises": 315,
+   "qualifications": 988,
+   "familles": {
+    "fenetres": 100,
+    "isolation": 93,
+    "pac": 79,
+    "bois": 62,
+    "solaire": 39,
+    "ventilation": 25,
+    "gaz": 18,
+    "audit": 12,
+    "etudes": 9
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     100
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     93
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     79
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     79
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     70
+    ],
+    [
+     "Isolation des combles perdus",
+     65
+    ],
+    [
+     "Poêle ou insert bois",
+     62
+    ],
+    [
+     "Chaudière bois",
+     58
+    ],
+    [
+     "Fenêtres de toit",
+     47
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     46
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     39
+    ],
+    [
+     "Isolation des planchers bas",
+     28
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     196
+    ],
+    [
+     "Qualitenr",
+     106
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Cnoa",
+     9
+    ],
+    [
+     "Qualifelec",
+     5
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Cerqual",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Dole",
+     27
+    ],
+    [
+     "Lons Le Saunier",
+     20
+    ],
+    [
+     "Champagnole",
+     9
+    ],
+    [
+     "Arbois",
+     8
+    ],
+    [
+     "Saint Amour",
+     8
+    ],
+    [
+     "Poligny",
+     7
+    ],
+    [
+     "Tavaux",
+     6
+    ],
+    [
+     "Salins Les Bains",
+     5
+    ],
+    [
+     "Foucherans",
+     5
+    ],
+    [
+     "Perrigny",
+     5
+    ]
+   ]
+  },
+  "40": {
+   "nom": "Landes",
+   "entreprises": 468,
+   "qualifications": 1005,
+   "familles": {
+    "pac": 147,
+    "isolation": 90,
+    "fenetres": 70,
+    "solaire": 62,
+    "bois": 38,
+    "etudes": 37,
+    "ventilation": 34,
+    "audit": 25,
+    "gaz": 24
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     147
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     146
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     90
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     70
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     62
+    ],
+    [
+     "Isolation des combles perdus",
+     59
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     49
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     39
+    ],
+    [
+     "Poêle ou insert bois",
+     38
+    ],
+    [
+     "Architecte",
+     37
+    ],
+    [
+     "Ventilation mécanique",
+     34
+    ],
+    [
+     "Fenêtres de toit",
+     30
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     252
+    ],
+    [
+     "Qualitenr",
+     166
+    ],
+    [
+     "Cnoa",
+     37
+    ],
+    [
+     "Qualifelec",
+     14
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Certibat",
+     4
+    ],
+    [
+     "Afnor",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Mont De Marsan",
+     29
+    ],
+    [
+     "Dax",
+     14
+    ],
+    [
+     "Hagetmau",
+     12
+    ],
+    [
+     "Biscarrosse",
+     12
+    ],
+    [
+     "Ondres",
+     9
+    ],
+    [
+     "Soustons",
+     8
+    ],
+    [
+     "Saint Pierre Du Mont",
+     8
+    ],
+    [
+     "Hinx",
+     8
+    ],
+    [
+     "Narrosse",
+     7
+    ],
+    [
+     "Capbreton",
+     7
+    ]
+   ]
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "entreprises": 349,
+   "qualifications": 931,
+   "familles": {
+    "pac": 99,
+    "fenetres": 85,
+    "isolation": 84,
+    "bois": 44,
+    "ventilation": 39,
+    "solaire": 25,
+    "gaz": 24,
+    "etudes": 16,
+    "audit": 14,
+    "globale": 3
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     99
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     99
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     85
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     84
+    ],
+    [
+     "Isolation des combles perdus",
+     62
+    ],
+    [
+     "Poêle ou insert bois",
+     44
+    ],
+    [
+     "Ventilation mécanique",
+     39
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     33
+    ],
+    [
+     "Fenêtres de toit",
+     31
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     30
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     25
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     24
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     219
+    ],
+    [
+     "Qualitenr",
+     107
+    ],
+    [
+     "Cnoa",
+     16
+    ],
+    [
+     "Qualifelec",
+     14
+    ],
+    [
+     "Opqibi",
+     10
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Blois",
+     31
+    ],
+    [
+     "Vendome",
+     17
+    ],
+    [
+     "Romorantin Lanthenay",
+     16
+    ],
+    [
+     "Saint Gervais La Foret",
+     10
+    ],
+    [
+     "Mer",
+     8
+    ],
+    [
+     "Noyers Sur Cher",
+     8
+    ],
+    [
+     "Vineuil",
+     7
+    ],
+    [
+     "Pruniers En Sologne",
+     6
+    ],
+    [
+     "Salbris",
+     6
+    ],
+    [
+     "Veuzain Sur Loire",
+     6
+    ]
+   ]
+  },
+  "42": {
+   "nom": "Loire",
+   "entreprises": 1030,
+   "qualifications": 2727,
+   "familles": {
+    "fenetres": 247,
+    "isolation": 244,
+    "pac": 238,
+    "bois": 114,
+    "ventilation": 114,
+    "gaz": 101,
+    "solaire": 96,
+    "etudes": 63,
+    "audit": 39
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     247
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     244
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     238
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     230
+    ],
+    [
+     "Isolation des combles perdus",
+     157
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     125
+    ],
+    [
+     "Poêle ou insert bois",
+     114
+    ],
+    [
+     "Isolation des planchers bas",
+     114
+    ],
+    [
+     "Ventilation mécanique",
+     114
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     103
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     101
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     97
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     701
+    ],
+    [
+     "Qualitenr",
+     240
+    ],
+    [
+     "Cnoa",
+     64
+    ],
+    [
+     "Qualifelec",
+     35
+    ],
+    [
+     "Opqibi",
+     29
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Saint Etienne",
+     142
+    ],
+    [
+     "Montbrison",
+     35
+    ],
+    [
+     "Roanne",
+     35
+    ],
+    [
+     "Saint Chamond",
+     29
+    ],
+    [
+     "Andrezieux Boutheon",
+     26
+    ],
+    [
+     "Feurs",
+     18
+    ],
+    [
+     "Riorges",
+     18
+    ],
+    [
+     "Firminy",
+     17
+    ],
+    [
+     "Sorbiers",
+     13
+    ],
+    [
+     "Le Coteau",
+     13
+    ]
+   ]
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "entreprises": 415,
+   "qualifications": 1169,
+   "familles": {
+    "pac": 115,
+    "isolation": 107,
+    "bois": 99,
+    "fenetres": 86,
+    "solaire": 39,
+    "ventilation": 35,
+    "audit": 22,
+    "gaz": 19,
+    "etudes": 16
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     115
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     115
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     107
+    ],
+    [
+     "Poêle ou insert bois",
+     99
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     86
+    ],
+    [
+     "Chaudière bois",
+     80
+    ],
+    [
+     "Isolation des combles perdus",
+     60
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     49
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     44
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     39
+    ],
+    [
+     "Ventilation mécanique",
+     35
+    ],
+    [
+     "Fenêtres de toit",
+     33
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     237
+    ],
+    [
+     "Qualitenr",
+     151
+    ],
+    [
+     "Cnoa",
+     16
+    ],
+    [
+     "Opqibi",
+     12
+    ],
+    [
+     "Qualifelec",
+     12
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Brives Charensac",
+     21
+    ],
+    [
+     "Le Puy En Velay",
+     19
+    ],
+    [
+     "Tence",
+     16
+    ],
+    [
+     "Yssingeaux",
+     15
+    ],
+    [
+     "Brioude",
+     12
+    ],
+    [
+     "Bas En Basset",
+     9
+    ],
+    [
+     "Sainte Sigolene",
+     9
+    ],
+    [
+     "Lantriac",
+     8
+    ],
+    [
+     "Langeac",
+     7
+    ],
+    [
+     "Saugues",
+     7
+    ]
+   ]
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "entreprises": 1414,
+   "qualifications": 3901,
+   "familles": {
+    "pac": 327,
+    "isolation": 311,
+    "fenetres": 272,
+    "etudes": 180,
+    "ventilation": 147,
+    "audit": 140,
+    "gaz": 108,
+    "bois": 107,
+    "solaire": 96
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     327
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     323
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     311
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     272
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     237
+    ],
+    [
+     "Isolation des combles perdus",
+     233
+    ],
+    [
+     "Architecte",
+     180
+    ],
+    [
+     "Ventilation mécanique",
+     147
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     140
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     108
+    ],
+    [
+     "Poêle ou insert bois",
+     107
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     105
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     724
+    ],
+    [
+     "Qualitenr",
+     395
+    ],
+    [
+     "Cnoa",
+     182
+    ],
+    [
+     "Opqibi",
+     115
+    ],
+    [
+     "Qualifelec",
+     55
+    ],
+    [
+     "Cerqual",
+     14
+    ],
+    [
+     "Afnor",
+     4
+    ],
+    [
+     "Certibat",
+     3
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Nantes",
+     166
+    ],
+    [
+     "Saint Herblain",
+     78
+    ],
+    [
+     "Saint Nazaire",
+     45
+    ],
+    [
+     "Reze",
+     34
+    ],
+    [
+     "Guerande",
+     29
+    ],
+    [
+     "Carquefou",
+     28
+    ],
+    [
+     "Orvault",
+     27
+    ],
+    [
+     "Vertou",
+     27
+    ],
+    [
+     "Les Sorinieres",
+     22
+    ],
+    [
+     "Coueron",
+     20
+    ]
+   ]
+  },
+  "45": {
+   "nom": "Loiret",
+   "entreprises": 622,
+   "qualifications": 1532,
+   "familles": {
+    "pac": 177,
+    "fenetres": 165,
+    "isolation": 138,
+    "bois": 69,
+    "ventilation": 54,
+    "gaz": 46,
+    "solaire": 40,
+    "audit": 31,
+    "etudes": 24
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     177
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     176
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     165
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     138
+    ],
+    [
+     "Isolation des combles perdus",
+     90
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     79
+    ],
+    [
+     "Poêle ou insert bois",
+     69
+    ],
+    [
+     "Ventilation mécanique",
+     54
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     49
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     46
+    ],
+    [
+     "Fenêtres de toit",
+     44
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     40
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     360
+    ],
+    [
+     "Qualitenr",
+     208
+    ],
+    [
+     "Opqibi",
+     31
+    ],
+    [
+     "Cnoa",
+     25
+    ],
+    [
+     "Qualifelec",
+     25
+    ],
+    [
+     "Cerqual",
+     8
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Orleans",
+     70
+    ],
+    [
+     "Ingre",
+     24
+    ],
+    [
+     "Olivet",
+     19
+    ],
+    [
+     "Saint Jean De La Ruelle",
+     16
+    ],
+    [
+     "Villemandeur",
+     15
+    ],
+    [
+     "Saran",
+     15
+    ],
+    [
+     "Saint Jean De Braye",
+     11
+    ],
+    [
+     "Fleury Les Aubrais",
+     10
+    ],
+    [
+     "Chaingy",
+     9
+    ],
+    [
+     "Pannes",
+     8
+    ]
+   ]
+  },
+  "46": {
+   "nom": "Lot",
+   "entreprises": 233,
+   "qualifications": 609,
+   "familles": {
+    "pac": 75,
+    "isolation": 62,
+    "fenetres": 45,
+    "bois": 31,
+    "ventilation": 28,
+    "solaire": 22,
+    "gaz": 15,
+    "etudes": 13,
+    "audit": 10
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     75
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     74
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     62
+    ],
+    [
+     "Isolation des combles perdus",
+     51
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     45
+    ],
+    [
+     "Isolation des planchers bas",
+     36
+    ],
+    [
+     "Poêle ou insert bois",
+     31
+    ],
+    [
+     "Ventilation mécanique",
+     28
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     23
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     22
+    ],
+    [
+     "Chaudière bois",
+     20
+    ],
+    [
+     "Fenêtres de toit",
+     18
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     109
+    ],
+    [
+     "Qualitenr",
+     103
+    ],
+    [
+     "Cnoa",
+     13
+    ],
+    [
+     "Opqibi",
+     8
+    ],
+    [
+     "Qualifelec",
+     3
+    ],
+    [
+     "Cerqual",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Cahors",
+     23
+    ],
+    [
+     "Figeac",
+     15
+    ],
+    [
+     "Gourdon",
+     7
+    ],
+    [
+     "Lacapelle Marival",
+     7
+    ],
+    [
+     "Souillac",
+     6
+    ],
+    [
+     "Pradines",
+     5
+    ],
+    [
+     "Bretenoux",
+     4
+    ],
+    [
+     "Rignac",
+     4
+    ],
+    [
+     "Gramat",
+     4
+    ],
+    [
+     "Biars Sur Cere",
+     3
+    ]
+   ]
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "entreprises": 405,
+   "qualifications": 978,
+   "familles": {
+    "pac": 136,
+    "isolation": 79,
+    "fenetres": 77,
+    "solaire": 60,
+    "bois": 53,
+    "ventilation": 48,
+    "gaz": 33,
+    "etudes": 24,
+    "audit": 16
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     136
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     136
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     79
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     77
+    ],
+    [
+     "Isolation des combles perdus",
+     63
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     60
+    ],
+    [
+     "Poêle ou insert bois",
+     53
+    ],
+    [
+     "Ventilation mécanique",
+     48
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     33
+    ],
+    [
+     "Chaudière bois",
+     28
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     28
+    ],
+    [
+     "Architecte",
+     24
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     231
+    ],
+    [
+     "Qualitenr",
+     144
+    ],
+    [
+     "Cnoa",
+     24
+    ],
+    [
+     "Qualifelec",
+     20
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Marmande",
+     30
+    ],
+    [
+     "Villeneuve Sur Lot",
+     23
+    ],
+    [
+     "Agen",
+     17
+    ],
+    [
+     "Boe",
+     13
+    ],
+    [
+     "Tonneins",
+     9
+    ],
+    [
+     "Nerac",
+     9
+    ],
+    [
+     "Castillonnes",
+     8
+    ],
+    [
+     "Le Passage",
+     8
+    ],
+    [
+     "Casteljaloux",
+     7
+    ],
+    [
+     "Bias",
+     6
+    ]
+   ]
+  },
+  "48": {
+   "nom": "Lozère",
+   "entreprises": 131,
+   "qualifications": 332,
+   "familles": {
+    "isolation": 37,
+    "bois": 27,
+    "pac": 27,
+    "fenetres": 24,
+    "ventilation": 14,
+    "audit": 7,
+    "gaz": 7,
+    "solaire": 6,
+    "etudes": 6
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     37
+    ],
+    [
+     "Poêle ou insert bois",
+     27
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     27
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     27
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     24
+    ],
+    [
+     "Chaudière bois",
+     22
+    ],
+    [
+     "Isolation des combles perdus",
+     19
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     16
+    ],
+    [
+     "Isolation des planchers bas",
+     16
+    ],
+    [
+     "Ventilation mécanique",
+     14
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     13
+    ],
+    [
+     "Fenêtres de toit",
+     11
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     79
+    ],
+    [
+     "Qualitenr",
+     36
+    ],
+    [
+     "Qualifelec",
+     9
+    ],
+    [
+     "Cnoa",
+     8
+    ],
+    [
+     "Opqibi",
+     3
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Mende",
+     31
+    ],
+    [
+     "Saint Chely D'Apcher",
+     8
+    ],
+    [
+     "Langogne",
+     6
+    ],
+    [
+     "Peyre En Aubrac",
+     6
+    ],
+    [
+     "Chanac",
+     5
+    ],
+    [
+     "Bourgs Sur Colagne",
+     4
+    ],
+    [
+     "Marvejols",
+     4
+    ],
+    [
+     "Ispagnac",
+     4
+    ],
+    [
+     "Florac Trois Rivieres",
+     3
+    ],
+    [
+     "Banassac Canilhac",
+     3
+    ]
+   ]
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "entreprises": 1036,
+   "qualifications": 2883,
+   "familles": {
+    "pac": 303,
+    "isolation": 285,
+    "fenetres": 262,
+    "ventilation": 135,
+    "bois": 111,
+    "solaire": 97,
+    "gaz": 87,
+    "audit": 35,
+    "etudes": 31
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     303
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     302
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     285
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     262
+    ],
+    [
+     "Isolation des combles perdus",
+     203
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     197
+    ],
+    [
+     "Ventilation mécanique",
+     135
+    ],
+    [
+     "Poêle ou insert bois",
+     111
+    ],
+    [
+     "Fenêtres de toit",
+     101
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     97
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     90
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     87
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     682
+    ],
+    [
+     "Qualitenr",
+     332
+    ],
+    [
+     "Qualifelec",
+     32
+    ],
+    [
+     "Opqibi",
+     31
+    ],
+    [
+     "Cnoa",
+     31
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Certibat",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Cholet",
+     58
+    ],
+    [
+     "Angers",
+     54
+    ],
+    [
+     "Chemille En Anjou",
+     51
+    ],
+    [
+     "Beaupreau En Mauges",
+     44
+    ],
+    [
+     "Sevremoine",
+     38
+    ],
+    [
+     "Mauges Sur Loire",
+     28
+    ],
+    [
+     "Brissac Loire Aubance",
+     26
+    ],
+    [
+     "Oree D'Anjou",
+     19
+    ],
+    [
+     "Les Ponts De Ce",
+     18
+    ],
+    [
+     "Beaucouze",
+     18
+    ]
+   ]
+  },
+  "50": {
+   "nom": "Manche",
+   "entreprises": 569,
+   "qualifications": 2190,
+   "familles": {
+    "fenetres": 224,
+    "isolation": 204,
+    "pac": 152,
+    "ventilation": 110,
+    "bois": 69,
+    "gaz": 52,
+    "etudes": 25,
+    "solaire": 20,
+    "audit": 19,
+    "globale": 5
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     224
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     204
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     164
+    ],
+    [
+     "Isolation des combles perdus",
+     162
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     152
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     150
+    ],
+    [
+     "Ventilation mécanique",
+     110
+    ],
+    [
+     "Fenêtres de toit",
+     74
+    ],
+    [
+     "Isolation des planchers bas",
+     74
+    ],
+    [
+     "Poêle ou insert bois",
+     69
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     63
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     55
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     394
+    ],
+    [
+     "Qualitenr",
+     151
+    ],
+    [
+     "Cnoa",
+     25
+    ],
+    [
+     "Qualifelec",
+     19
+    ],
+    [
+     "Opqibi",
+     14
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Cherbourg En Cotentin",
+     40
+    ],
+    [
+     "Saint Lo",
+     20
+    ],
+    [
+     "Coutances",
+     13
+    ],
+    [
+     "Granville",
+     13
+    ],
+    [
+     "Saint Hilaire Du Harcouet",
+     12
+    ],
+    [
+     "Carentan Les Marais",
+     11
+    ],
+    [
+     "Valognes",
+     10
+    ],
+    [
+     "Agneaux",
+     10
+    ],
+    [
+     "La Haye",
+     9
+    ],
+    [
+     "Saint Pair Sur Mer",
+     9
+    ]
+   ]
+  },
+  "51": {
+   "nom": "Marne",
+   "entreprises": 502,
+   "qualifications": 1347,
+   "familles": {
+    "fenetres": 122,
+    "isolation": 116,
+    "pac": 115,
+    "ventilation": 53,
+    "gaz": 42,
+    "bois": 40,
+    "solaire": 33,
+    "audit": 30,
+    "etudes": 20
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     122
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     116
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     115
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     114
+    ],
+    [
+     "Isolation des combles perdus",
+     91
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     90
+    ],
+    [
+     "Fenêtres de toit",
+     59
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     55
+    ],
+    [
+     "Ventilation mécanique",
+     53
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     46
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     42
+    ],
+    [
+     "Poêle ou insert bois",
+     40
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     322
+    ],
+    [
+     "Qualitenr",
+     118
+    ],
+    [
+     "Opqibi",
+     39
+    ],
+    [
+     "Qualifelec",
+     26
+    ],
+    [
+     "Cnoa",
+     20
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Reims",
+     103
+    ],
+    [
+     "Chalons En Champagne",
+     24
+    ],
+    [
+     "Cormontreuil",
+     23
+    ],
+    [
+     "Saint Martin Sur Le Pre",
+     16
+    ],
+    [
+     "Betheny",
+     13
+    ],
+    [
+     "Witry Les Reims",
+     13
+    ],
+    [
+     "Bezannes",
+     11
+    ],
+    [
+     "Epernay",
+     11
+    ],
+    [
+     "Tinqueux",
+     10
+    ],
+    [
+     "Cernay Les Reims",
+     10
+    ]
+   ]
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "entreprises": 218,
+   "qualifications": 682,
+   "familles": {
+    "isolation": 60,
+    "pac": 58,
+    "fenetres": 57,
+    "bois": 54,
+    "ventilation": 33,
+    "gaz": 19,
+    "solaire": 15,
+    "audit": 5,
+    "etudes": 2
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     60
+    ],
+    [
+     "Isolation des combles perdus",
+     58
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     58
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     57
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     57
+    ],
+    [
+     "Poêle ou insert bois",
+     54
+    ],
+    [
+     "Chaudière bois",
+     48
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     39
+    ],
+    [
+     "Ventilation mécanique",
+     33
+    ],
+    [
+     "Isolation des planchers bas",
+     30
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     19
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     17
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     142
+    ],
+    [
+     "Qualitenr",
+     74
+    ],
+    [
+     "Qualifelec",
+     7
+    ],
+    [
+     "Opqibi",
+     3
+    ],
+    [
+     "Cnoa",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Chaumont",
+     22
+    ],
+    [
+     "Saint Dizier",
+     16
+    ],
+    [
+     "Langres",
+     8
+    ],
+    [
+     "Nogent",
+     8
+    ],
+    [
+     "Andelot Blancheville",
+     5
+    ],
+    [
+     "La Porte Du Der",
+     4
+    ],
+    [
+     "Fayl Billot",
+     4
+    ],
+    [
+     "Wassy",
+     4
+    ],
+    [
+     "Bourbonne Les Bains",
+     4
+    ],
+    [
+     "Chalindrey",
+     3
+    ]
+   ]
+  },
+  "53": {
+   "nom": "Mayenne",
+   "entreprises": 408,
+   "qualifications": 1549,
+   "familles": {
+    "isolation": 135,
+    "pac": 118,
+    "fenetres": 110,
+    "ventilation": 96,
+    "gaz": 59,
+    "bois": 58,
+    "solaire": 31,
+    "audit": 6,
+    "etudes": 6
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     135
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     118
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     117
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     110
+    ],
+    [
+     "Isolation des combles perdus",
+     105
+    ],
+    [
+     "Ventilation mécanique",
+     96
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     87
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     64
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     59
+    ],
+    [
+     "Poêle ou insert bois",
+     58
+    ],
+    [
+     "Isolation des planchers bas",
+     58
+    ],
+    [
+     "Fenêtres de toit",
+     57
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     316
+    ],
+    [
+     "Qualitenr",
+     119
+    ],
+    [
+     "Qualifelec",
+     13
+    ],
+    [
+     "Opqibi",
+     6
+    ],
+    [
+     "Cnoa",
+     6
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Non renseigné",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Laval",
+     40
+    ],
+    [
+     "Chateau Gontier Sur Mayenne",
+     24
+    ],
+    [
+     "Saint Berthevin",
+     21
+    ],
+    [
+     "Mayenne",
+     18
+    ],
+    [
+     "Evron",
+     16
+    ],
+    [
+     "Change",
+     16
+    ],
+    [
+     "Craon",
+     10
+    ],
+    [
+     "Montsurs",
+     9
+    ],
+    [
+     "Cosse Le Vivien",
+     9
+    ],
+    [
+     "Bonchamp Les Laval",
+     8
+    ]
+   ]
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "entreprises": 692,
+   "qualifications": 1731,
+   "familles": {
+    "pac": 190,
+    "isolation": 161,
+    "fenetres": 131,
+    "gaz": 79,
+    "ventilation": 72,
+    "bois": 71,
+    "solaire": 51,
+    "audit": 42,
+    "etudes": 36
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     190
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     190
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     161
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     131
+    ],
+    [
+     "Isolation des combles perdus",
+     119
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     105
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     79
+    ],
+    [
+     "Ventilation mécanique",
+     72
+    ],
+    [
+     "Poêle ou insert bois",
+     71
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     70
+    ],
+    [
+     "Isolation des planchers bas",
+     66
+    ],
+    [
+     "Fenêtres de toit",
+     60
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     448
+    ],
+    [
+     "Qualitenr",
+     158
+    ],
+    [
+     "Opqibi",
+     42
+    ],
+    [
+     "Cnoa",
+     36
+    ],
+    [
+     "Qualifelec",
+     26
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Nancy",
+     55
+    ],
+    [
+     "Heillecourt",
+     23
+    ],
+    [
+     "Toul",
+     22
+    ],
+    [
+     "Ludres",
+     21
+    ],
+    [
+     "Maxeville",
+     16
+    ],
+    [
+     "Luneville",
+     13
+    ],
+    [
+     "Vandoeuvre Les Nancy",
+     13
+    ],
+    [
+     "Neuves Maisons",
+     12
+    ],
+    [
+     "Pulnoy",
+     12
+    ],
+    [
+     "Seichamps",
+     12
+    ]
+   ]
+  },
+  "55": {
+   "nom": "Meuse",
+   "entreprises": 220,
+   "qualifications": 655,
+   "familles": {
+    "isolation": 70,
+    "pac": 68,
+    "bois": 53,
+    "fenetres": 52,
+    "ventilation": 27,
+    "gaz": 18,
+    "solaire": 18,
+    "etudes": 5,
+    "audit": 3
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     70
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     68
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     67
+    ],
+    [
+     "Isolation des combles perdus",
+     56
+    ],
+    [
+     "Poêle ou insert bois",
+     53
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     52
+    ],
+    [
+     "Chaudière bois",
+     43
+    ],
+    [
+     "Isolation des planchers bas",
+     28
+    ],
+    [
+     "Ventilation mécanique",
+     27
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     25
+    ],
+    [
+     "Fenêtres de toit",
+     23
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     18
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     144
+    ],
+    [
+     "Qualitenr",
+     77
+    ],
+    [
+     "Qualifelec",
+     8
+    ],
+    [
+     "Cnoa",
+     5
+    ],
+    [
+     "Opqibi",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Verdun",
+     12
+    ],
+    [
+     "Thierville Sur Meuse",
+     11
+    ],
+    [
+     "Bar Le Duc",
+     10
+    ],
+    [
+     "Commercy",
+     9
+    ],
+    [
+     "Belleville Sur Meuse",
+     5
+    ],
+    [
+     "Vaucouleurs",
+     4
+    ],
+    [
+     "Ancemont",
+     4
+    ],
+    [
+     "Vigneulles Les Hattonchatel",
+     4
+    ],
+    [
+     "Savonnieres Devant Bar",
+     4
+    ],
+    [
+     "Fains Veel",
+     3
+    ]
+   ]
+  },
+  "56": {
+   "nom": "Morbihan",
+   "entreprises": 937,
+   "qualifications": 2372,
+   "familles": {
+    "pac": 266,
+    "isolation": 241,
+    "fenetres": 225,
+    "ventilation": 94,
+    "bois": 85,
+    "gaz": 80,
+    "etudes": 68,
+    "audit": 51,
+    "solaire": 39
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     266
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     255
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     241
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     225
+    ],
+    [
+     "Isolation des combles perdus",
+     160
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     134
+    ],
+    [
+     "Isolation des planchers bas",
+     95
+    ],
+    [
+     "Ventilation mécanique",
+     94
+    ],
+    [
+     "Poêle ou insert bois",
+     85
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     80
+    ],
+    [
+     "Fenêtres de toit",
+     74
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     70
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     587
+    ],
+    [
+     "Qualitenr",
+     253
+    ],
+    [
+     "Cnoa",
+     68
+    ],
+    [
+     "Opqibi",
+     32
+    ],
+    [
+     "Qualifelec",
+     27
+    ],
+    [
+     "Cerqual",
+     6
+    ]
+   ],
+   "communes": [
+    [
+     "Lorient",
+     54
+    ],
+    [
+     "Vannes",
+     45
+    ],
+    [
+     "Caudan",
+     31
+    ],
+    [
+     "Lanester",
+     21
+    ],
+    [
+     "Auray",
+     19
+    ],
+    [
+     "Ploemeur",
+     18
+    ],
+    [
+     "Pontivy",
+     18
+    ],
+    [
+     "Ploeren",
+     17
+    ],
+    [
+     "Plescop",
+     16
+    ],
+    [
+     "Hennebont",
+     16
+    ]
+   ]
+  },
+  "57": {
+   "nom": "Moselle",
+   "entreprises": 822,
+   "qualifications": 2103,
+   "familles": {
+    "pac": 231,
+    "isolation": 197,
+    "fenetres": 124,
+    "gaz": 123,
+    "ventilation": 98,
+    "bois": 93,
+    "solaire": 59,
+    "etudes": 29,
+    "audit": 22
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     231
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     229
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     197
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     162
+    ],
+    [
+     "Isolation des combles perdus",
+     140
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     124
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     123
+    ],
+    [
+     "Ventilation mécanique",
+     98
+    ],
+    [
+     "Poêle ou insert bois",
+     93
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     93
+    ],
+    [
+     "Fenêtres de toit",
+     66
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     66
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     549
+    ],
+    [
+     "Qualitenr",
+     247
+    ],
+    [
+     "Cnoa",
+     29
+    ],
+    [
+     "Qualifelec",
+     21
+    ],
+    [
+     "Opqibi",
+     18
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Certibat",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Metz",
+     70
+    ],
+    [
+     "Marly",
+     29
+    ],
+    [
+     "Sarreguemines",
+     28
+    ],
+    [
+     "Thionville",
+     25
+    ],
+    [
+     "Forbach",
+     17
+    ],
+    [
+     "Woippy",
+     17
+    ],
+    [
+     "Sarrebourg",
+     16
+    ],
+    [
+     "Yutz",
+     13
+    ],
+    [
+     "Augny",
+     13
+    ],
+    [
+     "Creutzwald",
+     10
+    ]
+   ]
+  },
+  "58": {
+   "nom": "Nièvre",
+   "entreprises": 201,
+   "qualifications": 568,
+   "familles": {
+    "fenetres": 70,
+    "isolation": 65,
+    "pac": 58,
+    "bois": 31,
+    "ventilation": 23,
+    "gaz": 16,
+    "solaire": 10,
+    "audit": 4,
+    "etudes": 4
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     70
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     65
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     58
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     57
+    ],
+    [
+     "Isolation des combles perdus",
+     49
+    ],
+    [
+     "Poêle ou insert bois",
+     31
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     26
+    ],
+    [
+     "Fenêtres de toit",
+     24
+    ],
+    [
+     "Ventilation mécanique",
+     23
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     20
+    ],
+    [
+     "Chaudière bois",
+     20
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     16
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     145
+    ],
+    [
+     "Qualitenr",
+     55
+    ],
+    [
+     "Cnoa",
+     4
+    ],
+    [
+     "Qualifelec",
+     4
+    ],
+    [
+     "Opqibi",
+     3
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Nevers",
+     26
+    ],
+    [
+     "Varennes Vauzelles",
+     24
+    ],
+    [
+     "Cosne Cours Sur Loire",
+     13
+    ],
+    [
+     "Marzy",
+     8
+    ],
+    [
+     "Saint Eloi",
+     8
+    ],
+    [
+     "Clamecy",
+     7
+    ],
+    [
+     "Decize",
+     5
+    ],
+    [
+     "Luzy",
+     4
+    ],
+    [
+     "Fourchambault",
+     4
+    ],
+    [
+     "Urzy",
+     4
+    ]
+   ]
+  },
+  "59": {
+   "nom": "Nord",
+   "entreprises": 1649,
+   "qualifications": 5570,
+   "familles": {
+    "isolation": 526,
+    "fenetres": 452,
+    "pac": 385,
+    "gaz": 226,
+    "ventilation": 220,
+    "bois": 155,
+    "audit": 119,
+    "etudes": 102,
+    "solaire": 86
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     526
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     452
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     385
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     383
+    ],
+    [
+     "Isolation des combles perdus",
+     354
+    ],
+    [
+     "Fenêtres de toit",
+     307
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     297
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     269
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     226
+    ],
+    [
+     "Ventilation mécanique",
+     220
+    ],
+    [
+     "Poêle ou insert bois",
+     155
+    ],
+    [
+     "Isolation des planchers bas",
+     142
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     1083
+    ],
+    [
+     "Qualitenr",
+     375
+    ],
+    [
+     "Cnoa",
+     105
+    ],
+    [
+     "Opqibi",
+     97
+    ],
+    [
+     "Qualifelec",
+     81
+    ],
+    [
+     "Cerqual",
+     11
+    ],
+    [
+     "Afnor",
+     5
+    ],
+    [
+     "Certibat",
+     4
+    ]
+   ],
+   "communes": [
+    [
+     "Lille",
+     124
+    ],
+    [
+     "Roubaix",
+     50
+    ],
+    [
+     "Tourcoing",
+     43
+    ],
+    [
+     "Cambrai",
+     33
+    ],
+    [
+     "Dunkerque",
+     30
+    ],
+    [
+     "Marcq En Baroeul",
+     21
+    ],
+    [
+     "Seclin",
+     20
+    ],
+    [
+     "Hazebrouck",
+     18
+    ],
+    [
+     "Wattrelos",
+     17
+    ],
+    [
+     "Villeneuve D Ascq",
+     16
+    ]
+   ]
+  },
+  "60": {
+   "nom": "Oise",
+   "entreprises": 487,
+   "qualifications": 1157,
+   "familles": {
+    "pac": 127,
+    "fenetres": 126,
+    "isolation": 124,
+    "bois": 48,
+    "ventilation": 42,
+    "gaz": 36,
+    "solaire": 24,
+    "etudes": 22,
+    "audit": 13,
+    "globale": 9
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     127
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     126
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     125
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     124
+    ],
+    [
+     "Fenêtres de toit",
+     69
+    ],
+    [
+     "Isolation des combles perdus",
+     60
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     55
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     53
+    ],
+    [
+     "Poêle ou insert bois",
+     48
+    ],
+    [
+     "Ventilation mécanique",
+     42
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     36
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     24
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     298
+    ],
+    [
+     "Qualitenr",
+     140
+    ],
+    [
+     "Qualifelec",
+     25
+    ],
+    [
+     "Cnoa",
+     22
+    ],
+    [
+     "Opqibi",
+     12
+    ],
+    [
+     "Cerqual",
+     6
+    ],
+    [
+     "Certibat",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Beauvais",
+     38
+    ],
+    [
+     "Compiegne",
+     16
+    ],
+    [
+     "Crepy En Valois",
+     13
+    ],
+    [
+     "Creil",
+     10
+    ],
+    [
+     "Noyon",
+     9
+    ],
+    [
+     "Bornel",
+     8
+    ],
+    [
+     "Montataire",
+     8
+    ],
+    [
+     "Chambly",
+     8
+    ],
+    [
+     "Thourotte",
+     7
+    ],
+    [
+     "Senlis",
+     7
+    ]
+   ]
+  },
+  "61": {
+   "nom": "Orne",
+   "entreprises": 379,
+   "qualifications": 1294,
+   "familles": {
+    "isolation": 141,
+    "fenetres": 131,
+    "pac": 107,
+    "ventilation": 59,
+    "bois": 54,
+    "gaz": 25,
+    "solaire": 19,
+    "etudes": 9,
+    "audit": 8
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     141
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     131
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     107
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     106
+    ],
+    [
+     "Isolation des combles perdus",
+     104
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     83
+    ],
+    [
+     "Ventilation mécanique",
+     59
+    ],
+    [
+     "Poêle ou insert bois",
+     54
+    ],
+    [
+     "Isolation des planchers bas",
+     52
+    ],
+    [
+     "Fenêtres de toit",
+     43
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     40
+    ],
+    [
+     "Chaudière bois",
+     39
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     263
+    ],
+    [
+     "Qualitenr",
+     106
+    ],
+    [
+     "Qualifelec",
+     12
+    ],
+    [
+     "Cnoa",
+     9
+    ],
+    [
+     "Opqibi",
+     6
+    ],
+    [
+     "Cerqual",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Alencon",
+     25
+    ],
+    [
+     "Flers",
+     19
+    ],
+    [
+     "Sees",
+     9
+    ],
+    [
+     "Argentan",
+     8
+    ],
+    [
+     "Saint Georges Des Groseillers",
+     6
+    ],
+    [
+     "La Ferte Mace",
+     6
+    ],
+    [
+     "Gouffern En Auge",
+     6
+    ],
+    [
+     "Les Monts D'Andaine",
+     5
+    ],
+    [
+     "Ceauce",
+     5
+    ],
+    [
+     "Briouze",
+     5
+    ]
+   ]
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "entreprises": 1156,
+   "qualifications": 3962,
+   "familles": {
+    "isolation": 423,
+    "fenetres": 356,
+    "pac": 276,
+    "ventilation": 151,
+    "bois": 129,
+    "gaz": 119,
+    "solaire": 78,
+    "audit": 31,
+    "etudes": 26,
+    "globale": 7
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     423
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     356
+    ],
+    [
+     "Isolation des combles perdus",
+     329
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     287
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     276
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     275
+    ],
+    [
+     "Fenêtres de toit",
+     217
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     193
+    ],
+    [
+     "Ventilation mécanique",
+     151
+    ],
+    [
+     "Poêle ou insert bois",
+     129
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     119
+    ],
+    [
+     "Isolation des planchers bas",
+     107
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     800
+    ],
+    [
+     "Qualitenr",
+     295
+    ],
+    [
+     "Qualifelec",
+     75
+    ],
+    [
+     "Opqibi",
+     27
+    ],
+    [
+     "Cnoa",
+     26
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Lne",
+     1
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Calais",
+     36
+    ],
+    [
+     "Lens",
+     23
+    ],
+    [
+     "Arras",
+     21
+    ],
+    [
+     "Lievin",
+     18
+    ],
+    [
+     "Bully Les Mines",
+     16
+    ],
+    [
+     "Bethune",
+     15
+    ],
+    [
+     "Courrieres",
+     13
+    ],
+    [
+     "Beaurains",
+     12
+    ],
+    [
+     "Lillers",
+     12
+    ],
+    [
+     "Boulogne Sur Mer",
+     12
+    ]
+   ]
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "entreprises": 767,
+   "qualifications": 1891,
+   "familles": {
+    "isolation": 182,
+    "pac": 182,
+    "fenetres": 172,
+    "bois": 94,
+    "ventilation": 78,
+    "solaire": 58,
+    "gaz": 57,
+    "etudes": 49,
+    "audit": 44
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     182
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     182
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     182
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     172
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     101
+    ],
+    [
+     "Poêle ou insert bois",
+     94
+    ],
+    [
+     "Isolation des combles perdus",
+     82
+    ],
+    [
+     "Ventilation mécanique",
+     78
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     77
+    ],
+    [
+     "Chaudière bois",
+     71
+    ],
+    [
+     "Fenêtres de toit",
+     61
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     58
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     469
+    ],
+    [
+     "Qualitenr",
+     215
+    ],
+    [
+     "Cnoa",
+     52
+    ],
+    [
+     "Qualifelec",
+     32
+    ],
+    [
+     "Opqibi",
+     26
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Clermont Ferrand",
+     105
+    ],
+    [
+     "Issoire",
+     28
+    ],
+    [
+     "Cournon D'Auvergne",
+     24
+    ],
+    [
+     "Lempdes",
+     18
+    ],
+    [
+     "Thiers",
+     16
+    ],
+    [
+     "Aubiere",
+     15
+    ],
+    [
+     "Beaumont",
+     14
+    ],
+    [
+     "Gerzat",
+     14
+    ],
+    [
+     "Lezoux",
+     14
+    ],
+    [
+     "Pont Du Chateau",
+     13
+    ]
+   ]
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "entreprises": 795,
+   "qualifications": 1806,
+   "familles": {
+    "pac": 189,
+    "isolation": 144,
+    "fenetres": 139,
+    "solaire": 84,
+    "etudes": 80,
+    "ventilation": 78,
+    "audit": 75,
+    "bois": 66,
+    "gaz": 55
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     189
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     185
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     144
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     139
+    ],
+    [
+     "Isolation des combles perdus",
+     114
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     84
+    ],
+    [
+     "Architecte",
+     80
+    ],
+    [
+     "Ventilation mécanique",
+     78
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     75
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     68
+    ],
+    [
+     "Poêle ou insert bois",
+     66
+    ],
+    [
+     "Fenêtres de toit",
+     59
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     444
+    ],
+    [
+     "Qualitenr",
+     190
+    ],
+    [
+     "Cnoa",
+     81
+    ],
+    [
+     "Opqibi",
+     58
+    ],
+    [
+     "Qualifelec",
+     46
+    ],
+    [
+     "Certibat",
+     3
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Pau",
+     60
+    ],
+    [
+     "Anglet",
+     49
+    ],
+    [
+     "Bayonne",
+     34
+    ],
+    [
+     "Lons",
+     27
+    ],
+    [
+     "Biarritz",
+     22
+    ],
+    [
+     "Urrugne",
+     15
+    ],
+    [
+     "Morlaas",
+     14
+    ],
+    [
+     "Serres Castet",
+     12
+    ],
+    [
+     "Hasparren",
+     12
+    ],
+    [
+     "Ustaritz",
+     12
+    ]
+   ]
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "entreprises": 279,
+   "qualifications": 621,
+   "familles": {
+    "pac": 66,
+    "isolation": 65,
+    "fenetres": 64,
+    "ventilation": 37,
+    "solaire": 28,
+    "gaz": 24,
+    "bois": 23,
+    "etudes": 18,
+    "audit": 17
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     66
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     65
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     65
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     64
+    ],
+    [
+     "Isolation des combles perdus",
+     46
+    ],
+    [
+     "Ventilation mécanique",
+     37
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     28
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     25
+    ],
+    [
+     "Isolation des planchers bas",
+     25
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     24
+    ],
+    [
+     "Poêle ou insert bois",
+     23
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     20
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     169
+    ],
+    [
+     "Qualitenr",
+     79
+    ],
+    [
+     "Cnoa",
+     18
+    ],
+    [
+     "Qualifelec",
+     13
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Cerqual",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Tarbes",
+     35
+    ],
+    [
+     "Lourdes",
+     21
+    ],
+    [
+     "Bagneres De Bigorre",
+     16
+    ],
+    [
+     "Ibos",
+     12
+    ],
+    [
+     "Semeac",
+     12
+    ],
+    [
+     "Lannemezan",
+     7
+    ],
+    [
+     "Vic En Bigorre",
+     7
+    ],
+    [
+     "Aureilhan",
+     6
+    ],
+    [
+     "Odos",
+     5
+    ],
+    [
+     "Bazet",
+     4
+    ]
+   ]
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "entreprises": 387,
+   "qualifications": 858,
+   "familles": {
+    "pac": 104,
+    "solaire": 94,
+    "fenetres": 84,
+    "isolation": 62,
+    "ventilation": 36,
+    "bois": 28,
+    "gaz": 22,
+    "etudes": 17,
+    "audit": 15
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     104
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     104
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     94
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     84
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     62
+    ],
+    [
+     "Isolation des combles perdus",
+     46
+    ],
+    [
+     "Ventilation mécanique",
+     36
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     33
+    ],
+    [
+     "Poêle ou insert bois",
+     28
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     28
+    ],
+    [
+     "Fenêtres de toit",
+     27
+    ],
+    [
+     "Isolation des planchers bas",
+     24
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     203
+    ],
+    [
+     "Qualitenr",
+     159
+    ],
+    [
+     "Qualifelec",
+     19
+    ],
+    [
+     "Cnoa",
+     17
+    ],
+    [
+     "Opqibi",
+     14
+    ]
+   ],
+   "communes": [
+    [
+     "Perpignan",
+     92
+    ],
+    [
+     "Cabestany",
+     15
+    ],
+    [
+     "Saint Esteve",
+     15
+    ],
+    [
+     "Toulouges",
+     14
+    ],
+    [
+     "Argeles Sur Mer",
+     14
+    ],
+    [
+     "Rivesaltes",
+     12
+    ],
+    [
+     "Canet En Roussillon",
+     10
+    ],
+    [
+     "Pia",
+     9
+    ],
+    [
+     "Ceret",
+     9
+    ],
+    [
+     "Elne",
+     9
+    ]
+   ]
+  },
+  "67": {
+   "nom": "Bas-Rhin",
+   "entreprises": 1314,
+   "qualifications": 3338,
+   "familles": {
+    "isolation": 339,
+    "pac": 313,
+    "fenetres": 169,
+    "solaire": 127,
+    "ventilation": 124,
+    "bois": 121,
+    "gaz": 117,
+    "etudes": 117,
+    "audit": 90
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     339
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     313
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     308
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     266
+    ],
+    [
+     "Isolation des combles perdus",
+     189
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     169
+    ],
+    [
+     "Fenêtres de toit",
+     159
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     147
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     127
+    ],
+    [
+     "Isolation des planchers bas",
+     126
+    ],
+    [
+     "Ventilation mécanique",
+     124
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     123
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     833
+    ],
+    [
+     "Qualitenr",
+     283
+    ],
+    [
+     "Cnoa",
+     119
+    ],
+    [
+     "Opqibi",
+     78
+    ],
+    [
+     "Qualifelec",
+     75
+    ],
+    [
+     "Cerqual",
+     7
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Strasbourg",
+     165
+    ],
+    [
+     "Haguenau",
+     43
+    ],
+    [
+     "Schiltigheim",
+     37
+    ],
+    [
+     "Illkirch Graffenstaden",
+     30
+    ],
+    [
+     "Selestat",
+     24
+    ],
+    [
+     "Geispolsheim",
+     21
+    ],
+    [
+     "Bischheim",
+     18
+    ],
+    [
+     "Brumath",
+     18
+    ],
+    [
+     "Hoerdt",
+     17
+    ],
+    [
+     "Eckbolsheim",
+     15
+    ]
+   ]
+  },
+  "68": {
+   "nom": "Haut-Rhin",
+   "entreprises": 742,
+   "qualifications": 2059,
+   "familles": {
+    "pac": 187,
+    "isolation": 173,
+    "fenetres": 145,
+    "gaz": 102,
+    "bois": 82,
+    "solaire": 70,
+    "ventilation": 66,
+    "etudes": 43,
+    "audit": 41
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     187
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     187
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     173
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     160
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     145
+    ],
+    [
+     "Isolation des combles perdus",
+     118
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     105
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     102
+    ],
+    [
+     "Poêle ou insert bois",
+     82
+    ],
+    [
+     "Isolation des planchers bas",
+     74
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     73
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     70
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     524
+    ],
+    [
+     "Qualitenr",
+     156
+    ],
+    [
+     "Cnoa",
+     43
+    ],
+    [
+     "Qualifelec",
+     37
+    ],
+    [
+     "Opqibi",
+     30
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Mulhouse",
+     71
+    ],
+    [
+     "Colmar",
+     47
+    ],
+    [
+     "Illzach",
+     17
+    ],
+    [
+     "Wittenheim",
+     17
+    ],
+    [
+     "Brunstatt Didenheim",
+     17
+    ],
+    [
+     "Rixheim",
+     16
+    ],
+    [
+     "Kingersheim",
+     16
+    ],
+    [
+     "Sausheim",
+     15
+    ],
+    [
+     "Wittelsheim",
+     15
+    ],
+    [
+     "Wintzenheim",
+     14
+    ]
+   ]
+  },
+  "69": {
+   "nom": "Rhône",
+   "entreprises": 1868,
+   "qualifications": 4435,
+   "familles": {
+    "pac": 417,
+    "fenetres": 378,
+    "isolation": 313,
+    "solaire": 215,
+    "audit": 206,
+    "etudes": 166,
+    "ventilation": 160,
+    "gaz": 125,
+    "bois": 96
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     417
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     415
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     378
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     313
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     215
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     206
+    ],
+    [
+     "Isolation des combles perdus",
+     201
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     178
+    ],
+    [
+     "Architecte",
+     166
+    ],
+    [
+     "Ventilation mécanique",
+     160
+    ],
+    [
+     "Isolation des planchers bas",
+     142
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     131
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     981
+    ],
+    [
+     "Qualitenr",
+     478
+    ],
+    [
+     "Opqibi",
+     192
+    ],
+    [
+     "Cnoa",
+     167
+    ],
+    [
+     "Qualifelec",
+     101
+    ],
+    [
+     "Certibat",
+     18
+    ],
+    [
+     "Cerqual",
+     16
+    ],
+    [
+     "Afnor",
+     10
+    ],
+    [
+     "Opqtecc",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Lyon",
+     340
+    ],
+    [
+     "Villeurbanne",
+     100
+    ],
+    [
+     "Vaulx En Velin",
+     72
+    ],
+    [
+     "Venissieux",
+     50
+    ],
+    [
+     "Saint Priest",
+     49
+    ],
+    [
+     "Chassieu",
+     31
+    ],
+    [
+     "Decines Charpieu",
+     30
+    ],
+    [
+     "Brignais",
+     26
+    ],
+    [
+     "Chaponost",
+     23
+    ],
+    [
+     "Gleize",
+     22
+    ]
+   ]
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "entreprises": 266,
+   "qualifications": 752,
+   "familles": {
+    "pac": 75,
+    "bois": 68,
+    "fenetres": 65,
+    "isolation": 63,
+    "ventilation": 32,
+    "solaire": 29,
+    "gaz": 16,
+    "audit": 10,
+    "etudes": 6
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     75
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     75
+    ],
+    [
+     "Poêle ou insert bois",
+     68
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     65
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     63
+    ],
+    [
+     "Chaudière bois",
+     59
+    ],
+    [
+     "Isolation des combles perdus",
+     51
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     35
+    ],
+    [
+     "Ventilation mécanique",
+     32
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     29
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     20
+    ],
+    [
+     "Isolation des planchers bas",
+     20
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     159
+    ],
+    [
+     "Qualitenr",
+     96
+    ],
+    [
+     "Opqibi",
+     8
+    ],
+    [
+     "Qualifelec",
+     7
+    ],
+    [
+     "Cnoa",
+     6
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Vesoul",
+     21
+    ],
+    [
+     "Hericourt",
+     11
+    ],
+    [
+     "Noidans Les Vesoul",
+     9
+    ],
+    [
+     "Gray",
+     8
+    ],
+    [
+     "Lure",
+     8
+    ],
+    [
+     "Champagney",
+     8
+    ],
+    [
+     "Froideconche",
+     7
+    ],
+    [
+     "Marnay",
+     7
+    ],
+    [
+     "Arc Les Gray",
+     7
+    ],
+    [
+     "Rioz",
+     5
+    ]
+   ]
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "entreprises": 759,
+   "qualifications": 1922,
+   "familles": {
+    "pac": 217,
+    "fenetres": 207,
+    "isolation": 190,
+    "bois": 108,
+    "ventilation": 70,
+    "solaire": 59,
+    "gaz": 58,
+    "audit": 26,
+    "etudes": 24,
+    "globale": 8
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     217
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     216
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     207
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     190
+    ],
+    [
+     "Isolation des combles perdus",
+     127
+    ],
+    [
+     "Poêle ou insert bois",
+     108
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     95
+    ],
+    [
+     "Chaudière bois",
+     85
+    ],
+    [
+     "Ventilation mécanique",
+     70
+    ],
+    [
+     "Fenêtres de toit",
+     68
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     59
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     58
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     524
+    ],
+    [
+     "Qualitenr",
+     212
+    ],
+    [
+     "Cnoa",
+     24
+    ],
+    [
+     "Opqibi",
+     20
+    ],
+    [
+     "Qualifelec",
+     19
+    ],
+    [
+     "Cerqual",
+     7
+    ],
+    [
+     "Afnor",
+     3
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Macon",
+     41
+    ],
+    [
+     "Chalon Sur Saone",
+     34
+    ],
+    [
+     "Montceau Les Mines",
+     29
+    ],
+    [
+     "Le Creusot",
+     19
+    ],
+    [
+     "Autun",
+     16
+    ],
+    [
+     "Cluny",
+     13
+    ],
+    [
+     "Charnay Les Macon",
+     11
+    ],
+    [
+     "Crissey",
+     10
+    ],
+    [
+     "Gueugnon",
+     10
+    ],
+    [
+     "Digoin",
+     9
+    ]
+   ]
+  },
+  "72": {
+   "nom": "Sarthe",
+   "entreprises": 520,
+   "qualifications": 1612,
+   "familles": {
+    "pac": 162,
+    "isolation": 144,
+    "fenetres": 126,
+    "gaz": 81,
+    "ventilation": 76,
+    "bois": 71,
+    "solaire": 38,
+    "audit": 19,
+    "etudes": 11
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     162
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     161
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     144
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     126
+    ],
+    [
+     "Isolation des combles perdus",
+     103
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     88
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     81
+    ],
+    [
+     "Ventilation mécanique",
+     76
+    ],
+    [
+     "Poêle ou insert bois",
+     71
+    ],
+    [
+     "Fenêtres de toit",
+     63
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     58
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     46
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     375
+    ],
+    [
+     "Qualitenr",
+     141
+    ],
+    [
+     "Qualifelec",
+     19
+    ],
+    [
+     "Opqibi",
+     17
+    ],
+    [
+     "Cnoa",
+     11
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Lne",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Le Mans",
+     72
+    ],
+    [
+     "La Fleche",
+     14
+    ],
+    [
+     "Sable Sur Sarthe",
+     14
+    ],
+    [
+     "Change",
+     12
+    ],
+    [
+     "Champagne",
+     9
+    ],
+    [
+     "Mamers",
+     8
+    ],
+    [
+     "Ecommoy",
+     7
+    ],
+    [
+     "Trange",
+     7
+    ],
+    [
+     "Arnage",
+     6
+    ],
+    [
+     "Bonnetable",
+     6
+    ]
+   ]
+  },
+  "73": {
+   "nom": "Savoie",
+   "entreprises": 610,
+   "qualifications": 1640,
+   "familles": {
+    "fenetres": 141,
+    "pac": 141,
+    "isolation": 127,
+    "bois": 64,
+    "etudes": 46,
+    "solaire": 44,
+    "audit": 35,
+    "ventilation": 35,
+    "gaz": 29
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     141
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     141
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     140
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     127
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     122
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     90
+    ],
+    [
+     "Fenêtres de toit",
+     73
+    ],
+    [
+     "Poêle ou insert bois",
+     64
+    ],
+    [
+     "Isolation des combles perdus",
+     59
+    ],
+    [
+     "Chaudière bois",
+     51
+    ],
+    [
+     "Architecte",
+     46
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     44
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     343
+    ],
+    [
+     "Qualitenr",
+     180
+    ],
+    [
+     "Cnoa",
+     46
+    ],
+    [
+     "Opqibi",
+     36
+    ],
+    [
+     "Qualifelec",
+     16
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Afnor",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Chambery",
+     55
+    ],
+    [
+     "Aix Les Bains",
+     29
+    ],
+    [
+     "La Ravoire",
+     24
+    ],
+    [
+     "La Motte Servolex",
+     19
+    ],
+    [
+     "Entrelacs",
+     16
+    ],
+    [
+     "Albertville",
+     16
+    ],
+    [
+     "Mery",
+     12
+    ],
+    [
+     "Le Bourget Du Lac",
+     12
+    ],
+    [
+     "Porte De Savoie",
+     10
+    ],
+    [
+     "Montmelian",
+     10
+    ]
+   ]
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "entreprises": 640,
+   "qualifications": 1452,
+   "familles": {
+    "pac": 175,
+    "fenetres": 129,
+    "isolation": 122,
+    "bois": 74,
+    "etudes": 66,
+    "solaire": 47,
+    "audit": 33,
+    "gaz": 30,
+    "ventilation": 19
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     175
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     170
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     129
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     122
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     114
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     105
+    ],
+    [
+     "Fenêtres de toit",
+     85
+    ],
+    [
+     "Poêle ou insert bois",
+     74
+    ],
+    [
+     "Architecte",
+     66
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     47
+    ],
+    [
+     "Chaudière bois",
+     47
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     33
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     321
+    ],
+    [
+     "Qualitenr",
+     222
+    ],
+    [
+     "Cnoa",
+     66
+    ],
+    [
+     "Opqibi",
+     24
+    ],
+    [
+     "Qualifelec",
+     19
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Annecy",
+     79
+    ],
+    [
+     "Rumilly",
+     22
+    ],
+    [
+     "Sallanches",
+     21
+    ],
+    [
+     "Thonon Les Bains",
+     14
+    ],
+    [
+     "Passy",
+     12
+    ],
+    [
+     "Annemasse",
+     12
+    ],
+    [
+     "Filliere",
+     10
+    ],
+    [
+     "Poisy",
+     10
+    ],
+    [
+     "Publier",
+     10
+    ],
+    [
+     "Bonneville",
+     9
+    ]
+   ]
+  },
+  "75": {
+   "nom": "Paris",
+   "entreprises": 1213,
+   "qualifications": 2811,
+   "familles": {
+    "etudes": 600,
+    "audit": 312,
+    "pac": 147,
+    "isolation": 103,
+    "fenetres": 95,
+    "gaz": 70,
+    "ventilation": 68,
+    "solaire": 60
+   },
+   "domaines": [
+    [
+     "Architecte",
+     600
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     312
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     174
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     147
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     146
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     103
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     95
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     94
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     70
+    ],
+    [
+     "Ventilation mécanique",
+     68
+    ],
+    [
+     "Isolation des combles perdus",
+     63
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     60
+    ]
+   ],
+   "organismes": [
+    [
+     "Cnoa",
+     611
+    ],
+    [
+     "Qualibat",
+     265
+    ],
+    [
+     "Qualitenr",
+     180
+    ],
+    [
+     "Opqibi",
+     143
+    ],
+    [
+     "Qualifelec",
+     21
+    ],
+    [
+     "Certibat",
+     8
+    ],
+    [
+     "Afnor",
+     6
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Qualiclimafroid",
+     2
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Paris",
+     1214
+    ],
+    [
+     "75583 Paris",
+     1
+    ]
+   ]
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "entreprises": 949,
+   "qualifications": 2554,
+   "familles": {
+    "fenetres": 282,
+    "isolation": 234,
+    "pac": 198,
+    "ventilation": 110,
+    "gaz": 93,
+    "audit": 79,
+    "bois": 78,
+    "etudes": 76,
+    "solaire": 35
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     282
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     234
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     198
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     195
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     184
+    ],
+    [
+     "Isolation des combles perdus",
+     111
+    ],
+    [
+     "Ventilation mécanique",
+     110
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     100
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     93
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     91
+    ],
+    [
+     "Fenêtres de toit",
+     87
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     79
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     587
+    ],
+    [
+     "Qualitenr",
+     202
+    ],
+    [
+     "Cnoa",
+     77
+    ],
+    [
+     "Opqibi",
+     73
+    ],
+    [
+     "Qualifelec",
+     43
+    ],
+    [
+     "Cerqual",
+     9
+    ],
+    [
+     "Afnor",
+     3
+    ],
+    [
+     "Certibat",
+     3
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Rouen",
+     71
+    ],
+    [
+     "Le Havre",
+     65
+    ],
+    [
+     "Le Petit Quevilly",
+     23
+    ],
+    [
+     "Dieppe",
+     18
+    ],
+    [
+     "Sotteville Les Rouen",
+     17
+    ],
+    [
+     "Saint Etienne Du Rouvray",
+     15
+    ],
+    [
+     "Bois Guillaume",
+     13
+    ],
+    [
+     "Isneauville",
+     12
+    ],
+    [
+     "Elbeuf",
+     12
+    ],
+    [
+     "Maromme",
+     10
+    ]
+   ]
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "entreprises": 910,
+   "qualifications": 2920,
+   "familles": {
+    "pac": 260,
+    "fenetres": 226,
+    "isolation": 202,
+    "gaz": 110,
+    "ventilation": 106,
+    "bois": 59,
+    "solaire": 48,
+    "audit": 42,
+    "etudes": 40
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     260
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     260
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     226
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     202
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     166
+    ],
+    [
+     "Isolation des combles perdus",
+     137
+    ],
+    [
+     "Fenêtres de toit",
+     122
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     117
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     110
+    ],
+    [
+     "Ventilation mécanique",
+     106
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     102
+    ],
+    [
+     "Isolation des planchers bas",
+     86
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     572
+    ],
+    [
+     "Qualitenr",
+     256
+    ],
+    [
+     "Cnoa",
+     40
+    ],
+    [
+     "Opqibi",
+     35
+    ],
+    [
+     "Qualifelec",
+     33
+    ],
+    [
+     "Cerqual",
+     6
+    ],
+    [
+     "Afnor",
+     2
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Lne",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Chelles",
+     33
+    ],
+    [
+     "Pontault Combault",
+     29
+    ],
+    [
+     "Croissy Beaubourg",
+     24
+    ],
+    [
+     "Courtry",
+     22
+    ],
+    [
+     "Vaux Le Penil",
+     22
+    ],
+    [
+     "Melun",
+     16
+    ],
+    [
+     "Mitry Mory",
+     14
+    ],
+    [
+     "Brie Comte Robert",
+     13
+    ],
+    [
+     "Coulommiers",
+     12
+    ],
+    [
+     "Collegien",
+     12
+    ]
+   ]
+  },
+  "78": {
+   "nom": "Yvelines",
+   "entreprises": 721,
+   "qualifications": 1918,
+   "familles": {
+    "pac": 169,
+    "isolation": 155,
+    "fenetres": 154,
+    "etudes": 97,
+    "audit": 84,
+    "gaz": 77,
+    "ventilation": 46,
+    "bois": 34,
+    "solaire": 21,
+    "globale": 18
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     169
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     169
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     155
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     154
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     103
+    ],
+    [
+     "Architecte",
+     97
+    ],
+    [
+     "Isolation des combles perdus",
+     91
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     84
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     79
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     77
+    ],
+    [
+     "Fenêtres de toit",
+     69
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     55
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     397
+    ],
+    [
+     "Qualitenr",
+     184
+    ],
+    [
+     "Cnoa",
+     98
+    ],
+    [
+     "Opqibi",
+     48
+    ],
+    [
+     "Cerqual",
+     12
+    ],
+    [
+     "Qualifelec",
+     10
+    ],
+    [
+     "Certibat",
+     6
+    ],
+    [
+     "Afnor",
+     5
+    ],
+    [
+     "Lne",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Versailles",
+     49
+    ],
+    [
+     "Velizy Villacoublay",
+     26
+    ],
+    [
+     "Sartrouville",
+     21
+    ],
+    [
+     "Coignieres",
+     19
+    ],
+    [
+     "Rambouillet",
+     15
+    ],
+    [
+     "Poissy",
+     15
+    ],
+    [
+     "Trappes",
+     15
+    ],
+    [
+     "Plaisir",
+     14
+    ],
+    [
+     "Les Mureaux",
+     12
+    ],
+    [
+     "Montesson",
+     11
+    ]
+   ]
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "entreprises": 404,
+   "qualifications": 1315,
+   "familles": {
+    "pac": 142,
+    "fenetres": 129,
+    "isolation": 118,
+    "bois": 89,
+    "solaire": 69,
+    "ventilation": 43,
+    "gaz": 31,
+    "audit": 23,
+    "etudes": 13
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     142
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     142
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     129
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     118
+    ],
+    [
+     "Poêle ou insert bois",
+     89
+    ],
+    [
+     "Isolation des combles perdus",
+     69
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     69
+    ],
+    [
+     "Chaudière bois",
+     66
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     65
+    ],
+    [
+     "Ventilation mécanique",
+     43
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     31
+    ],
+    [
+     "Isolation des planchers bas",
+     25
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     204
+    ],
+    [
+     "Qualitenr",
+     179
+    ],
+    [
+     "Opqibi",
+     21
+    ],
+    [
+     "Cnoa",
+     13
+    ],
+    [
+     "Qualifelec",
+     13
+    ],
+    [
+     "Cerqual",
+     3
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Niort",
+     39
+    ],
+    [
+     "Bressuire",
+     27
+    ],
+    [
+     "Mauleon",
+     15
+    ],
+    [
+     "Thouars",
+     12
+    ],
+    [
+     "Parthenay",
+     11
+    ],
+    [
+     "Chauray",
+     11
+    ],
+    [
+     "La Creche",
+     10
+    ],
+    [
+     "Echire",
+     7
+    ],
+    [
+     "Aigondigne",
+     7
+    ],
+    [
+     "Le Tallud",
+     6
+    ]
+   ]
+  },
+  "80": {
+   "nom": "Somme",
+   "entreprises": 407,
+   "qualifications": 1161,
+   "familles": {
+    "isolation": 126,
+    "fenetres": 106,
+    "pac": 101,
+    "bois": 51,
+    "gaz": 49,
+    "ventilation": 47,
+    "solaire": 22,
+    "audit": 17,
+    "etudes": 11,
+    "globale": 5
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     126
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     106
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     101
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     98
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     84
+    ],
+    [
+     "Isolation des combles perdus",
+     71
+    ],
+    [
+     "Fenêtres de toit",
+     59
+    ],
+    [
+     "Poêle ou insert bois",
+     51
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     49
+    ],
+    [
+     "Ventilation mécanique",
+     47
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     40
+    ],
+    [
+     "Chaudière bois",
+     25
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     268
+    ],
+    [
+     "Qualitenr",
+     112
+    ],
+    [
+     "Qualifelec",
+     20
+    ],
+    [
+     "Opqibi",
+     15
+    ],
+    [
+     "Cnoa",
+     11
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Amiens",
+     58
+    ],
+    [
+     "Abbeville",
+     20
+    ],
+    [
+     "Camon",
+     16
+    ],
+    [
+     "Glisy",
+     11
+    ],
+    [
+     "Albert",
+     9
+    ],
+    [
+     "Boves",
+     7
+    ],
+    [
+     "Roye",
+     6
+    ],
+    [
+     "Saint Sauveur",
+     6
+    ],
+    [
+     "Peronne",
+     5
+    ],
+    [
+     "Moreuil",
+     5
+    ]
+   ]
+  },
+  "81": {
+   "nom": "Tarn",
+   "entreprises": 524,
+   "qualifications": 1334,
+   "familles": {
+    "pac": 187,
+    "fenetres": 112,
+    "isolation": 99,
+    "solaire": 85,
+    "bois": 63,
+    "ventilation": 61,
+    "gaz": 36,
+    "etudes": 34,
+    "audit": 27,
+    "globale": 7
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     187
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     186
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     112
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     99
+    ],
+    [
+     "Isolation des combles perdus",
+     86
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     85
+    ],
+    [
+     "Poêle ou insert bois",
+     63
+    ],
+    [
+     "Ventilation mécanique",
+     61
+    ],
+    [
+     "Isolation des planchers bas",
+     54
+    ],
+    [
+     "Chaudière bois",
+     45
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     36
+    ],
+    [
+     "Architecte",
+     34
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     263
+    ],
+    [
+     "Qualitenr",
+     227
+    ],
+    [
+     "Cnoa",
+     35
+    ],
+    [
+     "Qualifelec",
+     17
+    ],
+    [
+     "Opqibi",
+     17
+    ],
+    [
+     "Cerqual",
+     7
+    ]
+   ],
+   "communes": [
+    [
+     "Albi",
+     47
+    ],
+    [
+     "Castres",
+     35
+    ],
+    [
+     "Gaillac",
+     27
+    ],
+    [
+     "Lavaur",
+     19
+    ],
+    [
+     "Graulhet",
+     14
+    ],
+    [
+     "Mazamet",
+     14
+    ],
+    [
+     "Puygouzon",
+     14
+    ],
+    [
+     "Labruguiere",
+     10
+    ],
+    [
+     "Lisle Sur Tarn",
+     10
+    ],
+    [
+     "Lacaune",
+     8
+    ]
+   ]
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "entreprises": 325,
+   "qualifications": 736,
+   "familles": {
+    "pac": 125,
+    "solaire": 60,
+    "fenetres": 53,
+    "isolation": 52,
+    "ventilation": 35,
+    "bois": 25,
+    "etudes": 22,
+    "gaz": 16,
+    "audit": 15,
+    "globale": 3
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     125
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     124
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     60
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     53
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     52
+    ],
+    [
+     "Isolation des combles perdus",
+     45
+    ],
+    [
+     "Ventilation mécanique",
+     35
+    ],
+    [
+     "Poêle ou insert bois",
+     25
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     23
+    ],
+    [
+     "Architecte",
+     22
+    ],
+    [
+     "Isolation des planchers bas",
+     21
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     17
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualitenr",
+     156
+    ],
+    [
+     "Qualibat",
+     138
+    ],
+    [
+     "Cnoa",
+     22
+    ],
+    [
+     "Qualifelec",
+     13
+    ],
+    [
+     "Opqibi",
+     12
+    ],
+    [
+     "Cerqual",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Montauban",
+     93
+    ],
+    [
+     "Moissac",
+     22
+    ],
+    [
+     "Caussade",
+     11
+    ],
+    [
+     "Montech",
+     10
+    ],
+    [
+     "Castelsarrasin",
+     9
+    ],
+    [
+     "Negrepelisse",
+     8
+    ],
+    [
+     "Septfonds",
+     8
+    ],
+    [
+     "Bressols",
+     7
+    ],
+    [
+     "Saint Etienne De Tulmont",
+     5
+    ],
+    [
+     "Meauzac",
+     5
+    ]
+   ]
+  },
+  "83": {
+   "nom": "Var",
+   "entreprises": 596,
+   "qualifications": 1141,
+   "familles": {
+    "pac": 163,
+    "fenetres": 139,
+    "solaire": 100,
+    "isolation": 67,
+    "etudes": 58,
+    "bois": 35,
+    "audit": 34,
+    "ventilation": 31,
+    "gaz": 28
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     163
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     161
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     139
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     100
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     67
+    ],
+    [
+     "Architecte",
+     58
+    ],
+    [
+     "Isolation des combles perdus",
+     51
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     35
+    ],
+    [
+     "Poêle ou insert bois",
+     35
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     35
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     34
+    ],
+    [
+     "Ventilation mécanique",
+     31
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     301
+    ],
+    [
+     "Qualitenr",
+     215
+    ],
+    [
+     "Cnoa",
+     58
+    ],
+    [
+     "Opqibi",
+     22
+    ],
+    [
+     "Qualifelec",
+     20
+    ],
+    [
+     "Cerqual",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Toulon",
+     49
+    ],
+    [
+     "La Seyne Sur Mer",
+     34
+    ],
+    [
+     "Frejus",
+     33
+    ],
+    [
+     "Six Fours Les Plages",
+     32
+    ],
+    [
+     "Draguignan",
+     29
+    ],
+    [
+     "Puget Sur Argens",
+     22
+    ],
+    [
+     "Hyeres",
+     19
+    ],
+    [
+     "La Farlede",
+     17
+    ],
+    [
+     "La Garde",
+     15
+    ],
+    [
+     "Brignoles",
+     14
+    ]
+   ]
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "entreprises": 550,
+   "qualifications": 1201,
+   "familles": {
+    "pac": 180,
+    "fenetres": 118,
+    "isolation": 94,
+    "solaire": 86,
+    "bois": 42,
+    "ventilation": 38,
+    "etudes": 38,
+    "audit": 30,
+    "gaz": 19
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     180
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     180
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     118
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     94
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     86
+    ],
+    [
+     "Isolation des combles perdus",
+     66
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     43
+    ],
+    [
+     "Poêle ou insert bois",
+     42
+    ],
+    [
+     "Ventilation mécanique",
+     38
+    ],
+    [
+     "Architecte",
+     38
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     35
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     30
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     265
+    ],
+    [
+     "Qualitenr",
+     220
+    ],
+    [
+     "Cnoa",
+     38
+    ],
+    [
+     "Qualifelec",
+     25
+    ],
+    [
+     "Opqibi",
+     23
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Avignon",
+     72
+    ],
+    [
+     "Carpentras",
+     27
+    ],
+    [
+     "Orange",
+     23
+    ],
+    [
+     "Pertuis",
+     21
+    ],
+    [
+     "Vedene",
+     21
+    ],
+    [
+     "Cavaillon",
+     20
+    ],
+    [
+     "Sorgues",
+     19
+    ],
+    [
+     "Apt",
+     18
+    ],
+    [
+     "Bollene",
+     17
+    ],
+    [
+     "Pernes Les Fontaines",
+     16
+    ]
+   ]
+  },
+  "85": {
+   "nom": "Vendée",
+   "entreprises": 995,
+   "qualifications": 3151,
+   "familles": {
+    "fenetres": 326,
+    "pac": 299,
+    "isolation": 298,
+    "solaire": 165,
+    "ventilation": 150,
+    "bois": 140,
+    "gaz": 95,
+    "audit": 38,
+    "etudes": 32
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     326
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     299
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     298
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     298
+    ],
+    [
+     "Isolation des combles perdus",
+     236
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     228
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     165
+    ],
+    [
+     "Ventilation mécanique",
+     150
+    ],
+    [
+     "Poêle ou insert bois",
+     140
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     95
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     92
+    ],
+    [
+     "Fenêtres de toit",
+     91
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     651
+    ],
+    [
+     "Qualitenr",
+     325
+    ],
+    [
+     "Qualifelec",
+     42
+    ],
+    [
+     "Cnoa",
+     32
+    ],
+    [
+     "Opqibi",
+     29
+    ],
+    [
+     "Cerqual",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "La Roche Sur Yon",
+     55
+    ],
+    [
+     "Montaigu Vendee",
+     40
+    ],
+    [
+     "Challans",
+     30
+    ],
+    [
+     "Les Herbiers",
+     29
+    ],
+    [
+     "Les Sables D'Olonne",
+     25
+    ],
+    [
+     "Fontenay Le Comte",
+     22
+    ],
+    [
+     "Aizenay",
+     21
+    ],
+    [
+     "Les Sables D Olonne",
+     17
+    ],
+    [
+     "Lucon",
+     13
+    ],
+    [
+     "La Garnache",
+     12
+    ]
+   ]
+  },
+  "86": {
+   "nom": "Vienne",
+   "entreprises": 377,
+   "qualifications": 1046,
+   "familles": {
+    "pac": 154,
+    "fenetres": 89,
+    "isolation": 72,
+    "bois": 65,
+    "solaire": 54,
+    "ventilation": 33,
+    "gaz": 30,
+    "audit": 19,
+    "etudes": 9
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     154
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     153
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     89
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     72
+    ],
+    [
+     "Poêle ou insert bois",
+     65
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     54
+    ],
+    [
+     "Chaudière bois",
+     47
+    ],
+    [
+     "Isolation des combles perdus",
+     41
+    ],
+    [
+     "Ventilation mécanique",
+     33
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     31
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     30
+    ],
+    [
+     "Isolation des planchers bas",
+     22
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     196
+    ],
+    [
+     "Qualitenr",
+     170
+    ],
+    [
+     "Qualifelec",
+     18
+    ],
+    [
+     "Opqibi",
+     17
+    ],
+    [
+     "Cnoa",
+     9
+    ]
+   ],
+   "communes": [
+    [
+     "Poitiers",
+     41
+    ],
+    [
+     "Chatellerault",
+     27
+    ],
+    [
+     "Jaunay Marigny",
+     13
+    ],
+    [
+     "Neuville De Poitou",
+     11
+    ],
+    [
+     "Naintre",
+     10
+    ],
+    [
+     "Migne Auxances",
+     9
+    ],
+    [
+     "Chasseneuil Du Poitou",
+     7
+    ],
+    [
+     "Liguge",
+     7
+    ],
+    [
+     "Montmorillon",
+     6
+    ],
+    [
+     "Savigne",
+     5
+    ]
+   ]
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "entreprises": 405,
+   "qualifications": 1110,
+   "familles": {
+    "pac": 128,
+    "fenetres": 108,
+    "isolation": 87,
+    "bois": 80,
+    "solaire": 52,
+    "ventilation": 36,
+    "gaz": 27,
+    "audit": 16,
+    "etudes": 10
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     128
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     127
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     108
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     87
+    ],
+    [
+     "Poêle ou insert bois",
+     80
+    ],
+    [
+     "Chaudière bois",
+     63
+    ],
+    [
+     "Isolation des combles perdus",
+     58
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     52
+    ],
+    [
+     "Isolation des planchers bas",
+     51
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     41
+    ],
+    [
+     "Ventilation mécanique",
+     36
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     27
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     223
+    ],
+    [
+     "Qualitenr",
+     177
+    ],
+    [
+     "Opqibi",
+     18
+    ],
+    [
+     "Cnoa",
+     10
+    ],
+    [
+     "Qualifelec",
+     5
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Limoges",
+     118
+    ],
+    [
+     "Couzeix",
+     17
+    ],
+    [
+     "Saint Junien",
+     14
+    ],
+    [
+     "Ambazac",
+     12
+    ],
+    [
+     "Rochechouart",
+     11
+    ],
+    [
+     "Isle",
+     10
+    ],
+    [
+     "Saint Yrieix La Perche",
+     9
+    ],
+    [
+     "Eymoutiers",
+     8
+    ],
+    [
+     "Feytiat",
+     8
+    ],
+    [
+     "Aixe Sur Vienne",
+     8
+    ]
+   ]
+  },
+  "88": {
+   "nom": "Vosges",
+   "entreprises": 586,
+   "qualifications": 1696,
+   "familles": {
+    "isolation": 170,
+    "pac": 147,
+    "bois": 133,
+    "fenetres": 120,
+    "ventilation": 61,
+    "gaz": 44,
+    "solaire": 44,
+    "audit": 22,
+    "etudes": 18
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     170
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     147
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     146
+    ],
+    [
+     "Poêle ou insert bois",
+     133
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     132
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     120
+    ],
+    [
+     "Chaudière bois",
+     119
+    ],
+    [
+     "Isolation des combles perdus",
+     112
+    ],
+    [
+     "Fenêtres de toit",
+     80
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     78
+    ],
+    [
+     "Ventilation mécanique",
+     61
+    ],
+    [
+     "Isolation des planchers bas",
+     58
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     407
+    ],
+    [
+     "Qualitenr",
+     166
+    ],
+    [
+     "Cnoa",
+     18
+    ],
+    [
+     "Opqibi",
+     14
+    ],
+    [
+     "Qualifelec",
+     9
+    ],
+    [
+     "Certibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Saint Die Des Vosges",
+     26
+    ],
+    [
+     "Epinal",
+     23
+    ],
+    [
+     "Golbey",
+     19
+    ],
+    [
+     "Neufchateau",
+     17
+    ],
+    [
+     "Vittel",
+     12
+    ],
+    [
+     "Rambervillers",
+     12
+    ],
+    [
+     "Granges Aumontzey",
+     10
+    ],
+    [
+     "La Bresse",
+     10
+    ],
+    [
+     "Vagney",
+     8
+    ],
+    [
+     "Raon L'Etape",
+     8
+    ]
+   ]
+  },
+  "89": {
+   "nom": "Yonne",
+   "entreprises": 353,
+   "qualifications": 1056,
+   "familles": {
+    "fenetres": 122,
+    "isolation": 108,
+    "pac": 104,
+    "bois": 65,
+    "gaz": 40,
+    "ventilation": 32,
+    "solaire": 20,
+    "etudes": 9,
+    "audit": 6
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     122
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     108
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     104
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     103
+    ],
+    [
+     "Isolation des combles perdus",
+     68
+    ],
+    [
+     "Poêle ou insert bois",
+     65
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     48
+    ],
+    [
+     "Fenêtres de toit",
+     48
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     40
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     40
+    ],
+    [
+     "Chaudière bois",
+     40
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     34
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     237
+    ],
+    [
+     "Qualitenr",
+     112
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Cnoa",
+     9
+    ],
+    [
+     "Qualifelec",
+     5
+    ],
+    [
+     "Cerqual",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Auxerre",
+     26
+    ],
+    [
+     "Sens",
+     20
+    ],
+    [
+     "Moneteau",
+     12
+    ],
+    [
+     "Tonnerre",
+     10
+    ],
+    [
+     "Appoigny",
+     10
+    ],
+    [
+     "Villeneuve Sur Yonne",
+     10
+    ],
+    [
+     "Charny Oree De Puisaye",
+     6
+    ],
+    [
+     "Avallon",
+     6
+    ],
+    [
+     "Toucy",
+     6
+    ],
+    [
+     "Saint Florentin",
+     5
+    ]
+   ]
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "entreprises": 122,
+   "qualifications": 345,
+   "familles": {
+    "isolation": 41,
+    "pac": 34,
+    "fenetres": 15,
+    "bois": 15,
+    "ventilation": 12,
+    "solaire": 11,
+    "audit": 10,
+    "gaz": 8,
+    "etudes": 2
+   },
+   "domaines": [
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     41
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     35
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     34
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     34
+    ],
+    [
+     "Isolation des combles perdus",
+     26
+    ],
+    [
+     "Fenêtres de toit",
+     15
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     15
+    ],
+    [
+     "Poêle ou insert bois",
+     15
+    ],
+    [
+     "Ventilation mécanique",
+     12
+    ],
+    [
+     "Isolation des planchers bas",
+     11
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     11
+    ],
+    [
+     "Chaudière bois",
+     11
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     72
+    ],
+    [
+     "Qualitenr",
+     38
+    ],
+    [
+     "Opqibi",
+     9
+    ],
+    [
+     "Qualifelec",
+     5
+    ],
+    [
+     "Cnoa",
+     1
+    ],
+    [
+     "Cerqual",
+     1
+    ],
+    [
+     "Certibat",
+     1
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Belfort",
+     31
+    ],
+    [
+     "Bavilliers",
+     10
+    ],
+    [
+     "Danjoutin",
+     8
+    ],
+    [
+     "Trevenans",
+     5
+    ],
+    [
+     "Argiesans",
+     3
+    ],
+    [
+     "Bessoncourt",
+     3
+    ],
+    [
+     "Giromagny",
+     3
+    ],
+    [
+     "Offemont",
+     3
+    ],
+    [
+     "Sevenans",
+     3
+    ],
+    [
+     "Andelnans",
+     3
+    ]
+   ]
+  },
+  "91": {
+   "nom": "Essonne",
+   "entreprises": 806,
+   "qualifications": 2562,
+   "familles": {
+    "fenetres": 211,
+    "pac": 201,
+    "isolation": 192,
+    "ventilation": 88,
+    "gaz": 75,
+    "audit": 51,
+    "etudes": 39,
+    "bois": 36,
+    "solaire": 30,
+    "globale": 7
+   },
+   "domaines": [
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     211
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     201
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     199
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     192
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     177
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     130
+    ],
+    [
+     "Fenêtres de toit",
+     119
+    ],
+    [
+     "Isolation des combles perdus",
+     119
+    ],
+    [
+     "Ventilation mécanique",
+     88
+    ],
+    [
+     "Isolation des planchers bas",
+     84
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     75
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     72
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     531
+    ],
+    [
+     "Qualitenr",
+     214
+    ],
+    [
+     "Cnoa",
+     39
+    ],
+    [
+     "Opqibi",
+     31
+    ],
+    [
+     "Qualifelec",
+     23
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Savigny Sur Orge",
+     28
+    ],
+    [
+     "Saint Pierre Du Perray",
+     24
+    ],
+    [
+     "Draveil",
+     19
+    ],
+    [
+     "Palaiseau",
+     17
+    ],
+    [
+     "Lisses",
+     17
+    ],
+    [
+     "Etampes",
+     16
+    ],
+    [
+     "Orsay",
+     15
+    ],
+    [
+     "Sainte Genevieve Des Bois",
+     15
+    ],
+    [
+     "Corbeil Essonnes",
+     14
+    ],
+    [
+     "Brunoy",
+     14
+    ]
+   ]
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "entreprises": 653,
+   "qualifications": 1806,
+   "familles": {
+    "audit": 140,
+    "etudes": 137,
+    "pac": 123,
+    "isolation": 112,
+    "fenetres": 96,
+    "gaz": 58,
+    "ventilation": 48,
+    "solaire": 40
+   },
+   "domaines": [
+    [
+     "Audit énergétique Maison individuelle",
+     140
+    ],
+    [
+     "Architecte",
+     137
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     123
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     120
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     112
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     100
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     96
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     86
+    ],
+    [
+     "Isolation des combles perdus",
+     66
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     58
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     57
+    ],
+    [
+     "Ventilation mécanique",
+     48
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     274
+    ],
+    [
+     "Cnoa",
+     140
+    ],
+    [
+     "Qualitenr",
+     125
+    ],
+    [
+     "Opqibi",
+     100
+    ],
+    [
+     "Qualifelec",
+     20
+    ],
+    [
+     "Cerqual",
+     8
+    ],
+    [
+     "Afnor",
+     7
+    ],
+    [
+     "Certibat",
+     4
+    ],
+    [
+     "Lne",
+     3
+    ],
+    [
+     "Opqtecc",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Levallois Perret",
+     49
+    ],
+    [
+     "Clichy",
+     46
+    ],
+    [
+     "Nanterre",
+     44
+    ],
+    [
+     "Boulogne Billancourt",
+     44
+    ],
+    [
+     "Courbevoie",
+     38
+    ],
+    [
+     "Gennevilliers",
+     36
+    ],
+    [
+     "Clamart",
+     31
+    ],
+    [
+     "Asnieres Sur Seine",
+     31
+    ],
+    [
+     "Colombes",
+     24
+    ],
+    [
+     "Antony",
+     23
+    ]
+   ]
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "entreprises": 759,
+   "qualifications": 1895,
+   "familles": {
+    "pac": 168,
+    "isolation": 163,
+    "fenetres": 128,
+    "etudes": 114,
+    "gaz": 79,
+    "audit": 78,
+    "ventilation": 72,
+    "solaire": 48,
+    "bois": 12,
+    "globale": 9
+   },
+   "domaines": [
+    [
+     "Pompe à chaleur : chauffage",
+     168
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     167
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     163
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     129
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     128
+    ],
+    [
+     "Architecte",
+     114
+    ],
+    [
+     "Isolation des planchers bas",
+     84
+    ],
+    [
+     "Isolation des combles perdus",
+     79
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     79
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     78
+    ],
+    [
+     "Ventilation mécanique",
+     72
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     60
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     402
+    ],
+    [
+     "Qualitenr",
+     191
+    ],
+    [
+     "Cnoa",
+     115
+    ],
+    [
+     "Opqibi",
+     43
+    ],
+    [
+     "Qualifelec",
+     26
+    ],
+    [
+     "Cerqual",
+     9
+    ],
+    [
+     "Afnor",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Montreuil",
+     104
+    ],
+    [
+     "Drancy",
+     44
+    ],
+    [
+     "Aulnay Sous Bois",
+     39
+    ],
+    [
+     "Pantin",
+     34
+    ],
+    [
+     "Aubervilliers",
+     33
+    ],
+    [
+     "Neuilly Sur Marne",
+     30
+    ],
+    [
+     "Montfermeil",
+     24
+    ],
+    [
+     "Les Lilas",
+     21
+    ],
+    [
+     "Bobigny",
+     21
+    ],
+    [
+     "Bagnolet",
+     19
+    ]
+   ]
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "entreprises": 726,
+   "qualifications": 2470,
+   "familles": {
+    "pac": 175,
+    "isolation": 167,
+    "fenetres": 129,
+    "ventilation": 98,
+    "etudes": 95,
+    "gaz": 90,
+    "audit": 60,
+    "solaire": 43,
+    "bois": 10
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     175
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     174
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     167
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     166
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     129
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     113
+    ],
+    [
+     "Isolation des combles perdus",
+     111
+    ],
+    [
+     "Ventilation mécanique",
+     98
+    ],
+    [
+     "Architecte",
+     95
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     90
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     84
+    ],
+    [
+     "Fenêtres de toit",
+     79
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     423
+    ],
+    [
+     "Qualitenr",
+     179
+    ],
+    [
+     "Cnoa",
+     97
+    ],
+    [
+     "Opqibi",
+     41
+    ],
+    [
+     "Qualifelec",
+     17
+    ],
+    [
+     "Cerqual",
+     5
+    ],
+    [
+     "Certibat",
+     2
+    ],
+    [
+     "Afnor",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Champigny Sur Marne",
+     64
+    ],
+    [
+     "Saint Maur Des Fosses",
+     54
+    ],
+    [
+     "Ivry Sur Seine",
+     48
+    ],
+    [
+     "Maisons Alfort",
+     42
+    ],
+    [
+     "Vitry Sur Seine",
+     38
+    ],
+    [
+     "Alfortville",
+     31
+    ],
+    [
+     "Creteil",
+     26
+    ],
+    [
+     "Vincennes",
+     26
+    ],
+    [
+     "Fontenay Sous Bois",
+     21
+    ],
+    [
+     "Charenton Le Pont",
+     21
+    ]
+   ]
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "entreprises": 560,
+   "qualifications": 1610,
+   "familles": {
+    "pac": 156,
+    "fenetres": 122,
+    "isolation": 109,
+    "ventilation": 76,
+    "gaz": 64,
+    "audit": 37,
+    "solaire": 36,
+    "etudes": 28,
+    "bois": 23
+   },
+   "domaines": [
+    [
+     "Chauffe-Eau Thermodynamique",
+     156
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     156
+    ],
+    [
+     "Fenêtres, volets, portes donnant sur l'extérieur",
+     122
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     109
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     107
+    ],
+    [
+     "Ventilation mécanique",
+     76
+    ],
+    [
+     "Isolation des combles perdus",
+     67
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     66
+    ],
+    [
+     "Chaudière condensation ou micro-cogénération gaz ou fioul",
+     64
+    ],
+    [
+     "Radiateurs électriques, dont régulation.",
+     54
+    ],
+    [
+     "Fenêtres de toit",
+     51
+    ],
+    [
+     "Isolation des planchers bas",
+     50
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     332
+    ],
+    [
+     "Qualitenr",
+     182
+    ],
+    [
+     "Cnoa",
+     29
+    ],
+    [
+     "Qualifelec",
+     27
+    ],
+    [
+     "Opqibi",
+     23
+    ],
+    [
+     "Cerqual",
+     4
+    ],
+    [
+     "Afnor",
+     1
+    ],
+    [
+     "Lne",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Argenteuil",
+     47
+    ],
+    [
+     "Sarcelles",
+     33
+    ],
+    [
+     "Cergy",
+     19
+    ],
+    [
+     "Eaubonne",
+     17
+    ],
+    [
+     "Herblay",
+     12
+    ],
+    [
+     "Deuil La Barre",
+     11
+    ],
+    [
+     "Gonesse",
+     11
+    ],
+    [
+     "Franconville",
+     11
+    ],
+    [
+     "Goussainville",
+     10
+    ],
+    [
+     "Bezons",
+     10
+    ]
+   ]
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "entreprises": 71,
+   "qualifications": 133,
+   "familles": {
+    "solaire": 18,
+    "etudes": 13,
+    "audit": 12,
+    "isolation": 10,
+    "pac": 5,
+    "fenetres": 1
+   },
+   "domaines": [
+    [
+     "Panneaux solaires photovoltaïques",
+     18
+    ],
+    [
+     "Architecte",
+     13
+    ],
+    [
+     "Chauffage et/ou eau chaude solaire",
+     13
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     12
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     12
+    ],
+    [
+     "Etude solaire photovoltaïque",
+     10
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     10
+    ],
+    [
+     "Isolation des combles perdus",
+     8
+    ],
+    [
+     "Etude forage géothermique",
+     5
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     5
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     5
+    ],
+    [
+     "Etude ACV",
+     3
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualitenr",
+     26
+    ],
+    [
+     "Opqibi",
+     16
+    ],
+    [
+     "Qualibat",
+     14
+    ],
+    [
+     "Cnoa",
+     13
+    ],
+    [
+     "Qualifelec",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Baie Mahault",
+     29
+    ],
+    [
+     "Les Abymes",
+     7
+    ],
+    [
+     "Le Gosier",
+     6
+    ],
+    [
+     "Saint Francois",
+     6
+    ],
+    [
+     "Petit Bourg",
+     5
+    ],
+    [
+     "Pointe A Pitre",
+     4
+    ],
+    [
+     "Lamentin",
+     2
+    ],
+    [
+     "Sainte Anne",
+     2
+    ],
+    [
+     "Petit Canal",
+     1
+    ],
+    [
+     "Morne A L'Eau",
+     1
+    ]
+   ]
+  },
+  "972": {
+   "nom": "Martinique",
+   "entreprises": 52,
+   "qualifications": 110,
+   "familles": {
+    "solaire": 15,
+    "audit": 9,
+    "isolation": 9,
+    "etudes": 7,
+    "pac": 4
+   },
+   "domaines": [
+    [
+     "Panneaux solaires photovoltaïques",
+     15
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     9
+    ],
+    [
+     "Isolation des combles perdus",
+     9
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     9
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     9
+    ],
+    [
+     "Etude solaire photovoltaïque",
+     7
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     7
+    ],
+    [
+     "Chauffage et/ou eau chaude solaire",
+     7
+    ],
+    [
+     "Architecte",
+     5
+    ],
+    [
+     "Etude forage géothermique",
+     4
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     4
+    ],
+    [
+     "Etude solaire thermique",
+     2
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     18
+    ],
+    [
+     "Qualitenr",
+     17
+    ],
+    [
+     "Opqibi",
+     11
+    ],
+    [
+     "Cnoa",
+     6
+    ],
+    [
+     "Qualifelec",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Fort De France",
+     18
+    ],
+    [
+     "Le Lamentin",
+     12
+    ],
+    [
+     "Le Robert",
+     5
+    ],
+    [
+     "Ducos",
+     4
+    ],
+    [
+     "Schoelcher",
+     3
+    ],
+    [
+     "Le Vauclin",
+     2
+    ],
+    [
+     "Le Diamant",
+     2
+    ],
+    [
+     "Riviere Salee",
+     2
+    ],
+    [
+     "Saint Joseph",
+     1
+    ],
+    [
+     "Trois Ilets (les)",
+     1
+    ]
+   ]
+  },
+  "973": {
+   "nom": "Guyane",
+   "entreprises": 35,
+   "qualifications": 63,
+   "familles": {
+    "solaire": 10,
+    "audit": 7,
+    "etudes": 7,
+    "isolation": 2,
+    "pac": 1,
+    "ventilation": 1
+   },
+   "domaines": [
+    [
+     "Chauffage et/ou eau chaude solaire",
+     10
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     7
+    ],
+    [
+     "Architecte",
+     7
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     7
+    ],
+    [
+     "Etude forage géothermique",
+     6
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     6
+    ],
+    [
+     "Etude solaire photovoltaïque",
+     4
+    ],
+    [
+     "Isolation des combles perdus",
+     2
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     2
+    ],
+    [
+     "Etude solaire thermique",
+     1
+    ],
+    [
+     "Etude thermique reglementaire",
+     1
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     1
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualitenr",
+     14
+    ],
+    [
+     "Opqibi",
+     8
+    ],
+    [
+     "Cnoa",
+     7
+    ],
+    [
+     "Qualibat",
+     3
+    ],
+    [
+     "Qualifelec",
+     3
+    ]
+   ],
+   "communes": [
+    [
+     "Cayenne",
+     16
+    ],
+    [
+     "Remire Montjoly",
+     7
+    ],
+    [
+     "Kourou",
+     3
+    ],
+    [
+     "Macouria Francaise",
+     2
+    ],
+    [
+     "Macouria Tonate",
+     1
+    ],
+    [
+     "Saint Laurent Du Maroni",
+     1
+    ],
+    [
+     "Saint Laurent Du Maroni Francaise",
+     1
+    ],
+    [
+     "Kourou Francaise",
+     1
+    ],
+    [
+     "Matoury",
+     1
+    ],
+    [
+     "Montsinery Tonnegrande",
+     1
+    ]
+   ]
+  },
+  "974": {
+   "nom": "La Réunion",
+   "entreprises": 170,
+   "qualifications": 348,
+   "familles": {
+    "solaire": 48,
+    "isolation": 32,
+    "etudes": 26,
+    "audit": 25,
+    "pac": 12,
+    "fenetres": 4
+   },
+   "domaines": [
+    [
+     "Panneaux solaires photovoltaïques",
+     48
+    ],
+    [
+     "Isolation des toitures terrasses ou des toitures par l'extérieur",
+     32
+    ],
+    [
+     "Architecte",
+     26
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     25
+    ],
+    [
+     "Audit énergétique Logement collectif",
+     24
+    ],
+    [
+     "Isolation par l'intérieur des murs ou rampants de toitures  ou plafonds",
+     21
+    ],
+    [
+     "Chauffage et/ou eau chaude solaire",
+     19
+    ],
+    [
+     "Etude solaire photovoltaïque",
+     16
+    ],
+    [
+     "Isolation des combles perdus",
+     15
+    ],
+    [
+     "Chauffe-Eau Thermodynamique",
+     12
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     12
+    ],
+    [
+     "Isolation des murs par l'extérieur",
+     9
+    ]
+   ],
+   "organismes": [
+    [
+     "Qualibat",
+     55
+    ],
+    [
+     "Qualitenr",
+     46
+    ],
+    [
+     "Opqibi",
+     31
+    ],
+    [
+     "Cnoa",
+     26
+    ],
+    [
+     "Qualifelec",
+     14
+    ],
+    [
+     "Afnor",
+     2
+    ]
+   ],
+   "communes": [
+    [
+     "Saint Pierre",
+     27
+    ],
+    [
+     "Saint Paul",
+     26
+    ],
+    [
+     "Saint Denis",
+     25
+    ],
+    [
+     "Le Tampon",
+     14
+    ],
+    [
+     "Saint Leu",
+     8
+    ],
+    [
+     "La Possession",
+     6
+    ],
+    [
+     "Sainte Clotilde",
+     6
+    ],
+    [
+     "L'Etang Sale",
+     5
+    ],
+    [
+     "Sainte Marie",
+     5
+    ],
+    [
+     "Le Port",
+     4
+    ]
+   ]
+  },
+  "976": {
+   "nom": "Mayotte",
+   "entreprises": 8,
+   "qualifications": 14,
+   "familles": {
+    "audit": 3,
+    "etudes": 2,
+    "solaire": 1,
+    "pac": 1
+   },
+   "domaines": [
+    [
+     "Audit énergétique Logement collectif",
+     3
+    ],
+    [
+     "Audit énergétique Maison individuelle",
+     3
+    ],
+    [
+     "Etude solaire photovoltaïque",
+     2
+    ],
+    [
+     "Etude solaire thermique",
+     2
+    ],
+    [
+     "Architecte",
+     1
+    ],
+    [
+     "Chauffage et/ou eau chaude solaire",
+     1
+    ],
+    [
+     "Panneaux solaires photovoltaïques",
+     1
+    ],
+    [
+     "Pompe à chaleur : chauffage",
+     1
+    ]
+   ],
+   "organismes": [
+    [
+     "Opqibi",
+     4
+    ],
+    [
+     "Qualitenr",
+     2
+    ],
+    [
+     "Cnoa",
+     1
+    ],
+    [
+     "Qualibat",
+     1
+    ]
+   ],
+   "communes": [
+    [
+     "Mamoudzou",
+     5
+    ],
+    [
+     "Dembeni",
+     3
+    ]
+   ]
+  }
+ }
+}
