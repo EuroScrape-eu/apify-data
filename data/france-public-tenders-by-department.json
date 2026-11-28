@@ -1,0 +1,7432 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "BOAMP (Bulletin officiel des annonces des marchés publics, DILA), Licence Ouverte 2.0",
+ "note": "Annonces parues sur les 30 derniers jours, par département de la source ; agrégats seulement.",
+ "periode": {
+  "from": "2026-10-29",
+  "to": "2026-11-28"
+ },
+ "total": 15546,
+ "avis": 10751,
+ "resultats": 3974,
+ "rectificatifs": 730,
+ "ouverts": 8830,
+ "types": {
+  "Travaux": 2921,
+  "Services": 5835,
+  "Fournitures": 1993
+ },
+ "sansDepartement": 2,
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "total": 112,
+   "avis": 91,
+   "resultats": 19,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 29,
+    "Services": 47,
+    "Fournitures": 15
+   },
+   "ouverts": 69,
+   "acheteurs": [
+    [
+     "Ville de Bourg-en-Bresse",
+     5
+    ],
+    [
+     "Département de l'Ain",
+     4
+    ],
+    [
+     "SGAMI SUD-EST",
+     4
+    ],
+    [
+     "CH FLEYRIAT Bourg en Bresse",
+     3
+    ],
+    [
+     "Communauté de Communes de la Côtière à Montluel",
+     3
+    ],
+    [
+     "HAUT BUGEY AGGLOMERATION",
+     3
+    ],
+    [
+     "M TAG",
+     3
+    ],
+    [
+     "CPAM DE L'ISERE",
+     2
+    ],
+    [
+     "Caisse d'Assurance Retraite et de Santé Au Travail Rhône Alpes (Carsat RA)",
+     2
+    ],
+    [
+     "Centre hospitalier de Mâcon",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     44
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     37
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     10
+    ]
+   ]
+  },
+  "02": {
+   "nom": "Aisne",
+   "total": 123,
+   "avis": 92,
+   "resultats": 26,
+   "rectificatifs": 5,
+   "autres": 0,
+   "types": {
+    "Travaux": 27,
+    "Services": 47,
+    "Fournitures": 18
+   },
+   "ouverts": 70,
+   "acheteurs": [
+    [
+     "DTNPC",
+     7
+    ],
+    [
+     "CMAR Hauts de France",
+     4
+    ],
+    [
+     "Ca du Saint-Quentinois",
+     4
+    ],
+    [
+     "NOREADE SIDEN-SIAN",
+     4
+    ],
+    [
+     "Ville de Lille et ses communes associées de Lomme et Hellemmes",
+     4
+    ],
+    [
+     "Ville de Saint-Quentin",
+     4
+    ],
+    [
+     "CA du Saint-Quentinois",
+     3
+    ],
+    [
+     "Collectivité",
+     3
+    ],
+    [
+     "GRADeS Inéa Sant& Numérique Hauts-de-France",
+     3
+    ],
+    [
+     "SMO TRAITEMENT DES ORDURES MENAGERES",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     46
+    ],
+    [
+     "Marchés européens",
+     41
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ]
+   ]
+  },
+  "03": {
+   "nom": "Allier",
+   "total": 57,
+   "avis": 40,
+   "resultats": 14,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 11,
+    "Services": 23,
+    "Fournitures": 6
+   },
+   "ouverts": 28,
+   "acheteurs": [
+    [
+     "Communauté d'Agglomération Vichy Communauté",
+     9
+    ],
+    [
+     "SICTOM Région Montluçonnaise",
+     4
+    ],
+    [
+     "Moulins Communauté",
+     3
+    ],
+    [
+     "UCA-DA",
+     3
+    ],
+    [
+     "Conseil régional Auvergne-Rhône-Alpes",
+     2
+    ],
+    [
+     "DEPARTEMENT DE L'ALLIER",
+     2
+    ],
+    [
+     "Departement De L'Allier",
+     2
+    ],
+    [
+     "Université Clermont Auvergne",
+     2
+    ],
+    [
+     "Voies Navigables de France - DTCB",
+     2
+    ],
+    [
+     "003-DDFIP",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     18
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     16
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "total": 95,
+   "avis": 69,
+   "resultats": 24,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 24,
+    "Services": 30,
+    "Fournitures": 15
+   },
+   "ouverts": 55,
+   "acheteurs": [
+    [
+     "Commune d'Hyères",
+     9
+    ],
+    [
+     "Commune de Sisteron",
+     5
+    ],
+    [
+     "Ville de Manosque",
+     5
+    ],
+    [
+     "05 CHICAS",
+     4
+    ],
+    [
+     "MAIRIE DE RIEZ",
+     4
+    ],
+    [
+     "Communauté de Communes de la Vallée de l'Ubaye Serre Ponçon (04)",
+     3
+    ],
+    [
+     "Département des Alpes de Haute Provence",
+     3
+    ],
+    [
+     "CNRS PACA ET CORSE",
+     2
+    ],
+    [
+     "CTRE HOSPITALIER INTERCOM ALPES DU SUD",
+     2
+    ],
+    [
+     "Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     32
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     30
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ]
+   ]
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "total": 80,
+   "avis": 52,
+   "resultats": 26,
+   "rectificatifs": 1,
+   "autres": 1,
+   "types": {
+    "Travaux": 15,
+    "Services": 29,
+    "Fournitures": 8
+   },
+   "ouverts": 43,
+   "acheteurs": [
+    [
+     "Commune d'Hyères",
+     9
+    ],
+    [
+     "05 CHICAS",
+     5
+    ],
+    [
+     "Département des Hautes-Alpes",
+     4
+    ],
+    [
+     "MAIRIE DE RIEZ",
+     4
+    ],
+    [
+     "Ville de Gap",
+     4
+    ],
+    [
+     "CNRS PACA ET CORSE",
+     2
+    ],
+    [
+     "COMMUNAUTE COMMUNES DU BRIANCONNAIS",
+     2
+    ],
+    [
+     "CTRE HOSPITALIER INTERCOM ALPES DU SUD",
+     2
+    ],
+    [
+     "Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer",
+     2
+    ],
+    [
+     "Communauté de Communes de Serre-Ponçon",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     25
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     19
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     8
+    ]
+   ]
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "total": 290,
+   "avis": 187,
+   "resultats": 98,
+   "rectificatifs": 4,
+   "autres": 1,
+   "types": {
+    "Travaux": 40,
+    "Services": 103,
+    "Fournitures": 44
+   },
+   "ouverts": 152,
+   "acheteurs": [
+    [
+     "Mairie de Cannes",
+     21
+    ],
+    [
+     "Ville d'Antibes (06)",
+     15
+    ],
+    [
+     "METROPOLE NICE COTE D'AZUR",
+     14
+    ],
+    [
+     "VILLE DE NICE",
+     12
+    ],
+    [
+     "Communauté d'Agglomération Sophia Antipolis",
+     9
+    ],
+    [
+     "Commune d'Hyères",
+     9
+    ],
+    [
+     "Régie Eau d'Azur (06)",
+     9
+    ],
+    [
+     "Ville de Nice",
+     9
+    ],
+    [
+     "Groupement de la Côte d'Azur",
+     8
+    ],
+    [
+     "Régie Parcs d'Azur (06)",
+     5
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     106
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     68
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     12
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "07": {
+   "nom": "Ardèche",
+   "total": 49,
+   "avis": 38,
+   "resultats": 10,
+   "rectificatifs": 1,
+   "autres": 0,
+   "types": {
+    "Travaux": 9,
+    "Services": 22,
+    "Fournitures": 7
+   },
+   "ouverts": 30,
+   "acheteurs": [
+    [
+     "Département de l'Ardèche",
+     6
+    ],
+    [
+     "SDIS de l'Ardèche",
+     4
+    ],
+    [
+     "Annonay Rhône Agglo",
+     2
+    ],
+    [
+     "Conseil régional Auvergne-Rhône-Alpes",
+     2
+    ],
+    [
+     "EPTB GARDONS",
+     2
+    ],
+    [
+     "Région Auvergne-Rhône-Alpes",
+     2
+    ],
+    [
+     "ARCHE AGGLO",
+     1
+    ],
+    [
+     "Auvergne-Rhône-Alpes Investissement",
+     1
+    ],
+    [
+     "CARSAT RHONE ALPES",
+     1
+    ],
+    [
+     "CDC Ardèche Rhône Coiron",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     17
+    ],
+    [
+     "Marchés européens",
+     17
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "08": {
+   "nom": "Ardennes",
+   "total": 48,
+   "avis": 34,
+   "resultats": 12,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 11,
+    "Services": 18,
+    "Fournitures": 5
+   },
+   "ouverts": 32,
+   "acheteurs": [
+    [
+     "Conseil Départemental des Ardennes",
+     6
+    ],
+    [
+     "Région Grand Est",
+     6
+    ],
+    [
+     "Commune de Sedan",
+     3
+    ],
+    [
+     "Ardenne Metropole - Communauté d'Agglomération",
+     2
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES ARDENNE RIVES DE MEUSE",
+     2
+    ],
+    [
+     "DISP Strasbourg",
+     2
+    ],
+    [
+     "GCS GRAPS Grand Est",
+     2
+    ],
+    [
+     "PREFECTURE DE REGION GRAND EST",
+     2
+    ],
+    [
+     "51 - DDT",
+     1
+    ],
+    [
+     "AGENCE NATIONALE DES TITRES SECURISES",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     17
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     11
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "09": {
+   "nom": "Ariège",
+   "total": 54,
+   "avis": 40,
+   "resultats": 11,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 8,
+    "Services": 20,
+    "Fournitures": 12
+   },
+   "ouverts": 37,
+   "acheteurs": [
+    [
+     "Centre hospitalier des vallées de l'Ariège",
+     4
+    ],
+    [
+     "Communauté de Communes de la Haute Ariège",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "SGCD09",
+     4
+    ],
+    [
+     "Communauté de Communes du Pays d'Olmes",
+     3
+    ],
+    [
+     "Conseil Départemental de l'Ariège (09)",
+     3
+    ],
+    [
+     "Ville Castelnaudary",
+     3
+    ],
+    [
+     "COM DE COMMUNES COUSERANS PYRENEES",
+     2
+    ],
+    [
+     "DISP Toulouse",
+     2
+    ],
+    [
+     "LYCEE SAINT EXUPERY BLAGNAC",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     18
+    ],
+    [
+     "Marchés européens",
+     15
+    ],
+    [
+     "Délégation de service public",
+     3
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "nom": "Aube",
+   "total": 90,
+   "avis": 59,
+   "resultats": 26,
+   "rectificatifs": 5,
+   "autres": 0,
+   "types": {
+    "Travaux": 21,
+    "Services": 30,
+    "Fournitures": 8
+   },
+   "ouverts": 48,
+   "acheteurs": [
+    [
+     "Service commande publique",
+     10
+    ],
+    [
+     "Troyes Champagne Metropole",
+     8
+    ],
+    [
+     "Région Grand Est",
+     6
+    ],
+    [
+     "Département de l'aube",
+     4
+    ],
+    [
+     "Collectivité",
+     3
+    ],
+    [
+     "Commune de Troyes",
+     3
+    ],
+    [
+     "Département de l'Aube",
+     3
+    ],
+    [
+     "Régie du SDDEA",
+     3
+    ],
+    [
+     "Agence de l’eau Seine-Normandie",
+     2
+    ],
+    [
+     "Ardenne Metropole - Communauté d'Agglomération",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     30
+    ],
+    [
+     "Marchés européens",
+     23
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "11": {
+   "nom": "Aude",
+   "total": 74,
+   "avis": 57,
+   "resultats": 14,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 18,
+    "Services": 24,
+    "Fournitures": 15
+   },
+   "ouverts": 46,
+   "acheteurs": [
+    [
+     "Communauté d'agglomération du Grand Narbonne",
+     10
+    ],
+    [
+     "DISP Toulouse",
+     4
+    ],
+    [
+     "CARCASSONNE AGGLO",
+     3
+    ],
+    [
+     "DEPARTEMENT DE L'AUDE - CD11",
+     3
+    ],
+    [
+     "Mairie de Fleury d'Aude",
+     3
+    ],
+    [
+     "SMMAR (Syndicat Mixte Milieux Aquatiques et Rivières)",
+     3
+    ],
+    [
+     "Ville Castelnaudary",
+     3
+    ],
+    [
+     "CDC CASTELNAUDARY LAURAGAIS AUDOIS",
+     2
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DU LIMOUXIN",
+     2
+    ],
+    [
+     "COMMUNE DE CARCASSONNE",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     30
+    ],
+    [
+     "Marchés européens",
+     24
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "12": {
+   "nom": "Aveyron",
+   "total": 52,
+   "avis": 37,
+   "resultats": 13,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 12,
+    "Services": 20,
+    "Fournitures": 5
+   },
+   "ouverts": 30,
+   "acheteurs": [
+    [
+     "DEPARTEMENT DE L'AVEYRON",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "DEPARTEMENT DE L'AVEYRON (CD12)",
+     3
+    ],
+    [
+     "DISP Toulouse",
+     3
+    ],
+    [
+     "CA RODEZ AGGLOMERATION",
+     2
+    ],
+    [
+     "CCAS de Villefranche de Rouergue",
+     2
+    ],
+    [
+     "EPTB GARDONS",
+     2
+    ],
+    [
+     "LYCEE SAINT EXUPERY BLAGNAC",
+     2
+    ],
+    [
+     "Ouest Aveyron Communauté",
+     2
+    ],
+    [
+     "Spl Arac Occitanie",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     18
+    ],
+    [
+     "Marchés européens",
+     15
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "total": 463,
+   "avis": 292,
+   "resultats": 148,
+   "rectificatifs": 20,
+   "autres": 3,
+   "types": {
+    "Travaux": 72,
+    "Services": 166,
+    "Fournitures": 52
+   },
+   "ouverts": 240,
+   "acheteurs": [
+    [
+     "Région Provence-Alpes-Côte d'Azur",
+     27
+    ],
+    [
+     "Métropole Aix Marseille Provence",
+     24
+    ],
+    [
+     "Ville de Marseille",
+     21
+    ],
+    [
+     "RTM - Régie des Transports Métropolitains",
+     13
+    ],
+    [
+     "Conseil Départemental des Bouches du Rhône",
+     10
+    ],
+    [
+     "Terre de Provence Agglomération",
+     8
+    ],
+    [
+     "Ville d'Arles",
+     8
+    ],
+    [
+     "ASSISTANCE PUBLIQUE HÔPITAUX DE MARSEILLE",
+     7
+    ],
+    [
+     "Communauté d'Agglomération Sophia Antipolis",
+     7
+    ],
+    [
+     "Département des Bouches du Rhône",
+     7
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     170
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     95
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     25
+    ],
+    [
+     "Délégation de service public",
+     2
+    ]
+   ]
+  },
+  "14": {
+   "nom": "Calvados",
+   "total": 171,
+   "avis": 108,
+   "resultats": 57,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 37,
+    "Services": 53,
+    "Fournitures": 18
+   },
+   "ouverts": 94,
+   "acheteurs": [
+    [
+     "Communauté Urbaine Caen La Mer",
+     13
+    ],
+    [
+     "UNIVERSITE DE CAEN NORMANDIE",
+     11
+    ],
+    [
+     "CONSEIL DEPARTEMENTAL DU CALVADOS (CD 14)",
+     10
+    ],
+    [
+     "REGION NORMANDIE",
+     9
+    ],
+    [
+     "REGION NORMANDIE - DIRECTION DES BATIMENTS REGIONAUX",
+     6
+    ],
+    [
+     "Communauté d'Agglomération Lisieux Normandie",
+     5
+    ],
+    [
+     "Région Normandie",
+     5
+    ],
+    [
+     "Syndicat Mixte Ports de Normandie",
+     5
+    ],
+    [
+     "14 CHRU",
+     4
+    ],
+    [
+     "76 CH",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     52
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     49
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "15": {
+   "nom": "Cantal",
+   "total": 33,
+   "avis": 24,
+   "resultats": 9,
+   "rectificatifs": 0,
+   "autres": 0,
+   "types": {
+    "Travaux": 7,
+    "Services": 11,
+    "Fournitures": 6
+   },
+   "ouverts": 18,
+   "acheteurs": [
+    [
+     "Conseil départemental du Cantal",
+     5
+    ],
+    [
+     "Conseil régional Auvergne-Rhône-Alpes",
+     3
+    ],
+    [
+     "Ca Aurillac Agglomeration",
+     2
+    ],
+    [
+     "Centre Hospitalier d'Aurillac - Etablissement support du GHT Cantal",
+     2
+    ],
+    [
+     "Centre Hospitalier d'Aurillac - Etablissement support du Ght Cantal",
+     2
+    ],
+    [
+     "SAINT-FLOUR COMMUNAUTE",
+     2
+    ],
+    [
+     "UCA-DA",
+     2
+    ],
+    [
+     "Université Clermont Auvergne",
+     2
+    ],
+    [
+     "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
+     1
+    ],
+    [
+     "CA AURILLAC AGGLOMERATION",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     12
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     10
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     2
+    ]
+   ]
+  },
+  "16": {
+   "nom": "Charente",
+   "total": 73,
+   "avis": 51,
+   "resultats": 19,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 25,
+    "Services": 19,
+    "Fournitures": 7
+   },
+   "ouverts": 40,
+   "acheteurs": [
+    [
+     "Conseil Départemental de la Charente",
+     12
+    ],
+    [
+     "Communauté d’agglomération de GrandAngoulême",
+     5
+    ],
+    [
+     "Département de la Dordogne",
+     4
+    ],
+    [
+     "Centre Hospitalier Angoulème",
+     3
+    ],
+    [
+     "Commune d&#039;Angoulême",
+     3
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ],
+    [
+     "Communauté d'Agglomération Grand Cognac",
+     2
+    ],
+    [
+     "Région de Gendarmerie de Nouvelle Aquitaine",
+     2
+    ],
+    [
+     "Service départemental d'incendie et de secours de la Charente",
+     2
+    ],
+    [
+     "016-DDFIP",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     29
+    ],
+    [
+     "Marchés européens",
+     19
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "total": 117,
+   "avis": 74,
+   "resultats": 32,
+   "rectificatifs": 10,
+   "autres": 1,
+   "types": {
+    "Travaux": 32,
+    "Services": 31,
+    "Fournitures": 11
+   },
+   "ouverts": 59,
+   "acheteurs": [
+    [
+     "Communauté d'Agglomération de La Rochelle",
+     7
+    ],
+    [
+     "RESE de la Charente-Maritime",
+     5
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DE l'ILE DE RE",
+     4
+    ],
+    [
+     "Département de la Charente-Maritime",
+     4
+    ],
+    [
+     "Eau17 (17)",
+     4
+    ],
+    [
+     "Ville de La Rochelle",
+     4
+    ],
+    [
+     "Centre Hospitalier de Périgueux, établissement support du GHT de Dordogne",
+     3
+    ],
+    [
+     "Communauté de Communes de l'Île d'Oléron (17)",
+     3
+    ],
+    [
+     "Département de la Charente Maritime",
+     3
+    ],
+    [
+     "SID Sud-Ouest",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     43
+    ],
+    [
+     "Marchés européens",
+     26
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ]
+   ]
+  },
+  "18": {
+   "nom": "Cher",
+   "total": 61,
+   "avis": 44,
+   "resultats": 13,
+   "rectificatifs": 4,
+   "autres": 0,
+   "types": {
+    "Travaux": 17,
+    "Services": 22,
+    "Fournitures": 5
+   },
+   "ouverts": 34,
+   "acheteurs": [
+    [
+     "Ville Bourges",
+     9
+    ],
+    [
+     "Conseil Départemental du Cher",
+     7
+    ],
+    [
+     "GHT DU CHER",
+     6
+    ],
+    [
+     "SGAR PFRA",
+     4
+    ],
+    [
+     "Communauté d'agglomération Bourges Plus",
+     2
+    ],
+    [
+     "EPIDE",
+     2
+    ],
+    [
+     "CCAS de Trouy",
+     1
+    ],
+    [
+     "COMMUNE DE BELLEVILLE-SUR-LOIRE",
+     1
+    ],
+    [
+     "COMMUNE DE LAZENAY (18120)",
+     1
+    ],
+    [
+     "CREPS Centre-Val de Loire",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     25
+    ],
+    [
+     "Marchés européens",
+     15
+    ],
+    [
+     "Délégation de service public",
+     2
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     2
+    ]
+   ]
+  },
+  "19": {
+   "nom": "Corrèze",
+   "total": 66,
+   "avis": 48,
+   "resultats": 17,
+   "rectificatifs": 1,
+   "autres": 0,
+   "types": {
+    "Travaux": 13,
+    "Services": 13,
+    "Fournitures": 22
+   },
+   "ouverts": 40,
+   "acheteurs": [
+    [
+     "Mairie de Brive",
+     14
+    ],
+    [
+     "ATIGIP SEP RIEP",
+     7
+    ],
+    [
+     "Conseil Départemental de la Corrèze",
+     7
+    ],
+    [
+     "Département de la Dordogne",
+     4
+    ],
+    [
+     "CHU de Limoges, en tant qu'établissement support du GHT du Limousin",
+     3
+    ],
+    [
+     "COMMUNE D'USSEL",
+     3
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ],
+    [
+     "FDEE19",
+     2
+    ],
+    [
+     "CHU DE LIMOGES",
+     1
+    ],
+    [
+     "COMMUNE D'AUBAZINE",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     27
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     20
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "total": 115,
+   "avis": 83,
+   "resultats": 25,
+   "rectificatifs": 7,
+   "autres": 0,
+   "types": {
+    "Travaux": 25,
+    "Services": 39,
+    "Fournitures": 19
+   },
+   "ouverts": 70,
+   "acheteurs": [
+    [
+     "Voies Navigables de France",
+     9
+    ],
+    [
+     "Centrale d'achat Dijon Métropole",
+     7
+    ],
+    [
+     "CHU de Dijon Bourgogne",
+     6
+    ],
+    [
+     "Dijon Métropole",
+     5
+    ],
+    [
+     "UNIVERSITE BOURGOGNE EUROPE",
+     5
+    ],
+    [
+     "Ville de Dijon",
+     4
+    ],
+    [
+     "CHU BESANCON FRANCHE COMTE",
+     3
+    ],
+    [
+     "CHU DIJON BOURGOGNE",
+     3
+    ],
+    [
+     "Communbe des Goulles (21)",
+     3
+    ],
+    [
+     "Département de la Côte d'Or",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     38
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     36
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     9
+    ]
+   ]
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "total": 89,
+   "avis": 47,
+   "resultats": 37,
+   "rectificatifs": 5,
+   "autres": 0,
+   "types": {
+    "Travaux": 19,
+    "Services": 21,
+    "Fournitures": 7
+   },
+   "ouverts": 38,
+   "acheteurs": [
+    [
+     "CH de Saint-Brieuc/Paimpol/Tréguier - Etablissement support du GHT d'ARMOR",
+     7
+    ],
+    [
+     "Département des Côtes d'Armor",
+     7
+    ],
+    [
+     "Commune de Pléneuf-Val-André",
+     4
+    ],
+    [
+     "KERVAL CENTRE ARMOR",
+     3
+    ],
+    [
+     "SID Atlantique",
+     3
+    ],
+    [
+     "UNIVERSITE DE RENNES",
+     3
+    ],
+    [
+     "BrestPort",
+     2
+    ],
+    [
+     "CA LANNION-TREGOR COMMUNAUTE",
+     2
+    ],
+    [
+     "CCI FINISTERE",
+     2
+    ],
+    [
+     "CPAM COTES D'ARMOR",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     24
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     21
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     2
+    ]
+   ]
+  },
+  "23": {
+   "nom": "Creuse",
+   "total": 25,
+   "avis": 15,
+   "resultats": 8,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 5,
+    "Services": 7,
+    "Fournitures": 3
+   },
+   "ouverts": 11,
+   "acheteurs": [
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ],
+    [
+     "CHU DE LIMOGES",
+     2
+    ],
+    [
+     "Conseil Departemental De La Creuse",
+     2
+    ],
+    [
+     "CC Marche et Combraille en Aquitaine",
+     1
+    ],
+    [
+     "COMMUNE D'AUBAZINE",
+     1
+    ],
+    [
+     "Communauté de Communes Val de Vienne - Service Assainissement",
+     1
+    ],
+    [
+     "Creusalis - Office Public de l'Habitat de la Creuse",
+     1
+    ],
+    [
+     "DISP DIJON",
+     1
+    ],
+    [
+     "Département Immobilier de Dijon",
+     1
+    ],
+    [
+     "EHPAD LES EAUX VIVES",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     7
+    ],
+    [
+     "Marchés européens",
+     7
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  },
+  "24": {
+   "nom": "Dordogne",
+   "total": 61,
+   "avis": 39,
+   "resultats": 16,
+   "rectificatifs": 5,
+   "autres": 1,
+   "types": {
+    "Travaux": 16,
+    "Services": 17,
+    "Fournitures": 6
+   },
+   "ouverts": 28,
+   "acheteurs": [
+    [
+     "Centre Hospitalier de Périgueux, établissement support du GHT de Dordogne",
+     5
+    ],
+    [
+     "Département de la Dordogne",
+     5
+    ],
+    [
+     "Commune de Coulounieix-Chamiers",
+     3
+    ],
+    [
+     "CC Portes Sud Périgord",
+     2
+    ],
+    [
+     "CROUS de Bordeaux",
+     2
+    ],
+    [
+     "Epidor",
+     2
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     2
+    ],
+    [
+     "SDE 24",
+     2
+    ],
+    [
+     "SYNDICAT MIXTE DÉPARTEMENTAL DES DÉCHETS DE LA DORDOGNE",
+     2
+    ],
+    [
+     "016-DDFIP",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     20
+    ],
+    [
+     "Marchés européens",
+     17
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     2
+    ]
+   ]
+  },
+  "25": {
+   "nom": "Doubs",
+   "total": 105,
+   "avis": 84,
+   "resultats": 14,
+   "rectificatifs": 5,
+   "autres": 2,
+   "types": {
+    "Travaux": 26,
+    "Services": 40,
+    "Fournitures": 18
+   },
+   "ouverts": 72,
+   "acheteurs": [
+    [
+     "Grand Besançon Métropole",
+     11
+    ],
+    [
+     "Mairie de Besançon",
+     8
+    ],
+    [
+     "Département du Doubs",
+     7
+    ],
+    [
+     "Communauté de Communes du Grand Pontarlier",
+     5
+    ],
+    [
+     "Ville de Pontarlier",
+     5
+    ],
+    [
+     "Loge.GBM (25)",
+     4
+    ],
+    [
+     "CHU BESANCON FRANCHE COMTE",
+     3
+    ],
+    [
+     "COMMUNE DE WITTELSHEIM",
+     3
+    ],
+    [
+     "DEPARTEMENT DU TERRITOIRE DE BELFORT",
+     3
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     43
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     33
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "26": {
+   "nom": "Drôme",
+   "total": 90,
+   "avis": 69,
+   "resultats": 17,
+   "rectificatifs": 4,
+   "autres": 0,
+   "types": {
+    "Travaux": 24,
+    "Services": 29,
+    "Fournitures": 16
+   },
+   "ouverts": 56,
+   "acheteurs": [
+    [
+     "Valence Romans Agglo",
+     7
+    ],
+    [
+     "Département de la Drôme",
+     6
+    ],
+    [
+     "COMMUNAUTE D'AGGLOMERATION DE MONTELIMAR AGGLOMERATION",
+     3
+    ],
+    [
+     "Centre Hospitalier de Valence - Etablissement support GHT DAV",
+     3
+    ],
+    [
+     "SGAMI SUD-EST",
+     3
+    ],
+    [
+     "Ville de Valence",
+     3
+    ],
+    [
+     "Communauté de Communes du Val de Drôme en Biovallée",
+     2
+    ],
+    [
+     "Commune De Bourg Les Valence",
+     2
+    ],
+    [
+     "EPTB GARDONS",
+     2
+    ],
+    [
+     "MONTELIMAR AGGLOMERATION HABITAT",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     33
+    ],
+    [
+     "Marchés européens",
+     30
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "27": {
+   "nom": "Eure",
+   "total": 137,
+   "avis": 101,
+   "resultats": 27,
+   "rectificatifs": 9,
+   "autres": 0,
+   "types": {
+    "Travaux": 33,
+    "Services": 51,
+    "Fournitures": 17
+   },
+   "ouverts": 86,
+   "acheteurs": [
+    [
+     "Département de l'Eure",
+     12
+    ],
+    [
+     "Communauté d'agglomération Seine Eure",
+     7
+    ],
+    [
+     "Le Logement Familial de l'Eure (27)",
+     5
+    ],
+    [
+     "76 CH",
+     4
+    ],
+    [
+     "Communauté Urbaine Caen La Mer",
+     4
+    ],
+    [
+     "ROUEN HABITAT",
+     4
+    ],
+    [
+     "Grand port fluvio maritime de l'axe Seine - Direction territoriale de Rouen",
+     3
+    ],
+    [
+     "SETOM de l&#039;Eure",
+     3
+    ],
+    [
+     "CA du Pays de Dreux",
+     2
+    ],
+    [
+     "CMAR Normandie",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     48
+    ],
+    [
+     "Marchés européens",
+     43
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     9
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "total": 84,
+   "avis": 55,
+   "resultats": 21,
+   "rectificatifs": 8,
+   "autres": 0,
+   "types": {
+    "Travaux": 18,
+    "Services": 27,
+    "Fournitures": 10
+   },
+   "ouverts": 45,
+   "acheteurs": [
+    [
+     "Conseil départemental d'Eure-et-Loir",
+     8
+    ],
+    [
+     "Groupement Hospitalier de Territoire d'Eure-et-Loir",
+     8
+    ],
+    [
+     "Chartres Métropole (28)",
+     6
+    ],
+    [
+     "SGAR PFRA",
+     4
+    ],
+    [
+     "CA du Pays de Dreux",
+     3
+    ],
+    [
+     "CHARTRES METROPOLE ENERGIES",
+     3
+    ],
+    [
+     "CTI-CD",
+     3
+    ],
+    [
+     "Commune de Lucé (28)",
+     3
+    ],
+    [
+     "C'CHARTRES TRAITEMENT ET VALORISATION",
+     2
+    ],
+    [
+     "Communaute De Communes Du Grand Chateaudun",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     27
+    ],
+    [
+     "Marchés européens",
+     24
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "29": {
+   "nom": "Finistère",
+   "total": 161,
+   "avis": 105,
+   "resultats": 44,
+   "rectificatifs": 12,
+   "autres": 0,
+   "types": {
+    "Travaux": 27,
+    "Services": 55,
+    "Fournitures": 23
+   },
+   "ouverts": 76,
+   "acheteurs": [
+    [
+     "Département du Finistère",
+     6
+    ],
+    [
+     "SID Atlantique",
+     6
+    ],
+    [
+     "29 CHRU",
+     5
+    ],
+    [
+     "SID ATLANTIQUE",
+     5
+    ],
+    [
+     "BrestPort",
+     4
+    ],
+    [
+     "CCI FINISTERE",
+     4
+    ],
+    [
+     "Commune de Pléneuf-Val-André",
+     4
+    ],
+    [
+     "Quimper Bretagne Occidentale",
+     4
+    ],
+    [
+     "29 CHI",
+     3
+    ],
+    [
+     "CHU de Brest",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     67
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     27
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     10
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "total": 62,
+   "avis": 48,
+   "resultats": 14,
+   "rectificatifs": 0,
+   "autres": 0,
+   "types": {
+    "Travaux": 14,
+    "Services": 23,
+    "Fournitures": 11
+   },
+   "ouverts": 44,
+   "acheteurs": [
+    [
+     "Collectivité de Corse",
+     13
+    ],
+    [
+     "Ville d'Ajaccio",
+     7
+    ],
+    [
+     "Etablissement Public du Commerce et de l'Industrie de Corse",
+     5
+    ],
+    [
+     "Agence de développement économique de la Corse",
+     3
+    ],
+    [
+     "Communauté d'Agglomération du Pays Ajaccien",
+     3
+    ],
+    [
+     "Commune de Corte",
+     3
+    ],
+    [
+     "EPIC U Caminu di Ferru di a Corsica",
+     3
+    ],
+    [
+     "Cté Cnes de l'Alta-Rocca",
+     2
+    ],
+    [
+     "Service d'Incendie et de Secours de Corse du Sud",
+     2
+    ],
+    [
+     "UNIVERSITE DE CORSE P PAOLI",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     22
+    ],
+    [
+     "Marchés européens",
+     22
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "total": 76,
+   "avis": 59,
+   "resultats": 15,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 18,
+    "Services": 27,
+    "Fournitures": 14
+   },
+   "ouverts": 53,
+   "acheteurs": [
+    [
+     "Etablissement Public du Commerce et de l'Industrie de Corse",
+     18
+    ],
+    [
+     "Collectivité de Corse",
+     11
+    ],
+    [
+     "Commune de Corte",
+     4
+    ],
+    [
+     "Office d'Equipement Hydraulique de Corse",
+     4
+    ],
+    [
+     "Acqua Publica",
+     3
+    ],
+    [
+     "EPIC U Caminu di Ferru di a Corsica",
+     3
+    ],
+    [
+     "UNIVERSITE DE CORSE P PAOLI",
+     3
+    ],
+    [
+     "ACQUA PUBLICA",
+     2
+    ],
+    [
+     "Communauté d'Agglomération de Bastia",
+     2
+    ],
+    [
+     "Institut Régional d'Administration de Lyon (IRA de Lyon)",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     32
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     23
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "30": {
+   "nom": "Gard",
+   "total": 157,
+   "avis": 105,
+   "resultats": 45,
+   "rectificatifs": 6,
+   "autres": 1,
+   "types": {
+    "Travaux": 24,
+    "Services": 71,
+    "Fournitures": 10
+   },
+   "ouverts": 91,
+   "acheteurs": [
+    [
+     "Conseil départemental du Gard",
+     14
+    ],
+    [
+     "Alès Agglomération",
+     6
+    ],
+    [
+     "EPF d'Occitanie",
+     5
+    ],
+    [
+     "SDIS du Gard (30)",
+     5
+    ],
+    [
+     "Centre Hospitalier Universitaire de Nîmes",
+     4
+    ],
+    [
+     "GHT Cévennes-Gard-Camargue",
+     4
+    ],
+    [
+     "Mairie de Salon de Provence",
+     4
+    ],
+    [
+     "Ville de Beaucaire (30)",
+     4
+    ],
+    [
+     "Agglomération du Gard Rhodanien (30)",
+     3
+    ],
+    [
+     "Chac Alès-Cévennes",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     53
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     39
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     13
+    ]
+   ]
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "total": 246,
+   "avis": 164,
+   "resultats": 76,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 32,
+    "Services": 103,
+    "Fournitures": 29
+   },
+   "ouverts": 136,
+   "acheteurs": [
+    [
+     "Toulouse Métropole",
+     44
+    ],
+    [
+     "Ville de Toulouse",
+     9
+    ],
+    [
+     "RESEAU 31",
+     6
+    ],
+    [
+     "31 CHU",
+     5
+    ],
+    [
+     "METEO-FRANCE",
+     5
+    ],
+    [
+     "Région Occitanie",
+     5
+    ],
+    [
+     "Spl Arac Occitanie",
+     5
+    ],
+    [
+     "Université de Toulouse",
+     5
+    ],
+    [
+     "Conseil départemental de la Haute-Garonne",
+     4
+    ],
+    [
+     "DISP Toulouse",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     99
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     53
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     11
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "32": {
+   "nom": "Gers",
+   "total": 34,
+   "avis": 25,
+   "resultats": 7,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 10,
+    "Services": 9,
+    "Fournitures": 6
+   },
+   "ouverts": 24,
+   "acheteurs": [
+    [
+     "CENTRE HOSPITALIER D'AUCH",
+     3
+    ],
+    [
+     "DEPARTEMENT DU GERS",
+     2
+    ],
+    [
+     "LYCEE SAINT EXUPERY BLAGNAC",
+     2
+    ],
+    [
+     "trigone : Syndicat Mixte Départemental de Traitement des Ordures Ménagères et Assimilées du Gers (32)",
+     2
+    ],
+    [
+     "Asa Irrigation de l Uzan",
+     1
+    ],
+    [
+     "CIAS ARMAGNAC ADOUR-EHPAD BEL-ADOUR",
+     1
+    ],
+    [
+     "CPAM de la HAUTE-GARONNE",
+     1
+    ],
+    [
+     "Chambre d'Agriculture du Gers",
+     1
+    ],
+    [
+     "Commune de L'Isle-Jourdain",
+     1
+    ],
+    [
+     "Commune de Lectoure",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     11
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     9
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ]
+   ]
+  },
+  "33": {
+   "nom": "Gironde",
+   "total": 267,
+   "avis": 184,
+   "resultats": 66,
+   "rectificatifs": 16,
+   "autres": 1,
+   "types": {
+    "Travaux": 56,
+    "Services": 90,
+    "Fournitures": 38
+   },
+   "ouverts": 146,
+   "acheteurs": [
+    [
+     "Bordeaux Métropole",
+     22
+    ],
+    [
+     "Régie de l'Eau Bordeaux Métropole",
+     14
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     11
+    ],
+    [
+     "Conseil Départemental de la Gironde",
+     9
+    ],
+    [
+     "CHU BORDEAUX",
+     8
+    ],
+    [
+     "SMICVAL DU LIBOURNAIS",
+     6
+    ],
+    [
+     "Centre Hospitalier de Périgueux, établissement support du GHT de Dordogne",
+     5
+    ],
+    [
+     "Commune de Saint-Médard-en-Jalles",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "Département de la Dordogne",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     91
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     78
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     13
+    ],
+    [
+     "Délégation de service public",
+     2
+    ]
+   ]
+  },
+  "34": {
+   "nom": "Hérault",
+   "total": 221,
+   "avis": 153,
+   "resultats": 63,
+   "rectificatifs": 5,
+   "autres": 0,
+   "types": {
+    "Travaux": 37,
+    "Services": 92,
+    "Fournitures": 24
+   },
+   "ouverts": 121,
+   "acheteurs": [
+    [
+     "Montpellier Méditerranée Métropole",
+     23
+    ],
+    [
+     "Conseil départemental de l'Hérault",
+     17
+    ],
+    [
+     "UNIVERSITE DE MONTPELLIER",
+     7
+    ],
+    [
+     "Société d'Equipement de la Région Montpelliéraine",
+     6
+    ],
+    [
+     "Centre Hospitalier de Béziers",
+     5
+    ],
+    [
+     "EPF d'Occitanie",
+     5
+    ],
+    [
+     "Société d'Aménagement de Montpellier Méditerranée Métropole",
+     5
+    ],
+    [
+     "TaM - Transports de l'Agglomération de Montpellier",
+     5
+    ],
+    [
+     "ALTEMED",
+     4
+    ],
+    [
+     "DISP Toulouse",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     81
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     61
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     11
+    ]
+   ]
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "total": 205,
+   "avis": 132,
+   "resultats": 58,
+   "rectificatifs": 13,
+   "autres": 2,
+   "types": {
+    "Travaux": 51,
+    "Services": 61,
+    "Fournitures": 20
+   },
+   "ouverts": 113,
+   "acheteurs": [
+    [
+     "Rennes Métropole",
+     24
+    ],
+    [
+     "Conseil Départemental d'Ille et Vilaine",
+     12
+    ],
+    [
+     "Ville de Rennes",
+     9
+    ],
+    [
+     "Région Bretagne",
+     7
+    ],
+    [
+     "Établissement Public Foncier de Bretagne",
+     7
+    ],
+    [
+     "SAINT-MALO AGGLOMERATION",
+     5
+    ],
+    [
+     "Chambre de Métiers et de l’Artisanat de Région Bretagne",
+     4
+    ],
+    [
+     "Commune de Pléneuf-Val-André",
+     4
+    ],
+    [
+     "INSA Rennes",
+     4
+    ],
+    [
+     "UNIVERSITE DE RENNES",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     66
+    ],
+    [
+     "Marchés européens",
+     59
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ]
+   ]
+  },
+  "36": {
+   "nom": "Indre",
+   "total": 37,
+   "avis": 26,
+   "resultats": 10,
+   "rectificatifs": 1,
+   "autres": 0,
+   "types": {
+    "Travaux": 6,
+    "Services": 14,
+    "Fournitures": 6
+   },
+   "ouverts": 24,
+   "acheteurs": [
+    [
+     "Département de L'Indre",
+     4
+    ],
+    [
+     "SGAR PFRA",
+     4
+    ],
+    [
+     "MAIRIE D'ISSOUDUN",
+     3
+    ],
+    [
+     "Service Départemental d'Incendie et de Secours de l'Indre",
+     2
+    ],
+    [
+     "12ème BSMAT NEUVY PAILLOUX",
+     1
+    ],
+    [
+     "COMSOPGN",
+     1
+    ],
+    [
+     "Cnfpt - Délégation Centre Val de Loire",
+     1
+    ],
+    [
+     "Communauté de communes Terres du Haut Berry",
+     1
+    ],
+    [
+     "Crescendo conseil Hg",
+     1
+    ],
+    [
+     "DIR NORD-OUEST",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     16
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     9
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "total": 87,
+   "avis": 60,
+   "resultats": 25,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 19,
+    "Services": 33,
+    "Fournitures": 8
+   },
+   "ouverts": 47,
+   "acheteurs": [
+    [
+     "Conseil départemental d'Indre et Loire",
+     9
+    ],
+    [
+     "Tours métropole Val de Loire",
+     9
+    ],
+    [
+     "Commune de Joué-lès-Tours",
+     5
+    ],
+    [
+     "SGAR PFRA",
+     5
+    ],
+    [
+     "37 CHRU",
+     2
+    ],
+    [
+     "Centre Communal d'Action Sociale de Tours",
+     2
+    ],
+    [
+     "EFS CPDL",
+     2
+    ],
+    [
+     "Ehpad Interco Semblancay-la Membrolle",
+     2
+    ],
+    [
+     "Mairie Saint-Cyr-sur-Loire",
+     2
+    ],
+    [
+     "SET AMENAGEMENT",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     28
+    ],
+    [
+     "Marchés européens",
+     27
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ]
+   ]
+  },
+  "38": {
+   "nom": "Isère",
+   "total": 212,
+   "avis": 150,
+   "resultats": 56,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 40,
+    "Services": 85,
+    "Fournitures": 25
+   },
+   "ouverts": 129,
+   "acheteurs": [
+    [
+     "Département de l'Isère",
+     22
+    ],
+    [
+     "GRENOBLE ALPES METROPOLE",
+     14
+    ],
+    [
+     "CHU Lyon",
+     7
+    ],
+    [
+     "VILLE DE GRENOBLE",
+     7
+    ],
+    [
+     "Grenoble Alpes Metropole",
+     5
+    ],
+    [
+     "Bièvre Isère",
+     4
+    ],
+    [
+     "Commune De Saint-Martin-D'Heres",
+     4
+    ],
+    [
+     "Crous Grenoble Alpes",
+     4
+    ],
+    [
+     "Ville De Grenoble",
+     4
+    ],
+    [
+     "Cybèle Production",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     78
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     58
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     14
+    ]
+   ]
+  },
+  "39": {
+   "nom": "Jura",
+   "total": 60,
+   "avis": 41,
+   "resultats": 14,
+   "rectificatifs": 4,
+   "autres": 1,
+   "types": {
+    "Travaux": 15,
+    "Services": 19,
+    "Fournitures": 7
+   },
+   "ouverts": 32,
+   "acheteurs": [
+    [
+     "Conseil départemental du Jura",
+     4
+    ],
+    [
+     "CHU BESANCON FRANCHE COMTE",
+     3
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ],
+    [
+     "SYNDICAT MIXTE DU MONT D'OR",
+     3
+    ],
+    [
+     "Sidec du Jura",
+     3
+    ],
+    [
+     "Centre Hospitalier Jura Sud",
+     2
+    ],
+    [
+     "Communauté de Communes Haut-Jura Saint-Claude",
+     2
+    ],
+    [
+     "Commune de Lons-le-Saunier",
+     2
+    ],
+    [
+     "DISP DIJON - GRAND-CENTRE",
+     2
+    ],
+    [
+     "ENTREPRENDRE POUR HUMANISER LA DEPENDANC",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     20
+    ],
+    [
+     "Marchés européens",
+     16
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ]
+   ]
+  },
+  "40": {
+   "nom": "Landes",
+   "total": 104,
+   "avis": 71,
+   "resultats": 27,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 23,
+    "Services": 31,
+    "Fournitures": 17
+   },
+   "ouverts": 60,
+   "acheteurs": [
+    [
+     "Département des Landes",
+     16
+    ],
+    [
+     "Mairie de Biscarrosse",
+     6
+    ],
+    [
+     "Mairie de Capbreton",
+     6
+    ],
+    [
+     "CA DU GRAND DAX",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "Département de la Dordogne",
+     4
+    ],
+    [
+     "Conseil Départemental des Landes",
+     3
+    ],
+    [
+     "Conseil départemental des Landes",
+     3
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ],
+    [
+     "CA MONT DE MARSAN",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     37
+    ],
+    [
+     "Marchés européens",
+     26
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     8
+    ]
+   ]
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "total": 75,
+   "avis": 52,
+   "resultats": 20,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 20,
+    "Services": 22,
+    "Fournitures": 10
+   },
+   "ouverts": 40,
+   "acheteurs": [
+    [
+     "Domaine national de Chambord",
+     8
+    ],
+    [
+     "Agglopolys (41)",
+     4
+    ],
+    [
+     "CH Blois Etablissement support du GHT Santé 41",
+     4
+    ],
+    [
+     "Département du Loir-et-Cher",
+     4
+    ],
+    [
+     "SGAR PFRA",
+     4
+    ],
+    [
+     "Loir&Cher Logement",
+     3
+    ],
+    [
+     "Terres de Loire Habitat",
+     3
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DU ROMORANTINAIS ET DU MONESTOIS",
+     2
+    ],
+    [
+     "Ch Blois Etablissement support du Ght Santé 41",
+     2
+    ],
+    [
+     "Communaute De Communes Val-De-Cher-Controis",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     28
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     21
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "42": {
+   "nom": "Loire",
+   "total": 134,
+   "avis": 94,
+   "resultats": 34,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 28,
+    "Services": 52,
+    "Fournitures": 14
+   },
+   "ouverts": 78,
+   "acheteurs": [
+    [
+     "Saint-Etienne Métropole",
+     13
+    ],
+    [
+     "Loire Forez agglomération",
+     8
+    ],
+    [
+     "Ville de Saint Etienne",
+     8
+    ],
+    [
+     "CHU Lyon",
+     6
+    ],
+    [
+     "Département de la Loire",
+     6
+    ],
+    [
+     "42 CHU",
+     4
+    ],
+    [
+     "Charlieu-Belmont Communauté",
+     4
+    ],
+    [
+     "ECOLE NATIONALE SUPERIEURE DE SECURITE SOCIALE",
+     4
+    ],
+    [
+     "HABITAT ET METROPOLE SAINT-ETIENNE",
+     4
+    ],
+    [
+     "SGAMI SUD-EST",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     43
+    ],
+    [
+     "Marchés européens",
+     39
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ],
+    [
+     "Délégation de service public",
+     3
+    ],
+    [
+     "Divers",
+     2
+    ]
+   ]
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "total": 30,
+   "avis": 19,
+   "resultats": 11,
+   "rectificatifs": 0,
+   "autres": 0,
+   "types": {
+    "Travaux": 9,
+    "Services": 10,
+    "Fournitures": 0
+   },
+   "ouverts": 16,
+   "acheteurs": [
+    [
+     "Département de la Haute-Loire",
+     7
+    ],
+    [
+     "Centre Hospitalier Emile Roux",
+     3
+    ],
+    [
+     "Conseil régional Auvergne-Rhône-Alpes",
+     2
+    ],
+    [
+     "UCA-DA",
+     2
+    ],
+    [
+     "Université Clermont Auvergne",
+     2
+    ],
+    [
+     "Agence ingénierie des Territoires 43",
+     1
+    ],
+    [
+     "CA du Puy en Velay",
+     1
+    ],
+    [
+     "Chambre d'Agriculture de Haute-Loire",
+     1
+    ],
+    [
+     "Communauté d'Agglomération du Puy-en-Velay",
+     1
+    ],
+    [
+     "Conseil Régional Auvergne-Rhône-Alpes",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     12
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     7
+    ]
+   ]
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "total": 257,
+   "avis": 179,
+   "resultats": 69,
+   "rectificatifs": 8,
+   "autres": 1,
+   "types": {
+    "Travaux": 48,
+    "Services": 112,
+    "Fournitures": 19
+   },
+   "ouverts": 142,
+   "acheteurs": [
+    [
+     "Nantes Métropole",
+     21
+    ],
+    [
+     "Région des Pays de la Loire",
+     11
+    ],
+    [
+     "Conseil départemental Loire Atlantique",
+     10
+    ],
+    [
+     "SEMITAN",
+     10
+    ],
+    [
+     "Ville de Saint Sébastien sur Loire",
+     7
+    ],
+    [
+     "44 CHU",
+     6
+    ],
+    [
+     "COMMUNE DE CHOLET",
+     5
+    ],
+    [
+     "Clisson Sèvre et Maine Agglo",
+     5
+    ],
+    [
+     "Saint-Nazaire Agglomération - la CARENE",
+     5
+    ],
+    [
+     "Communauté de communes du Sud Estuaire",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     105
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     62
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     10
+    ],
+    [
+     "Délégation de service public",
+     2
+    ]
+   ]
+  },
+  "45": {
+   "nom": "Loiret",
+   "total": 163,
+   "avis": 131,
+   "resultats": 25,
+   "rectificatifs": 6,
+   "autres": 1,
+   "types": {
+    "Travaux": 32,
+    "Services": 76,
+    "Fournitures": 23
+   },
+   "ouverts": 103,
+   "acheteurs": [
+    [
+     "Orléans Métropole",
+     11
+    ],
+    [
+     "REGION CENTRE VAL DE LOIRE",
+     10
+    ],
+    [
+     "DAPSA",
+     7
+    ],
+    [
+     "Agglomération Montargoise et Rives du Loing",
+     5
+    ],
+    [
+     "Conseil départemental du Loiret",
+     5
+    ],
+    [
+     "Bureau de Recherche en Géologie Minière (Brgm)",
+     4
+    ],
+    [
+     "Communauté de Communes des Loges",
+     4
+    ],
+    [
+     "SGAR PFRA",
+     4
+    ],
+    [
+     "Ville d'Orléans",
+     4
+    ],
+    [
+     "45 CHR",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     72
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     43
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     15
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "46": {
+   "nom": "Lot",
+   "total": 46,
+   "avis": 29,
+   "resultats": 15,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 8,
+    "Services": 16,
+    "Fournitures": 5
+   },
+   "ouverts": 26,
+   "acheteurs": [
+    [
+     "DEPARTEMENT DU LOT",
+     11
+    ],
+    [
+     "Syndicat Mixte Des Voies Vertes Du Lot",
+     3
+    ],
+    [
+     "CCAS de Villefranche de Rouergue",
+     2
+    ],
+    [
+     "Communauté de Communes GRAND-FIGEAC",
+     2
+    ],
+    [
+     "Communauté de Communes Grand-Figeac",
+     2
+    ],
+    [
+     "EPF d'Occitanie",
+     2
+    ],
+    [
+     "Ville de Cahors",
+     2
+    ],
+    [
+     "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
+     1
+    ],
+    [
+     "CC Causses et Vallée de la Dordogne",
+     1
+    ],
+    [
+     "CPAM de la HAUTE-GARONNE",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     19
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     8
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     2
+    ]
+   ]
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "total": 75,
+   "avis": 47,
+   "resultats": 24,
+   "rectificatifs": 4,
+   "autres": 0,
+   "types": {
+    "Travaux": 17,
+    "Services": 25,
+    "Fournitures": 5
+   },
+   "ouverts": 30,
+   "acheteurs": [
+    [
+     "Val de Garonne Agglomération",
+     6
+    ],
+    [
+     "CH AGEN-NERAC",
+     5
+    ],
+    [
+     "Communauté d'Agglomération du Grand Villeneuvois",
+     4
+    ],
+    [
+     "Commune de Marmande",
+     4
+    ],
+    [
+     "Mairie de Sainte livrade sur lot",
+     4
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ],
+    [
+     "Territoire d&#039;Energie Lot-et-Garonne",
+     3
+    ],
+    [
+     "CC Portes Sud Périgord",
+     2
+    ],
+    [
+     "CROUS de Bordeaux",
+     2
+    ],
+    [
+     "Centre Hospitalier de Périgueux, établissement support du GHT de Dordogne",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     22
+    ],
+    [
+     "Marchés européens",
+     19
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "48": {
+   "nom": "Lozère",
+   "total": 33,
+   "avis": 23,
+   "resultats": 8,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 8,
+    "Services": 12,
+    "Fournitures": 3
+   },
+   "ouverts": 22,
+   "acheteurs": [
+    [
+     "Département de la Lozère",
+     10
+    ],
+    [
+     "EPTB GARDONS",
+     2
+    ],
+    [
+     "HOPITAL LOZERE",
+     2
+    ],
+    [
+     "Hopital Lozere",
+     2
+    ],
+    [
+     "LYCEE SAINT EXUPERY BLAGNAC",
+     2
+    ],
+    [
+     "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
+     1
+    ],
+    [
+     "BIMO (ex GIM)",
+     1
+    ],
+    [
+     "CMAR Occitanie",
+     1
+    ],
+    [
+     "COLLEGE HENRI PITOT",
+     1
+    ],
+    [
+     "Commune de Saint Gilles",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     10
+    ],
+    [
+     "Marchés européens",
+     10
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "total": 145,
+   "avis": 107,
+   "resultats": 33,
+   "rectificatifs": 4,
+   "autres": 1,
+   "types": {
+    "Travaux": 36,
+    "Services": 57,
+    "Fournitures": 14
+   },
+   "ouverts": 95,
+   "acheteurs": [
+    [
+     "Région des Pays de la Loire",
+     10
+    ],
+    [
+     "CHU ANGERS",
+     7
+    ],
+    [
+     "Ville d'Angers (49)",
+     7
+    ],
+    [
+     "Meldomys",
+     6
+    ],
+    [
+     "PODELIHA",
+     6
+    ],
+    [
+     "COMMUNE DE CHOLET",
+     5
+    ],
+    [
+     "Ville de Saint Sébastien sur Loire",
+     5
+    ],
+    [
+     "Angers Loire Metropole (49)",
+     4
+    ],
+    [
+     "DEPARTEMENT DU MAINE ET LOIRE",
+     4
+    ],
+    [
+     "Université d'Angers",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     54
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     47
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "50": {
+   "nom": "Manche",
+   "total": 155,
+   "avis": 104,
+   "resultats": 48,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 36,
+    "Services": 50,
+    "Fournitures": 18
+   },
+   "ouverts": 91,
+   "acheteurs": [
+    [
+     "Département de la Manche",
+     16
+    ],
+    [
+     "UNIVERSITE DE CAEN NORMANDIE",
+     11
+    ],
+    [
+     "Commune de Cherbourg-en-Cotentin",
+     10
+    ],
+    [
+     "Communauté d'agglomération du Cotentin",
+     6
+    ],
+    [
+     "Saint-Lô Agglo",
+     6
+    ],
+    [
+     "Communauté Urbaine Caen La Mer",
+     4
+    ],
+    [
+     "Hôpitaux du Sud-Manche",
+     4
+    ],
+    [
+     "SHEMA",
+     4
+    ],
+    [
+     "CA Mont Saint Michel - Normandie",
+     3
+    ],
+    [
+     "Commune de La Hague",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     48
+    ],
+    [
+     "Marchés européens",
+     48
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     8
+    ]
+   ]
+  },
+  "51": {
+   "nom": "Marne",
+   "total": 107,
+   "avis": 77,
+   "resultats": 27,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 19,
+    "Services": 44,
+    "Fournitures": 14
+   },
+   "ouverts": 73,
+   "acheteurs": [
+    [
+     "Région Grand Est",
+     8
+    ],
+    [
+     "C3C Services Urbains",
+     6
+    ],
+    [
+     "Département de la Marne",
+     5
+    ],
+    [
+     "C3C Ressources et Territoires",
+     4
+    ],
+    [
+     "CH Verdun Saint-Mihiel",
+     4
+    ],
+    [
+     "Communauté de communes de la Moivre à la Coole",
+     3
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ],
+    [
+     "SGAMI EST",
+     3
+    ],
+    [
+     "Agence de l’eau Seine-Normandie",
+     2
+    ],
+    [
+     "C.A.P.S.",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     46
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     26
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "total": 83,
+   "avis": 61,
+   "resultats": 19,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 21,
+    "Services": 28,
+    "Fournitures": 12
+   },
+   "ouverts": 53,
+   "acheteurs": [
+    [
+     "Région Grand Est",
+     6
+    ],
+    [
+     "CH Verdun Saint-Mihiel",
+     4
+    ],
+    [
+     "CHU de Dijon Bourgogne",
+     3
+    ],
+    [
+     "Commune de Saint-Dizier",
+     3
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ],
+    [
+     "SGAM EST",
+     3
+    ],
+    [
+     "SGAMI EST",
+     3
+    ],
+    [
+     "SID NE",
+     3
+    ],
+    [
+     "Service administratif et financier du Pôle Aménagement",
+     3
+    ],
+    [
+     "Voies Navigables de France DTNE",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     29
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     26
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "53": {
+   "nom": "Mayenne",
+   "total": 73,
+   "avis": 49,
+   "resultats": 22,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 19,
+    "Services": 23,
+    "Fournitures": 7
+   },
+   "ouverts": 45,
+   "acheteurs": [
+    [
+     "Région des Pays de la Loire",
+     9
+    ],
+    [
+     "Conseil Départemental de la Mayenne",
+     3
+    ],
+    [
+     "Ght Mayenne Et Haut-Anjou",
+     3
+    ],
+    [
+     "LAVAL AGGLOMERATION",
+     3
+    ],
+    [
+     "Région Pays de la Loire",
+     3
+    ],
+    [
+     "Territoire d'énergie Mayenne",
+     3
+    ],
+    [
+     "CPAM DE MAINE ET LOIRE",
+     2
+    ],
+    [
+     "CROUS Nantes - Pays de la Loire",
+     2
+    ],
+    [
+     "Département des Côtes d'Armor",
+     2
+    ],
+    [
+     "RECTORAT DE L'ACADEMIE DE NANTES",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     26
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     22
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "total": 170,
+   "avis": 110,
+   "resultats": 41,
+   "rectificatifs": 18,
+   "autres": 1,
+   "types": {
+    "Travaux": 41,
+    "Services": 49,
+    "Fournitures": 20
+   },
+   "ouverts": 94,
+   "acheteurs": [
+    [
+     "Conseil départemental Meurthe et Moselle",
+     11
+    ],
+    [
+     "Métropole du Grand Nancy",
+     9
+    ],
+    [
+     "Région Grand Est",
+     6
+    ],
+    [
+     "Université de Lorraine",
+     5
+    ],
+    [
+     "Voies Navigables de France DTNE",
+     5
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     4
+    ],
+    [
+     "SID NE",
+     4
+    ],
+    [
+     "SID Nord-Est",
+     4
+    ],
+    [
+     "SLIM projets",
+     4
+    ],
+    [
+     "Ville de Nancy",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     57
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     45
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "55": {
+   "nom": "Meuse",
+   "total": 84,
+   "avis": 58,
+   "resultats": 18,
+   "rectificatifs": 8,
+   "autres": 0,
+   "types": {
+    "Travaux": 20,
+    "Services": 30,
+    "Fournitures": 8
+   },
+   "ouverts": 48,
+   "acheteurs": [
+    [
+     "CH Verdun Saint-Mihiel",
+     4
+    ],
+    [
+     "Département de la Meuse",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ],
+    [
+     "Grand Verdun",
+     3
+    ],
+    [
+     "PREFECTURE DE REGION GRAND EST",
+     3
+    ],
+    [
+     "SGAM EST",
+     3
+    ],
+    [
+     "SID Nord-Est",
+     3
+    ],
+    [
+     "SLIM projets",
+     3
+    ],
+    [
+     "Conseil Départemental de la Meuse",
+     2
+    ],
+    [
+     "DISP Strasbourg",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     26
+    ],
+    [
+     "Marchés européens",
+     23
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     8
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "56": {
+   "nom": "Morbihan",
+   "total": 136,
+   "avis": 81,
+   "resultats": 46,
+   "rectificatifs": 9,
+   "autres": 0,
+   "types": {
+    "Travaux": 31,
+    "Services": 40,
+    "Fournitures": 10
+   },
+   "ouverts": 72,
+   "acheteurs": [
+    [
+     "Lorient Agglomération",
+     9
+    ],
+    [
+     "COMMUNE DE LORIENT",
+     6
+    ],
+    [
+     "Conseil Départemental du Morbihan",
+     6
+    ],
+    [
+     "Groupe Hospitalier Bretagne Sud",
+     5
+    ],
+    [
+     "SID Atlantique",
+     5
+    ],
+    [
+     "Centre Hospitalier du Centre Bretagne",
+     4
+    ],
+    [
+     "Commune de Pléneuf-Val-André",
+     4
+    ],
+    [
+     "SYSEM",
+     4
+    ],
+    [
+     "Département des Côtes d'Armor",
+     3
+    ],
+    [
+     "MEDAD_DGAC_SNIA",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     44
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     34
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "57": {
+   "nom": "Moselle",
+   "total": 231,
+   "avis": 146,
+   "resultats": 67,
+   "rectificatifs": 15,
+   "autres": 3,
+   "types": {
+    "Travaux": 41,
+    "Services": 75,
+    "Fournitures": 30
+   },
+   "ouverts": 132,
+   "acheteurs": [
+    [
+     "Thionville Fensch Agglomération",
+     15
+    ],
+    [
+     "Euro-Métropole de Metz",
+     8
+    ],
+    [
+     "Région Grand Est",
+     8
+    ],
+    [
+     "HAGANIS",
+     5
+    ],
+    [
+     "Mairie de Metz",
+     5
+    ],
+    [
+     "Ville de Thionville",
+     5
+    ],
+    [
+     "C de Cattenom et Environs",
+     4
+    ],
+    [
+     "Communauté d'Agglomération Sarreguemines Confluences",
+     4
+    ],
+    [
+     "EPMNL",
+     4
+    ],
+    [
+     "Mairie d'Hayange",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     78
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     53
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     14
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "58": {
+   "nom": "Nièvre",
+   "total": 52,
+   "avis": 38,
+   "resultats": 13,
+   "rectificatifs": 1,
+   "autres": 0,
+   "types": {
+    "Travaux": 12,
+    "Services": 17,
+    "Fournitures": 9
+   },
+   "ouverts": 30,
+   "acheteurs": [
+    [
+     "Centre Hospitalier de l&#039;Agglomération de Nevers",
+     9
+    ],
+    [
+     "UNIVERSITE BOURGOGNE EUROPE",
+     4
+    ],
+    [
+     "Agence de l’eau Seine-Normandie",
+     2
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES COEUR DE LOIRE",
+     2
+    ],
+    [
+     "DISP DIJON - GRAND-CENTRE",
+     2
+    ],
+    [
+     "Région Bourgogne Franche-Comté",
+     2
+    ],
+    [
+     "Service départemental d&#039;incendie et de secours de la nièvre",
+     2
+    ],
+    [
+     "Voies Navigables de France - DTCB",
+     2
+    ],
+    [
+     "CHU BESANCON FRANCHE-COMTE",
+     1
+    ],
+    [
+     "CHU de Besançon Franche Comté",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     14
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     13
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     10
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "59": {
+   "nom": "Nord",
+   "total": 477,
+   "avis": 327,
+   "resultats": 129,
+   "rectificatifs": 20,
+   "autres": 1,
+   "types": {
+    "Travaux": 89,
+    "Services": 180,
+    "Fournitures": 58
+   },
+   "ouverts": 262,
+   "acheteurs": [
+    [
+     "Conseil Départemental du Nord",
+     20
+    ],
+    [
+     "Métropole européenne de Lille",
+     20
+    ],
+    [
+     "Région Hauts-de-France",
+     14
+    ],
+    [
+     "CHU de Lille - ES du GHT HPGL",
+     13
+    ],
+    [
+     "NOREADE SIDEN-SIAN",
+     13
+    ],
+    [
+     "COMMUNAUTE D&#039;AGGLOMERATION VALENCIENNES METROPOLE",
+     11
+    ],
+    [
+     "Ville de Roubaix",
+     8
+    ],
+    [
+     "Centre hospitalier de Valenciennes",
+     7
+    ],
+    [
+     "DTNPC",
+     7
+    ],
+    [
+     "Communauté d' Agglomération de Lens Lievin",
+     6
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     185
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     112
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     26
+    ],
+    [
+     "Délégation de service public",
+     3
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "60": {
+   "nom": "Oise",
+   "total": 169,
+   "avis": 107,
+   "resultats": 59,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 30,
+    "Services": 54,
+    "Fournitures": 23
+   },
+   "ouverts": 86,
+   "acheteurs": [
+    [
+     "Département de l&#039;Oise",
+     9
+    ],
+    [
+     "CAP Territoires (60)",
+     7
+    ],
+    [
+     "DTNPC",
+     7
+    ],
+    [
+     "INERIS",
+     6
+    ],
+    [
+     "76 CH",
+     4
+    ],
+    [
+     "CMAR Hauts de France",
+     4
+    ],
+    [
+     "Mairie de Lille",
+     4
+    ],
+    [
+     "Ville de Lille et ses communes associées de Lomme et Hellemmes",
+     4
+    ],
+    [
+     "Agglomération de la Région de Compiègne",
+     3
+    ],
+    [
+     "CC du Clermontois",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     56
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     42
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ],
+    [
+     "Divers",
+     3
+    ]
+   ]
+  },
+  "61": {
+   "nom": "Orne",
+   "total": 105,
+   "avis": 80,
+   "resultats": 21,
+   "rectificatifs": 4,
+   "autres": 0,
+   "types": {
+    "Travaux": 29,
+    "Services": 38,
+    "Fournitures": 13
+   },
+   "ouverts": 66,
+   "acheteurs": [
+    [
+     "UNIVERSITE DE CAEN NORMANDIE",
+     11
+    ],
+    [
+     "Communauté Urbaine Caen La Mer",
+     4
+    ],
+    [
+     "Conseil départemental de l'Orne - Secrétariat général - Direction des Achats et de la Logistique",
+     3
+    ],
+    [
+     "CHIC ALENCON MAMERS",
+     2
+    ],
+    [
+     "CMAR Normandie",
+     2
+    ],
+    [
+     "CTRE HOSP INTERCOMMUNAL ALENCON MAMERS",
+     2
+    ],
+    [
+     "Communauté de Communes Plateau de Caux",
+     2
+    ],
+    [
+     "Communauté urbaine d'Alençon",
+     2
+    ],
+    [
+     "Commune de Vire Normandie",
+     2
+    ],
+    [
+     "Conseil Départemental de l'Orne",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     36
+    ],
+    [
+     "Marchés européens",
+     35
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     9
+    ]
+   ]
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "total": 315,
+   "avis": 207,
+   "resultats": 93,
+   "rectificatifs": 15,
+   "autres": 0,
+   "types": {
+    "Travaux": 54,
+    "Services": 111,
+    "Fournitures": 42
+   },
+   "ouverts": 164,
+   "acheteurs": [
+    [
+     "Communauté d'agglomération du Boulonnais",
+     14
+    ],
+    [
+     "Conseil Départemental du Pas-de-Calais",
+     10
+    ],
+    [
+     "Communauté d'Agglomération Hénin Carvin",
+     9
+    ],
+    [
+     "Communauté d'Agglomération de Béthune-Bruay, Artois Lys Romane",
+     9
+    ],
+    [
+     "Ville Liévin",
+     9
+    ],
+    [
+     "DTNPC",
+     7
+    ],
+    [
+     "CA2BM - Communauté d&#039;Agglomération des deux Baies en Montreuillois",
+     6
+    ],
+    [
+     "COMMUNAUTE D'AGGLOMERATION DU PAYS DE SAINT-OMER",
+     6
+    ],
+    [
+     "Communauté d' Agglomération de Lens Lievin",
+     6
+    ],
+    [
+     "Mairie de Lille",
+     6
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     108
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     86
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     13
+    ]
+   ]
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "total": 100,
+   "avis": 75,
+   "resultats": 24,
+   "rectificatifs": 1,
+   "autres": 0,
+   "types": {
+    "Travaux": 25,
+    "Services": 40,
+    "Fournitures": 10
+   },
+   "ouverts": 57,
+   "acheteurs": [
+    [
+     "Département du Puy-de-Dôme",
+     14
+    ],
+    [
+     "63 CHU",
+     5
+    ],
+    [
+     "CLERMONT AUVERGNE METROPOLE",
+     5
+    ],
+    [
+     "CHU de Clermont-Ferrand",
+     4
+    ],
+    [
+     "Université Clermont Auvergne",
+     4
+    ],
+    [
+     "AUVERGNE RHONE ALPES TOURISME",
+     3
+    ],
+    [
+     "INRAE Centre Clermont Auvergne Rhône Alpes",
+     3
+    ],
+    [
+     "VALTOM",
+     3
+    ],
+    [
+     "VILLE DE CLERMONT-FERRAND",
+     3
+    ],
+    [
+     "Agglo Pays d'Issoire",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     41
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     28
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "total": 70,
+   "avis": 54,
+   "resultats": 16,
+   "rectificatifs": 0,
+   "autres": 0,
+   "types": {
+    "Travaux": 16,
+    "Services": 32,
+    "Fournitures": 6
+   },
+   "ouverts": 42,
+   "acheteurs": [
+    [
+     "Commune de Bayonne",
+     6
+    ],
+    [
+     "Groupement Hospitalier de Territoire Béarn et Soule",
+     6
+    ],
+    [
+     "Ville d&#039;Anglet",
+     5
+    ],
+    [
+     "COMMUNE DE BIARRITZ",
+     3
+    ],
+    [
+     "Communauté d'agglomération Pays Basque",
+     3
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ],
+    [
+     "CROUS de Bordeaux",
+     2
+    ],
+    [
+     "Syndicat Mixte Bil ta Garbi",
+     2
+    ],
+    [
+     "Syndicat Mixte d'Eau et d'Assainissement Gave et Baïse",
+     2
+    ],
+    [
+     "Syndicat des Mobilités Pays Basque-Adour",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     35
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     15
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "total": 75,
+   "avis": 51,
+   "resultats": 22,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 20,
+    "Services": 21,
+    "Fournitures": 10
+   },
+   "ouverts": 49,
+   "acheteurs": [
+    [
+     "COMMUNAUTE D'AGGLOMERATION TARBES-LOURDES-PYRENEES",
+     10
+    ],
+    [
+     "Département des Hautes Pyrénées",
+     9
+    ],
+    [
+     "Centre Hospitalier Tarbes - Lourdes",
+     6
+    ],
+    [
+     "Mairie de Tarbes",
+     5
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "Oph 65",
+     4
+    ],
+    [
+     "Communauté de Communes de la Haute Bigorre",
+     2
+    ],
+    [
+     "DISP Toulouse",
+     2
+    ],
+    [
+     "SPL Aéroportuaire Régionale",
+     2
+    ],
+    [
+     "Spl Arac Occitanie",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     26
+    ],
+    [
+     "Marchés européens",
+     22
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "total": 106,
+   "avis": 76,
+   "resultats": 27,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 11,
+    "Services": 39,
+    "Fournitures": 26
+   },
+   "ouverts": 64,
+   "acheteurs": [
+    [
+     "Perpignan Méditerranée Métropole Communauté Urbaine",
+     14
+    ],
+    [
+     "Mairie de Perpignan",
+     11
+    ],
+    [
+     "Commune de Le BARCARES",
+     7
+    ],
+    [
+     "Service Départemental d'Incendie et de Secours des Pyrénées-Orientales",
+     6
+    ],
+    [
+     "CONSEIL DEPARTEMENTAL DES PYRENEES-ORIENTALES",
+     4
+    ],
+    [
+     "Cc Albères Côte Vermeille Illibéris",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "Ville de Canet-en-Roussillon",
+     4
+    ],
+    [
+     "Ville d'Argelès-sur-Mer",
+     3
+    ],
+    [
+     "Communauté De Communes Sud Roussillon",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     41
+    ],
+    [
+     "Marchés européens",
+     34
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "67": {
+   "nom": "Bas-Rhin",
+   "total": 213,
+   "avis": 152,
+   "resultats": 46,
+   "rectificatifs": 14,
+   "autres": 1,
+   "types": {
+    "Travaux": 42,
+    "Services": 83,
+    "Fournitures": 27
+   },
+   "ouverts": 129,
+   "acheteurs": [
+    [
+     "Eurométropole de Strasbourg",
+     29
+    ],
+    [
+     "Région Grand Est",
+     12
+    ],
+    [
+     "HUS-Etablissement support du GHT 10",
+     8
+    ],
+    [
+     "Ville de Strasbourg",
+     8
+    ],
+    [
+     "Port autonome de Strasbourg",
+     7
+    ],
+    [
+     "Collectivité européenne d Alsace",
+     6
+    ],
+    [
+     "Collectivité européenne d'Alsace",
+     6
+    ],
+    [
+     "SID Nord-Est",
+     4
+    ],
+    [
+     "SMICTOM ALSACE CENTRALE",
+     4
+    ],
+    [
+     "Ville d'Illkirch-Graffenstaden",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     92
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     56
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "68": {
+   "nom": "Haut-Rhin",
+   "total": 144,
+   "avis": 90,
+   "resultats": 45,
+   "rectificatifs": 9,
+   "autres": 0,
+   "types": {
+    "Travaux": 32,
+    "Services": 44,
+    "Fournitures": 14
+   },
+   "ouverts": 74,
+   "acheteurs": [
+    [
+     "Aéroport de Bâle Mulhouse (68)",
+     6
+    ],
+    [
+     "Collectivité européenne d'Alsace",
+     6
+    ],
+    [
+     "Région Grand Est",
+     6
+    ],
+    [
+     "COLMAR AGGLOMERATION",
+     5
+    ],
+    [
+     "Collectivité européenne d Alsace",
+     5
+    ],
+    [
+     "Mairie de Cernay",
+     5
+    ],
+    [
+     "CC Vallée de Munster",
+     4
+    ],
+    [
+     "MULHOUSE ALSACE AGGLOMERATION",
+     4
+    ],
+    [
+     "SID Nord-Est",
+     4
+    ],
+    [
+     "Saint-Louis Agglomération",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     43
+    ],
+    [
+     "Marchés européens",
+     43
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "69": {
+   "nom": "Rhône",
+   "total": 378,
+   "avis": 273,
+   "resultats": 81,
+   "rectificatifs": 21,
+   "autres": 3,
+   "types": {
+    "Travaux": 65,
+    "Services": 154,
+    "Fournitures": 54
+   },
+   "ouverts": 220,
+   "acheteurs": [
+    [
+     "Métropole de Lyon",
+     17
+    ],
+    [
+     "Ville de Lyon",
+     17
+    ],
+    [
+     "CHU Lyon",
+     11
+    ],
+    [
+     "Voies Navigables de France",
+     10
+    ],
+    [
+     "La Régie Eau du Grand Lyon",
+     9
+    ],
+    [
+     "Métropole de Lyon DGEEP",
+     9
+    ],
+    [
+     "SGAMI SUD-EST",
+     9
+    ],
+    [
+     "GRANDLYON Métropole",
+     7
+    ],
+    [
+     "SYTRAL Mobilités - TRANSPORT",
+     6
+    ],
+    [
+     "Région Auvergne Rhône Alpes",
+     5
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     163
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     94
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     13
+    ],
+    [
+     "Divers",
+     2
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "total": 53,
+   "avis": 38,
+   "resultats": 10,
+   "rectificatifs": 5,
+   "autres": 0,
+   "types": {
+    "Travaux": 17,
+    "Services": 15,
+    "Fournitures": 6
+   },
+   "ouverts": 33,
+   "acheteurs": [
+    [
+     "CHU BESANCON FRANCHE COMTE",
+     3
+    ],
+    [
+     "Communauté d'Agglomération de Vesoul (70)",
+     3
+    ],
+    [
+     "Communauté de Communes Val de Gray",
+     3
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ],
+    [
+     "SGAM EST",
+     3
+    ],
+    [
+     "Commune de Pusey (70)",
+     2
+    ],
+    [
+     "DEPARTEMENT DU TERRITOIRE DE BELFORT",
+     2
+    ],
+    [
+     "DISP DIJON - GRAND-CENTRE",
+     2
+    ],
+    [
+     "Département de la Haute-Saône",
+     2
+    ],
+    [
+     "SGAMI EST",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     17
+    ],
+    [
+     "Marchés européens",
+     17
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "total": 104,
+   "avis": 75,
+   "resultats": 27,
+   "rectificatifs": 2,
+   "autres": 0,
+   "types": {
+    "Travaux": 26,
+    "Services": 31,
+    "Fournitures": 18
+   },
+   "ouverts": 60,
+   "acheteurs": [
+    [
+     "DEPARTEMENT DE SAONE-ET-LOIRE",
+     9
+    ],
+    [
+     "Communauté Urbaine Le Creusot - Montceau",
+     8
+    ],
+    [
+     "Voies Navigables de France",
+     7
+    ],
+    [
+     "UNIVERSITE BOURGOGNE EUROPE",
+     4
+    ],
+    [
+     "CHU BESANCON FRANCHE COMTE",
+     3
+    ],
+    [
+     "Centre hospitalier de Mâcon",
+     3
+    ],
+    [
+     "MAIRIE DE MACON",
+     3
+    ],
+    [
+     "SDIS de Saône-et-Loire",
+     3
+    ],
+    [
+     "CENTRE HOSPITALIER WILLIAM MOREY",
+     2
+    ],
+    [
+     "Charlieu-Belmont Communauté",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     37
+    ],
+    [
+     "Marchés européens",
+     31
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ]
+   ]
+  },
+  "72": {
+   "nom": "Sarthe",
+   "total": 156,
+   "avis": 104,
+   "resultats": 47,
+   "rectificatifs": 5,
+   "autres": 0,
+   "types": {
+    "Travaux": 32,
+    "Services": 53,
+    "Fournitures": 19
+   },
+   "ouverts": 89,
+   "acheteurs": [
+    [
+     "Département de la Sarthe",
+     27
+    ],
+    [
+     "Le Mans Métropole",
+     19
+    ],
+    [
+     "Ville du Mans",
+     10
+    ],
+    [
+     "Région des Pays de la Loire",
+     9
+    ],
+    [
+     "Centre hospitalier du Mans",
+     6
+    ],
+    [
+     "COMMUNE DE CHOLET",
+     3
+    ],
+    [
+     "Région Pays de la Loire",
+     3
+    ],
+    [
+     "CENOVIA",
+     2
+    ],
+    [
+     "CENTRE REGIONAL OEUVRES UNIV SCOLAIRES",
+     2
+    ],
+    [
+     "CPAM DE MAINE ET LOIRE",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     51
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     47
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "73": {
+   "nom": "Savoie",
+   "total": 105,
+   "avis": 70,
+   "resultats": 32,
+   "rectificatifs": 3,
+   "autres": 0,
+   "types": {
+    "Travaux": 18,
+    "Services": 44,
+    "Fournitures": 8
+   },
+   "ouverts": 54,
+   "acheteurs": [
+    [
+     "Département de la Savoie",
+     14
+    ],
+    [
+     "Ville de Chambéry",
+     7
+    ],
+    [
+     "Communauté d'Agglomération ARLYSERE",
+     4
+    ],
+    [
+     "Université Savoie Mont Blanc",
+     4
+    ],
+    [
+     "Commune Les Belleville",
+     3
+    ],
+    [
+     "CPAM DE L'ISERE",
+     2
+    ],
+    [
+     "Commune de La Plagne Tarentaise",
+     2
+    ],
+    [
+     "Commune de Montmélian",
+     2
+    ],
+    [
+     "Commune de Tignes",
+     2
+    ],
+    [
+     "Ght Savoie Belley - Ch Métropole Savoie",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     37
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     28
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ]
+   ]
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "total": 184,
+   "avis": 119,
+   "resultats": 55,
+   "rectificatifs": 9,
+   "autres": 1,
+   "types": {
+    "Travaux": 32,
+    "Services": 69,
+    "Fournitures": 18
+   },
+   "ouverts": 92,
+   "acheteurs": [
+    [
+     "Département de la Haute-Savoie",
+     22
+    ],
+    [
+     "GRAND ANNECY",
+     10
+    ],
+    [
+     "Ville d'ANNECY",
+     7
+    ],
+    [
+     "Commune de Thonon-les-Bains",
+     5
+    ],
+    [
+     "SDIS 74",
+     5
+    ],
+    [
+     "Cc Vallée Chamonix Mont-Blanc",
+     4
+    ],
+    [
+     "Centre Hospitalier Annecy Genevois",
+     4
+    ],
+    [
+     "Commune De Megeve",
+     4
+    ],
+    [
+     "THONON AGGLOMERATION",
+     4
+    ],
+    [
+     "Communauté de Communes du Genevois",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     65
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     47
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "75": {
+   "nom": "Paris",
+   "total": 934,
+   "avis": 665,
+   "resultats": 209,
+   "rectificatifs": 49,
+   "autres": 11,
+   "types": {
+    "Travaux": 111,
+    "Services": 431,
+    "Fournitures": 123
+   },
+   "ouverts": 546,
+   "acheteurs": [
+    [
+     "VILLE de PARIS - DFA - SDA",
+     25
+    ],
+    [
+     "Région Ile de France",
+     16
+    ],
+    [
+     "Paris Musées",
+     13
+    ],
+    [
+     "Opéra national de Paris",
+     12
+    ],
+    [
+     "RESAH",
+     12
+    ],
+    [
+     "ASSISTANCE PUBLIQUE HOPITAUX DE PARIS",
+     11
+    ],
+    [
+     "Ministère de l'Intérieur",
+     11
+    ],
+    [
+     "CENTRE POMPIDOU",
+     10
+    ],
+    [
+     "Conseil Départemental de l'Essonne",
+     10
+    ],
+    [
+     "Ets public Musées Orsay et Orangerie",
+     9
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     445
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     185
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     32
+    ],
+    [
+     "Délégation de service public",
+     2
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "total": 289,
+   "avis": 198,
+   "resultats": 78,
+   "rectificatifs": 13,
+   "autres": 0,
+   "types": {
+    "Travaux": 64,
+    "Services": 103,
+    "Fournitures": 31
+   },
+   "ouverts": 169,
+   "acheteurs": [
+    [
+     "Département de la Seine-Maritime",
+     25
+    ],
+    [
+     "Metropole Rouen Normandie",
+     15
+    ],
+    [
+     "Grand port fluvio maritime de l'axe Seine - Direction territoriale du Havre",
+     8
+    ],
+    [
+     "Communauté d'agglomération Seine Eure",
+     7
+    ],
+    [
+     "Commune de Bois-Guillaume",
+     7
+    ],
+    [
+     "Ville de Rouen",
+     7
+    ],
+    [
+     "Communauté d'agglomération Fécamp Caux Littoral",
+     6
+    ],
+    [
+     "Grand port fluvio maritime de l'axe Seine - Direction territoriale de Rouen",
+     6
+    ],
+    [
+     "LE HAVRE SEINE METROPOLE",
+     6
+    ],
+    [
+     "Ville du Havre",
+     6
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     99
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     78
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     20
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "total": 402,
+   "avis": 264,
+   "resultats": 111,
+   "rectificatifs": 23,
+   "autres": 4,
+   "types": {
+    "Travaux": 64,
+    "Services": 139,
+    "Fournitures": 61
+   },
+   "ouverts": 220,
+   "acheteurs": [
+    [
+     "Union des Groupements d'Achats Publics",
+     19
+    ],
+    [
+     "Région Ile de France",
+     12
+    ],
+    [
+     "Conseil Départemental de l'Essonne",
+     10
+    ],
+    [
+     "COMMUNAUTE D'AGGLOMERATION DE MARNE ET GONDOIRE",
+     8
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "Département de Seine-et-Marne",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ],
+    [
+     "Mairie De Savigny Le Temple",
+     6
+    ],
+    [
+     "Communauté de Communes du Pays de Montereau",
+     5
+    ],
+    [
+     "Mairie de Roissy-en-Brie",
+     5
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     160
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     90
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     14
+    ]
+   ]
+  },
+  "78": {
+   "nom": "Yvelines",
+   "total": 410,
+   "avis": 297,
+   "resultats": 88,
+   "rectificatifs": 22,
+   "autres": 3,
+   "types": {
+    "Travaux": 57,
+    "Services": 184,
+    "Fournitures": 56
+   },
+   "ouverts": 238,
+   "acheteurs": [
+    [
+     "Région Ile de France",
+     13
+    ],
+    [
+     "Conseil Départemental de l'Essonne",
+     11
+    ],
+    [
+     "Saint-Quentin-en-Yvelines - Communauté d'agglomération",
+     8
+    ],
+    [
+     "CU Grand Paris Seine & Oise",
+     7
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "ETBT du Château de Versailles",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ],
+    [
+     "Conseil Départemental des Yvelines",
+     6
+    ],
+    [
+     "Cu Grand Paris Seine & Oise",
+     6
+    ],
+    [
+     "Inria - Service achats marchés",
+     6
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     187
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     90
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     19
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "total": 58,
+   "avis": 41,
+   "resultats": 11,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 20,
+    "Services": 12,
+    "Fournitures": 9
+   },
+   "ouverts": 34,
+   "acheteurs": [
+    [
+     "DEPARTEMENT DES DEUX-SEVRES",
+     5
+    ],
+    [
+     "Centre Hospitalier de Périgueux, établissement support du GHT de Dordogne",
+     4
+    ],
+    [
+     "Mairie de Niort",
+     4
+    ],
+    [
+     "COMMUNE DE CHOLET",
+     3
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DE l'ILE DE RE",
+     2
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DU HAUT-POITOU",
+     2
+    ],
+    [
+     "Cholet Agglomération",
+     2
+    ],
+    [
+     "Communauté d'Agglomération du Bocage Bressuirais",
+     2
+    ],
+    [
+     "Communauté de Communes Parthenay Gâtine",
+     2
+    ],
+    [
+     "Groupement Hospitalier de Territoire 79 - Ch Niort",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     22
+    ],
+    [
+     "Marchés européens",
+     16
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "80": {
+   "nom": "Somme",
+   "total": 150,
+   "avis": 106,
+   "resultats": 34,
+   "rectificatifs": 10,
+   "autres": 0,
+   "types": {
+    "Travaux": 37,
+    "Services": 50,
+    "Fournitures": 19
+   },
+   "ouverts": 79,
+   "acheteurs": [
+    [
+     "Université de Picardie Jules Verne",
+     12
+    ],
+    [
+     "Conseil Départemental de la Somme",
+     10
+    ],
+    [
+     "DTNPC",
+     7
+    ],
+    [
+     "CHU AMIENS PICARDIE",
+     6
+    ],
+    [
+     "Amiens Métropole",
+     5
+    ],
+    [
+     "76 CH",
+     4
+    ],
+    [
+     "CMAR Hauts de France",
+     4
+    ],
+    [
+     "Territoire Energie Somme (TE80)",
+     4
+    ],
+    [
+     "GRADeS Inéa Sant& Numérique Hauts-de-France",
+     3
+    ],
+    [
+     "Grand port fluvio maritime de l'axe Seine - Direction territoriale de Rouen",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     57
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     40
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     8
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "81": {
+   "nom": "Tarn",
+   "total": 50,
+   "avis": 36,
+   "resultats": 12,
+   "rectificatifs": 1,
+   "autres": 1,
+   "types": {
+    "Travaux": 12,
+    "Services": 17,
+    "Fournitures": 7
+   },
+   "ouverts": 29,
+   "acheteurs": [
+    [
+     "communauté agglo albigeois",
+     5
+    ],
+    [
+     "DISP Toulouse",
+     4
+    ],
+    [
+     "Direction Interdépartementale des Routes du Sud-Ouest",
+     4
+    ],
+    [
+     "Communauté d'agglomération Gaillac Graulhet",
+     3
+    ],
+    [
+     "DEPARTEMENT DU TARN",
+     3
+    ],
+    [
+     "Fondation Bon Sauveur d'Alby",
+     3
+    ],
+    [
+     "LYCEE SAINT EXUPERY BLAGNAC",
+     2
+    ],
+    [
+     "MAIRIE D’ALBI",
+     2
+    ],
+    [
+     "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
+     1
+    ],
+    [
+     "CPAM de la HAUTE-GARONNE",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     20
+    ],
+    [
+     "Marchés européens",
+     14
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     2
+    ]
+   ]
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "total": 64,
+   "avis": 37,
+   "resultats": 27,
+   "rectificatifs": 0,
+   "autres": 0,
+   "types": {
+    "Travaux": 13,
+    "Services": 15,
+    "Fournitures": 9
+   },
+   "ouverts": 31,
+   "acheteurs": [
+    [
+     "Grand Montauban Communauté d'Agglomeration",
+     10
+    ],
+    [
+     "Ch Montauban",
+     8
+    ],
+    [
+     "CH MONTAUBAN",
+     4
+    ],
+    [
+     "DISP Toulouse",
+     4
+    ],
+    [
+     "DEPARTEMENT DE TARN ET GARONNE",
+     3
+    ],
+    [
+     "LYCEE SAINT EXUPERY BLAGNAC",
+     2
+    ],
+    [
+     "SYNDICAT DES MOBILITES DU TARN ET GARONNE POUR LA LGV",
+     2
+    ],
+    [
+     "Spl Arac Occitanie",
+     2
+    ],
+    [
+     "VILLE DE MONTAUBAN",
+     2
+    ],
+    [
+     "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     18
+    ],
+    [
+     "Marchés européens",
+     16
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "83": {
+   "nom": "Var",
+   "total": 284,
+   "avis": 192,
+   "resultats": 80,
+   "rectificatifs": 11,
+   "autres": 1,
+   "types": {
+    "Travaux": 44,
+    "Services": 111,
+    "Fournitures": 37
+   },
+   "ouverts": 168,
+   "acheteurs": [
+    [
+     "Commune d'Hyères",
+     11
+    ],
+    [
+     "Ville de Toulon",
+     10
+    ],
+    [
+     "Communauté d'Agglomération Sophia Antipolis",
+     9
+    ],
+    [
+     "Service Départemental d'Incendie et de Secours du Var (SDIS du Var)",
+     9
+    ],
+    [
+     "Ville de Draguignan (83)",
+     9
+    ],
+    [
+     "Département du Var",
+     8
+    ],
+    [
+     "Métropole Aix Marseille Provence",
+     8
+    ],
+    [
+     "Centre Hospitalier Intercommunal de Toulon la Seyne sur Mer",
+     7
+    ],
+    [
+     "METROPOLE TOULON PROVENCE MEDITERRANEE",
+     7
+    ],
+    [
+     "Metropole Toulon-Provence-Mediterranee",
+     7
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     105
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     74
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     13
+    ]
+   ]
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "total": 133,
+   "avis": 93,
+   "resultats": 36,
+   "rectificatifs": 3,
+   "autres": 1,
+   "types": {
+    "Travaux": 33,
+    "Services": 46,
+    "Fournitures": 14
+   },
+   "ouverts": 81,
+   "acheteurs": [
+    [
+     "Métropole Aix Marseille Provence",
+     10
+    ],
+    [
+     "Ville d'Avignon",
+     10
+    ],
+    [
+     "Département de Vaucluse",
+     5
+    ],
+    [
+     "Ville De Le Pontet",
+     4
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DU PAYS D'ORANGE EN PROVENCE",
+     3
+    ],
+    [
+     "Cc Pays des Sorgues Monts de Vaucluse",
+     3
+    ],
+    [
+     "Communauté de Communes Pays d'Apt Luberon",
+     3
+    ],
+    [
+     "05 CHICAS",
+     2
+    ],
+    [
+     "CA Ventoux Comtat Venaissin",
+     2
+    ],
+    [
+     "CNRS - DR12",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     46
+    ],
+    [
+     "Marchés européens",
+     37
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     10
+    ]
+   ]
+  },
+  "85": {
+   "nom": "Vendée",
+   "total": 119,
+   "avis": 87,
+   "resultats": 27,
+   "rectificatifs": 4,
+   "autres": 1,
+   "types": {
+    "Travaux": 32,
+    "Services": 45,
+    "Fournitures": 10
+   },
+   "ouverts": 72,
+   "acheteurs": [
+    [
+     "Département de la Vendée",
+     10
+    ],
+    [
+     "Région des Pays de la Loire",
+     9
+    ],
+    [
+     "Ville de Saint Sébastien sur Loire",
+     6
+    ],
+    [
+     "COMMUNE DE CHOLET",
+     5
+    ],
+    [
+     "CHD VENDEE, Etablissement support du GHT85",
+     4
+    ],
+    [
+     "Région Pays de la Loire",
+     4
+    ],
+    [
+     "Vendée Eau (85)",
+     4
+    ],
+    [
+     "Trivalis (85)",
+     3
+    ],
+    [
+     "Ville de La Roche-sur-Yon",
+     3
+    ],
+    [
+     "CENTRE REGIONAL OEUVRES UNIV SCOLAIRES",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     46
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     38
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     3
+    ]
+   ]
+  },
+  "86": {
+   "nom": "Vienne",
+   "total": 90,
+   "avis": 53,
+   "resultats": 31,
+   "rectificatifs": 6,
+   "autres": 0,
+   "types": {
+    "Travaux": 22,
+    "Services": 19,
+    "Fournitures": 12
+   },
+   "ouverts": 39,
+   "acheteurs": [
+    [
+     "GRAND POITIERS CENTRALE D'ACHATS",
+     8
+    ],
+    [
+     "VILLE DE POITIERS",
+     6
+    ],
+    [
+     "CHU DE POITIERS",
+     5
+    ],
+    [
+     "COMMUNAUTE DE COMMUNES DU HAUT-POITOU",
+     3
+    ],
+    [
+     "Département de la vienne",
+     3
+    ],
+    [
+     "Réseau Canopé",
+     3
+    ],
+    [
+     "086-DDFIP",
+     2
+    ],
+    [
+     "Centre National d'Enseignement à Distance (Cned)",
+     2
+    ],
+    [
+     "Communauté de Communes Vienne et Gartempe (86)",
+     2
+    ],
+    [
+     "Eaux de Vienne - SIVEER",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     26
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     21
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     6
+    ]
+   ]
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "total": 88,
+   "avis": 56,
+   "resultats": 28,
+   "rectificatifs": 4,
+   "autres": 0,
+   "types": {
+    "Travaux": 21,
+    "Services": 21,
+    "Fournitures": 14
+   },
+   "ouverts": 45,
+   "acheteurs": [
+    [
+     "ECLPN",
+     6
+    ],
+    [
+     "CHU DE LIMOGES",
+     5
+    ],
+    [
+     "LIMOGES METROPOLE - Communauté urbaine",
+     5
+    ],
+    [
+     "S.E.H.V",
+     5
+    ],
+    [
+     "Conseil Départemental Haute-Vienne",
+     4
+    ],
+    [
+     "Département de la Dordogne",
+     4
+    ],
+    [
+     "VILLE DE LIMOGES",
+     4
+    ],
+    [
+     "Ville De Limoges",
+     4
+    ],
+    [
+     "Communauté de Communes Porte Océane du Limousin",
+     3
+    ],
+    [
+     "Région Nouvelle-Aquitaine",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     25
+    ],
+    [
+     "Marchés européens",
+     23
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "88": {
+   "nom": "Vosges",
+   "total": 97,
+   "avis": 68,
+   "resultats": 20,
+   "rectificatifs": 9,
+   "autres": 0,
+   "types": {
+    "Travaux": 27,
+    "Services": 26,
+    "Fournitures": 15
+   },
+   "ouverts": 56,
+   "acheteurs": [
+    [
+     "Centre Hospitalier Emile Durkheim",
+     4
+    ],
+    [
+     "Conseil Départemental des Vosges",
+     4
+    ],
+    [
+     "CA de Saint Dié des Vosges",
+     3
+    ],
+    [
+     "Direction Interdépartementale des Routes Est",
+     3
+    ],
+    [
+     "SGAM EST",
+     3
+    ],
+    [
+     "SID Nord-Est",
+     3
+    ],
+    [
+     "SLIM projets",
+     3
+    ],
+    [
+     "Ville de Saint Dié des Vosges",
+     3
+    ],
+    [
+     "CC DU PAYS DE SAVERNE",
+     2
+    ],
+    [
+     "CMA Alsace",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     35
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     27
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     5
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "89": {
+   "nom": "Yonne",
+   "total": 50,
+   "avis": 39,
+   "resultats": 7,
+   "rectificatifs": 3,
+   "autres": 1,
+   "types": {
+    "Travaux": 8,
+    "Services": 25,
+    "Fournitures": 6
+   },
+   "ouverts": 24,
+   "acheteurs": [
+    [
+     "UNIVERSITE BOURGOGNE EUROPE",
+     4
+    ],
+    [
+     "Communauté de l&#039;Auxerrois",
+     3
+    ],
+    [
+     "Ville de Sens",
+     3
+    ],
+    [
+     "Agence de l’eau Seine-Normandie",
+     2
+    ],
+    [
+     "CENTRE HOSPITALIER D'AUXERRE",
+     2
+    ],
+    [
+     "DISP DIJON - GRAND-CENTRE",
+     2
+    ],
+    [
+     "Département de l&#039;Yonne",
+     2
+    ],
+    [
+     "EPIDE",
+     2
+    ],
+    [
+     "EPNAK",
+     2
+    ],
+    [
+     "Ville de Tonnerre",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     22
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     11
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ],
+    [
+     "Divers",
+     1
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "total": 59,
+   "avis": 43,
+   "resultats": 9,
+   "rectificatifs": 7,
+   "autres": 0,
+   "types": {
+    "Travaux": 12,
+    "Services": 23,
+    "Fournitures": 8
+   },
+   "ouverts": 37,
+   "acheteurs": [
+    [
+     "DEPARTEMENT DU TERRITOIRE DE BELFORT",
+     4
+    ],
+    [
+     "COMMUNE DE WITTELSHEIM",
+     3
+    ],
+    [
+     "Communauté d'Agglomération Grand Belfort",
+     3
+    ],
+    [
+     "HOPITAL NORD FRANCHE-COMTE",
+     3
+    ],
+    [
+     "CMA Alsace",
+     2
+    ],
+    [
+     "Communauté Communes du Sud Territoire",
+     2
+    ],
+    [
+     "Département du Territoire de Belfort",
+     2
+    ],
+    [
+     "EPIDE",
+     2
+    ],
+    [
+     "Région Bourgogne Franche-Comté",
+     2
+    ],
+    [
+     "SERTRID",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     19
+    ],
+    [
+     "Marchés européens",
+     19
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "91": {
+   "nom": "Essonne",
+   "total": 384,
+   "avis": 270,
+   "resultats": 91,
+   "rectificatifs": 20,
+   "autres": 3,
+   "types": {
+    "Travaux": 61,
+    "Services": 151,
+    "Fournitures": 58
+   },
+   "ouverts": 219,
+   "acheteurs": [
+    [
+     "Conseil Départemental de l'Essonne",
+     15
+    ],
+    [
+     "Région Ile de France",
+     11
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ],
+    [
+     "Commune d'Évry-Courcouronnes",
+     6
+    ],
+    [
+     "Etablissement public de santé Barthélémy-Durand",
+     5
+    ],
+    [
+     "Mairie de Yerres",
+     5
+    ],
+    [
+     "SMMAT",
+     5
+    ],
+    [
+     "Université Paris-Saclay",
+     5
+    ],
+    [
+     "CA GRAND PARIS SUD SEINE ESSONNE SENART",
+     4
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     173
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     82
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     15
+    ]
+   ]
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "total": 485,
+   "avis": 328,
+   "resultats": 129,
+   "rectificatifs": 22,
+   "autres": 6,
+   "types": {
+    "Travaux": 53,
+    "Services": 211,
+    "Fournitures": 64
+   },
+   "ouverts": 264,
+   "acheteurs": [
+    [
+     "Département des Hauts-de-Seine",
+     17
+    ],
+    [
+     "Hauts-de-Seine Habitat - OPH",
+     16
+    ],
+    [
+     "Région Ile de France",
+     13
+    ],
+    [
+     "Conseil Départemental de l'Essonne",
+     11
+    ],
+    [
+     "Ville de Neuilly-sur-Seine",
+     11
+    ],
+    [
+     "Mairie d'Asnières sur Seine",
+     9
+    ],
+    [
+     "SEM SEINE OUEST HABITAT ET PATRIMOINE",
+     8
+    ],
+    [
+     "Ville de Courbevoie",
+     8
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     224
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     88
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     15
+    ],
+    [
+     "Délégation de service public",
+     1
+    ]
+   ]
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "total": 462,
+   "avis": 317,
+   "resultats": 118,
+   "rectificatifs": 20,
+   "autres": 7,
+   "types": {
+    "Travaux": 64,
+    "Services": 188,
+    "Fournitures": 65
+   },
+   "ouverts": 263,
+   "acheteurs": [
+    [
+     "Département de la Seine-Saint-Denis",
+     19
+    ],
+    [
+     "Région Ile de France",
+     17
+    ],
+    [
+     "Conseil Départemental de l'Essonne",
+     11
+    ],
+    [
+     "Etablissement Public Territorial Plaine Commune",
+     10
+    ],
+    [
+     "Ville d&#039;Aubervilliers",
+     9
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ],
+    [
+     "Mairie de Montreuil",
+     6
+    ],
+    [
+     "SMMAT",
+     6
+    ],
+    [
+     "CAF DE LA SEINE-SAINT-DENIS",
+     5
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     212
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     89
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     16
+    ]
+   ]
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "total": 412,
+   "avis": 291,
+   "resultats": 97,
+   "rectificatifs": 19,
+   "autres": 5,
+   "types": {
+    "Travaux": 59,
+    "Services": 166,
+    "Fournitures": 66
+   },
+   "ouverts": 249,
+   "acheteurs": [
+    [
+     "Région Ile de France",
+     12
+    ],
+    [
+     "Conseil Départemental de l'Essonne",
+     11
+    ],
+    [
+     "Etablissement public territorial Grand Orly Seine Bièvre",
+     8
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "Mairie d'Orly",
+     7
+    ],
+    [
+     "Mairie de Vincennes",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ],
+    [
+     "Département du Val-de-Marne",
+     6
+    ],
+    [
+     "Fonds de Garantie des Assurances Obligatoires de Dommages",
+     6
+    ],
+    [
+     "SMMAT",
+     6
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     201
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     77
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     13
+    ]
+   ]
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "total": 337,
+   "avis": 246,
+   "resultats": 69,
+   "rectificatifs": 18,
+   "autres": 4,
+   "types": {
+    "Travaux": 53,
+    "Services": 150,
+    "Fournitures": 43
+   },
+   "ouverts": 215,
+   "acheteurs": [
+    [
+     "Conseil Départemental de l'Essonne",
+     11
+    ],
+    [
+     "Région Ile de France",
+     11
+    ],
+    [
+     "Conseil départemental du Val-d'Oise",
+     8
+    ],
+    [
+     "DISP PARIS",
+     7
+    ],
+    [
+     "Société des grands projets",
+     7
+    ],
+    [
+     "Communauté d'Agglomération de Cergy-Pontoise",
+     6
+    ],
+    [
+     "Commune d&#039;Enghien-les-Bains",
+     6
+    ],
+    [
+     "SMMAT",
+     6
+    ],
+    [
+     "Ville de Saint Gratien",
+     6
+    ],
+    [
+     "Agglomération Roissy Pays de France",
+     5
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     156
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     78
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     12
+    ]
+   ]
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "total": 129,
+   "avis": 101,
+   "resultats": 15,
+   "rectificatifs": 11,
+   "autres": 2,
+   "types": {
+    "Travaux": 11,
+    "Services": 71,
+    "Fournitures": 19
+   },
+   "ouverts": 72,
+   "acheteurs": [
+    [
+     "Cap Excellence (971)",
+     7
+    ],
+    [
+     "Syndicat Mixte de Gestion de l'Eau et de l'Assainissement de Guadeloupe",
+     7
+    ],
+    [
+     "Région Guadeloupe",
+     6
+    ],
+    [
+     "SEMSAMAR (971)",
+     6
+    ],
+    [
+     "Ville de Baie-Mahault (971)",
+     5
+    ],
+    [
+     "Ville des Abymes (971)",
+     5
+    ],
+    [
+     "CANBT",
+     4
+    ],
+    [
+     "Communauté d'agglomération Riviera du Levant",
+     4
+    ],
+    [
+     "CA CAP EXCELLENCE",
+     3
+    ],
+    [
+     "CA Sud Basse-Terre",
+     3
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     72
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     22
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ]
+   ]
+  },
+  "972": {
+   "nom": "Martinique",
+   "total": 95,
+   "avis": 65,
+   "resultats": 18,
+   "rectificatifs": 9,
+   "autres": 3,
+   "types": {
+    "Travaux": 9,
+    "Services": 45,
+    "Fournitures": 11
+   },
+   "ouverts": 49,
+   "acheteurs": [
+    [
+     "CHU de Martinique",
+     7
+    ],
+    [
+     "DID FdF",
+     6
+    ],
+    [
+     "COLLECTIVITE TERRITORIALE DE MARTINIQUE",
+     4
+    ],
+    [
+     "Communauté d'Agglomération du Centre de la Martinique (CACEM)",
+     4
+    ],
+    [
+     "Odyssi",
+     4
+    ],
+    [
+     "CAISSE GLE SECURITE SOCIALE MARTINIQUE",
+     3
+    ],
+    [
+     "COMMUNE DE SAINT LAURENT DU MARONI",
+     3
+    ],
+    [
+     "CACEM - Communauté d'Agglomération Centre Martinique",
+     2
+    ],
+    [
+     "CCI DE REGION DES ILES DE GUADELOUPE",
+     2
+    ],
+    [
+     "COMMUNE DU LORRAIN",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     45
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     13
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     7
+    ]
+   ]
+  },
+  "973": {
+   "nom": "Guyane",
+   "total": 89,
+   "avis": 61,
+   "resultats": 21,
+   "rectificatifs": 4,
+   "autres": 3,
+   "types": {
+    "Travaux": 20,
+    "Services": 33,
+    "Fournitures": 8
+   },
+   "ouverts": 48,
+   "acheteurs": [
+    [
+     "COLLECTIVITE TERRITORIALE DE GUYANE",
+     12
+    ],
+    [
+     "Collectivite Territoriale De Guyane",
+     11
+    ],
+    [
+     "COMMUNE DE SAINT LAURENT DU MARONI",
+     6
+    ],
+    [
+     "Centre Hospitalier de Cayenne \"Andrée ROSEMON\"",
+     4
+    ],
+    [
+     "Communauté d'agglomération du centre littoral (Cacl)",
+     4
+    ],
+    [
+     "Commune de Cayenne",
+     3
+    ],
+    [
+     "Cté de Cnes de l'Ouest Guyanais",
+     3
+    ],
+    [
+     "Office National des Forets - Direction Territoriale de Guyane",
+     3
+    ],
+    [
+     "CAISSE GLE SECURITE SOCIALE MARTINIQUE",
+     2
+    ],
+    [
+     "CCI DE REGION DES ILES DE GUADELOUPE",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     40
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     20
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  },
+  "974": {
+   "nom": "La Réunion",
+   "total": 195,
+   "avis": 139,
+   "resultats": 42,
+   "rectificatifs": 12,
+   "autres": 2,
+   "types": {
+    "Travaux": 34,
+    "Services": 79,
+    "Fournitures": 26
+   },
+   "ouverts": 110,
+   "acheteurs": [
+    [
+     "COMMUNE DU TAMPON",
+     14
+    ],
+    [
+     "Commune de Saint-Joseph",
+     11
+    ],
+    [
+     "COMMUNAUTE INTERCOMMUNALE NORD REUNION",
+     9
+    ],
+    [
+     "Commune de Saint-Denis",
+     9
+    ],
+    [
+     "DEPARTEMENT DE LA REUNION",
+     9
+    ],
+    [
+     "Région Réunion",
+     9
+    ],
+    [
+     "Communauté d'Agglomération Territoire de la Côte Ouest (974)",
+     8
+    ],
+    [
+     "CIVIS",
+     6
+    ],
+    [
+     "Chu Sud Réunion",
+     5
+    ],
+    [
+     "DID SDS",
+     5
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     91
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     43
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ],
+    [
+     "Divers",
+     1
+    ]
+   ]
+  },
+  "975": {
+   "nom": "Saint-Pierre-et-Miquelon",
+   "total": 8,
+   "avis": 5,
+   "resultats": 1,
+   "rectificatifs": 0,
+   "autres": 2,
+   "types": {
+    "Travaux": 0,
+    "Services": 5,
+    "Fournitures": 0
+   },
+   "ouverts": 3,
+   "acheteurs": [
+    [
+     "Collectivité territoriale de Saint Pierre et Miquelon",
+     3
+    ],
+    [
+     "CCI DE REGION DES ILES DE GUADELOUPE",
+     2
+    ],
+    [
+     "Iles de la Guadeloupe",
+     2
+    ],
+    [
+     "Commune de Miquelon-Langlade",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     4
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  },
+  "976": {
+   "nom": "Mayotte",
+   "total": 91,
+   "avis": 77,
+   "resultats": 10,
+   "rectificatifs": 4,
+   "autres": 0,
+   "types": {
+    "Travaux": 27,
+    "Services": 35,
+    "Fournitures": 15
+   },
+   "ouverts": 53,
+   "acheteurs": [
+    [
+     "Département-Région de Mayotte",
+     10
+    ],
+    [
+     "CENTRE HOSPITALIER DE MAYOTTE",
+     8
+    ],
+    [
+     "Ville de Chirongui (976)",
+     8
+    ],
+    [
+     "Rectorat de Mayotte",
+     5
+    ],
+    [
+     "Ville de Mamoudzou (976)",
+     5
+    ],
+    [
+     "Communauté d'Agglomération de Dembéni-Mamoudzou (976)",
+     4
+    ],
+    [
+     "RECT- 976",
+     4
+    ],
+    [
+     "Ville de Bouéni (976)",
+     4
+    ],
+    [
+     "SDIS (976)",
+     3
+    ],
+    [
+     "CCI DE REGION DES ILES DE GUADELOUPE",
+     2
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     42
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     31
+    ],
+    [
+     "Marchés <90 k€ (MAPA)",
+     4
+    ]
+   ]
+  },
+  "977": {
+   "nom": "Saint-Barthélemy",
+   "total": 11,
+   "avis": 5,
+   "resultats": 4,
+   "rectificatifs": 0,
+   "autres": 2,
+   "types": {
+    "Travaux": 0,
+    "Services": 4,
+    "Fournitures": 1
+   },
+   "ouverts": 5,
+   "acheteurs": [
+    [
+     "Collectivité de Saint Barthélemy (977)",
+     3
+    ],
+    [
+     "ARS971",
+     2
+    ],
+    [
+     "CCI DE REGION DES ILES DE GUADELOUPE",
+     2
+    ],
+    [
+     "Iles de la Guadeloupe",
+     2
+    ],
+    [
+     "FRANCE TRAVAIL",
+     1
+    ],
+    [
+     "SPM-DSAF",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     5
+    ]
+   ]
+  },
+  "978": {
+   "nom": "Saint-Martin",
+   "total": 24,
+   "avis": 14,
+   "resultats": 4,
+   "rectificatifs": 4,
+   "autres": 2,
+   "types": {
+    "Travaux": 3,
+    "Services": 11,
+    "Fournitures": 0
+   },
+   "ouverts": 13,
+   "acheteurs": [
+    [
+     "Collectivité de Saint Martin (978)",
+     10
+    ],
+    [
+     "ARS971",
+     2
+    ],
+    [
+     "CCI DE REGION DES ILES DE GUADELOUPE",
+     2
+    ],
+    [
+     "ETS PORTUAIRE DE ST MARTIN",
+     2
+    ],
+    [
+     "Iles de la Guadeloupe",
+     2
+    ],
+    [
+     "CGSS GUADELOUPE",
+     1
+    ],
+    [
+     "Centre Hospitalier Louis Constant Fleming (978)",
+     1
+    ],
+    [
+     "EEA de Saint-Martin",
+     1
+    ],
+    [
+     "EHPAD BETHANY HOME (978)",
+     1
+    ],
+    [
+     "FRANCE TRAVAIL",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés européens",
+     10
+    ],
+    [
+     "Marchés entre 90 k€ et seuils européens",
+     4
+    ]
+   ]
+  },
+  "988": {
+   "nom": "Nouvelle-Calédonie",
+   "total": 1,
+   "avis": 1,
+   "resultats": 0,
+   "rectificatifs": 0,
+   "autres": 0,
+   "types": {
+    "Travaux": 0,
+    "Services": 1,
+    "Fournitures": 0
+   },
+   "ouverts": 1,
+   "acheteurs": [
+    [
+     "Synd Intercommunal du Grand Noumea",
+     1
+    ]
+   ],
+   "familles": [
+    [
+     "Marchés <90 k€ (MAPA)",
+     1
+    ]
+   ]
+  }
+ }
+}
