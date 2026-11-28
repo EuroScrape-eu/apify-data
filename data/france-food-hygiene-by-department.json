@@ -1,0 +1,5939 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "Alim'confiance (DGAL, ministère chargé de l'Agriculture), Licence Ouverte 2.0",
+ "note": "Contrôles officiels d'hygiène des 12 derniers mois glissants, par département ; agrégats seulement.",
+ "periode": {
+  "from": "2025-11-29",
+  "to": "2026-11-27"
+ },
+ "total": 70901,
+ "niveaux": {
+  "Très satisfaisant": 16113,
+  "Satisfaisant": 48611,
+  "A améliorer": 4195,
+  "A corriger de manière urgente": 319
+ },
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "total": 666,
+   "niveaux": {
+    "Très satisfaisant": 159,
+    "Satisfaisant": 454,
+    "A améliorer": 52,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 173,
+    "Producteurs fermiers": 18,
+    "Restaurants": 269,
+    "Restauration collective": 60,
+    "Supermarchés/alimentation générale": 32
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Bourg-en-Bresse",
+     10
+    ],
+    [
+     "Belley",
+     6
+    ],
+    [
+     "Saint-Genis-Pouilly",
+     6
+    ],
+    [
+     "Valserhône",
+     3
+    ],
+    [
+     "Ambérieu-en-Bugey",
+     2
+    ],
+    [
+     "Divonne-les-Bains",
+     2
+    ],
+    [
+     "Oyonnax",
+     2
+    ],
+    [
+     "Pont-d'Ain",
+     2
+    ],
+    [
+     "Aranc",
+     1
+    ],
+    [
+     "Bellignat",
+     1
+    ]
+   ]
+  },
+  "02": {
+   "nom": "Aisne",
+   "total": 375,
+   "niveaux": {
+    "Très satisfaisant": 68,
+    "Satisfaisant": 277,
+    "A améliorer": 28,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 96,
+    "Producteurs fermiers": 8,
+    "Restaurants": 156,
+    "Restauration collective": 40,
+    "Supermarchés/alimentation générale": 31
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Soissons",
+     7
+    ],
+    [
+     "Hirson",
+     3
+    ],
+    [
+     "Bourg-et-Comin",
+     2
+    ],
+    [
+     "Château-Thierry",
+     2
+    ],
+    [
+     "Fère-en-Tardenois",
+     2
+    ],
+    [
+     "Laon",
+     2
+    ],
+    [
+     "Blérancourt",
+     1
+    ],
+    [
+     "Brasles",
+     1
+    ],
+    [
+     "Coeuvres-et-Valsery",
+     1
+    ],
+    [
+     "Crouy",
+     1
+    ]
+   ]
+  },
+  "03": {
+   "nom": "Allier",
+   "total": 346,
+   "niveaux": {
+    "Très satisfaisant": 88,
+    "Satisfaisant": 228,
+    "A améliorer": 29,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 68,
+    "Producteurs fermiers": 12,
+    "Restaurants": 115,
+    "Restauration collective": 67,
+    "Supermarchés/alimentation générale": 12
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Haut-Bocage",
+     4
+    ],
+    [
+     "Montluçon",
+     4
+    ],
+    [
+     "Moulins",
+     3
+    ],
+    [
+     "Saint-Angel",
+     3
+    ],
+    [
+     "Saint-Prix",
+     2
+    ],
+    [
+     "Autry-Issards",
+     1
+    ],
+    [
+     "Avermes",
+     1
+    ],
+    [
+     "Bellenaves",
+     1
+    ],
+    [
+     "Bourbon-l'Archambault",
+     1
+    ],
+    [
+     "Bresnay",
+     1
+    ]
+   ]
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "total": 278,
+   "niveaux": {
+    "Très satisfaisant": 75,
+    "Satisfaisant": 182,
+    "A améliorer": 20,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 53,
+    "Producteurs fermiers": 14,
+    "Restaurants": 133,
+    "Restauration collective": 25,
+    "Supermarchés/alimentation générale": 11
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Manosque",
+     6
+    ],
+    [
+     "Allos",
+     2
+    ],
+    [
+     "Uvernet-Fours",
+     2
+    ],
+    [
+     "Aubignosc",
+     1
+    ],
+    [
+     "Barcelonnette",
+     1
+    ],
+    [
+     "Dauphin",
+     1
+    ],
+    [
+     "Forcalquier",
+     1
+    ],
+    [
+     "Moustiers-Sainte-Marie",
+     1
+    ],
+    [
+     "Quinson",
+     1
+    ],
+    [
+     "Saint-Maime",
+     1
+    ]
+   ]
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "total": 357,
+   "niveaux": {
+    "Très satisfaisant": 105,
+    "Satisfaisant": 240,
+    "A améliorer": 12,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 44,
+    "Producteurs fermiers": 16,
+    "Restaurants": 162,
+    "Restauration collective": 46,
+    "Supermarchés/alimentation générale": 33
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Gap",
+     4
+    ],
+    [
+     "Embrun",
+     1
+    ],
+    [
+     "La Grave",
+     1
+    ],
+    [
+     "Le Sauze-du-Lac",
+     1
+    ],
+    [
+     "Lettret",
+     1
+    ],
+    [
+     "Montmaur",
+     1
+    ],
+    [
+     "Risoul",
+     1
+    ],
+    [
+     "Rochebrune",
+     1
+    ],
+    [
+     "Savines-le-Lac",
+     1
+    ]
+   ]
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "total": 1770,
+   "niveaux": {
+    "Très satisfaisant": 267,
+    "Satisfaisant": 1409,
+    "A améliorer": 82,
+    "A corriger de manière urgente": 12
+   },
+   "filtres": {
+    "Métiers de bouche": 384,
+    "Producteurs fermiers": 4,
+    "Restaurants": 1181,
+    "Restauration collective": 56,
+    "Supermarchés/alimentation générale": 81
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Nice",
+     28
+    ],
+    [
+     "Cannes",
+     14
+    ],
+    [
+     "Antibes",
+     10
+    ],
+    [
+     "Vallauris",
+     10
+    ],
+    [
+     "Beausoleil",
+     7
+    ],
+    [
+     "Cagnes-sur-Mer",
+     4
+    ],
+    [
+     "Le Cannet",
+     3
+    ],
+    [
+     "Saint-Laurent-du-Var",
+     3
+    ],
+    [
+     "Menton",
+     2
+    ],
+    [
+     "Biot",
+     1
+    ]
+   ]
+  },
+  "07": {
+   "nom": "Ardèche",
+   "total": 628,
+   "niveaux": {
+    "Très satisfaisant": 164,
+    "Satisfaisant": 432,
+    "A améliorer": 30,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 174,
+    "Producteurs fermiers": 52,
+    "Restaurants": 241,
+    "Restauration collective": 77,
+    "Supermarchés/alimentation générale": 23
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Vallon-Pont-d'Arc",
+     3
+    ],
+    [
+     "Annonay",
+     2
+    ],
+    [
+     "Bourg-Saint-Andéol",
+     2
+    ],
+    [
+     "Désaignes",
+     2
+    ],
+    [
+     "Arlebosc",
+     1
+    ],
+    [
+     "Aubenas",
+     1
+    ],
+    [
+     "Barnas",
+     1
+    ],
+    [
+     "Beaulieu",
+     1
+    ],
+    [
+     "Chalencon",
+     1
+    ],
+    [
+     "Cruas",
+     1
+    ]
+   ]
+  },
+  "08": {
+   "nom": "Ardennes",
+   "total": 175,
+   "niveaux": {
+    "Très satisfaisant": 53,
+    "Satisfaisant": 110,
+    "A améliorer": 10,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 47,
+    "Producteurs fermiers": 10,
+    "Restaurants": 79,
+    "Restauration collective": 13,
+    "Supermarchés/alimentation générale": 8
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Sedan",
+     5
+    ],
+    [
+     "Givet",
+     2
+    ],
+    [
+     "Attigny",
+     1
+    ],
+    [
+     "Charleville-Mézières",
+     1
+    ],
+    [
+     "Girondelle",
+     1
+    ],
+    [
+     "Monthermé",
+     1
+    ],
+    [
+     "Vouziers",
+     1
+    ]
+   ]
+  },
+  "09": {
+   "nom": "Ariège",
+   "total": 242,
+   "niveaux": {
+    "Très satisfaisant": 72,
+    "Satisfaisant": 161,
+    "A améliorer": 9,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 49,
+    "Producteurs fermiers": 12,
+    "Restaurants": 101,
+    "Restauration collective": 27,
+    "Supermarchés/alimentation générale": 27
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Saverdun",
+     2
+    ],
+    [
+     "Caumont",
+     1
+    ],
+    [
+     "Mercus-Garrabet",
+     1
+    ],
+    [
+     "Pamiers",
+     1
+    ],
+    [
+     "Saint-Girons",
+     1
+    ],
+    [
+     "Saint-Pierre-de-Rivière",
+     1
+    ],
+    [
+     "Saint-Victor-Rouzaud",
+     1
+    ],
+    [
+     "Ventenac",
+     1
+    ]
+   ]
+  },
+  "10": {
+   "nom": "Aube",
+   "total": 273,
+   "niveaux": {
+    "Très satisfaisant": 105,
+    "Satisfaisant": 154,
+    "A améliorer": 14,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 64,
+    "Producteurs fermiers": 3,
+    "Restaurants": 134,
+    "Restauration collective": 31,
+    "Supermarchés/alimentation générale": 15
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Troyes",
+     9
+    ],
+    [
+     "Pont-Sainte-Marie",
+     2
+    ],
+    [
+     "Bar-sur-Aube",
+     1
+    ],
+    [
+     "Pont-sur-Seine",
+     1
+    ],
+    [
+     "Saint-Julien-les-Villas",
+     1
+    ]
+   ]
+  },
+  "11": {
+   "nom": "Aude",
+   "total": 544,
+   "niveaux": {
+    "Très satisfaisant": 121,
+    "Satisfaisant": 387,
+    "A améliorer": 30,
+    "A corriger de manière urgente": 6
+   },
+   "filtres": {
+    "Métiers de bouche": 105,
+    "Producteurs fermiers": 5,
+    "Restaurants": 292,
+    "Restauration collective": 78,
+    "Supermarchés/alimentation générale": 14
+   },
+   "derniere": "2026-11-17",
+   "communes_bas": [
+    [
+     "Narbonne",
+     6
+    ],
+    [
+     "Carcassonne",
+     5
+    ],
+    [
+     "Fleury",
+     3
+    ],
+    [
+     "Gruissan",
+     3
+    ],
+    [
+     "Lézignan-Corbières",
+     3
+    ],
+    [
+     "Couiza",
+     2
+    ],
+    [
+     "Leucate",
+     2
+    ],
+    [
+     "Badens",
+     1
+    ],
+    [
+     "Bize-Minervois",
+     1
+    ],
+    [
+     "Coursan",
+     1
+    ]
+   ]
+  },
+  "12": {
+   "nom": "Aveyron",
+   "total": 327,
+   "niveaux": {
+    "Très satisfaisant": 63,
+    "Satisfaisant": 242,
+    "A améliorer": 22,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 60,
+    "Restaurants": 142,
+    "Restauration collective": 21,
+    "Supermarchés/alimentation générale": 22
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Roquefort-sur-Soulzon",
+     5
+    ],
+    [
+     "Rivière-sur-Tarn",
+     2
+    ],
+    [
+     "Rodez",
+     2
+    ],
+    [
+     "Aubin",
+     1
+    ],
+    [
+     "Capdenac-Gare",
+     1
+    ],
+    [
+     "Coupiac",
+     1
+    ],
+    [
+     "Creissels",
+     1
+    ],
+    [
+     "Espalion",
+     1
+    ],
+    [
+     "Laguiole",
+     1
+    ],
+    [
+     "Le Bas Ségala",
+     1
+    ]
+   ]
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "total": 2210,
+   "niveaux": {
+    "Très satisfaisant": 483,
+    "Satisfaisant": 1531,
+    "A améliorer": 170,
+    "A corriger de manière urgente": 26
+   },
+   "filtres": {
+    "Métiers de bouche": 509,
+    "Producteurs fermiers": 1,
+    "Restaurants": 1343,
+    "Restauration collective": 110,
+    "Supermarchés/alimentation générale": 127
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Marseille 1er Arrondissement",
+     18
+    ],
+    [
+     "Marseille 15e  Arrondissement",
+     16
+    ],
+    [
+     "Arles",
+     12
+    ],
+    [
+     "Marseille 3e  Arrondissement",
+     11
+    ],
+    [
+     "Marseille 8e  Arrondissement",
+     11
+    ],
+    [
+     "Marseille 14e  Arrondissement",
+     9
+    ],
+    [
+     "Marseille 6e  Arrondissement",
+     9
+    ],
+    [
+     "Marseille 13e  Arrondissement",
+     8
+    ],
+    [
+     "Aix-en-Provence",
+     7
+    ],
+    [
+     "Istres",
+     6
+    ]
+   ]
+  },
+  "14": {
+   "nom": "Calvados",
+   "total": 558,
+   "niveaux": {
+    "Très satisfaisant": 73,
+    "Satisfaisant": 411,
+    "A améliorer": 70,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 145,
+    "Producteurs fermiers": 20,
+    "Restaurants": 241,
+    "Restauration collective": 47,
+    "Supermarchés/alimentation générale": 41
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Honfleur",
+     8
+    ],
+    [
+     "Ouistreham",
+     8
+    ],
+    [
+     "Caen",
+     6
+    ],
+    [
+     "Trouville-sur-Mer",
+     6
+    ],
+    [
+     "Deauville",
+     4
+    ],
+    [
+     "Merville-Franceville-Plage",
+     3
+    ],
+    [
+     "Cabourg",
+     2
+    ],
+    [
+     "Dives-sur-Mer",
+     2
+    ],
+    [
+     "Douvres-la-Délivrande",
+     2
+    ],
+    [
+     "Lisieux",
+     2
+    ]
+   ]
+  },
+  "15": {
+   "nom": "Cantal",
+   "total": 238,
+   "niveaux": {
+    "Très satisfaisant": 74,
+    "Satisfaisant": 126,
+    "A améliorer": 37,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 36,
+    "Producteurs fermiers": 14,
+    "Restaurants": 70,
+    "Restauration collective": 16,
+    "Supermarchés/alimentation générale": 15
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Laveissière",
+     4
+    ],
+    [
+     "Saint-Étienne-de-Chomeil",
+     4
+    ],
+    [
+     "Carlat",
+     3
+    ],
+    [
+     "Anglards-de-Salers",
+     2
+    ],
+    [
+     "Saint-Cernin",
+     2
+    ],
+    [
+     "Allanche",
+     1
+    ],
+    [
+     "Apchon",
+     1
+    ],
+    [
+     "Aurillac",
+     1
+    ],
+    [
+     "Bordeaux",
+     1
+    ],
+    [
+     "Champs-sur-Tarentaine-Marchal",
+     1
+    ]
+   ]
+  },
+  "16": {
+   "nom": "Charente",
+   "total": 324,
+   "niveaux": {
+    "Très satisfaisant": 101,
+    "Satisfaisant": 207,
+    "A améliorer": 13,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 49,
+    "Producteurs fermiers": 14,
+    "Restaurants": 134,
+    "Restauration collective": 60,
+    "Supermarchés/alimentation générale": 30
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Angoulême",
+     3
+    ],
+    [
+     "Cognac",
+     2
+    ],
+    [
+     "La Couronne",
+     2
+    ],
+    [
+     "Boutiers-Saint-Trojan",
+     1
+    ],
+    [
+     "Champniers",
+     1
+    ],
+    [
+     "Confolens",
+     1
+    ],
+    [
+     "Montbron",
+     1
+    ],
+    [
+     "Montmoreau",
+     1
+    ],
+    [
+     "Ruelle-sur-Touvre",
+     1
+    ],
+    [
+     "Ruffec",
+     1
+    ]
+   ]
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "total": 870,
+   "niveaux": {
+    "Très satisfaisant": 209,
+    "Satisfaisant": 648,
+    "A améliorer": 11,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 221,
+    "Producteurs fermiers": 10,
+    "Restaurants": 350,
+    "Restauration collective": 51,
+    "Supermarchés/alimentation générale": 82
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "La Rochelle",
+     2
+    ],
+    [
+     "Le Bois-Plage-en-Ré",
+     2
+    ],
+    [
+     "Montendre",
+     1
+    ],
+    [
+     "Puilboreau",
+     1
+    ],
+    [
+     "Rochefort",
+     1
+    ],
+    [
+     "Royan",
+     1
+    ],
+    [
+     "Saint-Georges-des-Coteaux",
+     1
+    ],
+    [
+     "Saint-Martin-de-Ré",
+     1
+    ],
+    [
+     "Saint-Palais-sur-Mer",
+     1
+    ],
+    [
+     "Saintes",
+     1
+    ]
+   ]
+  },
+  "18": {
+   "nom": "Cher",
+   "total": 289,
+   "niveaux": {
+    "Très satisfaisant": 104,
+    "Satisfaisant": 159,
+    "A améliorer": 26,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 75,
+    "Producteurs fermiers": 10,
+    "Restaurants": 118,
+    "Restauration collective": 47,
+    "Supermarchés/alimentation générale": 13
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Bourges",
+     4
+    ],
+    [
+     "Vierzon",
+     3
+    ],
+    [
+     "Aubigny-sur-Nère",
+     2
+    ],
+    [
+     "Avord",
+     2
+    ],
+    [
+     "Saint-Amand-Montrond",
+     2
+    ],
+    [
+     "Sancoins",
+     2
+    ],
+    [
+     "Bannay",
+     1
+    ],
+    [
+     "Bengy-sur-Craon",
+     1
+    ],
+    [
+     "Chezal-Benoît",
+     1
+    ],
+    [
+     "Coust",
+     1
+    ]
+   ]
+  },
+  "19": {
+   "nom": "Corrèze",
+   "total": 275,
+   "niveaux": {
+    "Très satisfaisant": 52,
+    "Satisfaisant": 195,
+    "A améliorer": 28,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 55,
+    "Producteurs fermiers": 14,
+    "Restaurants": 132,
+    "Restauration collective": 28,
+    "Supermarchés/alimentation générale": 17
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Brive-la-Gaillarde",
+     10
+    ],
+    [
+     "Argentat-sur-Dordogne",
+     1
+    ],
+    [
+     "Beaulieu-sur-Dordogne",
+     1
+    ],
+    [
+     "Beyssac",
+     1
+    ],
+    [
+     "Bort-les-Orgues",
+     1
+    ],
+    [
+     "Branceilles",
+     1
+    ],
+    [
+     "Clergoux",
+     1
+    ],
+    [
+     "Lanteuil",
+     1
+    ],
+    [
+     "Liginiac",
+     1
+    ],
+    [
+     "Monceaux-sur-Dordogne",
+     1
+    ]
+   ]
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "total": 416,
+   "niveaux": {
+    "Très satisfaisant": 83,
+    "Satisfaisant": 303,
+    "A améliorer": 30,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 70,
+    "Producteurs fermiers": 5,
+    "Restaurants": 162,
+    "Restauration collective": 35,
+    "Supermarchés/alimentation générale": 65
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Dijon",
+     13
+    ],
+    [
+     "Beaune",
+     5
+    ],
+    [
+     "Châtillon-sur-Seine",
+     3
+    ],
+    [
+     "Auxonne",
+     1
+    ],
+    [
+     "Beaumont-sur-Vingeanne",
+     1
+    ],
+    [
+     "Chemin-d'Aisey",
+     1
+    ],
+    [
+     "Leuglay",
+     1
+    ],
+    [
+     "Longchamp",
+     1
+    ],
+    [
+     "Saint-Apollinaire",
+     1
+    ],
+    [
+     "Saint-Usage",
+     1
+    ]
+   ]
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "total": 689,
+   "niveaux": {
+    "Très satisfaisant": 280,
+    "Satisfaisant": 382,
+    "A améliorer": 26,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 109,
+    "Producteurs fermiers": 12,
+    "Restaurants": 202,
+    "Restauration collective": 75,
+    "Supermarchés/alimentation générale": 55
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Saint-Brieuc",
+     5
+    ],
+    [
+     "Erquy",
+     2
+    ],
+    [
+     "Allineuc",
+     1
+    ],
+    [
+     "Binic-Étables-sur-Mer",
+     1
+    ],
+    [
+     "Bégard",
+     1
+    ],
+    [
+     "Dinan",
+     1
+    ],
+    [
+     "Hénansal",
+     1
+    ],
+    [
+     "Langueux",
+     1
+    ],
+    [
+     "Loudéac",
+     1
+    ],
+    [
+     "Lézardrieux",
+     1
+    ]
+   ]
+  },
+  "23": {
+   "nom": "Creuse",
+   "total": 201,
+   "niveaux": {
+    "Très satisfaisant": 76,
+    "Satisfaisant": 113,
+    "A améliorer": 12,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 37,
+    "Producteurs fermiers": 25,
+    "Restaurants": 84,
+    "Restauration collective": 29,
+    "Supermarchés/alimentation générale": 13
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Gouzon",
+     2
+    ],
+    [
+     "Aubusson",
+     1
+    ],
+    [
+     "Auzances",
+     1
+    ],
+    [
+     "Boussac",
+     1
+    ],
+    [
+     "Crocq",
+     1
+    ],
+    [
+     "Jarnages",
+     1
+    ],
+    [
+     "Le Grand-Bourg",
+     1
+    ],
+    [
+     "Nouzerines",
+     1
+    ],
+    [
+     "Parnac",
+     1
+    ],
+    [
+     "Pontcharraud",
+     1
+    ]
+   ]
+  },
+  "24": {
+   "nom": "Dordogne",
+   "total": 629,
+   "niveaux": {
+    "Très satisfaisant": 276,
+    "Satisfaisant": 321,
+    "A améliorer": 30,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 150,
+    "Producteurs fermiers": 29,
+    "Restaurants": 181,
+    "Restauration collective": 70,
+    "Supermarchés/alimentation générale": 55
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Périgueux",
+     5
+    ],
+    [
+     "Bergerac",
+     4
+    ],
+    [
+     "Monpazier",
+     3
+    ],
+    [
+     "Coulounieix-Chamiers",
+     2
+    ],
+    [
+     "Montignac-Lascaux",
+     2
+    ],
+    [
+     "Thenon",
+     2
+    ],
+    [
+     "Bars",
+     1
+    ],
+    [
+     "Bassillac et Auberoche",
+     1
+    ],
+    [
+     "Creysse",
+     1
+    ],
+    [
+     "Le Bugue",
+     1
+    ]
+   ]
+  },
+  "25": {
+   "nom": "Doubs",
+   "total": 474,
+   "niveaux": {
+    "Très satisfaisant": 74,
+    "Satisfaisant": 343,
+    "A améliorer": 56,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 111,
+    "Producteurs fermiers": 3,
+    "Restaurants": 180,
+    "Restauration collective": 24,
+    "Supermarchés/alimentation générale": 57
+   },
+   "derniere": "2026-11-13",
+   "communes_bas": [
+    [
+     "Besançon",
+     11
+    ],
+    [
+     "Audincourt",
+     5
+    ],
+    [
+     "Pontarlier",
+     4
+    ],
+    [
+     "Valentigney",
+     3
+    ],
+    [
+     "Chalezeule",
+     2
+    ],
+    [
+     "Malbuisson",
+     2
+    ],
+    [
+     "Pont-de-Roide-Vermondans",
+     2
+    ],
+    [
+     "Roche-lez-Beaupré",
+     2
+    ],
+    [
+     "Saint-Vit",
+     2
+    ],
+    [
+     "Amancey",
+     1
+    ]
+   ]
+  },
+  "26": {
+   "nom": "Drôme",
+   "total": 622,
+   "niveaux": {
+    "Très satisfaisant": 165,
+    "Satisfaisant": 429,
+    "A améliorer": 28,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 146,
+    "Producteurs fermiers": 17,
+    "Restaurants": 318,
+    "Restauration collective": 38,
+    "Supermarchés/alimentation générale": 18
+   },
+   "derniere": "2026-11-18",
+   "communes_bas": [
+    [
+     "Montélimar",
+     6
+    ],
+    [
+     "Mornans",
+     2
+    ],
+    [
+     "Pierrelatte",
+     2
+    ],
+    [
+     "Valence",
+     2
+    ],
+    [
+     "Allex",
+     1
+    ],
+    [
+     "Bourdeaux",
+     1
+    ],
+    [
+     "Bourg-de-Péage",
+     1
+    ],
+    [
+     "Bésayes",
+     1
+    ],
+    [
+     "Châteauneuf-sur-Isère",
+     1
+    ],
+    [
+     "Châtillon-en-Diois",
+     1
+    ]
+   ]
+  },
+  "27": {
+   "nom": "Eure",
+   "total": 371,
+   "niveaux": {
+    "Très satisfaisant": 60,
+    "Satisfaisant": 271,
+    "A améliorer": 37,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 145,
+    "Producteurs fermiers": 7,
+    "Restaurants": 128,
+    "Restauration collective": 22,
+    "Supermarchés/alimentation générale": 28
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Évreux",
+     8
+    ],
+    [
+     "Bernay",
+     6
+    ],
+    [
+     "Authevernes",
+     1
+    ],
+    [
+     "Barquet",
+     1
+    ],
+    [
+     "Bray",
+     1
+    ],
+    [
+     "Giverny",
+     1
+    ],
+    [
+     "Grand Bourgtheroulde",
+     1
+    ],
+    [
+     "Gravigny",
+     1
+    ],
+    [
+     "Guichainville",
+     1
+    ],
+    [
+     "Hennezis",
+     1
+    ]
+   ]
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "total": 376,
+   "niveaux": {
+    "Très satisfaisant": 79,
+    "Satisfaisant": 283,
+    "A améliorer": 13,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 82,
+    "Producteurs fermiers": 4,
+    "Restaurants": 149,
+    "Restauration collective": 51,
+    "Supermarchés/alimentation générale": 39
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Chartres",
+     2
+    ],
+    [
+     "Dreux",
+     2
+    ],
+    [
+     "Arcisses",
+     1
+    ],
+    [
+     "Belhomert-Guéhouville",
+     1
+    ],
+    [
+     "Bonneval",
+     1
+    ],
+    [
+     "Châteaudun",
+     1
+    ],
+    [
+     "Fontaine-Simon",
+     1
+    ],
+    [
+     "Le Mesnil-Simon",
+     1
+    ],
+    [
+     "Nogent-le-Rotrou",
+     1
+    ],
+    [
+     "Nogent-sur-Eure",
+     1
+    ]
+   ]
+  },
+  "29": {
+   "nom": "Finistère",
+   "total": 772,
+   "niveaux": {
+    "Très satisfaisant": 239,
+    "Satisfaisant": 510,
+    "A améliorer": 20,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 173,
+    "Producteurs fermiers": 12,
+    "Restaurants": 273,
+    "Restauration collective": 74,
+    "Supermarchés/alimentation générale": 48
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Brest",
+     2
+    ],
+    [
+     "Cast",
+     2
+    ],
+    [
+     "Guipavas",
+     2
+    ],
+    [
+     "Pencran",
+     2
+    ],
+    [
+     "Quimper",
+     2
+    ],
+    [
+     "Botsorhel",
+     1
+    ],
+    [
+     "Cléder",
+     1
+    ],
+    [
+     "Douarnenez",
+     1
+    ],
+    [
+     "Landivisiau",
+     1
+    ],
+    [
+     "Le Conquet",
+     1
+    ]
+   ]
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "total": 399,
+   "niveaux": {
+    "Très satisfaisant": 157,
+    "Satisfaisant": 209,
+    "A améliorer": 31,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 57,
+    "Producteurs fermiers": 9,
+    "Restaurants": 247,
+    "Restauration collective": 8,
+    "Supermarchés/alimentation générale": 31
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Ajaccio",
+     6
+    ],
+    [
+     "Bonifacio",
+     6
+    ],
+    [
+     "Grosseto-Prugna",
+     3
+    ],
+    [
+     "Figari",
+     2
+    ],
+    [
+     "Osani",
+     2
+    ],
+    [
+     "Pietrosella",
+     2
+    ],
+    [
+     "Quenza",
+     2
+    ],
+    [
+     "Arbellara",
+     1
+    ],
+    [
+     "Coggia",
+     1
+    ],
+    [
+     "Cozzano",
+     1
+    ]
+   ]
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "total": 481,
+   "niveaux": {
+    "Très satisfaisant": 222,
+    "Satisfaisant": 226,
+    "A améliorer": 33,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 70,
+    "Producteurs fermiers": 38,
+    "Restaurants": 209,
+    "Restauration collective": 31,
+    "Supermarchés/alimentation générale": 22
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Bastia",
+     9
+    ],
+    [
+     "Biguglia",
+     3
+    ],
+    [
+     "Penta-di-Casinca",
+     3
+    ],
+    [
+     "Corte",
+     2
+    ],
+    [
+     "Ghisonaccia",
+     2
+    ],
+    [
+     "Murato",
+     2
+    ],
+    [
+     "Saint-Florent",
+     2
+    ],
+    [
+     "Albertacce",
+     1
+    ],
+    [
+     "Aléria",
+     1
+    ],
+    [
+     "Borgo",
+     1
+    ]
+   ]
+  },
+  "30": {
+   "nom": "Gard",
+   "total": 841,
+   "niveaux": {
+    "Très satisfaisant": 148,
+    "Satisfaisant": 637,
+    "A améliorer": 52,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 205,
+    "Producteurs fermiers": 10,
+    "Restaurants": 424,
+    "Restauration collective": 72,
+    "Supermarchés/alimentation générale": 68
+   },
+   "derniere": "2026-11-18",
+   "communes_bas": [
+    [
+     "Nîmes",
+     14
+    ],
+    [
+     "Alès",
+     4
+    ],
+    [
+     "Bagnols-sur-Cèze",
+     3
+    ],
+    [
+     "Pont-Saint-Esprit",
+     3
+    ],
+    [
+     "Saint-Privat-des-Vieux",
+     3
+    ],
+    [
+     "Anduze",
+     2
+    ],
+    [
+     "Beaucaire",
+     2
+    ],
+    [
+     "Bellegarde",
+     2
+    ],
+    [
+     "Calvisson",
+     2
+    ],
+    [
+     "Goudargues",
+     2
+    ]
+   ]
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "total": 1408,
+   "niveaux": {
+    "Très satisfaisant": 179,
+    "Satisfaisant": 1176,
+    "A améliorer": 50,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 253,
+    "Producteurs fermiers": 14,
+    "Restaurants": 836,
+    "Restauration collective": 82,
+    "Supermarchés/alimentation générale": 106
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Toulouse",
+     28
+    ],
+    [
+     "Auterive",
+     4
+    ],
+    [
+     "Saint-Gaudens",
+     3
+    ],
+    [
+     "Auragne",
+     1
+    ],
+    [
+     "Balma",
+     1
+    ],
+    [
+     "Carbonne",
+     1
+    ],
+    [
+     "Castanet-Tolosan",
+     1
+    ],
+    [
+     "Colomiers",
+     1
+    ],
+    [
+     "L'Union",
+     1
+    ],
+    [
+     "Launaguet",
+     1
+    ]
+   ]
+  },
+  "32": {
+   "nom": "Gers",
+   "total": 282,
+   "niveaux": {
+    "Très satisfaisant": 77,
+    "Satisfaisant": 188,
+    "A améliorer": 17,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 43,
+    "Producteurs fermiers": 2,
+    "Restaurants": 113,
+    "Restauration collective": 27,
+    "Supermarchés/alimentation générale": 19
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Auch",
+     4
+    ],
+    [
+     "Nogaro",
+     2
+    ],
+    [
+     "Seissan",
+     2
+    ],
+    [
+     "Gimont",
+     1
+    ],
+    [
+     "L'Isle-Jourdain",
+     1
+    ],
+    [
+     "Le Houga",
+     1
+    ],
+    [
+     "Lectoure",
+     1
+    ],
+    [
+     "Montréal",
+     1
+    ],
+    [
+     "Ordan-Larroque",
+     1
+    ],
+    [
+     "Préchac-sur-Adour",
+     1
+    ]
+   ]
+  },
+  "33": {
+   "nom": "Gironde",
+   "total": 1448,
+   "niveaux": {
+    "Très satisfaisant": 227,
+    "Satisfaisant": 1145,
+    "A améliorer": 71,
+    "A corriger de manière urgente": 5
+   },
+   "filtres": {
+    "Métiers de bouche": 315,
+    "Producteurs fermiers": 2,
+    "Restaurants": 823,
+    "Restauration collective": 114,
+    "Supermarchés/alimentation générale": 88
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Bordeaux",
+     17
+    ],
+    [
+     "Vendays-Montalivet",
+     5
+    ],
+    [
+     "Pessac",
+     4
+    ],
+    [
+     "Belin-Béliet",
+     2
+    ],
+    [
+     "Cadillac",
+     2
+    ],
+    [
+     "Cestas",
+     2
+    ],
+    [
+     "Eysines",
+     2
+    ],
+    [
+     "Illats",
+     2
+    ],
+    [
+     "La Réole",
+     2
+    ],
+    [
+     "Lormont",
+     2
+    ]
+   ]
+  },
+  "34": {
+   "nom": "Hérault",
+   "total": 1664,
+   "niveaux": {
+    "Très satisfaisant": 266,
+    "Satisfaisant": 1317,
+    "A améliorer": 81,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 363,
+    "Producteurs fermiers": 1,
+    "Restaurants": 1041,
+    "Restauration collective": 55,
+    "Supermarchés/alimentation générale": 48
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Montpellier",
+     28
+    ],
+    [
+     "Agde",
+     5
+    ],
+    [
+     "Béziers",
+     4
+    ],
+    [
+     "Le Pouget",
+     3
+    ],
+    [
+     "Gigean",
+     2
+    ],
+    [
+     "La Grande-Motte",
+     2
+    ],
+    [
+     "Laurens",
+     2
+    ],
+    [
+     "Murviel-lès-Béziers",
+     2
+    ],
+    [
+     "Pérols",
+     2
+    ],
+    [
+     "Pézenas",
+     2
+    ]
+   ]
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "total": 888,
+   "niveaux": {
+    "Très satisfaisant": 263,
+    "Satisfaisant": 585,
+    "A améliorer": 39,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 198,
+    "Producteurs fermiers": 14,
+    "Restaurants": 300,
+    "Restauration collective": 49,
+    "Supermarchés/alimentation générale": 70
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Rennes",
+     6
+    ],
+    [
+     "Maen Roch",
+     3
+    ],
+    [
+     "Pacé",
+     3
+    ],
+    [
+     "Acigné",
+     2
+    ],
+    [
+     "Chantepie",
+     2
+    ],
+    [
+     "Fougères",
+     2
+    ],
+    [
+     "Vezin-le-Coquet",
+     2
+    ],
+    [
+     "Bréal-sous-Vitré",
+     1
+    ],
+    [
+     "Cancale",
+     1
+    ],
+    [
+     "Cesson-Sévigné",
+     1
+    ]
+   ]
+  },
+  "36": {
+   "nom": "Indre",
+   "total": 207,
+   "niveaux": {
+    "Très satisfaisant": 72,
+    "Satisfaisant": 124,
+    "A améliorer": 8,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 30,
+    "Producteurs fermiers": 10,
+    "Restaurants": 63,
+    "Restauration collective": 35,
+    "Supermarchés/alimentation générale": 25
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Montchevrier",
+     3
+    ],
+    [
+     "Anjouin",
+     1
+    ],
+    [
+     "Baudres",
+     1
+    ],
+    [
+     "Bouges-le-Château",
+     1
+    ],
+    [
+     "Châteauroux",
+     1
+    ],
+    [
+     "Dun-le-Poëlier",
+     1
+    ],
+    [
+     "La Châtre",
+     1
+    ],
+    [
+     "Mauvières",
+     1
+    ],
+    [
+     "Tournon-Saint-Martin",
+     1
+    ]
+   ]
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "total": 359,
+   "niveaux": {
+    "Très satisfaisant": 98,
+    "Satisfaisant": 247,
+    "A améliorer": 12,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 71,
+    "Producteurs fermiers": 6,
+    "Restaurants": 159,
+    "Restauration collective": 66,
+    "Supermarchés/alimentation générale": 19
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Tours",
+     4
+    ],
+    [
+     "Saint-Cyr-sur-Loire",
+     2
+    ],
+    [
+     "Avoine",
+     1
+    ],
+    [
+     "Chanceaux-sur-Choisille",
+     1
+    ],
+    [
+     "Charnizay",
+     1
+    ],
+    [
+     "Coteaux-sur-Loire",
+     1
+    ],
+    [
+     "La Membrolle-sur-Choisille",
+     1
+    ],
+    [
+     "Loches",
+     1
+    ],
+    [
+     "Saint-Nicolas-de-Bourgueil",
+     1
+    ],
+    [
+     "Sainte-Maure-de-Touraine",
+     1
+    ]
+   ]
+  },
+  "38": {
+   "nom": "Isère",
+   "total": 1320,
+   "niveaux": {
+    "Très satisfaisant": 287,
+    "Satisfaisant": 954,
+    "A améliorer": 77,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 247,
+    "Producteurs fermiers": 11,
+    "Restaurants": 721,
+    "Restauration collective": 94,
+    "Supermarchés/alimentation générale": 128
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Grenoble",
+     15
+    ],
+    [
+     "Crolles",
+     5
+    ],
+    [
+     "Échirolles",
+     4
+    ],
+    [
+     "Villard-de-Lans",
+     3
+    ],
+    [
+     "Allevard",
+     2
+    ],
+    [
+     "Bourgoin-Jallieu",
+     2
+    ],
+    [
+     "Chamrousse",
+     2
+    ],
+    [
+     "Châtonnay",
+     2
+    ],
+    [
+     "La Côte-Saint-André",
+     2
+    ],
+    [
+     "La Mure",
+     2
+    ]
+   ]
+  },
+  "39": {
+   "nom": "Jura",
+   "total": 316,
+   "niveaux": {
+    "Très satisfaisant": 88,
+    "Satisfaisant": 196,
+    "A améliorer": 31,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 63,
+    "Producteurs fermiers": 24,
+    "Restaurants": 76,
+    "Restauration collective": 23,
+    "Supermarchés/alimentation générale": 37
+   },
+   "derniere": "2026-11-05",
+   "communes_bas": [
+    [
+     "Perrigny",
+     3
+    ],
+    [
+     "Bletterans",
+     2
+    ],
+    [
+     "Les Rousses",
+     2
+    ],
+    [
+     "Pont-d'Héry",
+     2
+    ],
+    [
+     "Saint-Claude",
+     2
+    ],
+    [
+     "Voiteur",
+     2
+    ],
+    [
+     "Arbois",
+     1
+    ],
+    [
+     "Bonlieu",
+     1
+    ],
+    [
+     "Choisey",
+     1
+    ],
+    [
+     "Clairvaux-les-Lacs",
+     1
+    ]
+   ]
+  },
+  "40": {
+   "nom": "Landes",
+   "total": 577,
+   "niveaux": {
+    "Très satisfaisant": 122,
+    "Satisfaisant": 434,
+    "A améliorer": 21,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 89,
+    "Producteurs fermiers": 16,
+    "Restaurants": 274,
+    "Restauration collective": 66,
+    "Supermarchés/alimentation générale": 33
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Mont-de-Marsan",
+     4
+    ],
+    [
+     "Mimizan",
+     3
+    ],
+    [
+     "Soustons",
+     2
+    ],
+    [
+     "Brocas",
+     1
+    ],
+    [
+     "Cazères-sur-l'Adour",
+     1
+    ],
+    [
+     "Eugénie-les-Bains",
+     1
+    ],
+    [
+     "Hontanx",
+     1
+    ],
+    [
+     "Labenne",
+     1
+    ],
+    [
+     "Linxe",
+     1
+    ],
+    [
+     "Moustey",
+     1
+    ]
+   ]
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "total": 193,
+   "niveaux": {
+    "Très satisfaisant": 37,
+    "Satisfaisant": 147,
+    "A améliorer": 8,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 42,
+    "Producteurs fermiers": 7,
+    "Restaurants": 61,
+    "Restauration collective": 32,
+    "Supermarchés/alimentation générale": 16
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Chaon",
+     1
+    ],
+    [
+     "Chémery",
+     1
+    ],
+    [
+     "Lunay",
+     1
+    ],
+    [
+     "Monthou-sur-Bièvre",
+     1
+    ],
+    [
+     "Romorantin-Lanthenay",
+     1
+    ],
+    [
+     "Salbris",
+     1
+    ],
+    [
+     "Selles-Saint-Denis",
+     1
+    ],
+    [
+     "Vendôme",
+     1
+    ],
+    [
+     "Yvoy-le-Marron",
+     1
+    ]
+   ]
+  },
+  "42": {
+   "nom": "Loire",
+   "total": 725,
+   "niveaux": {
+    "Très satisfaisant": 162,
+    "Satisfaisant": 525,
+    "A améliorer": 38,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 230,
+    "Producteurs fermiers": 24,
+    "Restaurants": 279,
+    "Restauration collective": 75,
+    "Supermarchés/alimentation générale": 27
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Saint-Étienne",
+     13
+    ],
+    [
+     "Montbrison",
+     4
+    ],
+    [
+     "Andrézieux-Bouthéon",
+     3
+    ],
+    [
+     "Saint-Chamond",
+     3
+    ],
+    [
+     "Saint-Paul-en-Jarez",
+     3
+    ],
+    [
+     "Ambierle",
+     1
+    ],
+    [
+     "Coutouvre",
+     1
+    ],
+    [
+     "Farnay",
+     1
+    ],
+    [
+     "Firminy",
+     1
+    ],
+    [
+     "La Ricamarie",
+     1
+    ]
+   ]
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "total": 528,
+   "niveaux": {
+    "Très satisfaisant": 85,
+    "Satisfaisant": 404,
+    "A améliorer": 38,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 107,
+    "Producteurs fermiers": 63,
+    "Restaurants": 159,
+    "Restauration collective": 43,
+    "Supermarchés/alimentation générale": 46
+   },
+   "derniere": "2026-11-16",
+   "communes_bas": [
+    [
+     "Le Puy-en-Velay",
+     8
+    ],
+    [
+     "Brioude",
+     6
+    ],
+    [
+     "Langeac",
+     2
+    ],
+    [
+     "Retournac",
+     2
+    ],
+    [
+     "Yssingeaux",
+     2
+    ],
+    [
+     "Araules",
+     1
+    ],
+    [
+     "Auzon",
+     1
+    ],
+    [
+     "Chadrac",
+     1
+    ],
+    [
+     "Cussac-sur-Loire",
+     1
+    ],
+    [
+     "Dunières",
+     1
+    ]
+   ]
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "total": 1156,
+   "niveaux": {
+    "Très satisfaisant": 307,
+    "Satisfaisant": 811,
+    "A améliorer": 33,
+    "A corriger de manière urgente": 5
+   },
+   "filtres": {
+    "Métiers de bouche": 318,
+    "Producteurs fermiers": 26,
+    "Restaurants": 496,
+    "Restauration collective": 104,
+    "Supermarchés/alimentation générale": 60
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Nantes",
+     21
+    ],
+    [
+     "Saint-Nazaire",
+     4
+    ],
+    [
+     "Basse-Goulaine",
+     1
+    ],
+    [
+     "Carquefou",
+     1
+    ],
+    [
+     "Divatte-sur-Loire",
+     1
+    ],
+    [
+     "Guémené-Penfao",
+     1
+    ],
+    [
+     "Haute-Goulaine",
+     1
+    ],
+    [
+     "La Baule-Escoublac",
+     1
+    ],
+    [
+     "Le Loroux-Bottereau",
+     1
+    ],
+    [
+     "Piriac-sur-Mer",
+     1
+    ]
+   ]
+  },
+  "45": {
+   "nom": "Loiret",
+   "total": 540,
+   "niveaux": {
+    "Très satisfaisant": 58,
+    "Satisfaisant": 418,
+    "A améliorer": 63,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 189,
+    "Producteurs fermiers": 3,
+    "Restaurants": 231,
+    "Restauration collective": 57,
+    "Supermarchés/alimentation générale": 10
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Orléans",
+     13
+    ],
+    [
+     "Fleury-les-Aubrais",
+     5
+    ],
+    [
+     "Montargis",
+     4
+    ],
+    [
+     "Sully-sur-Loire",
+     4
+    ],
+    [
+     "Beaugency",
+     3
+    ],
+    [
+     "Château-Renard",
+     3
+    ],
+    [
+     "Sandillon",
+     3
+    ],
+    [
+     "Châtillon-Coligny",
+     2
+    ],
+    [
+     "Courtenay",
+     2
+    ],
+    [
+     "La Chapelle-Saint-Mesmin",
+     2
+    ]
+   ]
+  },
+  "46": {
+   "nom": "Lot",
+   "total": 199,
+   "niveaux": {
+    "Très satisfaisant": 30,
+    "Satisfaisant": 147,
+    "A améliorer": 21,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 73,
+    "Producteurs fermiers": 8,
+    "Restaurants": 71,
+    "Restauration collective": 2,
+    "Supermarchés/alimentation générale": 16
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Catus",
+     3
+    ],
+    [
+     "Cabrerets",
+     2
+    ],
+    [
+     "Cahors",
+     2
+    ],
+    [
+     "Lamothe-Fénelon",
+     2
+    ],
+    [
+     "Concots",
+     1
+    ],
+    [
+     "Figeac",
+     1
+    ],
+    [
+     "Labastide-Marnhac",
+     1
+    ],
+    [
+     "Lacave",
+     1
+    ],
+    [
+     "Le Vigan",
+     1
+    ],
+    [
+     "Puy-l'Évêque",
+     1
+    ]
+   ]
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "total": 437,
+   "niveaux": {
+    "Très satisfaisant": 124,
+    "Satisfaisant": 279,
+    "A améliorer": 33,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 60,
+    "Producteurs fermiers": 30,
+    "Restaurants": 182,
+    "Restauration collective": 42,
+    "Supermarchés/alimentation générale": 30
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Agen",
+     4
+    ],
+    [
+     "Bias",
+     2
+    ],
+    [
+     "Bon-Encontre",
+     2
+    ],
+    [
+     "Gontaud-de-Nogaret",
+     2
+    ],
+    [
+     "Mézin",
+     2
+    ],
+    [
+     "Tournon-d'Agenais",
+     2
+    ],
+    [
+     "Casseneuil",
+     1
+    ],
+    [
+     "Casteljaloux",
+     1
+    ],
+    [
+     "Castelnau-sur-Gupie",
+     1
+    ],
+    [
+     "Damazan",
+     1
+    ]
+   ]
+  },
+  "48": {
+   "nom": "Lozère",
+   "total": 175,
+   "niveaux": {
+    "Très satisfaisant": 54,
+    "Satisfaisant": 106,
+    "A améliorer": 11,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 29,
+    "Producteurs fermiers": 7,
+    "Restaurants": 71,
+    "Restauration collective": 11,
+    "Supermarchés/alimentation générale": 5
+   },
+   "derniere": "2026-11-17",
+   "communes_bas": [
+    [
+     "Langogne",
+     3
+    ],
+    [
+     "Mende",
+     3
+    ],
+    [
+     "Marvejols",
+     2
+    ],
+    [
+     "Peyre en Aubrac",
+     2
+    ],
+    [
+     "Recoules-de-Fumas",
+     2
+    ],
+    [
+     "Florac Trois Rivières",
+     1
+    ],
+    [
+     "Le Rozier",
+     1
+    ],
+    [
+     "Saint-Germain-de-Calberte",
+     1
+    ]
+   ]
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "total": 596,
+   "niveaux": {
+    "Très satisfaisant": 178,
+    "Satisfaisant": 405,
+    "A améliorer": 13,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 95,
+    "Producteurs fermiers": 17,
+    "Restaurants": 276,
+    "Restauration collective": 76,
+    "Supermarchés/alimentation générale": 52
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Cholet",
+     3
+    ],
+    [
+     "Angers",
+     2
+    ],
+    [
+     "Beaucouzé",
+     1
+    ],
+    [
+     "Le Lion-d'Angers",
+     1
+    ],
+    [
+     "Lys-Haut-Layon",
+     1
+    ],
+    [
+     "Mauges-sur-Loire",
+     1
+    ],
+    [
+     "Montreuil-Bellay",
+     1
+    ],
+    [
+     "Morannes sur Sarthe-Daumeray",
+     1
+    ],
+    [
+     "Mozé-sur-Louet",
+     1
+    ],
+    [
+     "Segré-en-Anjou Bleu",
+     1
+    ]
+   ]
+  },
+  "50": {
+   "nom": "Manche",
+   "total": 602,
+   "niveaux": {
+    "Très satisfaisant": 196,
+    "Satisfaisant": 376,
+    "A améliorer": 23,
+    "A corriger de manière urgente": 7
+   },
+   "filtres": {
+    "Métiers de bouche": 96,
+    "Producteurs fermiers": 13,
+    "Restaurants": 235,
+    "Restauration collective": 53,
+    "Supermarchés/alimentation générale": 43
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Blainville-sur-Mer",
+     3
+    ],
+    [
+     "Cherbourg-en-Cotentin",
+     3
+    ],
+    [
+     "La Hague",
+     2
+    ],
+    [
+     "Pirou",
+     2
+    ],
+    [
+     "Avranches",
+     1
+    ],
+    [
+     "Beauvoir",
+     1
+    ],
+    [
+     "Buais-Les-Monts",
+     1
+    ],
+    [
+     "Carentan les Marais",
+     1
+    ],
+    [
+     "Coutances",
+     1
+    ],
+    [
+     "Gouville sur Mer",
+     1
+    ]
+   ]
+  },
+  "51": {
+   "nom": "Marne",
+   "total": 509,
+   "niveaux": {
+    "Très satisfaisant": 267,
+    "Satisfaisant": 236,
+    "A améliorer": 4,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 137,
+    "Restaurants": 225,
+    "Restauration collective": 66,
+    "Supermarchés/alimentation générale": 55
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Sainte-Menehould",
+     2
+    ],
+    [
+     "Connantre",
+     1
+    ],
+    [
+     "Reims",
+     1
+    ],
+    [
+     "Sézanne",
+     1
+    ],
+    [
+     "Vitry-le-François",
+     1
+    ]
+   ]
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "total": 180,
+   "niveaux": {
+    "Très satisfaisant": 66,
+    "Satisfaisant": 108,
+    "A améliorer": 6,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 34,
+    "Producteurs fermiers": 3,
+    "Restaurants": 71,
+    "Restauration collective": 40,
+    "Supermarchés/alimentation générale": 11
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Chaumont",
+     2
+    ],
+    [
+     "Langres",
+     2
+    ],
+    [
+     "Beurville",
+     1
+    ],
+    [
+     "Bologne",
+     1
+    ]
+   ]
+  },
+  "53": {
+   "nom": "Mayenne",
+   "total": 253,
+   "niveaux": {
+    "Très satisfaisant": 50,
+    "Satisfaisant": 183,
+    "A améliorer": 19,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 52,
+    "Producteurs fermiers": 6,
+    "Restaurants": 77,
+    "Restauration collective": 52,
+    "Supermarchés/alimentation générale": 3
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Laval",
+     4
+    ],
+    [
+     "Mayenne",
+     2
+    ],
+    [
+     "Pré-en-Pail-Saint-Samson",
+     2
+    ],
+    [
+     "Ambrières-les-Vallées",
+     1
+    ],
+    [
+     "Arquenay",
+     1
+    ],
+    [
+     "Astillé",
+     1
+    ],
+    [
+     "Bierné-les-Villages",
+     1
+    ],
+    [
+     "Changé",
+     1
+    ],
+    [
+     "Château-Gontier-sur-Mayenne",
+     1
+    ],
+    [
+     "Craon",
+     1
+    ]
+   ]
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "total": 471,
+   "niveaux": {
+    "Très satisfaisant": 151,
+    "Satisfaisant": 297,
+    "A améliorer": 22,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 73,
+    "Producteurs fermiers": 14,
+    "Restaurants": 212,
+    "Restauration collective": 39,
+    "Supermarchés/alimentation générale": 81
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Nancy",
+     6
+    ],
+    [
+     "Frouard",
+     2
+    ],
+    [
+     "Longwy",
+     2
+    ],
+    [
+     "Autrepierre",
+     1
+    ],
+    [
+     "Bayon",
+     1
+    ],
+    [
+     "Conflans-en-Jarnisy",
+     1
+    ],
+    [
+     "Dombasle-sur-Meurthe",
+     1
+    ],
+    [
+     "Domgermain",
+     1
+    ],
+    [
+     "Essey-lès-Nancy",
+     1
+    ],
+    [
+     "Flavigny-sur-Moselle",
+     1
+    ]
+   ]
+  },
+  "55": {
+   "nom": "Meuse",
+   "total": 202,
+   "niveaux": {
+    "Très satisfaisant": 85,
+    "Satisfaisant": 100,
+    "A améliorer": 16,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 41,
+    "Producteurs fermiers": 8,
+    "Restaurants": 63,
+    "Restauration collective": 28,
+    "Supermarchés/alimentation générale": 32
+   },
+   "derniere": "2026-11-17",
+   "communes_bas": [
+    [
+     "Saint-Mihiel",
+     3
+    ],
+    [
+     "Bar-le-Duc",
+     2
+    ],
+    [
+     "Lachaussée",
+     2
+    ],
+    [
+     "Pagny-sur-Meuse",
+     2
+    ],
+    [
+     "Bure",
+     1
+    ],
+    [
+     "Couvertpuis",
+     1
+    ],
+    [
+     "Gondrecourt-le-Château",
+     1
+    ],
+    [
+     "Ligny-en-Barrois",
+     1
+    ],
+    [
+     "Seuil-d'Argonne",
+     1
+    ],
+    [
+     "Souilly",
+     1
+    ]
+   ]
+  },
+  "56": {
+   "nom": "Morbihan",
+   "total": 896,
+   "niveaux": {
+    "Très satisfaisant": 161,
+    "Satisfaisant": 678,
+    "A améliorer": 54,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 209,
+    "Producteurs fermiers": 29,
+    "Restaurants": 266,
+    "Restauration collective": 113,
+    "Supermarchés/alimentation générale": 60
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Lorient",
+     4
+    ],
+    [
+     "Vannes",
+     4
+    ],
+    [
+     "Ploërmel",
+     3
+    ],
+    [
+     "Pontivy",
+     3
+    ],
+    [
+     "Arradon",
+     2
+    ],
+    [
+     "Auray",
+     2
+    ],
+    [
+     "Guémené-sur-Scorff",
+     2
+    ],
+    [
+     "La Gacilly",
+     2
+    ],
+    [
+     "Lanester",
+     2
+    ],
+    [
+     "Locmariaquer",
+     2
+    ]
+   ]
+  },
+  "57": {
+   "nom": "Moselle",
+   "total": 1030,
+   "niveaux": {
+    "Très satisfaisant": 465,
+    "Satisfaisant": 510,
+    "A améliorer": 55,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 156,
+    "Producteurs fermiers": 18,
+    "Restaurants": 573,
+    "Restauration collective": 77,
+    "Supermarchés/alimentation générale": 111
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Metz",
+     16
+    ],
+    [
+     "Sarreguemines",
+     4
+    ],
+    [
+     "Forbach",
+     3
+    ],
+    [
+     "Thionville",
+     3
+    ],
+    [
+     "Behren-lès-Forbach",
+     2
+    ],
+    [
+     "Charleville-sous-Bois",
+     2
+    ],
+    [
+     "Creutzwald",
+     2
+    ],
+    [
+     "Saint-Avold",
+     2
+    ],
+    [
+     "Bourdonnay",
+     1
+    ],
+    [
+     "Bouzonville",
+     1
+    ]
+   ]
+  },
+  "58": {
+   "nom": "Nièvre",
+   "total": 175,
+   "niveaux": {
+    "Très satisfaisant": 28,
+    "Satisfaisant": 127,
+    "A améliorer": 19,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 28,
+    "Producteurs fermiers": 2,
+    "Restaurants": 76,
+    "Restauration collective": 26,
+    "Supermarchés/alimentation générale": 14
+   },
+   "derniere": "2026-11-18",
+   "communes_bas": [
+    [
+     "Cosne-Cours-sur-Loire",
+     4
+    ],
+    [
+     "Nevers",
+     3
+    ],
+    [
+     "Clamecy",
+     2
+    ],
+    [
+     "Decize",
+     2
+    ],
+    [
+     "Imphy",
+     2
+    ],
+    [
+     "Arleuf",
+     1
+    ],
+    [
+     "Arquian",
+     1
+    ],
+    [
+     "Billy-Chevannes",
+     1
+    ],
+    [
+     "Brinon-sur-Beuvron",
+     1
+    ],
+    [
+     "Challuy",
+     1
+    ]
+   ]
+  },
+  "59": {
+   "nom": "Nord",
+   "total": 1986,
+   "niveaux": {
+    "Très satisfaisant": 270,
+    "Satisfaisant": 1537,
+    "A améliorer": 175,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 414,
+    "Producteurs fermiers": 30,
+    "Restaurants": 944,
+    "Restauration collective": 189,
+    "Supermarchés/alimentation générale": 204
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Lille",
+     38
+    ],
+    [
+     "Dunkerque",
+     15
+    ],
+    [
+     "Roubaix",
+     12
+    ],
+    [
+     "Marcq-en-Baroeul",
+     5
+    ],
+    [
+     "Valenciennes",
+     5
+    ],
+    [
+     "Armentières",
+     4
+    ],
+    [
+     "La Madeleine",
+     4
+    ],
+    [
+     "Bray-Dunes",
+     3
+    ],
+    [
+     "Douai",
+     3
+    ],
+    [
+     "Grande-Synthe",
+     3
+    ]
+   ]
+  },
+  "60": {
+   "nom": "Oise",
+   "total": 543,
+   "niveaux": {
+    "Très satisfaisant": 75,
+    "Satisfaisant": 430,
+    "A améliorer": 38,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 164,
+    "Producteurs fermiers": 6,
+    "Restaurants": 180,
+    "Restauration collective": 40,
+    "Supermarchés/alimentation générale": 84
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Beauvais",
+     6
+    ],
+    [
+     "Creil",
+     4
+    ],
+    [
+     "Auneuil",
+     2
+    ],
+    [
+     "Compiègne",
+     2
+    ],
+    [
+     "Boran-sur-Oise",
+     1
+    ],
+    [
+     "Bornel",
+     1
+    ],
+    [
+     "Chambly",
+     1
+    ],
+    [
+     "Chantilly",
+     1
+    ],
+    [
+     "Coye-la-Forêt",
+     1
+    ],
+    [
+     "Crouy-en-Thelle",
+     1
+    ]
+   ]
+  },
+  "61": {
+   "nom": "Orne",
+   "total": 368,
+   "niveaux": {
+    "Très satisfaisant": 102,
+    "Satisfaisant": 192,
+    "A améliorer": 74,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 54,
+    "Producteurs fermiers": 26,
+    "Restaurants": 98,
+    "Restauration collective": 41,
+    "Supermarchés/alimentation générale": 72
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Alençon",
+     14
+    ],
+    [
+     "L'Aigle",
+     10
+    ],
+    [
+     "Flers",
+     9
+    ],
+    [
+     "Mortagne-au-Perche",
+     5
+    ],
+    [
+     "Vimoutiers",
+     3
+    ],
+    [
+     "Cerisé",
+     2
+    ],
+    [
+     "Condé-sur-Sarthe",
+     2
+    ],
+    [
+     "Le Mêle-sur-Sarthe",
+     2
+    ],
+    [
+     "Échauffour",
+     2
+    ],
+    [
+     "Argentan",
+     1
+    ]
+   ]
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "total": 853,
+   "niveaux": {
+    "Très satisfaisant": 184,
+    "Satisfaisant": 591,
+    "A améliorer": 75,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 187,
+    "Producteurs fermiers": 13,
+    "Restaurants": 391,
+    "Restauration collective": 24,
+    "Supermarchés/alimentation générale": 71
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Arras",
+     9
+    ],
+    [
+     "Lens",
+     5
+    ],
+    [
+     "Calais",
+     4
+    ],
+    [
+     "Audincthun",
+     3
+    ],
+    [
+     "Berck",
+     3
+    ],
+    [
+     "Mametz",
+     3
+    ],
+    [
+     "Saint-Omer",
+     3
+    ],
+    [
+     "Billy-Montigny",
+     2
+    ],
+    [
+     "Boulogne-sur-Mer",
+     2
+    ],
+    [
+     "Le Touquet-Paris-Plage",
+     2
+    ]
+   ]
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "total": 746,
+   "niveaux": {
+    "Très satisfaisant": 206,
+    "Satisfaisant": 478,
+    "A améliorer": 58,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 170,
+    "Producteurs fermiers": 50,
+    "Restaurants": 290,
+    "Restauration collective": 61,
+    "Supermarchés/alimentation générale": 38
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Clermont-Ferrand",
+     11
+    ],
+    [
+     "Cournon-d'Auvergne",
+     8
+    ],
+    [
+     "Mont-Dore",
+     3
+    ],
+    [
+     "Besse-et-Saint-Anastaise",
+     2
+    ],
+    [
+     "Chappes",
+     2
+    ],
+    [
+     "Durtol",
+     2
+    ],
+    [
+     "Issoire",
+     2
+    ],
+    [
+     "Manzat",
+     2
+    ],
+    [
+     "Orcival",
+     2
+    ],
+    [
+     "Saint-Éloy-les-Mines",
+     2
+    ]
+   ]
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "total": 754,
+   "niveaux": {
+    "Très satisfaisant": 145,
+    "Satisfaisant": 566,
+    "A améliorer": 40,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 244,
+    "Producteurs fermiers": 32,
+    "Restaurants": 273,
+    "Restauration collective": 18,
+    "Supermarchés/alimentation générale": 64
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Pau",
+     6
+    ],
+    [
+     "Anglet",
+     5
+    ],
+    [
+     "Lescar",
+     5
+    ],
+    [
+     "Bénéjacq",
+     4
+    ],
+    [
+     "Bayonne",
+     3
+    ],
+    [
+     "Laruns",
+     2
+    ],
+    [
+     "Orthez",
+     2
+    ],
+    [
+     "Saint-Jean-de-Luz",
+     2
+    ],
+    [
+     "Serres-Castet",
+     2
+    ],
+    [
+     "Ascain",
+     1
+    ]
+   ]
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "total": 368,
+   "niveaux": {
+    "Très satisfaisant": 74,
+    "Satisfaisant": 246,
+    "A améliorer": 47,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 57,
+    "Producteurs fermiers": 39,
+    "Restaurants": 159,
+    "Restauration collective": 21,
+    "Supermarchés/alimentation générale": 15
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Tarbes",
+     18
+    ],
+    [
+     "Lannemezan",
+     4
+    ],
+    [
+     "Lourdes",
+     4
+    ],
+    [
+     "Aragnouet",
+     3
+    ],
+    [
+     "Arrens-Marsous",
+     3
+    ],
+    [
+     "Bagnères-de-Bigorre",
+     3
+    ],
+    [
+     "Betpouey",
+     2
+    ],
+    [
+     "Laloubère",
+     2
+    ],
+    [
+     "Arné",
+     1
+    ],
+    [
+     "Bartrès",
+     1
+    ]
+   ]
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "total": 825,
+   "niveaux": {
+    "Très satisfaisant": 92,
+    "Satisfaisant": 688,
+    "A améliorer": 40,
+    "A corriger de manière urgente": 5
+   },
+   "filtres": {
+    "Métiers de bouche": 214,
+    "Producteurs fermiers": 15,
+    "Restaurants": 445,
+    "Restauration collective": 34,
+    "Supermarchés/alimentation générale": 57
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Perpignan",
+     6
+    ],
+    [
+     "Argelès-sur-Mer",
+     5
+    ],
+    [
+     "Canet-en-Roussillon",
+     4
+    ],
+    [
+     "Le Barcarès",
+     4
+    ],
+    [
+     "Torreilles",
+     3
+    ],
+    [
+     "Amélie-les-Bains-Palalda",
+     2
+    ],
+    [
+     "Port-Vendres",
+     2
+    ],
+    [
+     "Saint-Cyprien",
+     2
+    ],
+    [
+     "Saint-Laurent-de-la-Salanque",
+     2
+    ],
+    [
+     "Arles-sur-Tech",
+     1
+    ]
+   ]
+  },
+  "67": {
+   "nom": "Bas-Rhin",
+   "total": 972,
+   "niveaux": {
+    "Très satisfaisant": 314,
+    "Satisfaisant": 577,
+    "A améliorer": 74,
+    "A corriger de manière urgente": 7
+   },
+   "filtres": {
+    "Métiers de bouche": 249,
+    "Producteurs fermiers": 3,
+    "Restaurants": 525,
+    "Restauration collective": 43,
+    "Supermarchés/alimentation générale": 75
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Strasbourg",
+     28
+    ],
+    [
+     "Bischheim",
+     4
+    ],
+    [
+     "Wissembourg",
+     4
+    ],
+    [
+     "Betschdorf",
+     3
+    ],
+    [
+     "La Petite-Pierre",
+     3
+    ],
+    [
+     "Neuwiller-lès-Saverne",
+     3
+    ],
+    [
+     "Sarre-Union",
+     3
+    ],
+    [
+     "Haguenau",
+     2
+    ],
+    [
+     "Maisonsgoutte",
+     2
+    ],
+    [
+     "Beinheim",
+     1
+    ]
+   ]
+  },
+  "68": {
+   "nom": "Haut-Rhin",
+   "total": 633,
+   "niveaux": {
+    "Très satisfaisant": 145,
+    "Satisfaisant": 451,
+    "A améliorer": 35,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 81,
+    "Producteurs fermiers": 9,
+    "Restaurants": 285,
+    "Restauration collective": 28,
+    "Supermarchés/alimentation générale": 114
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Mulhouse",
+     12
+    ],
+    [
+     "Colmar",
+     4
+    ],
+    [
+     "Bartenheim",
+     3
+    ],
+    [
+     "Huningue",
+     2
+    ],
+    [
+     "Thann",
+     2
+    ],
+    [
+     "Altkirch",
+     1
+    ],
+    [
+     "Biesheim",
+     1
+    ],
+    [
+     "Bollwiller",
+     1
+    ],
+    [
+     "Brunstatt-Didenheim",
+     1
+    ],
+    [
+     "Illzach",
+     1
+    ]
+   ]
+  },
+  "69": {
+   "nom": "Rhône",
+   "total": 2286,
+   "niveaux": {
+    "Très satisfaisant": 547,
+    "Satisfaisant": 1645,
+    "A améliorer": 87,
+    "A corriger de manière urgente": 7
+   },
+   "filtres": {
+    "Métiers de bouche": 468,
+    "Producteurs fermiers": 36,
+    "Restaurants": 1108,
+    "Restauration collective": 176,
+    "Supermarchés/alimentation générale": 247
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Lyon 2e  Arrondissement",
+     10
+    ],
+    [
+     "Lyon 1er Arrondissement",
+     8
+    ],
+    [
+     "Lyon 3e  Arrondissement",
+     6
+    ],
+    [
+     "Villeurbanne",
+     6
+    ],
+    [
+     "Lyon 5e  Arrondissement",
+     4
+    ],
+    [
+     "Lyon 6e  Arrondissement",
+     4
+    ],
+    [
+     "Lyon 7e  Arrondissement",
+     4
+    ],
+    [
+     "Lyon 8e  Arrondissement",
+     4
+    ],
+    [
+     "Saint-Priest",
+     4
+    ],
+    [
+     "Villefranche-sur-Saône",
+     4
+    ]
+   ]
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "total": 130,
+   "niveaux": {
+    "Très satisfaisant": 16,
+    "Satisfaisant": 101,
+    "A améliorer": 13,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 23,
+    "Producteurs fermiers": 4,
+    "Restaurants": 34,
+    "Restauration collective": 8,
+    "Supermarchés/alimentation générale": 32
+   },
+   "derniere": "2026-11-10",
+   "communes_bas": [
+    [
+     "Héricourt",
+     2
+    ],
+    [
+     "Melin",
+     2
+    ],
+    [
+     "Vesoul",
+     2
+    ],
+    [
+     "Bouligney",
+     1
+    ],
+    [
+     "Chassey-lès-Montbozon",
+     1
+    ],
+    [
+     "Froideconche",
+     1
+    ],
+    [
+     "Les Magny",
+     1
+    ],
+    [
+     "Lure",
+     1
+    ],
+    [
+     "Marnay",
+     1
+    ],
+    [
+     "Pin",
+     1
+    ]
+   ]
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "total": 641,
+   "niveaux": {
+    "Très satisfaisant": 162,
+    "Satisfaisant": 438,
+    "A améliorer": 39,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 130,
+    "Producteurs fermiers": 16,
+    "Restaurants": 227,
+    "Restauration collective": 68,
+    "Supermarchés/alimentation générale": 83
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "Le Creusot",
+     4
+    ],
+    [
+     "Autun",
+     3
+    ],
+    [
+     "Louhans",
+     3
+    ],
+    [
+     "Saint-Vallier",
+     3
+    ],
+    [
+     "Cluny",
+     2
+    ],
+    [
+     "La Clayette",
+     2
+    ],
+    [
+     "Montceau-les-Mines",
+     2
+    ],
+    [
+     "Mâcon",
+     2
+    ],
+    [
+     "Saint-Léger-lès-Paray",
+     2
+    ],
+    [
+     "Allerey-sur-Saône",
+     1
+    ]
+   ]
+  },
+  "72": {
+   "nom": "Sarthe",
+   "total": 526,
+   "niveaux": {
+    "Très satisfaisant": 107,
+    "Satisfaisant": 386,
+    "A améliorer": 31,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 119,
+    "Producteurs fermiers": 11,
+    "Restaurants": 168,
+    "Restauration collective": 99,
+    "Supermarchés/alimentation générale": 46
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Le Mans",
+     12
+    ],
+    [
+     "Allonnes",
+     1
+    ],
+    [
+     "Arçonnay",
+     1
+    ],
+    [
+     "Beaumont-sur-Sarthe",
+     1
+    ],
+    [
+     "Bouloire",
+     1
+    ],
+    [
+     "Brette-les-Pins",
+     1
+    ],
+    [
+     "Challes",
+     1
+    ],
+    [
+     "Coulaines",
+     1
+    ],
+    [
+     "Coulans-sur-Gée",
+     1
+    ],
+    [
+     "Cérans-Foulletourte",
+     1
+    ]
+   ]
+  },
+  "73": {
+   "nom": "Savoie",
+   "total": 680,
+   "niveaux": {
+    "Très satisfaisant": 94,
+    "Satisfaisant": 520,
+    "A améliorer": 65,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 204,
+    "Producteurs fermiers": 16,
+    "Restaurants": 305,
+    "Restauration collective": 51,
+    "Supermarchés/alimentation générale": 27
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Chambéry",
+     10
+    ],
+    [
+     "La Plagne Tarentaise",
+     7
+    ],
+    [
+     "Albertville",
+     4
+    ],
+    [
+     "Yenne",
+     4
+    ],
+    [
+     "Bourg-Saint-Maurice",
+     3
+    ],
+    [
+     "Courchevel",
+     3
+    ],
+    [
+     "Les Belleville",
+     3
+    ],
+    [
+     "Saint-Jean-de-Maurienne",
+     3
+    ],
+    [
+     "Val-Cenis",
+     3
+    ],
+    [
+     "Aix-les-Bains",
+     2
+    ]
+   ]
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "total": 1074,
+   "niveaux": {
+    "Très satisfaisant": 147,
+    "Satisfaisant": 847,
+    "A améliorer": 77,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 148,
+    "Producteurs fermiers": 17,
+    "Restaurants": 658,
+    "Restauration collective": 89,
+    "Supermarchés/alimentation générale": 42
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Annecy",
+     8
+    ],
+    [
+     "Chamonix-Mont-Blanc",
+     8
+    ],
+    [
+     "Annemasse",
+     7
+    ],
+    [
+     "Gaillard",
+     5
+    ],
+    [
+     "Le Grand-Bornand",
+     3
+    ],
+    [
+     "Manigod",
+     3
+    ],
+    [
+     "Thonon-les-Bains",
+     3
+    ],
+    [
+     "Anthy-sur-Léman",
+     2
+    ],
+    [
+     "Argonay",
+     2
+    ],
+    [
+     "Arâches-la-Frasse",
+     2
+    ]
+   ]
+  },
+  "75": {
+   "nom": "Paris",
+   "total": 5105,
+   "niveaux": {
+    "Très satisfaisant": 1588,
+    "Satisfaisant": 3268,
+    "A améliorer": 230,
+    "A corriger de manière urgente": 19
+   },
+   "filtres": {
+    "Métiers de bouche": 554,
+    "Restaurants": 2833,
+    "Restauration collective": 960,
+    "Supermarchés/alimentation générale": 584
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Paris 13e  Arrondissement",
+     30
+    ],
+    [
+     "Paris 10e  Arrondissement",
+     25
+    ],
+    [
+     "Paris 12e  Arrondissement",
+     20
+    ],
+    [
+     "Paris 15e  Arrondissement",
+     17
+    ],
+    [
+     "Paris 16e  Arrondissement",
+     17
+    ],
+    [
+     "Paris 20e  Arrondissement",
+     17
+    ],
+    [
+     "Paris 17e  Arrondissement",
+     13
+    ],
+    [
+     "Paris 19e  Arrondissement",
+     13
+    ],
+    [
+     "Paris 7e  Arrondissement",
+     13
+    ],
+    [
+     "Paris 8e  Arrondissement",
+     13
+    ]
+   ]
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "total": 1013,
+   "niveaux": {
+    "Très satisfaisant": 167,
+    "Satisfaisant": 758,
+    "A améliorer": 88,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 225,
+    "Producteurs fermiers": 24,
+    "Restaurants": 394,
+    "Restauration collective": 84,
+    "Supermarchés/alimentation générale": 87
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Rouen",
+     13
+    ],
+    [
+     "Le Havre",
+     7
+    ],
+    [
+     "Dieppe",
+     4
+    ],
+    [
+     "Elbeuf",
+     4
+    ],
+    [
+     "Saint-Valery-en-Caux",
+     3
+    ],
+    [
+     "Goderville",
+     2
+    ],
+    [
+     "Gournay-en-Bray",
+     2
+    ],
+    [
+     "Les Grandes-Ventes",
+     2
+    ],
+    [
+     "Lillebonne",
+     2
+    ],
+    [
+     "Rives-en-Seine",
+     2
+    ]
+   ]
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "total": 904,
+   "niveaux": {
+    "Très satisfaisant": 140,
+    "Satisfaisant": 713,
+    "A améliorer": 47,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 270,
+    "Producteurs fermiers": 12,
+    "Restaurants": 371,
+    "Restauration collective": 78,
+    "Supermarchés/alimentation générale": 99
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Pontault-Combault",
+     6
+    ],
+    [
+     "Dammarie-les-Lys",
+     4
+    ],
+    [
+     "Melun",
+     4
+    ],
+    [
+     "Chelles",
+     3
+    ],
+    [
+     "Favières",
+     3
+    ],
+    [
+     "Combs-la-Ville",
+     2
+    ],
+    [
+     "Montereau-Fault-Yonne",
+     2
+    ],
+    [
+     "Nemours",
+     2
+    ],
+    [
+     "Provins",
+     2
+    ],
+    [
+     "Vaux-le-Pénil",
+     2
+    ]
+   ]
+  },
+  "78": {
+   "nom": "Yvelines",
+   "total": 825,
+   "niveaux": {
+    "Très satisfaisant": 52,
+    "Satisfaisant": 685,
+    "A améliorer": 77,
+    "A corriger de manière urgente": 11
+   },
+   "filtres": {
+    "Métiers de bouche": 191,
+    "Restaurants": 403,
+    "Restauration collective": 123,
+    "Supermarchés/alimentation générale": 63
+   },
+   "derniere": "2026-11-24",
+   "communes_bas": [
+    [
+     "La Celle-Saint-Cloud",
+     9
+    ],
+    [
+     "Mantes-la-Jolie",
+     6
+    ],
+    [
+     "Le Chesnay-Rocquencourt",
+     5
+    ],
+    [
+     "Maurepas",
+     5
+    ],
+    [
+     "Versailles",
+     5
+    ],
+    [
+     "Montigny-le-Bretonneux",
+     4
+    ],
+    [
+     "Saint-Germain-en-Laye",
+     4
+    ],
+    [
+     "Le Pecq",
+     3
+    ],
+    [
+     "Le Vésinet",
+     3
+    ],
+    [
+     "Les Mureaux",
+     3
+    ]
+   ]
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "total": 329,
+   "niveaux": {
+    "Très satisfaisant": 50,
+    "Satisfaisant": 269,
+    "A améliorer": 10,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 57,
+    "Producteurs fermiers": 14,
+    "Restaurants": 125,
+    "Restauration collective": 37,
+    "Supermarchés/alimentation générale": 25
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Bressuire",
+     3
+    ],
+    [
+     "Thouars",
+     3
+    ],
+    [
+     "Ardin",
+     1
+    ],
+    [
+     "Brioux-sur-Boutonne",
+     1
+    ],
+    [
+     "Melle",
+     1
+    ],
+    [
+     "Saint-Maixent-l'École",
+     1
+    ]
+   ]
+  },
+  "80": {
+   "nom": "Somme",
+   "total": 439,
+   "niveaux": {
+    "Très satisfaisant": 80,
+    "Satisfaisant": 335,
+    "A améliorer": 21,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 143,
+    "Producteurs fermiers": 1,
+    "Restaurants": 117,
+    "Restauration collective": 40,
+    "Supermarchés/alimentation générale": 42
+   },
+   "derniere": "2026-11-18",
+   "communes_bas": [
+    [
+     "Amiens",
+     11
+    ],
+    [
+     "Le Crotoy",
+     2
+    ],
+    [
+     "Abbeville",
+     1
+    ],
+    [
+     "Airaines",
+     1
+    ],
+    [
+     "Colincamps",
+     1
+    ],
+    [
+     "Corbie",
+     1
+    ],
+    [
+     "Feuquières-en-Vimeu",
+     1
+    ],
+    [
+     "Picquigny",
+     1
+    ],
+    [
+     "Péronne",
+     1
+    ],
+    [
+     "Quesnoy-le-Montant",
+     1
+    ]
+   ]
+  },
+  "81": {
+   "nom": "Tarn",
+   "total": 466,
+   "niveaux": {
+    "Très satisfaisant": 112,
+    "Satisfaisant": 335,
+    "A améliorer": 17,
+    "A corriger de manière urgente": 2
+   },
+   "filtres": {
+    "Métiers de bouche": 130,
+    "Producteurs fermiers": 11,
+    "Restaurants": 176,
+    "Restauration collective": 38,
+    "Supermarchés/alimentation générale": 34
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Albi",
+     2
+    ],
+    [
+     "Graulhet",
+     2
+    ],
+    [
+     "Blaye-les-Mines",
+     1
+    ],
+    [
+     "Burlats",
+     1
+    ],
+    [
+     "Cahuzac-sur-Vère",
+     1
+    ],
+    [
+     "Carmaux",
+     1
+    ],
+    [
+     "Castres",
+     1
+    ],
+    [
+     "Gaillac",
+     1
+    ],
+    [
+     "Labruguière",
+     1
+    ],
+    [
+     "Lacaune",
+     1
+    ]
+   ]
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "total": 319,
+   "niveaux": {
+    "Très satisfaisant": 45,
+    "Satisfaisant": 250,
+    "A améliorer": 20,
+    "A corriger de manière urgente": 4
+   },
+   "filtres": {
+    "Métiers de bouche": 80,
+    "Producteurs fermiers": 15,
+    "Restaurants": 146,
+    "Restauration collective": 29,
+    "Supermarchés/alimentation générale": 6
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Montauban",
+     12
+    ],
+    [
+     "Moissac",
+     3
+    ],
+    [
+     "Castelsarrasin",
+     2
+    ],
+    [
+     "Lamothe-Capdeville",
+     1
+    ],
+    [
+     "Monteils",
+     1
+    ],
+    [
+     "Nègrepelisse",
+     1
+    ],
+    [
+     "Puygaillard-de-Quercy",
+     1
+    ],
+    [
+     "Saint-Antonin-Noble-Val",
+     1
+    ],
+    [
+     "Saint-Vincent-d'Autéjac",
+     1
+    ],
+    [
+     "Verdun-sur-Garonne",
+     1
+    ]
+   ]
+  },
+  "83": {
+   "nom": "Var",
+   "total": 2033,
+   "niveaux": {
+    "Très satisfaisant": 735,
+    "Satisfaisant": 1192,
+    "A améliorer": 96,
+    "A corriger de manière urgente": 10
+   },
+   "filtres": {
+    "Métiers de bouche": 403,
+    "Producteurs fermiers": 21,
+    "Restaurants": 1294,
+    "Restauration collective": 123,
+    "Supermarchés/alimentation générale": 92
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Toulon",
+     12
+    ],
+    [
+     "Hyères",
+     9
+    ],
+    [
+     "Saint-Maximin-la-Sainte-Baume",
+     4
+    ],
+    [
+     "Cuers",
+     3
+    ],
+    [
+     "Draguignan",
+     3
+    ],
+    [
+     "Grimaud",
+     3
+    ],
+    [
+     "La Seyne-sur-Mer",
+     3
+    ],
+    [
+     "Lorgues",
+     3
+    ],
+    [
+     "Sanary-sur-Mer",
+     3
+    ],
+    [
+     "Six-Fours-les-Plages",
+     3
+    ]
+   ]
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "total": 604,
+   "niveaux": {
+    "Très satisfaisant": 196,
+    "Satisfaisant": 376,
+    "A améliorer": 31,
+    "A corriger de manière urgente": 1
+   },
+   "filtres": {
+    "Métiers de bouche": 114,
+    "Producteurs fermiers": 2,
+    "Restaurants": 362,
+    "Restauration collective": 42,
+    "Supermarchés/alimentation générale": 46
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Avignon",
+     9
+    ],
+    [
+     "Cavaillon",
+     5
+    ],
+    [
+     "Pertuis",
+     3
+    ],
+    [
+     "Apt",
+     2
+    ],
+    [
+     "L'Isle-sur-la-Sorgue",
+     2
+    ],
+    [
+     "Orange",
+     2
+    ],
+    [
+     "Beaumettes",
+     1
+    ],
+    [
+     "Bédarrides",
+     1
+    ],
+    [
+     "Cabrières-d'Avignon",
+     1
+    ],
+    [
+     "Carpentras",
+     1
+    ]
+   ]
+  },
+  "85": {
+   "nom": "Vendée",
+   "total": 648,
+   "niveaux": {
+    "Très satisfaisant": 174,
+    "Satisfaisant": 433,
+    "A améliorer": 36,
+    "A corriger de manière urgente": 5
+   },
+   "filtres": {
+    "Métiers de bouche": 113,
+    "Producteurs fermiers": 4,
+    "Restaurants": 270,
+    "Restauration collective": 46,
+    "Supermarchés/alimentation générale": 49
+   },
+   "derniere": "2026-11-10",
+   "communes_bas": [
+    [
+     "Luçon",
+     4
+    ],
+    [
+     "Saint-Jean-de-Monts",
+     4
+    ],
+    [
+     "Bouin",
+     3
+    ],
+    [
+     "Les Sables-d'Olonne",
+     3
+    ],
+    [
+     "Beauvoir-sur-Mer",
+     2
+    ],
+    [
+     "Bretignolles-sur-Mer",
+     2
+    ],
+    [
+     "Challans",
+     2
+    ],
+    [
+     "L'Aiguillon-la-Presqu’île",
+     2
+    ],
+    [
+     "La Roche-sur-Yon",
+     2
+    ],
+    [
+     "Les Landes-Genusson",
+     2
+    ]
+   ]
+  },
+  "86": {
+   "nom": "Vienne",
+   "total": 308,
+   "niveaux": {
+    "Très satisfaisant": 97,
+    "Satisfaisant": 204,
+    "A améliorer": 7,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 38,
+    "Producteurs fermiers": 4,
+    "Restaurants": 153,
+    "Restauration collective": 32,
+    "Supermarchés/alimentation générale": 41
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Poitiers",
+     4
+    ],
+    [
+     "Châtellerault",
+     1
+    ],
+    [
+     "Montmorillon",
+     1
+    ],
+    [
+     "Pouant",
+     1
+    ]
+   ]
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "total": 236,
+   "niveaux": {
+    "Très satisfaisant": 63,
+    "Satisfaisant": 161,
+    "A améliorer": 9,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 92,
+    "Producteurs fermiers": 7,
+    "Restaurants": 87,
+    "Restauration collective": 15,
+    "Supermarchés/alimentation générale": 22
+   },
+   "derniere": "2026-11-17",
+   "communes_bas": [
+    [
+     "Limoges",
+     4
+    ],
+    [
+     "Bellac",
+     1
+    ],
+    [
+     "Blond",
+     1
+    ],
+    [
+     "Châteauponsac",
+     1
+    ],
+    [
+     "Nedde",
+     1
+    ],
+    [
+     "Peyrat-de-Bellac",
+     1
+    ],
+    [
+     "Rochechouart",
+     1
+    ],
+    [
+     "Saint-Mathieu",
+     1
+    ],
+    [
+     "Val-d'Oire-et-Gartempe",
+     1
+    ]
+   ]
+  },
+  "88": {
+   "nom": "Vosges",
+   "total": 454,
+   "niveaux": {
+    "Très satisfaisant": 168,
+    "Satisfaisant": 250,
+    "A améliorer": 36,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 77,
+    "Producteurs fermiers": 25,
+    "Restaurants": 198,
+    "Restauration collective": 39,
+    "Supermarchés/alimentation générale": 54
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Fraize",
+     3
+    ],
+    [
+     "Gérardmer",
+     3
+    ],
+    [
+     "Jeuxey",
+     2
+    ],
+    [
+     "La Bresse",
+     2
+    ],
+    [
+     "Le Tholy",
+     2
+    ],
+    [
+     "Plainfaing",
+     2
+    ],
+    [
+     "Saint-Dié-des-Vosges",
+     2
+    ],
+    [
+     "Sainte-Marguerite",
+     2
+    ],
+    [
+     "Épinal",
+     2
+    ],
+    [
+     "Anould",
+     1
+    ]
+   ]
+  },
+  "89": {
+   "nom": "Yonne",
+   "total": 274,
+   "niveaux": {
+    "Très satisfaisant": 47,
+    "Satisfaisant": 211,
+    "A améliorer": 13,
+    "A corriger de manière urgente": 3
+   },
+   "filtres": {
+    "Métiers de bouche": 59,
+    "Producteurs fermiers": 4,
+    "Restaurants": 82,
+    "Restauration collective": 37,
+    "Supermarchés/alimentation générale": 42
+   },
+   "derniere": "2026-11-10",
+   "communes_bas": [
+    [
+     "Auxerre",
+     3
+    ],
+    [
+     "Sens",
+     2
+    ],
+    [
+     "Angely",
+     1
+    ],
+    [
+     "Avallon",
+     1
+    ],
+    [
+     "Brienon-sur-Armançon",
+     1
+    ],
+    [
+     "Champigny",
+     1
+    ],
+    [
+     "Cheny",
+     1
+    ],
+    [
+     "Courlon-sur-Yonne",
+     1
+    ],
+    [
+     "Joigny",
+     1
+    ],
+    [
+     "Moutiers-en-Puisaye",
+     1
+    ]
+   ]
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "total": 101,
+   "niveaux": {
+    "Très satisfaisant": 6,
+    "Satisfaisant": 81,
+    "A améliorer": 14,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 25,
+    "Restaurants": 52,
+    "Restauration collective": 9,
+    "Supermarchés/alimentation générale": 9
+   },
+   "derniere": "2026-11-20",
+   "communes_bas": [
+    [
+     "Belfort",
+     6
+    ],
+    [
+     "Sermamagny",
+     2
+    ],
+    [
+     "Anjoutey",
+     1
+    ],
+    [
+     "Bessoncourt",
+     1
+    ],
+    [
+     "Delle",
+     1
+    ],
+    [
+     "Giromagny",
+     1
+    ],
+    [
+     "Grosmagny",
+     1
+    ],
+    [
+     "Morvillars",
+     1
+    ]
+   ]
+  },
+  "91": {
+   "nom": "Essonne",
+   "total": 942,
+   "niveaux": {
+    "Très satisfaisant": 197,
+    "Satisfaisant": 672,
+    "A améliorer": 67,
+    "A corriger de manière urgente": 6
+   },
+   "filtres": {
+    "Métiers de bouche": 225,
+    "Producteurs fermiers": 1,
+    "Restaurants": 464,
+    "Restauration collective": 136,
+    "Supermarchés/alimentation générale": 67
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Corbeil-Essonnes",
+     8
+    ],
+    [
+     "Étampes",
+     5
+    ],
+    [
+     "Palaiseau",
+     4
+    ],
+    [
+     "Évry-Courcouronnes",
+     4
+    ],
+    [
+     "Gif-sur-Yvette",
+     3
+    ],
+    [
+     "Grigny",
+     3
+    ],
+    [
+     "Massy",
+     3
+    ],
+    [
+     "Athis-Mons",
+     2
+    ],
+    [
+     "Draveil",
+     2
+    ],
+    [
+     "Les Ulis",
+     2
+    ]
+   ]
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "total": 1214,
+   "niveaux": {
+    "Très satisfaisant": 73,
+    "Satisfaisant": 1062,
+    "A améliorer": 79,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 253,
+    "Restaurants": 561,
+    "Restauration collective": 229,
+    "Supermarchés/alimentation générale": 111
+   },
+   "derniere": "2026-11-27",
+   "communes_bas": [
+    [
+     "Rueil-Malmaison",
+     10
+    ],
+    [
+     "Levallois-Perret",
+     7
+    ],
+    [
+     "Boulogne-Billancourt",
+     6
+    ],
+    [
+     "Asnières-sur-Seine",
+     5
+    ],
+    [
+     "Nanterre",
+     5
+    ],
+    [
+     "Vanves",
+     5
+    ],
+    [
+     "Clichy",
+     4
+    ],
+    [
+     "Colombes",
+     4
+    ],
+    [
+     "Neuilly-sur-Seine",
+     4
+    ],
+    [
+     "Saint-Cloud",
+     4
+    ]
+   ]
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "total": 1864,
+   "niveaux": {
+    "Très satisfaisant": 249,
+    "Satisfaisant": 1485,
+    "A améliorer": 109,
+    "A corriger de manière urgente": 21
+   },
+   "filtres": {
+    "Métiers de bouche": 377,
+    "Restaurants": 879,
+    "Restauration collective": 124,
+    "Supermarchés/alimentation générale": 392
+   },
+   "derniere": "2026-11-26",
+   "communes_bas": [
+    [
+     "Aubervilliers",
+     35
+    ],
+    [
+     "Saint-Denis",
+     30
+    ],
+    [
+     "Saint-Ouen-sur-Seine",
+     17
+    ],
+    [
+     "La Courneuve",
+     5
+    ],
+    [
+     "Noisy-le-Sec",
+     5
+    ],
+    [
+     "Aulnay-sous-Bois",
+     4
+    ],
+    [
+     "Sevran",
+     4
+    ],
+    [
+     "Stains",
+     4
+    ],
+    [
+     "Épinay-sur-Seine",
+     3
+    ],
+    [
+     "Bagnolet",
+     2
+    ]
+   ]
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "total": 1515,
+   "niveaux": {
+    "Très satisfaisant": 392,
+    "Satisfaisant": 1044,
+    "A améliorer": 70,
+    "A corriger de manière urgente": 9
+   },
+   "filtres": {
+    "Métiers de bouche": 206,
+    "Restaurants": 709,
+    "Restauration collective": 293,
+    "Supermarchés/alimentation générale": 100
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Ivry-sur-Seine",
+     12
+    ],
+    [
+     "Rungis",
+     6
+    ],
+    [
+     "Champigny-sur-Marne",
+     5
+    ],
+    [
+     "Saint-Maur-des-Fossés",
+     5
+    ],
+    [
+     "Vincennes",
+     5
+    ],
+    [
+     "Choisy-le-Roi",
+     4
+    ],
+    [
+     "Créteil",
+     4
+    ],
+    [
+     "Bonneuil-sur-Marne",
+     3
+    ],
+    [
+     "Chennevières-sur-Marne",
+     3
+    ],
+    [
+     "Gentilly",
+     3
+    ]
+   ]
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "total": 986,
+   "niveaux": {
+    "Très satisfaisant": 92,
+    "Satisfaisant": 792,
+    "A améliorer": 88,
+    "A corriger de manière urgente": 14
+   },
+   "filtres": {
+    "Métiers de bouche": 238,
+    "Producteurs fermiers": 3,
+    "Restaurants": 443,
+    "Restauration collective": 93,
+    "Supermarchés/alimentation générale": 123
+   },
+   "derniere": "2026-11-25",
+   "communes_bas": [
+    [
+     "Argenteuil",
+     16
+    ],
+    [
+     "Sarcelles",
+     8
+    ],
+    [
+     "Gonesse",
+     7
+    ],
+    [
+     "Cergy",
+     5
+    ],
+    [
+     "Enghien-les-Bains",
+     4
+    ],
+    [
+     "Franconville",
+     4
+    ],
+    [
+     "L'Isle-Adam",
+     4
+    ],
+    [
+     "Courdimanche",
+     3
+    ],
+    [
+     "Eaubonne",
+     3
+    ],
+    [
+     "Herblay-sur-Seine",
+     3
+    ]
+   ]
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "total": 243,
+   "niveaux": {
+    "Très satisfaisant": 14,
+    "Satisfaisant": 169,
+    "A améliorer": 51,
+    "A corriger de manière urgente": 9
+   },
+   "filtres": {
+    "Métiers de bouche": 52,
+    "Restaurants": 106,
+    "Restauration collective": 35,
+    "Supermarchés/alimentation générale": 21
+   },
+   "derniere": "2026-11-13",
+   "communes_bas": [
+    [
+     "Baie-Mahault",
+     7
+    ],
+    [
+     "Le Gosier",
+     5
+    ],
+    [
+     "Grand-Bourg",
+     4
+    ],
+    [
+     "La Désirade",
+     4
+    ],
+    [
+     "Pointe-Noire",
+     4
+    ],
+    [
+     "Anse-Bertrand",
+     3
+    ],
+    [
+     "Capesterre-Belle-Eau",
+     3
+    ],
+    [
+     "Deshaies",
+     3
+    ],
+    [
+     "Les Abymes",
+     3
+    ],
+    [
+     "Pointe-à-Pitre",
+     3
+    ]
+   ]
+  },
+  "972": {
+   "nom": "Martinique",
+   "total": 259,
+   "niveaux": {
+    "Très satisfaisant": 141,
+    "Satisfaisant": 109,
+    "A améliorer": 9,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 25,
+    "Producteurs fermiers": 1,
+    "Restaurants": 90,
+    "Restauration collective": 75,
+    "Supermarchés/alimentation générale": 9
+   },
+   "derniere": "2026-11-18",
+   "communes_bas": [
+    [
+     "Fort-de-France",
+     4
+    ],
+    [
+     "Le Carbet",
+     1
+    ],
+    [
+     "Le François",
+     1
+    ],
+    [
+     "Rivière-Salée",
+     1
+    ],
+    [
+     "Saint-Pierre",
+     1
+    ],
+    [
+     "Schoelcher",
+     1
+    ]
+   ]
+  },
+  "973": {
+   "nom": "Guyane",
+   "total": 96,
+   "niveaux": {
+    "Très satisfaisant": 24,
+    "Satisfaisant": 57,
+    "A améliorer": 15,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Métiers de bouche": 6,
+    "Restaurants": 61,
+    "Restauration collective": 9,
+    "Supermarchés/alimentation générale": 4
+   },
+   "derniere": "2026-11-17",
+   "communes_bas": [
+    [
+     "Cayenne",
+     5
+    ],
+    [
+     "Saint-Laurent-du-Maroni",
+     3
+    ],
+    [
+     "Remire-Montjoly",
+     2
+    ],
+    [
+     "Saint-Georges",
+     2
+    ],
+    [
+     "Macouria",
+     1
+    ],
+    [
+     "Matoury",
+     1
+    ],
+    [
+     "Roura",
+     1
+    ]
+   ]
+  },
+  "974": {
+   "nom": "La Réunion",
+   "total": 198,
+   "niveaux": {
+    "Très satisfaisant": 39,
+    "Satisfaisant": 135,
+    "A améliorer": 19,
+    "A corriger de manière urgente": 5
+   },
+   "filtres": {
+    "Métiers de bouche": 30,
+    "Producteurs fermiers": 1,
+    "Restaurants": 54,
+    "Restauration collective": 45,
+    "Supermarchés/alimentation générale": 5
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Saint-Pierre",
+     9
+    ],
+    [
+     "Saint-Paul",
+     4
+    ],
+    [
+     "Le Port",
+     2
+    ],
+    [
+     "Le Tampon",
+     2
+    ],
+    [
+     "Saint-Leu",
+     2
+    ],
+    [
+     "Cilaos",
+     1
+    ],
+    [
+     "L'Étang-Salé",
+     1
+    ],
+    [
+     "Les Avirons",
+     1
+    ],
+    [
+     "Les Trois-Bassins",
+     1
+    ],
+    [
+     "Saint-Denis",
+     1
+    ]
+   ]
+  },
+  "975": {
+   "nom": "Saint-Pierre-et-Miquelon",
+   "total": 3,
+   "niveaux": {
+    "Très satisfaisant": 1,
+    "Satisfaisant": 1,
+    "A améliorer": 1,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Restaurants": 1
+   },
+   "derniere": "2026-10-21",
+   "communes_bas": [
+    [
+     "Saint-Pierre",
+     1
+    ]
+   ]
+  },
+  "976": {
+   "nom": "Mayotte",
+   "total": 103,
+   "niveaux": {
+    "Très satisfaisant": 3,
+    "Satisfaisant": 61,
+    "A améliorer": 20,
+    "A corriger de manière urgente": 19
+   },
+   "filtres": {
+    "Métiers de bouche": 14,
+    "Restaurants": 69,
+    "Restauration collective": 2,
+    "Supermarchés/alimentation générale": 10
+   },
+   "derniere": "2026-11-23",
+   "communes_bas": [
+    [
+     "Mamoudzou",
+     9
+    ],
+    [
+     "Bandraboua",
+     6
+    ],
+    [
+     "Chirongui",
+     3
+    ],
+    [
+     "Dembeni",
+     3
+    ],
+    [
+     "Kani-Kéli",
+     3
+    ],
+    [
+     "Chiconi",
+     2
+    ],
+    [
+     "Dzaoudzi",
+     2
+    ],
+    [
+     "Koungou",
+     2
+    ],
+    [
+     "Ouangani",
+     2
+    ],
+    [
+     "Pamandzi",
+     2
+    ]
+   ]
+  },
+  "977": {
+   "nom": "Saint-Barthélemy",
+   "total": 3,
+   "niveaux": {
+    "Très satisfaisant": 2,
+    "Satisfaisant": 1,
+    "A améliorer": 0,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Restauration collective": 2
+   },
+   "derniere": "2026-07-24",
+   "communes_bas": []
+  },
+  "978": {
+   "nom": "Saint-Martin",
+   "total": 17,
+   "niveaux": {
+    "Très satisfaisant": 8,
+    "Satisfaisant": 6,
+    "A améliorer": 3,
+    "A corriger de manière urgente": 0
+   },
+   "filtres": {
+    "Restaurants": 7,
+    "Restauration collective": 10
+   },
+   "derniere": "2026-11-19",
+   "communes_bas": [
+    [
+     "Saint-Martin",
+     3
+    ]
+   ]
+  }
+ }
+}

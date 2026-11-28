@@ -7,22 +7,22 @@ The number of new business entities registered each day in New York, Colorado an
 
 | Day | New York | Colorado | Connecticut | Total |
 |---|---|---|---|---|
-| Fri 27 November | — | — | 49 | — |
-| Thu 26 November | 162 | — | 30 | — |
-| Wed 25 November | 696 | — | 133 | — |
-| Tue 24 November | 881 | — | 188 | — |
-| Mon 23 November | 1,031 | — | 242 | — |
+| Fri 27 November | 280 | — | 49 | — |
+| Thu 26 November | 166 | — | 30 | — |
+| Wed 25 November | 768 | — | 133 | — |
+| Tue 24 November | 882 | — | 188 | — |
+| Mon 23 November | 1,033 | — | 242 | — |
 | Sun 22 November | 153 | — | 60 | — |
 | Sat 21 November | 130 | 210 | 62 | 402 |
-| Fri 20 November | 773 | 498 | 192 | 1,463 |
-| Thu 19 November | 906 | 631 | 206 | 1,743 |
-| Wed 18 November | 1,042 | 614 | 206 | 1,862 |
-| Tue 17 November | 959 | 703 | 242 | 1,904 |
+| Fri 20 November | 774 | 498 | 192 | 1,464 |
+| Thu 19 November | 908 | 631 | 206 | 1,745 |
+| Wed 18 November | 1,050 | 614 | 206 | 1,870 |
+| Tue 17 November | 960 | 703 | 242 | 1,905 |
 | Mon 16 November | 1,118 | 757 | 235 | 2,110 |
-| Sun 15 November | 174 | 97 | 64 | 335 |
+| Sun 15 November | 173 | 97 | 64 | 334 |
 | Sat 14 November | 166 | 211 | 77 | 454 |
 
-Average per working day over these 14 days: New York 841, Colorado 641, Connecticut 172.
+Average per working day over these 14 days: New York 794, Colorado 641, Connecticut 172.
 
 ## Get the companies behind the numbers
 
