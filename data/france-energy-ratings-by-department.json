@@ -1,0 +1,11181 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "ADEME, DPE des logements existants depuis le 1er juillet 2021 (data.ademe.fr, dpe03existant), Licence Ouverte 2.0",
+ "note": "Diagnostics établis depuis juillet 2021, par département de l’adresse (BAN) ; agrégats seulement. Un logement vendu ou loué plusieurs fois peut avoir plusieurs DPE.",
+ "total": 16091409,
+ "etiquettes": {
+  "A": 246730,
+  "B": 810800,
+  "C": 5913446,
+  "D": 4996926,
+  "E": 2552619,
+  "F": 1003056,
+  "G": 567832
+ },
+ "passoires": 1570888,
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "total": 123801,
+   "etiquettes": {
+    "A": 2256,
+    "B": 5461,
+    "C": 48884,
+    "D": 37809,
+    "E": 17020,
+    "F": 7462,
+    "G": 4909
+   },
+   "passoires": 12371,
+   "climat": {
+    "A": 19059,
+    "B": 31921,
+    "C": 38970,
+    "D": 19008,
+    "E": 8073,
+    "F": 4664,
+    "G": 2106
+   },
+   "types": {
+    "Appartement": 74228,
+    "Maison": 46713,
+    "Immeuble": 2860
+   },
+   "communes_fg": [
+    [
+     "Bourg-en-Bresse",
+     914
+    ],
+    [
+     "Oyonnax",
+     692
+    ],
+    [
+     "Valserhône",
+     469
+    ],
+    [
+     "Ambérieu-en-Bugey",
+     318
+    ],
+    [
+     "Divonne-les-Bains",
+     300
+    ],
+    [
+     "Ferney-Voltaire",
+     277
+    ],
+    [
+     "Plateau d'Hauteville",
+     246
+    ],
+    [
+     "Gex",
+     187
+    ],
+    [
+     "Belley",
+     167
+    ],
+    [
+     "Lagnieu",
+     157
+    ],
+    [
+     "Trévoux",
+     155
+    ],
+    [
+     "Miribel",
+     132
+    ],
+    [
+     "Saint-Genis-Pouilly",
+     129
+    ],
+    [
+     "Nantua",
+     128
+    ],
+    [
+     "Châtillon-sur-Chalaronne",
+     114
+    ],
+    [
+     "Meximieux",
+     104
+    ],
+    [
+     "Thoiry",
+     99
+    ],
+    [
+     "Montluel",
+     97
+    ],
+    [
+     "Péronnas",
+     91
+    ],
+    [
+     "Beynost",
+     86
+    ]
+   ],
+   "annee": 20361,
+   "annee_prec": 22947
+  },
+  "02": {
+   "nom": "Aisne",
+   "total": 101950,
+   "etiquettes": {
+    "A": 494,
+    "B": 2256,
+    "C": 23931,
+    "D": 37009,
+    "E": 22513,
+    "F": 9851,
+    "G": 5896
+   },
+   "passoires": 15747,
+   "climat": {
+    "A": 9119,
+    "B": 25971,
+    "C": 23346,
+    "D": 20657,
+    "E": 13234,
+    "F": 6781,
+    "G": 2842
+   },
+   "types": {
+    "Appartement": 50201,
+    "Maison": 49834,
+    "Immeuble": 1915
+   },
+   "communes_fg": [
+    [
+     "Saint-Quentin",
+     1800
+    ],
+    [
+     "Soissons",
+     1069
+    ],
+    [
+     "Laon",
+     787
+    ],
+    [
+     "Château-Thierry",
+     563
+    ],
+    [
+     "Chauny",
+     467
+    ],
+    [
+     "Tergnier",
+     379
+    ],
+    [
+     "Villers-Cotterêts",
+     355
+    ],
+    [
+     "Hirson",
+     353
+    ],
+    [
+     "Vervins",
+     275
+    ],
+    [
+     "La Fère",
+     175
+    ],
+    [
+     "Bohain-en-Vermandois",
+     164
+    ],
+    [
+     "Guise",
+     154
+    ],
+    [
+     "Fère-en-Tardenois",
+     142
+    ],
+    [
+     "Beautor",
+     134
+    ],
+    [
+     "La Capelle",
+     106
+    ],
+    [
+     "Harly",
+     105
+    ],
+    [
+     "Neuilly-Saint-Front",
+     102
+    ],
+    [
+     "La Ferté-Milon",
+     101
+    ],
+    [
+     "Charly-sur-Marne",
+     99
+    ],
+    [
+     "Vailly-sur-Aisne",
+     96
+    ]
+   ],
+   "annee": 17660,
+   "annee_prec": 26080
+  },
+  "03": {
+   "nom": "Allier",
+   "total": 73948,
+   "etiquettes": {
+    "A": 747,
+    "B": 2046,
+    "C": 17995,
+    "D": 24027,
+    "E": 15475,
+    "F": 8064,
+    "G": 5594
+   },
+   "passoires": 13658,
+   "climat": {
+    "A": 6818,
+    "B": 17383,
+    "C": 18826,
+    "D": 13692,
+    "E": 9311,
+    "F": 5622,
+    "G": 2296
+   },
+   "types": {
+    "Appartement": 37389,
+    "Maison": 34279,
+    "Immeuble": 2280
+   },
+   "communes_fg": [
+    [
+     "Vichy",
+     2040
+    ],
+    [
+     "Montluçon",
+     1905
+    ],
+    [
+     "Moulins",
+     670
+    ],
+    [
+     "Cusset",
+     476
+    ],
+    [
+     "Yzeure",
+     305
+    ],
+    [
+     "Varennes-sur-Allier",
+     272
+    ],
+    [
+     "Domérat",
+     235
+    ],
+    [
+     "Bellerive-sur-Allier",
+     229
+    ],
+    [
+     "Commentry",
+     225
+    ],
+    [
+     "Le Mayet-de-Montagne",
+     199
+    ],
+    [
+     "Gannat",
+     194
+    ],
+    [
+     "Saint-Pourçain-sur-Sioule",
+     191
+    ],
+    [
+     "Néris-les-Bains",
+     164
+    ],
+    [
+     "Désertines",
+     147
+    ],
+    [
+     "Lapalisse",
+     135
+    ],
+    [
+     "Saint-Germain-des-Fossés",
+     122
+    ],
+    [
+     "Bourbon-l'Archambault",
+     109
+    ],
+    [
+     "Montmarault",
+     103
+    ],
+    [
+     "Saint-Yorre",
+     100
+    ],
+    [
+     "Lurcy-Lévis",
+     93
+    ]
+   ],
+   "annee": 11395,
+   "annee_prec": 12279
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "total": 40563,
+   "etiquettes": {
+    "A": 464,
+    "B": 1702,
+    "C": 10744,
+    "D": 11933,
+    "E": 8590,
+    "F": 3718,
+    "G": 3412
+   },
+   "passoires": 7130,
+   "climat": {
+    "A": 6756,
+    "B": 14872,
+    "C": 11113,
+    "D": 3332,
+    "E": 2094,
+    "F": 1285,
+    "G": 1111
+   },
+   "types": {
+    "Appartement": 22416,
+    "Maison": 17172,
+    "Immeuble": 975
+   },
+   "communes_fg": [
+    [
+     "Digne-les-Bains",
+     652
+    ],
+    [
+     "Manosque",
+     646
+    ],
+    [
+     "Uvernet-Fours",
+     307
+    ],
+    [
+     "Château-Arnoux-Saint-Auban",
+     254
+    ],
+    [
+     "Forcalquier",
+     248
+    ],
+    [
+     "Sisteron",
+     227
+    ],
+    [
+     "Barcelonnette",
+     202
+    ],
+    [
+     "Allos",
+     187
+    ],
+    [
+     "Gréoux-les-Bains",
+     167
+    ],
+    [
+     "Valensole",
+     149
+    ],
+    [
+     "Les Mées",
+     119
+    ],
+    [
+     "Riez",
+     99
+    ],
+    [
+     "Seyne",
+     99
+    ],
+    [
+     "Volonne",
+     96
+    ],
+    [
+     "Pierrevert",
+     94
+    ],
+    [
+     "Saint-Étienne-les-Orgues",
+     92
+    ],
+    [
+     "Castellane",
+     87
+    ],
+    [
+     "Oraison",
+     87
+    ],
+    [
+     "Peyruis",
+     85
+    ],
+    [
+     "Enchastrayes",
+     80
+    ]
+   ],
+   "annee": 6097,
+   "annee_prec": 7565
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "total": 42805,
+   "etiquettes": {
+    "A": 179,
+    "B": 858,
+    "C": 5694,
+    "D": 11238,
+    "E": 14820,
+    "F": 5717,
+    "G": 4299
+   },
+   "passoires": 10016,
+   "climat": {
+    "A": 2985,
+    "B": 13237,
+    "C": 13333,
+    "D": 4289,
+    "E": 3962,
+    "F": 3158,
+    "G": 1841
+   },
+   "types": {
+    "Appartement": 31940,
+    "Maison": 9097,
+    "Immeuble": 1768
+   },
+   "communes_fg": [
+    [
+     "Gap",
+     2052
+    ],
+    [
+     "Veynes",
+     970
+    ],
+    [
+     "Briançon",
+     558
+    ],
+    [
+     "Embrun",
+     466
+    ],
+    [
+     "Orcières",
+     316
+    ],
+    [
+     "Serres",
+     293
+    ],
+    [
+     "Savines-le-Lac",
+     275
+    ],
+    [
+     "Saint-Bonnet-en-Champsaur",
+     245
+    ],
+    [
+     "Laragne-Montéglin",
+     237
+    ],
+    [
+     "Vars",
+     213
+    ],
+    [
+     "Dévoluy",
+     186
+    ],
+    [
+     "Saint-Chaffrey",
+     165
+    ],
+    [
+     "Aspres-sur-Buëch",
+     157
+    ],
+    [
+     "L'Argentière-la-Bessée",
+     156
+    ],
+    [
+     "Saint-Jean-Saint-Nicolas",
+     141
+    ],
+    [
+     "La Salle-les-Alpes",
+     131
+    ],
+    [
+     "Le Monêtier-les-Bains",
+     120
+    ],
+    [
+     "Vallouise-Pelvoux",
+     120
+    ],
+    [
+     "Chorges",
+     115
+    ],
+    [
+     "Guillestre",
+     111
+    ]
+   ],
+   "annee": 7340,
+   "annee_prec": 8220
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "total": 307916,
+   "etiquettes": {
+    "A": 8836,
+    "B": 35157,
+    "C": 128268,
+    "D": 82136,
+    "E": 35988,
+    "F": 12748,
+    "G": 4783
+   },
+   "passoires": 17531,
+   "climat": {
+    "A": 99895,
+    "B": 58201,
+    "C": 69479,
+    "D": 51161,
+    "E": 20406,
+    "F": 7094,
+    "G": 1680
+   },
+   "types": {
+    "Appartement": 263051,
+    "Maison": 37246,
+    "Immeuble": 7619
+   },
+   "communes_fg": [
+    [
+     "Nice",
+     5613
+    ],
+    [
+     "Cannes",
+     1395
+    ],
+    [
+     "Menton",
+     811
+    ],
+    [
+     "Antibes",
+     775
+    ],
+    [
+     "Grasse",
+     710
+    ],
+    [
+     "Cagnes-sur-Mer",
+     501
+    ],
+    [
+     "Le Cannet",
+     416
+    ],
+    [
+     "Roquebrune-Cap-Martin",
+     353
+    ],
+    [
+     "Vallauris",
+     322
+    ],
+    [
+     "Vence",
+     301
+    ],
+    [
+     "Beausoleil",
+     244
+    ],
+    [
+     "Saint-Laurent-du-Var",
+     244
+    ],
+    [
+     "Péone",
+     222
+    ],
+    [
+     "Saint-Étienne-de-Tinée",
+     171
+    ],
+    [
+     "Villefranche-sur-Mer",
+     159
+    ],
+    [
+     "Mougins",
+     152
+    ],
+    [
+     "Tende",
+     151
+    ],
+    [
+     "Mandelieu-la-Napoule",
+     147
+    ],
+    [
+     "Peymeinade",
+     146
+    ],
+    [
+     "Saint-Martin-Vésubie",
+     140
+    ]
+   ],
+   "annee": 46383,
+   "annee_prec": 57015
+  },
+  "07": {
+   "nom": "Ardèche",
+   "total": 59662,
+   "etiquettes": {
+    "A": 1519,
+    "B": 3502,
+    "C": 18087,
+    "D": 17896,
+    "E": 10036,
+    "F": 5122,
+    "G": 3500
+   },
+   "passoires": 8622,
+   "climat": {
+    "A": 12409,
+    "B": 16784,
+    "C": 14225,
+    "D": 8052,
+    "E": 4192,
+    "F": 2766,
+    "G": 1234
+   },
+   "types": {
+    "Appartement": 30104,
+    "Maison": 28276,
+    "Immeuble": 1282
+   },
+   "communes_fg": [
+    [
+     "Aubenas",
+     555
+    ],
+    [
+     "Privas",
+     414
+    ],
+    [
+     "Annonay",
+     379
+    ],
+    [
+     "Tournon-sur-Rhône",
+     210
+    ],
+    [
+     "Le Teil",
+     184
+    ],
+    [
+     "Vals-les-Bains",
+     178
+    ],
+    [
+     "Le Cheylard",
+     156
+    ],
+    [
+     "Guilherand-Granges",
+     136
+    ],
+    [
+     "Bourg-Saint-Andéol",
+     130
+    ],
+    [
+     "La Voulte-sur-Rhône",
+     126
+    ],
+    [
+     "Lamastre",
+     119
+    ],
+    [
+     "Saint-Agrève",
+     98
+    ],
+    [
+     "Lalevade-d'Ardèche",
+     86
+    ],
+    [
+     "Satillieu",
+     83
+    ],
+    [
+     "Viviers",
+     82
+    ],
+    [
+     "Saint-Martin-de-Valamas",
+     80
+    ],
+    [
+     "Saint-Sauveur-de-Montagut",
+     66
+    ],
+    [
+     "Vernoux-en-Vivarais",
+     64
+    ],
+    [
+     "Roiffieux",
+     61
+    ],
+    [
+     "Les Vans",
+     59
+    ]
+   ],
+   "annee": 8901,
+   "annee_prec": 10493
+  },
+  "08": {
+   "nom": "Ardennes",
+   "total": 61474,
+   "etiquettes": {
+    "A": 282,
+    "B": 1434,
+    "C": 17787,
+    "D": 23999,
+    "E": 10878,
+    "F": 4637,
+    "G": 2457
+   },
+   "passoires": 7094,
+   "climat": {
+    "A": 4825,
+    "B": 8788,
+    "C": 18202,
+    "D": 17678,
+    "E": 7260,
+    "F": 3543,
+    "G": 1178
+   },
+   "types": {
+    "Appartement": 31629,
+    "Maison": 28094,
+    "Immeuble": 1751
+   },
+   "communes_fg": [
+    [
+     "Charleville-Mézières",
+     1325
+    ],
+    [
+     "Sedan",
+     569
+    ],
+    [
+     "Revin",
+     267
+    ],
+    [
+     "Bogny-sur-Meuse",
+     231
+    ],
+    [
+     "Rethel",
+     228
+    ],
+    [
+     "Givet",
+     182
+    ],
+    [
+     "Vouziers",
+     160
+    ],
+    [
+     "Nouzonville",
+     133
+    ],
+    [
+     "Fumay",
+     113
+    ],
+    [
+     "Monthermé",
+     73
+    ],
+    [
+     "Mouzon",
+     73
+    ],
+    [
+     "Attigny",
+     69
+    ],
+    [
+     "Bazeilles",
+     66
+    ],
+    [
+     "Carignan",
+     60
+    ],
+    [
+     "Vivier-au-Court",
+     58
+    ],
+    [
+     "Haybes",
+     56
+    ],
+    [
+     "Vireux-Wallerand",
+     56
+    ],
+    [
+     "Rocroi",
+     54
+    ],
+    [
+     "Vrigne aux Bois",
+     53
+    ],
+    [
+     "Les Hautes-Rivières",
+     49
+    ]
+   ],
+   "annee": 5884,
+   "annee_prec": 10287
+  },
+  "09": {
+   "nom": "Ariège",
+   "total": 32329,
+   "etiquettes": {
+    "A": 536,
+    "B": 1570,
+    "C": 9676,
+    "D": 9451,
+    "E": 5912,
+    "F": 2946,
+    "G": 2238
+   },
+   "passoires": 5184,
+   "climat": {
+    "A": 6554,
+    "B": 8965,
+    "C": 8313,
+    "D": 4263,
+    "E": 2463,
+    "F": 1214,
+    "G": 557
+   },
+   "types": {
+    "Maison": 18050,
+    "Appartement": 13423,
+    "Immeuble": 856
+   },
+   "communes_fg": [
+    [
+     "Lavelanet",
+     322
+    ],
+    [
+     "Foix",
+     296
+    ],
+    [
+     "Pamiers",
+     257
+    ],
+    [
+     "Ax-les-Thermes",
+     228
+    ],
+    [
+     "Saint-Girons",
+     191
+    ],
+    [
+     "Tarascon-sur-Ariège",
+     183
+    ],
+    [
+     "Ustou",
+     111
+    ],
+    [
+     "Laroque-d'Olmes",
+     97
+    ],
+    [
+     "Massat",
+     70
+    ],
+    [
+     "Montferrier",
+     68
+    ],
+    [
+     "Saurat",
+     65
+    ],
+    [
+     "Seix",
+     53
+    ],
+    [
+     "Saverdun",
+     52
+    ],
+    [
+     "Val-de-Sos",
+     51
+    ],
+    [
+     "Mercus-Garrabet",
+     49
+    ],
+    [
+     "Bélesta",
+     47
+    ],
+    [
+     "Villeneuve-d'Olmes",
+     44
+    ],
+    [
+     "La Bastide-sur-l'Hers",
+     41
+    ],
+    [
+     "Serres-sur-Arget",
+     41
+    ],
+    [
+     "Auzat",
+     39
+    ]
+   ],
+   "annee": 4966,
+   "annee_prec": 5286
+  },
+  "10": {
+   "nom": "Aube",
+   "total": 66797,
+   "etiquettes": {
+    "A": 829,
+    "B": 1701,
+    "C": 21787,
+    "D": 24177,
+    "E": 10942,
+    "F": 4479,
+    "G": 2882
+   },
+   "passoires": 7361,
+   "climat": {
+    "A": 7180,
+    "B": 17039,
+    "C": 18674,
+    "D": 14030,
+    "E": 5841,
+    "F": 2867,
+    "G": 1166
+   },
+   "types": {
+    "Appartement": 38032,
+    "Maison": 27007,
+    "Immeuble": 1758
+   },
+   "communes_fg": [
+    [
+     "Troyes",
+     1850
+    ],
+    [
+     "Romilly-sur-Seine",
+     503
+    ],
+    [
+     "Sainte-Savine",
+     403
+    ],
+    [
+     "Saint-André-les-Vergers",
+     250
+    ],
+    [
+     "La Chapelle-Saint-Luc",
+     167
+    ],
+    [
+     "Aix-Villemaur-Pâlis",
+     130
+    ],
+    [
+     "Nogent-sur-Seine",
+     129
+    ],
+    [
+     "Bar-sur-Seine",
+     109
+    ],
+    [
+     "Saint-Julien-les-Villas",
+     107
+    ],
+    [
+     "Bar-sur-Aube",
+     99
+    ],
+    [
+     "Pont-Sainte-Marie",
+     89
+    ],
+    [
+     "Arcis-sur-Aube",
+     74
+    ],
+    [
+     "Villenauxe-la-Grande",
+     72
+    ],
+    [
+     "Brienne-le-Château",
+     65
+    ],
+    [
+     "Vendeuvre-sur-Barse",
+     64
+    ],
+    [
+     "Les Noës-près-Troyes",
+     54
+    ],
+    [
+     "Ervy-le-Châtel",
+     46
+    ],
+    [
+     "Estissac",
+     45
+    ],
+    [
+     "Mussy-sur-Seine",
+     43
+    ],
+    [
+     "Saint-Parres-aux-Tertres",
+     42
+    ]
+   ],
+   "annee": 11314,
+   "annee_prec": 13435
+  },
+  "11": {
+   "nom": "Aude",
+   "total": 85181,
+   "etiquettes": {
+    "A": 4522,
+    "B": 12042,
+    "C": 39060,
+    "D": 19927,
+    "E": 7175,
+    "F": 1986,
+    "G": 469
+   },
+   "passoires": 2455,
+   "climat": {
+    "A": 35717,
+    "B": 25283,
+    "C": 15067,
+    "D": 6258,
+    "E": 2086,
+    "F": 670,
+    "G": 100
+   },
+   "types": {
+    "Maison": 43990,
+    "Appartement": 39349,
+    "Immeuble": 1842
+   },
+   "communes_fg": [
+    [
+     "Narbonne",
+     335
+    ],
+    [
+     "Carcassonne",
+     273
+    ],
+    [
+     "Leucate",
+     62
+    ],
+    [
+     "Castelnaudary",
+     61
+    ],
+    [
+     "Lézignan-Corbières",
+     51
+    ],
+    [
+     "Limoux",
+     48
+    ],
+    [
+     "Quillan",
+     46
+    ],
+    [
+     "Gruissan",
+     32
+    ],
+    [
+     "Port-la-Nouvelle",
+     28
+    ],
+    [
+     "Axat",
+     21
+    ],
+    [
+     "Cuxac-d'Aude",
+     21
+    ],
+    [
+     "Fitou",
+     21
+    ],
+    [
+     "Coursan",
+     19
+    ],
+    [
+     "Espéraza",
+     18
+    ],
+    [
+     "Fleury",
+     18
+    ],
+    [
+     "Belcaire",
+     17
+    ],
+    [
+     "Caunes-Minervois",
+     17
+    ],
+    [
+     "Bages",
+     13
+    ],
+    [
+     "Puivert",
+     13
+    ],
+    [
+     "Bram",
+     12
+    ]
+   ],
+   "annee": 12340,
+   "annee_prec": 16408
+  },
+  "12": {
+   "nom": "Aveyron",
+   "total": 50984,
+   "etiquettes": {
+    "A": 506,
+    "B": 1877,
+    "C": 14606,
+    "D": 17147,
+    "E": 9340,
+    "F": 4366,
+    "G": 3142
+   },
+   "passoires": 7508,
+   "climat": {
+    "A": 8033,
+    "B": 14527,
+    "C": 10913,
+    "D": 8354,
+    "E": 5010,
+    "F": 2667,
+    "G": 1480
+   },
+   "types": {
+    "Appartement": 28695,
+    "Maison": 20611,
+    "Immeuble": 1678
+   },
+   "communes_fg": [
+    [
+     "Rodez",
+     917
+    ],
+    [
+     "Millau",
+     403
+    ],
+    [
+     "Villefranche-de-Rouergue",
+     255
+    ],
+    [
+     "Decazeville",
+     160
+    ],
+    [
+     "Espalion",
+     144
+    ],
+    [
+     "Capdenac-Gare",
+     122
+    ],
+    [
+     "Aubin",
+     120
+    ],
+    [
+     "Saint Geniez d'Olt et d'Aubrac",
+     117
+    ],
+    [
+     "Onet-le-Château",
+     109
+    ],
+    [
+     "Sévérac d'Aveyron",
+     95
+    ],
+    [
+     "Naucelle",
+     91
+    ],
+    [
+     "Réquista",
+     87
+    ],
+    [
+     "Rieupeyroux",
+     86
+    ],
+    [
+     "Laguiole",
+     84
+    ],
+    [
+     "Laissac-Sévérac l'Église",
+     84
+    ],
+    [
+     "Luc-la-Primaube",
+     79
+    ],
+    [
+     "Argences en Aubrac",
+     74
+    ],
+    [
+     "Baraqueville",
+     70
+    ],
+    [
+     "Entraygues-sur-Truyère",
+     70
+    ],
+    [
+     "Bozouls",
+     63
+    ]
+   ],
+   "annee": 6910,
+   "annee_prec": 8356
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "total": 494164,
+   "etiquettes": {
+    "A": 19156,
+    "B": 58041,
+    "C": 231514,
+    "D": 126096,
+    "E": 43332,
+    "F": 12606,
+    "G": 3419
+   },
+   "passoires": 16025,
+   "climat": {
+    "A": 155436,
+    "B": 102997,
+    "C": 141060,
+    "D": 69666,
+    "E": 18716,
+    "F": 5068,
+    "G": 1221
+   },
+   "types": {
+    "Appartement": 395237,
+    "Maison": 84909,
+    "Immeuble": 14018
+   },
+   "communes_fg": [
+    [
+     "Marseille",
+     8504
+    ],
+    [
+     "Aix-en-Provence",
+     1524
+    ],
+    [
+     "Arles",
+     438
+    ],
+    [
+     "Aubagne",
+     366
+    ],
+    [
+     "Martigues",
+     343
+    ],
+    [
+     "La Ciotat",
+     252
+    ],
+    [
+     "Istres",
+     225
+    ],
+    [
+     "Salon-de-Provence",
+     217
+    ],
+    [
+     "Gardanne",
+     206
+    ],
+    [
+     "Vitrolles",
+     185
+    ],
+    [
+     "Marignane",
+     183
+    ],
+    [
+     "Port-de-Bouc",
+     171
+    ],
+    [
+     "Allauch",
+     157
+    ],
+    [
+     "Les Pennes-Mirabeau",
+     129
+    ],
+    [
+     "Cassis",
+     126
+    ],
+    [
+     "Châteauneuf-les-Martigues",
+     100
+    ],
+    [
+     "Miramas",
+     84
+    ],
+    [
+     "Roquevaire",
+     82
+    ],
+    [
+     "Berre-l'Étang",
+     81
+    ],
+    [
+     "Châteaurenard",
+     80
+    ]
+   ],
+   "annee": 71424,
+   "annee_prec": 100641
+  },
+  "14": {
+   "nom": "Calvados",
+   "total": 187791,
+   "etiquettes": {
+    "A": 2098,
+    "B": 5981,
+    "C": 55075,
+    "D": 67736,
+    "E": 34690,
+    "F": 13581,
+    "G": 8630
+   },
+   "passoires": 22211,
+   "climat": {
+    "A": 25550,
+    "B": 50273,
+    "C": 50049,
+    "D": 32996,
+    "E": 17627,
+    "F": 8062,
+    "G": 3234
+   },
+   "types": {
+    "Appartement": 108376,
+    "Maison": 74480,
+    "Immeuble": 4935
+   },
+   "communes_fg": [
+    [
+     "Caen",
+     4138
+    ],
+    [
+     "Lisieux",
+     975
+    ],
+    [
+     "Trouville-sur-Mer",
+     923
+    ],
+    [
+     "Deauville",
+     766
+    ],
+    [
+     "Bayeux",
+     631
+    ],
+    [
+     "Honfleur",
+     460
+    ],
+    [
+     "Villers-sur-Mer",
+     408
+    ],
+    [
+     "Vire Normandie",
+     391
+    ],
+    [
+     "Cabourg",
+     368
+    ],
+    [
+     "Saint-Pierre-en-Auge",
+     342
+    ],
+    [
+     "Dives-sur-Mer",
+     335
+    ],
+    [
+     "Mézidon Vallée d'Auge",
+     299
+    ],
+    [
+     "Falaise",
+     278
+    ],
+    [
+     "Houlgate",
+     275
+    ],
+    [
+     "Ouistreham",
+     273
+    ],
+    [
+     "Livarot-Pays-d'Auge",
+     269
+    ],
+    [
+     "Condé-en-Normandie",
+     260
+    ],
+    [
+     "Hérouville-Saint-Clair",
+     253
+    ],
+    [
+     "Mondeville",
+     247
+    ],
+    [
+     "Souleuvre en Bocage",
+     227
+    ]
+   ],
+   "annee": 22334,
+   "annee_prec": 29702
+  },
+  "15": {
+   "nom": "Cantal",
+   "total": 25028,
+   "etiquettes": {
+    "A": 120,
+    "B": 414,
+    "C": 3303,
+    "D": 7520,
+    "E": 6296,
+    "F": 3431,
+    "G": 3944
+   },
+   "passoires": 7375,
+   "climat": {
+    "A": 1692,
+    "B": 6681,
+    "C": 7057,
+    "D": 3241,
+    "E": 2425,
+    "F": 1963,
+    "G": 1969
+   },
+   "types": {
+    "Appartement": 13072,
+    "Maison": 11425,
+    "Immeuble": 531
+   },
+   "communes_fg": [
+    [
+     "Aurillac",
+     1375
+    ],
+    [
+     "Saint-Flour",
+     358
+    ],
+    [
+     "Mauriac",
+     218
+    ],
+    [
+     "Riom-ès-Montagnes",
+     190
+    ],
+    [
+     "Murat",
+     181
+    ],
+    [
+     "Arpajon-sur-Cère",
+     173
+    ],
+    [
+     "Vic-sur-Cère",
+     155
+    ],
+    [
+     "Massiac",
+     116
+    ],
+    [
+     "Laroquebrou",
+     107
+    ],
+    [
+     "Pleaux",
+     107
+    ],
+    [
+     "Ydes",
+     107
+    ],
+    [
+     "Neuvéglise-sur-Truyère",
+     101
+    ],
+    [
+     "Condat",
+     90
+    ],
+    [
+     "Maurs",
+     89
+    ],
+    [
+     "Laveissière",
+     86
+    ],
+    [
+     "Jussac",
+     78
+    ],
+    [
+     "Chaudes-Aigues",
+     75
+    ],
+    [
+     "Neussargues en Pinatelle",
+     75
+    ],
+    [
+     "Val d'Arcomie",
+     71
+    ],
+    [
+     "Allanche",
+     69
+    ]
+   ],
+   "annee": 3404,
+   "annee_prec": 4669
+  },
+  "16": {
+   "nom": "Charente",
+   "total": 71100,
+   "etiquettes": {
+    "A": 1057,
+    "B": 2421,
+    "C": 20927,
+    "D": 26884,
+    "E": 12214,
+    "F": 5181,
+    "G": 2416
+   },
+   "passoires": 7597,
+   "climat": {
+    "A": 10704,
+    "B": 17974,
+    "C": 15336,
+    "D": 16270,
+    "E": 6933,
+    "F": 2952,
+    "G": 931
+   },
+   "types": {
+    "Maison": 42137,
+    "Appartement": 27430,
+    "Immeuble": 1533
+   },
+   "communes_fg": [
+    [
+     "Angoulême",
+     1010
+    ],
+    [
+     "Cognac",
+     534
+    ],
+    [
+     "Soyaux",
+     176
+    ],
+    [
+     "Ruelle-sur-Touvre",
+     144
+    ],
+    [
+     "La Rochefoucauld-en-Angoumois",
+     127
+    ],
+    [
+     "Chalais",
+     120
+    ],
+    [
+     "Gond-Pontouvre",
+     114
+    ],
+    [
+     "Ruffec",
+     113
+    ],
+    [
+     "La Couronne",
+     108
+    ],
+    [
+     "Terres-de-Haute-Charente",
+     106
+    ],
+    [
+     "Confolens",
+     105
+    ],
+    [
+     "Barbezieux-Saint-Hilaire",
+     92
+    ],
+    [
+     "L'Isle-d'Espagnac",
+     85
+    ],
+    [
+     "Chasseneuil-sur-Bonnieure",
+     76
+    ],
+    [
+     "Montmoreau",
+     76
+    ],
+    [
+     "Champniers",
+     69
+    ],
+    [
+     "Jarnac",
+     67
+    ],
+    [
+     "Châteaubernard",
+     63
+    ],
+    [
+     "Aigre",
+     60
+    ],
+    [
+     "Châteauneuf-sur-Charente",
+     60
+    ]
+   ],
+   "annee": 10022,
+   "annee_prec": 11506
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "total": 155906,
+   "etiquettes": {
+    "A": 4926,
+    "B": 8605,
+    "C": 53677,
+    "D": 51458,
+    "E": 23121,
+    "F": 9349,
+    "G": 4770
+   },
+   "passoires": 14119,
+   "climat": {
+    "A": 31658,
+    "B": 57034,
+    "C": 35628,
+    "D": 18182,
+    "E": 8066,
+    "F": 4014,
+    "G": 1324
+   },
+   "types": {
+    "Maison": 86722,
+    "Appartement": 65416,
+    "Immeuble": 3768
+   },
+   "communes_fg": [
+    [
+     "La Rochelle",
+     1412
+    ],
+    [
+     "Royan",
+     1035
+    ],
+    [
+     "Rochefort",
+     630
+    ],
+    [
+     "Saintes",
+     481
+    ],
+    [
+     "Saint-Pierre-d'Oléron",
+     331
+    ],
+    [
+     "Saint-Georges-de-Didonne",
+     327
+    ],
+    [
+     "Saint-Jean-d'Angély",
+     291
+    ],
+    [
+     "La Tremblade",
+     279
+    ],
+    [
+     "Saint-Georges-d'Oléron",
+     245
+    ],
+    [
+     "Fouras",
+     206
+    ],
+    [
+     "Saint-Palais-sur-Mer",
+     195
+    ],
+    [
+     "Dolus-d'Oléron",
+     165
+    ],
+    [
+     "Châtelaillon-Plage",
+     163
+    ],
+    [
+     "Saujon",
+     145
+    ],
+    [
+     "Marennes-Hiers-Brouage",
+     139
+    ],
+    [
+     "Vaux-sur-Mer",
+     139
+    ],
+    [
+     "Le Château-d'Oléron",
+     135
+    ],
+    [
+     "Meschers-sur-Gironde",
+     134
+    ],
+    [
+     "Les Mathes",
+     129
+    ],
+    [
+     "Les Portes-en-Ré",
+     122
+    ]
+   ],
+   "annee": 23109,
+   "annee_prec": 30853
+  },
+  "18": {
+   "nom": "Cher",
+   "total": 69172,
+   "etiquettes": {
+    "A": 700,
+    "B": 2502,
+    "C": 18473,
+    "D": 25505,
+    "E": 13197,
+    "F": 5739,
+    "G": 3056
+   },
+   "passoires": 8795,
+   "climat": {
+    "A": 8331,
+    "B": 18608,
+    "C": 15730,
+    "D": 13930,
+    "E": 7503,
+    "F": 3790,
+    "G": 1280
+   },
+   "types": {
+    "Maison": 37179,
+    "Appartement": 30728,
+    "Immeuble": 1265
+   },
+   "communes_fg": [
+    [
+     "Bourges",
+     1683
+    ],
+    [
+     "Vierzon",
+     1097
+    ],
+    [
+     "Saint-Amand-Montrond",
+     286
+    ],
+    [
+     "Aubigny-sur-Nère",
+     201
+    ],
+    [
+     "Avord",
+     190
+    ],
+    [
+     "Mehun-sur-Yèvre",
+     182
+    ],
+    [
+     "Saint-Florent-sur-Cher",
+     147
+    ],
+    [
+     "Sancoins",
+     122
+    ],
+    [
+     "Dun-sur-Auron",
+     118
+    ],
+    [
+     "Châteaumeillant",
+     110
+    ],
+    [
+     "Saint-Doulchard",
+     108
+    ],
+    [
+     "La Guerche-sur-l'Aubois",
+     104
+    ],
+    [
+     "Châteauneuf-sur-Cher",
+     96
+    ],
+    [
+     "Argent-sur-Sauldre",
+     89
+    ],
+    [
+     "Les Aix-d'Angillon",
+     84
+    ],
+    [
+     "Sancerre",
+     75
+    ],
+    [
+     "Henrichemont",
+     73
+    ],
+    [
+     "Graçay",
+     69
+    ],
+    [
+     "Lignières",
+     66
+    ],
+    [
+     "Saint-Satur",
+     62
+    ]
+   ],
+   "annee": 8763,
+   "annee_prec": 10694
+  },
+  "19": {
+   "nom": "Corrèze",
+   "total": 45289,
+   "etiquettes": {
+    "A": 461,
+    "B": 1329,
+    "C": 9835,
+    "D": 14426,
+    "E": 9649,
+    "F": 5067,
+    "G": 4522
+   },
+   "passoires": 9589,
+   "climat": {
+    "A": 5646,
+    "B": 11809,
+    "C": 10043,
+    "D": 7714,
+    "E": 5028,
+    "F": 3115,
+    "G": 1934
+   },
+   "types": {
+    "Maison": 24179,
+    "Appartement": 19916,
+    "Immeuble": 1194
+   },
+   "communes_fg": [
+    [
+     "Brive-la-Gaillarde",
+     1639
+    ],
+    [
+     "Tulle",
+     649
+    ],
+    [
+     "Ussel",
+     459
+    ],
+    [
+     "Bort-les-Orgues",
+     231
+    ],
+    [
+     "Égletons",
+     221
+    ],
+    [
+     "Argentat-sur-Dordogne",
+     218
+    ],
+    [
+     "Uzerche",
+     177
+    ],
+    [
+     "Treignac",
+     134
+    ],
+    [
+     "Beaulieu-sur-Dordogne",
+     127
+    ],
+    [
+     "Malemort",
+     125
+    ],
+    [
+     "Meymac",
+     122
+    ],
+    [
+     "Chamberet",
+     121
+    ],
+    [
+     "Neuvic",
+     119
+    ],
+    [
+     "Objat",
+     107
+    ],
+    [
+     "Allassac",
+     105
+    ],
+    [
+     "Lubersac",
+     96
+    ],
+    [
+     "Corrèze",
+     85
+    ],
+    [
+     "Bugeat",
+     81
+    ],
+    [
+     "Arnac-Pompadour",
+     75
+    ],
+    [
+     "Le Lonzac",
+     64
+    ]
+   ],
+   "annee": 6957,
+   "annee_prec": 8417
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "total": 135195,
+   "etiquettes": {
+    "A": 1627,
+    "B": 7868,
+    "C": 51358,
+    "D": 40396,
+    "E": 19632,
+    "F": 8779,
+    "G": 5535
+   },
+   "passoires": 14314,
+   "climat": {
+    "A": 15958,
+    "B": 32685,
+    "C": 41995,
+    "D": 25138,
+    "E": 11280,
+    "F": 5795,
+    "G": 2344
+   },
+   "types": {
+    "Appartement": 98242,
+    "Maison": 32970,
+    "Immeuble": 3983
+   },
+   "communes_fg": [
+    [
+     "Dijon",
+     5759
+    ],
+    [
+     "Beaune",
+     576
+    ],
+    [
+     "Chenôve",
+     192
+    ],
+    [
+     "Nuits-Saint-Georges",
+     187
+    ],
+    [
+     "Auxonne",
+     186
+    ],
+    [
+     "Châtillon-sur-Seine",
+     185
+    ],
+    [
+     "Fontaine-lès-Dijon",
+     162
+    ],
+    [
+     "Montbard",
+     153
+    ],
+    [
+     "Longvic",
+     152
+    ],
+    [
+     "Saulieu",
+     129
+    ],
+    [
+     "Venarey-les-Laumes",
+     120
+    ],
+    [
+     "Chevigny-Saint-Sauveur",
+     103
+    ],
+    [
+     "Semur-en-Auxois",
+     103
+    ],
+    [
+     "Is-sur-Tille",
+     102
+    ],
+    [
+     "Talant",
+     99
+    ],
+    [
+     "Saint-Apollinaire",
+     86
+    ],
+    [
+     "Marsannay-la-Côte",
+     85
+    ],
+    [
+     "Genlis",
+     83
+    ],
+    [
+     "Arnay-le-Duc",
+     77
+    ],
+    [
+     "Nolay",
+     75
+    ]
+   ],
+   "annee": 19849,
+   "annee_prec": 23901
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "total": 110592,
+   "etiquettes": {
+    "A": 2408,
+    "B": 4078,
+    "C": 32716,
+    "D": 37064,
+    "E": 18415,
+    "F": 9799,
+    "G": 6112
+   },
+   "passoires": 15911,
+   "climat": {
+    "A": 17935,
+    "B": 35314,
+    "C": 25032,
+    "D": 15793,
+    "E": 8335,
+    "F": 5613,
+    "G": 2570
+   },
+   "types": {
+    "Maison": 67621,
+    "Appartement": 41083,
+    "Immeuble": 1888
+   },
+   "communes_fg": [
+    [
+     "Saint-Brieuc",
+     1246
+    ],
+    [
+     "Dinan",
+     445
+    ],
+    [
+     "Lannion",
+     327
+    ],
+    [
+     "Guingamp",
+     297
+    ],
+    [
+     "Plérin",
+     276
+    ],
+    [
+     "Lamballe-Armor",
+     257
+    ],
+    [
+     "Perros-Guirec",
+     255
+    ],
+    [
+     "Saint-Cast-le-Guildo",
+     239
+    ],
+    [
+     "Paimpol",
+     236
+    ],
+    [
+     "Le Mené",
+     219
+    ],
+    [
+     "Loudéac",
+     208
+    ],
+    [
+     "Binic-Étables-sur-Mer",
+     202
+    ],
+    [
+     "Pléneuf-Val-André",
+     194
+    ],
+    [
+     "Plouha",
+     187
+    ],
+    [
+     "Ploufragan",
+     179
+    ],
+    [
+     "Rostrenen",
+     172
+    ],
+    [
+     "Plestin-les-Grèves",
+     166
+    ],
+    [
+     "Saint-Quay-Portrieux",
+     159
+    ],
+    [
+     "Erquy",
+     150
+    ],
+    [
+     "Callac",
+     147
+    ]
+   ],
+   "annee": 18330,
+   "annee_prec": 26300
+  },
+  "23": {
+   "nom": "Creuse",
+   "total": 23222,
+   "etiquettes": {
+    "A": 96,
+    "B": 550,
+    "C": 2788,
+    "D": 6819,
+    "E": 5361,
+    "F": 3710,
+    "G": 3898
+   },
+   "passoires": 7608,
+   "climat": {
+    "A": 1644,
+    "B": 5632,
+    "C": 5251,
+    "D": 3833,
+    "E": 2836,
+    "F": 2451,
+    "G": 1575
+   },
+   "types": {
+    "Maison": 14272,
+    "Appartement": 8429,
+    "Immeuble": 521
+   },
+   "communes_fg": [
+    [
+     "Guéret",
+     844
+    ],
+    [
+     "Aubusson",
+     385
+    ],
+    [
+     "Bourganeuf",
+     298
+    ],
+    [
+     "La Souterraine",
+     171
+    ],
+    [
+     "Auzances",
+     149
+    ],
+    [
+     "Felletin",
+     127
+    ],
+    [
+     "Boussac",
+     120
+    ],
+    [
+     "Saint-Dizier-Masbaraud",
+     112
+    ],
+    [
+     "Évaux-les-Bains",
+     97
+    ],
+    [
+     "Fursac",
+     95
+    ],
+    [
+     "Sainte-Feyre",
+     87
+    ],
+    [
+     "Saint-Vaury",
+     80
+    ],
+    [
+     "Ahun",
+     78
+    ],
+    [
+     "Bénévent-l'Abbaye",
+     70
+    ],
+    [
+     "Bussière-Dunoise",
+     66
+    ],
+    [
+     "Gouzon",
+     66
+    ],
+    [
+     "Le Grand-Bourg",
+     61
+    ],
+    [
+     "Royère-de-Vassivière",
+     57
+    ],
+    [
+     "La Courtine",
+     56
+    ],
+    [
+     "Chambon-sur-Voueize",
+     54
+    ]
+   ],
+   "annee": 2745,
+   "annee_prec": 3310
+  },
+  "24": {
+   "nom": "Dordogne",
+   "total": 77918,
+   "etiquettes": {
+    "A": 1726,
+    "B": 4052,
+    "C": 25460,
+    "D": 23626,
+    "E": 13385,
+    "F": 7036,
+    "G": 2633
+   },
+   "passoires": 9669,
+   "climat": {
+    "A": 16617,
+    "B": 21737,
+    "C": 16382,
+    "D": 11243,
+    "E": 6883,
+    "F": 4093,
+    "G": 963
+   },
+   "types": {
+    "Maison": 50581,
+    "Appartement": 25980,
+    "Immeuble": 1357
+   },
+   "communes_fg": [
+    [
+     "Bergerac",
+     844
+    ],
+    [
+     "Périgueux",
+     727
+    ],
+    [
+     "Sarlat-la-Canéda",
+     336
+    ],
+    [
+     "Le Bugue",
+     129
+    ],
+    [
+     "Montpon-Ménestérol",
+     128
+    ],
+    [
+     "Eymet",
+     108
+    ],
+    [
+     "Ribérac",
+     106
+    ],
+    [
+     "Terrasson-Lavilledieu",
+     105
+    ],
+    [
+     "Thiviers",
+     97
+    ],
+    [
+     "Le Buisson-de-Cadouin",
+     96
+    ],
+    [
+     "Brantôme en Périgord",
+     92
+    ],
+    [
+     "Lalinde",
+     91
+    ],
+    [
+     "Saint-Cyprien",
+     86
+    ],
+    [
+     "Mareuil en Périgord",
+     83
+    ],
+    [
+     "Boulazac Isle Manoire",
+     79
+    ],
+    [
+     "Montignac-Lascaux",
+     79
+    ],
+    [
+     "La Coquille",
+     78
+    ],
+    [
+     "Trélissac",
+     72
+    ],
+    [
+     "Mussidan",
+     69
+    ],
+    [
+     "Coulounieix-Chamiers",
+     66
+    ]
+   ],
+   "annee": 11906,
+   "annee_prec": 14722
+  },
+  "25": {
+   "nom": "Doubs",
+   "total": 113548,
+   "etiquettes": {
+    "A": 1551,
+    "B": 5006,
+    "C": 39800,
+    "D": 36836,
+    "E": 19001,
+    "F": 7218,
+    "G": 4136
+   },
+   "passoires": 11354,
+   "climat": {
+    "A": 12639,
+    "B": 24399,
+    "C": 36195,
+    "D": 22106,
+    "E": 11018,
+    "F": 5056,
+    "G": 2135
+   },
+   "types": {
+    "Appartement": 83766,
+    "Maison": 27177,
+    "Immeuble": 2605
+   },
+   "communes_fg": [
+    [
+     "Besançon",
+     2102
+    ],
+    [
+     "Pontarlier",
+     585
+    ],
+    [
+     "Montbéliard",
+     483
+    ],
+    [
+     "Morteau",
+     303
+    ],
+    [
+     "Audincourt",
+     246
+    ],
+    [
+     "Maîche",
+     232
+    ],
+    [
+     "Villers-le-Lac",
+     209
+    ],
+    [
+     "Valentigney",
+     184
+    ],
+    [
+     "Grand-Charmont",
+     183
+    ],
+    [
+     "Métabief",
+     122
+    ],
+    [
+     "Pont-de-Roide-Vermondans",
+     121
+    ],
+    [
+     "Baume-les-Dames",
+     118
+    ],
+    [
+     "L'Isle-sur-le-Doubs",
+     114
+    ],
+    [
+     "Charquemont",
+     111
+    ],
+    [
+     "Exincourt",
+     108
+    ],
+    [
+     "Mandeure",
+     93
+    ],
+    [
+     "Ornans",
+     92
+    ],
+    [
+     "Les Fins",
+     91
+    ],
+    [
+     "Sochaux",
+     89
+    ],
+    [
+     "Damprichard",
+     88
+    ]
+   ],
+   "annee": 14972,
+   "annee_prec": 18539
+  },
+  "26": {
+   "nom": "Drôme",
+   "total": 98368,
+   "etiquettes": {
+    "A": 2766,
+    "B": 5966,
+    "C": 37501,
+    "D": 29738,
+    "E": 14036,
+    "F": 5657,
+    "G": 2704
+   },
+   "passoires": 8361,
+   "climat": {
+    "A": 20903,
+    "B": 21913,
+    "C": 26549,
+    "D": 16780,
+    "E": 7850,
+    "F": 3256,
+    "G": 1117
+   },
+   "types": {
+    "Appartement": 56405,
+    "Maison": 38902,
+    "Immeuble": 3061
+   },
+   "communes_fg": [
+    [
+     "Valence",
+     1409
+    ],
+    [
+     "Romans-sur-Isère",
+     642
+    ],
+    [
+     "Montélimar",
+     604
+    ],
+    [
+     "Die",
+     210
+    ],
+    [
+     "Bourg-lès-Valence",
+     197
+    ],
+    [
+     "Crest",
+     186
+    ],
+    [
+     "Nyons",
+     155
+    ],
+    [
+     "Pierrelatte",
+     125
+    ],
+    [
+     "Bourg-de-Péage",
+     123
+    ],
+    [
+     "Dieulefit",
+     119
+    ],
+    [
+     "Livron-sur-Drôme",
+     117
+    ],
+    [
+     "Saint-Vallier",
+     113
+    ],
+    [
+     "Portes-lès-Valence",
+     107
+    ],
+    [
+     "Tain-l'Hermitage",
+     91
+    ],
+    [
+     "Saint-Paul-Trois-Châteaux",
+     88
+    ],
+    [
+     "Buis-les-Baronnies",
+     83
+    ],
+    [
+     "Saint-Rambert-d'Albon",
+     83
+    ],
+    [
+     "Châteauneuf-du-Rhône",
+     73
+    ],
+    [
+     "Saint-Jean-en-Royans",
+     64
+    ],
+    [
+     "Anneyron",
+     59
+    ]
+   ],
+   "annee": 13637,
+   "annee_prec": 19734
+  },
+  "27": {
+   "nom": "Eure",
+   "total": 119114,
+   "etiquettes": {
+    "A": 1465,
+    "B": 3776,
+    "C": 36100,
+    "D": 41530,
+    "E": 22401,
+    "F": 8534,
+    "G": 5308
+   },
+   "passoires": 13842,
+   "climat": {
+    "A": 12669,
+    "B": 34252,
+    "C": 31547,
+    "D": 21099,
+    "E": 11751,
+    "F": 5384,
+    "G": 2412
+   },
+   "types": {
+    "Maison": 64233,
+    "Appartement": 51835,
+    "Immeuble": 3046
+   },
+   "communes_fg": [
+    [
+     "Évreux",
+     1045
+    ],
+    [
+     "Vernon",
+     666
+    ],
+    [
+     "Pont-Audemer",
+     461
+    ],
+    [
+     "Louviers",
+     433
+    ],
+    [
+     "Bernay",
+     406
+    ],
+    [
+     "Gisors",
+     313
+    ],
+    [
+     "Les Andelys",
+     294
+    ],
+    [
+     "Brionne",
+     212
+    ],
+    [
+     "Mesnil-en-Ouche",
+     211
+    ],
+    [
+     "Verneuil d'Avre et d'Iton",
+     205
+    ],
+    [
+     "Vexin-sur-Epte",
+     161
+    ],
+    [
+     "Mesnils-sur-Iton",
+     160
+    ],
+    [
+     "Breteuil",
+     149
+    ],
+    [
+     "Beaumont-le-Roger",
+     147
+    ],
+    [
+     "Conches-en-Ouche",
+     133
+    ],
+    [
+     "Pacy-sur-Eure",
+     133
+    ],
+    [
+     "Ézy-sur-Eure",
+     128
+    ],
+    [
+     "Ivry-la-Bataille",
+     117
+    ],
+    [
+     "Val-de-Reuil",
+     113
+    ],
+    [
+     "Gaillon",
+     106
+    ]
+   ],
+   "annee": 17693,
+   "annee_prec": 22350
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "total": 91349,
+   "etiquettes": {
+    "A": 844,
+    "B": 2368,
+    "C": 25686,
+    "D": 34092,
+    "E": 17083,
+    "F": 7214,
+    "G": 4062
+   },
+   "passoires": 11276,
+   "climat": {
+    "A": 9554,
+    "B": 24250,
+    "C": 23319,
+    "D": 18401,
+    "E": 9304,
+    "F": 4673,
+    "G": 1848
+   },
+   "types": {
+    "Appartement": 46688,
+    "Maison": 42830,
+    "Immeuble": 1831
+   },
+   "communes_fg": [
+    [
+     "Dreux",
+     1323
+    ],
+    [
+     "Chartres",
+     997
+    ],
+    [
+     "Châteaudun",
+     445
+    ],
+    [
+     "Nogent-le-Rotrou",
+     387
+    ],
+    [
+     "Vernouillet",
+     253
+    ],
+    [
+     "Cloyes-les-Trois-Rivières",
+     215
+    ],
+    [
+     "Mainvilliers",
+     197
+    ],
+    [
+     "Lucé",
+     176
+    ],
+    [
+     "La Loupe",
+     170
+    ],
+    [
+     "Brou",
+     155
+    ],
+    [
+     "Illiers-Combray",
+     146
+    ],
+    [
+     "Bonneval",
+     140
+    ],
+    [
+     "Senonches",
+     135
+    ],
+    [
+     "Épernon",
+     133
+    ],
+    [
+     "Vald'Yerre",
+     130
+    ],
+    [
+     "Auneau-Bleury-Saint-Symphorien",
+     123
+    ],
+    [
+     "Maintenon",
+     119
+    ],
+    [
+     "Les Villages Vovéens",
+     104
+    ],
+    [
+     "Luisant",
+     100
+    ],
+    [
+     "Gallardon",
+     92
+    ]
+   ],
+   "annee": 10667,
+   "annee_prec": 19823
+  },
+  "29": {
+   "nom": "Finistère",
+   "total": 185279,
+   "etiquettes": {
+    "A": 3566,
+    "B": 7419,
+    "C": 63592,
+    "D": 63029,
+    "E": 27266,
+    "F": 13324,
+    "G": 7083
+   },
+   "passoires": 20407,
+   "climat": {
+    "A": 29779,
+    "B": 54324,
+    "C": 46410,
+    "D": 29789,
+    "E": 13142,
+    "F": 8261,
+    "G": 3574
+   },
+   "types": {
+    "Appartement": 92910,
+    "Maison": 88376,
+    "Immeuble": 3993
+   },
+   "communes_fg": [
+    [
+     "Brest",
+     2168
+    ],
+    [
+     "Quimper",
+     1179
+    ],
+    [
+     "Morlaix",
+     556
+    ],
+    [
+     "Douarnenez",
+     519
+    ],
+    [
+     "Concarneau",
+     426
+    ],
+    [
+     "Crozon",
+     300
+    ],
+    [
+     "Carhaix-Plouguer",
+     264
+    ],
+    [
+     "Penmarch",
+     262
+    ],
+    [
+     "Landerneau",
+     254
+    ],
+    [
+     "Quimperlé",
+     243
+    ],
+    [
+     "Plouguerneau",
+     212
+    ],
+    [
+     "Moëlan-sur-Mer",
+     205
+    ],
+    [
+     "Fouesnant",
+     203
+    ],
+    [
+     "Plouhinec",
+     198
+    ],
+    [
+     "Scaër",
+     197
+    ],
+    [
+     "Plougastel-Daoulas",
+     187
+    ],
+    [
+     "Rosporden",
+     185
+    ],
+    [
+     "Landivisiau",
+     180
+    ],
+    [
+     "Audierne",
+     176
+    ],
+    [
+     "Lesneven",
+     176
+    ]
+   ],
+   "annee": 30080,
+   "annee_prec": 35269
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "total": 27804,
+   "etiquettes": {
+    "A": 3389,
+    "B": 4908,
+    "C": 12142,
+    "D": 4673,
+    "E": 1705,
+    "F": 705,
+    "G": 282
+   },
+   "passoires": 987,
+   "climat": {
+    "A": 13694,
+    "B": 5580,
+    "C": 6109,
+    "D": 1759,
+    "E": 491,
+    "F": 135,
+    "G": 36
+   },
+   "types": {
+    "Appartement": 20834,
+    "Maison": 6330,
+    "Immeuble": 640
+   },
+   "communes_fg": [
+    [
+     "Ajaccio",
+     176
+    ],
+    [
+     "Cargèse",
+     104
+    ],
+    [
+     "Porto-Vecchio",
+     74
+    ],
+    [
+     "Propriano",
+     43
+    ],
+    [
+     "Grosseto-Prugna",
+     32
+    ],
+    [
+     "Bonifacio",
+     29
+    ],
+    [
+     "Sartène",
+     21
+    ],
+    [
+     "Lecci",
+     19
+    ],
+    [
+     "Zonza",
+     19
+    ],
+    [
+     "Pietrosella",
+     17
+    ],
+    [
+     "Calcatoggio",
+     15
+    ],
+    [
+     "Vico",
+     15
+    ],
+    [
+     "Coti-Chiavari",
+     14
+    ],
+    [
+     "Cuttoli-Corticchiato",
+     14
+    ],
+    [
+     "Bastelica",
+     13
+    ],
+    [
+     "Peri",
+     13
+    ],
+    [
+     "Petreto-Bicchisano",
+     13
+    ],
+    [
+     "San-Gavino-di-Carbini",
+     12
+    ],
+    [
+     "Bocognano",
+     11
+    ],
+    [
+     "Conca",
+     11
+    ]
+   ],
+   "annee": 3699,
+   "annee_prec": 4611
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "total": 26852,
+   "etiquettes": {
+    "A": 2995,
+    "B": 4097,
+    "C": 12488,
+    "D": 4224,
+    "E": 1820,
+    "F": 816,
+    "G": 412
+   },
+   "passoires": 1228,
+   "climat": {
+    "A": 14057,
+    "B": 5421,
+    "C": 5601,
+    "D": 1211,
+    "E": 349,
+    "F": 158,
+    "G": 55
+   },
+   "types": {
+    "Appartement": 19606,
+    "Maison": 6711,
+    "Immeuble": 535
+   },
+   "communes_fg": [
+    [
+     "Bastia",
+     125
+    ],
+    [
+     "Corte",
+     109
+    ],
+    [
+     "Calenzana",
+     23
+    ],
+    [
+     "Lumio",
+     23
+    ],
+    [
+     "Borgo",
+     19
+    ],
+    [
+     "Ville-di-Pietrabugno",
+     19
+    ],
+    [
+     "Belgodère",
+     17
+    ],
+    [
+     "Calvi",
+     17
+    ],
+    [
+     "San-Nicolao",
+     17
+    ],
+    [
+     "Venaco",
+     17
+    ],
+    [
+     "Saint-Florent",
+     16
+    ],
+    [
+     "Ghisonaccia",
+     15
+    ],
+    [
+     "Luri",
+     15
+    ],
+    [
+     "Oletta",
+     14
+    ],
+    [
+     "Brando",
+     13
+    ],
+    [
+     "Linguizzetta",
+     13
+    ],
+    [
+     "Murato",
+     13
+    ],
+    [
+     "San-Martino-di-Lota",
+     13
+    ],
+    [
+     "Biguglia",
+     12
+    ],
+    [
+     "Talasani",
+     11
+    ]
+   ],
+   "annee": 3272,
+   "annee_prec": 4225
+  },
+  "30": {
+   "nom": "Gard",
+   "total": 162767,
+   "etiquettes": {
+    "A": 7714,
+    "B": 19924,
+    "C": 73520,
+    "D": 40996,
+    "E": 15086,
+    "F": 4389,
+    "G": 1138
+   },
+   "passoires": 5527,
+   "climat": {
+    "A": 56839,
+    "B": 35697,
+    "C": 40920,
+    "D": 20258,
+    "E": 6737,
+    "F": 1980,
+    "G": 336
+   },
+   "types": {
+    "Appartement": 96933,
+    "Maison": 61226,
+    "Immeuble": 4608
+   },
+   "communes_fg": [
+    [
+     "Nîmes",
+     1428
+    ],
+    [
+     "Alès",
+     262
+    ],
+    [
+     "Le Grau-du-Roi",
+     117
+    ],
+    [
+     "La Grand-Combe",
+     111
+    ],
+    [
+     "Bagnols-sur-Cèze",
+     91
+    ],
+    [
+     "Beaucaire",
+     88
+    ],
+    [
+     "Méjannes-le-Clap",
+     87
+    ],
+    [
+     "Uzès",
+     80
+    ],
+    [
+     "Villeneuve-lès-Avignon",
+     77
+    ],
+    [
+     "Saint-Ambroix",
+     67
+    ],
+    [
+     "Sommières",
+     67
+    ],
+    [
+     "Bessèges",
+     56
+    ],
+    [
+     "Pont-Saint-Esprit",
+     56
+    ],
+    [
+     "Les Angles",
+     47
+    ],
+    [
+     "Les Salles-du-Gardon",
+     47
+    ],
+    [
+     "Saint-Gilles",
+     43
+    ],
+    [
+     "Génolhac",
+     38
+    ],
+    [
+     "Val-d'Aigoual",
+     37
+    ],
+    [
+     "Saint-André-de-Valborgne",
+     31
+    ],
+    [
+     "Anduze",
+     29
+    ]
+   ],
+   "annee": 23071,
+   "annee_prec": 33951
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "total": 356446,
+   "etiquettes": {
+    "A": 9648,
+    "B": 31452,
+    "C": 183210,
+    "D": 82482,
+    "E": 33572,
+    "F": 11477,
+    "G": 4605
+   },
+   "passoires": 16082,
+   "climat": {
+    "A": 115874,
+    "B": 73262,
+    "C": 98178,
+    "D": 42230,
+    "E": 19059,
+    "F": 6561,
+    "G": 1282
+   },
+   "types": {
+    "Appartement": 258938,
+    "Maison": 87362,
+    "Immeuble": 10146
+   },
+   "communes_fg": [
+    [
+     "Toulouse",
+     8530
+    ],
+    [
+     "Bagnères-de-Luchon",
+     471
+    ],
+    [
+     "Saint-Gaudens",
+     421
+    ],
+    [
+     "Montréjeau",
+     161
+    ],
+    [
+     "Muret",
+     154
+    ],
+    [
+     "Revel",
+     142
+    ],
+    [
+     "Colomiers",
+     138
+    ],
+    [
+     "Ramonville-Saint-Agne",
+     114
+    ],
+    [
+     "Blagnac",
+     109
+    ],
+    [
+     "Auterive",
+     101
+    ],
+    [
+     "Villemur-sur-Tarn",
+     101
+    ],
+    [
+     "L'Union",
+     99
+    ],
+    [
+     "Tournefeuille",
+     86
+    ],
+    [
+     "Cugnaux",
+     85
+    ],
+    [
+     "Gourdan-Polignan",
+     82
+    ],
+    [
+     "L'Isle-en-Dodon",
+     75
+    ],
+    [
+     "Portet-sur-Garonne",
+     75
+    ],
+    [
+     "Aspet",
+     66
+    ],
+    [
+     "Saint-Béat-Lez",
+     66
+    ],
+    [
+     "Balma",
+     63
+    ]
+   ],
+   "annee": 54640,
+   "annee_prec": 72434
+  },
+  "32": {
+   "nom": "Gers",
+   "total": 34192,
+   "etiquettes": {
+    "A": 817,
+    "B": 2022,
+    "C": 12346,
+    "D": 10224,
+    "E": 5691,
+    "F": 2332,
+    "G": 760
+   },
+   "passoires": 3092,
+   "climat": {
+    "A": 8359,
+    "B": 10183,
+    "C": 7391,
+    "D": 4348,
+    "E": 2568,
+    "F": 1116,
+    "G": 227
+   },
+   "types": {
+    "Maison": 20861,
+    "Appartement": 12482,
+    "Immeuble": 849
+   },
+   "communes_fg": [
+    [
+     "Auch",
+     354
+    ],
+    [
+     "Condom",
+     163
+    ],
+    [
+     "Fleurance",
+     154
+    ],
+    [
+     "Eauze",
+     122
+    ],
+    [
+     "Cazaubon",
+     94
+    ],
+    [
+     "Lectoure",
+     84
+    ],
+    [
+     "Vic-Fezensac",
+     64
+    ],
+    [
+     "Mirande",
+     52
+    ],
+    [
+     "Mauvezin",
+     44
+    ],
+    [
+     "Samatan",
+     41
+    ],
+    [
+     "Nogaro",
+     40
+    ],
+    [
+     "Plaisance",
+     40
+    ],
+    [
+     "L'Isle-Jourdain",
+     39
+    ],
+    [
+     "Riscle",
+     36
+    ],
+    [
+     "Gimont",
+     34
+    ],
+    [
+     "Masseube",
+     33
+    ],
+    [
+     "Miélan",
+     33
+    ],
+    [
+     "Marciac",
+     30
+    ],
+    [
+     "Lombez",
+     29
+    ],
+    [
+     "Castelnau d'Auzan Labarrère",
+     27
+    ]
+   ],
+   "annee": 4709,
+   "annee_prec": 6013
+  },
+  "33": {
+   "nom": "Gironde",
+   "total": 404202,
+   "etiquettes": {
+    "A": 10602,
+    "B": 27835,
+    "C": 194033,
+    "D": 108608,
+    "E": 42770,
+    "F": 14649,
+    "G": 5705
+   },
+   "passoires": 20354,
+   "climat": {
+    "A": 96701,
+    "B": 99224,
+    "C": 122429,
+    "D": 54304,
+    "E": 22322,
+    "F": 7823,
+    "G": 1399
+   },
+   "types": {
+    "Appartement": 252594,
+    "Maison": 142224,
+    "Immeuble": 9384
+   },
+   "communes_fg": [
+    [
+     "Bordeaux",
+     7196
+    ],
+    [
+     "Talence",
+     727
+    ],
+    [
+     "Mérignac",
+     598
+    ],
+    [
+     "Pessac",
+     578
+    ],
+    [
+     "Lormont",
+     569
+    ],
+    [
+     "Arcachon",
+     523
+    ],
+    [
+     "Libourne",
+     448
+    ],
+    [
+     "Cenon",
+     392
+    ],
+    [
+     "La Teste-de-Buch",
+     329
+    ],
+    [
+     "Bègles",
+     321
+    ],
+    [
+     "Lège-Cap-Ferret",
+     317
+    ],
+    [
+     "Gradignan",
+     313
+    ],
+    [
+     "Le Bouscat",
+     278
+    ],
+    [
+     "Villenave-d'Ornon",
+     232
+    ],
+    [
+     "Andernos-les-Bains",
+     203
+    ],
+    [
+     "Saint-Médard-en-Jalles",
+     200
+    ],
+    [
+     "Lacanau",
+     167
+    ],
+    [
+     "Soulac-sur-Mer",
+     140
+    ],
+    [
+     "Eysines",
+     133
+    ],
+    [
+     "Gujan-Mestras",
+     131
+    ]
+   ],
+   "annee": 53995,
+   "annee_prec": 73456
+  },
+  "34": {
+   "nom": "Hérault",
+   "total": 292492,
+   "etiquettes": {
+    "A": 15614,
+    "B": 42965,
+    "C": 139741,
+    "D": 62852,
+    "E": 23586,
+    "F": 6209,
+    "G": 1525
+   },
+   "passoires": 7734,
+   "climat": {
+    "A": 115124,
+    "B": 73921,
+    "C": 67670,
+    "D": 24944,
+    "E": 8458,
+    "F": 2093,
+    "G": 282
+   },
+   "types": {
+    "Appartement": 200689,
+    "Maison": 83223,
+    "Immeuble": 8580
+   },
+   "communes_fg": [
+    [
+     "Montpellier",
+     2280
+    ],
+    [
+     "Béziers",
+     820
+    ],
+    [
+     "Agde",
+     428
+    ],
+    [
+     "Sète",
+     331
+    ],
+    [
+     "La Grande-Motte",
+     214
+    ],
+    [
+     "Pézenas",
+     113
+    ],
+    [
+     "Lodève",
+     98
+    ],
+    [
+     "Mèze",
+     89
+    ],
+    [
+     "Palavas-les-Flots",
+     79
+    ],
+    [
+     "La Salvetat-sur-Agout",
+     78
+    ],
+    [
+     "Lunel",
+     78
+    ],
+    [
+     "Castelnau-le-Lez",
+     76
+    ],
+    [
+     "Mauguio",
+     76
+    ],
+    [
+     "Frontignan",
+     74
+    ],
+    [
+     "Marseillan",
+     71
+    ],
+    [
+     "Valras-Plage",
+     59
+    ],
+    [
+     "Balaruc-les-Bains",
+     57
+    ],
+    [
+     "Bédarieux",
+     55
+    ],
+    [
+     "Lamalou-les-Bains",
+     47
+    ],
+    [
+     "Clermont-l'Hérault",
+     44
+    ]
+   ],
+   "annee": 45511,
+   "annee_prec": 60382
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "total": 239760,
+   "etiquettes": {
+    "A": 3692,
+    "B": 12517,
+    "C": 111524,
+    "D": 68451,
+    "E": 27063,
+    "F": 10995,
+    "G": 5518
+   },
+   "passoires": 16513,
+   "climat": {
+    "A": 38793,
+    "B": 63353,
+    "C": 85296,
+    "D": 32342,
+    "E": 12393,
+    "F": 5750,
+    "G": 1833
+   },
+   "types": {
+    "Appartement": 152408,
+    "Maison": 80718,
+    "Immeuble": 6634
+   },
+   "communes_fg": [
+    [
+     "Rennes",
+     4485
+    ],
+    [
+     "Saint-Malo",
+     1199
+    ],
+    [
+     "Dinard",
+     567
+    ],
+    [
+     "Fougères",
+     472
+    ],
+    [
+     "Vitré",
+     312
+    ],
+    [
+     "Redon",
+     250
+    ],
+    [
+     "Cancale",
+     152
+    ],
+    [
+     "Bruz",
+     137
+    ],
+    [
+     "La Guerche-de-Bretagne",
+     136
+    ],
+    [
+     "Cesson-Sévigné",
+     134
+    ],
+    [
+     "Val-Couesnon",
+     133
+    ],
+    [
+     "Combourg",
+     120
+    ],
+    [
+     "Guipry-Messac",
+     120
+    ],
+    [
+     "Janzé",
+     118
+    ],
+    [
+     "Saint-Méen-le-Grand",
+     112
+    ],
+    [
+     "Dol-de-Bretagne",
+     111
+    ],
+    [
+     "Montfort-sur-Meu",
+     101
+    ],
+    [
+     "Louvigné-du-Désert",
+     89
+    ],
+    [
+     "Martigné-Ferchaud",
+     84
+    ],
+    [
+     "Bazouges-la-Pérouse",
+     80
+    ]
+   ],
+   "annee": 37844,
+   "annee_prec": 45863
+  },
+  "36": {
+   "nom": "Indre",
+   "total": 55932,
+   "etiquettes": {
+    "A": 412,
+    "B": 1501,
+    "C": 14289,
+    "D": 22787,
+    "E": 10098,
+    "F": 4334,
+    "G": 2511
+   },
+   "passoires": 6845,
+   "climat": {
+    "A": 5921,
+    "B": 13868,
+    "C": 12693,
+    "D": 14126,
+    "E": 5808,
+    "F": 2540,
+    "G": 976
+   },
+   "types": {
+    "Maison": 30067,
+    "Appartement": 24497,
+    "Immeuble": 1368
+   },
+   "communes_fg": [
+    [
+     "Châteauroux",
+     993
+    ],
+    [
+     "Issoudun",
+     301
+    ],
+    [
+     "La Châtre",
+     233
+    ],
+    [
+     "Le Blanc",
+     198
+    ],
+    [
+     "Châtillon-sur-Indre",
+     171
+    ],
+    [
+     "Argenton-sur-Creuse",
+     156
+    ],
+    [
+     "Buzançais",
+     137
+    ],
+    [
+     "Valençay",
+     134
+    ],
+    [
+     "Chabris",
+     97
+    ],
+    [
+     "Aigurande",
+     89
+    ],
+    [
+     "Levroux",
+     88
+    ],
+    [
+     "Neuvy-Saint-Sépulchre",
+     86
+    ],
+    [
+     "Déols",
+     79
+    ],
+    [
+     "Reuilly",
+     76
+    ],
+    [
+     "Clion",
+     72
+    ],
+    [
+     "Écueillé",
+     69
+    ],
+    [
+     "Vatan",
+     66
+    ],
+    [
+     "Luçay-le-Mâle",
+     58
+    ],
+    [
+     "Saint-Gaultier",
+     58
+    ],
+    [
+     "Azay-le-Ferron",
+     57
+    ]
+   ],
+   "annee": 5138,
+   "annee_prec": 6682
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "total": 164861,
+   "etiquettes": {
+    "A": 1937,
+    "B": 7560,
+    "C": 65970,
+    "D": 54632,
+    "E": 21957,
+    "F": 8553,
+    "G": 4252
+   },
+   "passoires": 12805,
+   "climat": {
+    "A": 20567,
+    "B": 39758,
+    "C": 54054,
+    "D": 31566,
+    "E": 12248,
+    "F": 5188,
+    "G": 1480
+   },
+   "types": {
+    "Appartement": 106537,
+    "Maison": 54371,
+    "Immeuble": 3953
+   },
+   "communes_fg": [
+    [
+     "Tours",
+     4420
+    ],
+    [
+     "Saint-Cyr-sur-Loire",
+     319
+    ],
+    [
+     "Amboise",
+     300
+    ],
+    [
+     "Joué-lès-Tours",
+     289
+    ],
+    [
+     "Chinon",
+     233
+    ],
+    [
+     "Saint-Pierre-des-Corps",
+     224
+    ],
+    [
+     "Loches",
+     221
+    ],
+    [
+     "Bourgueil",
+     178
+    ],
+    [
+     "Château-Renault",
+     153
+    ],
+    [
+     "Saint-Avertin",
+     141
+    ],
+    [
+     "Sainte-Maure-de-Touraine",
+     133
+    ],
+    [
+     "La Riche",
+     119
+    ],
+    [
+     "Langeais",
+     113
+    ],
+    [
+     "Montlouis-sur-Loire",
+     110
+    ],
+    [
+     "Esvres",
+     101
+    ],
+    [
+     "Richelieu",
+     98
+    ],
+    [
+     "Cinq-Mars-la-Pile",
+     96
+    ],
+    [
+     "Preuilly-sur-Claise",
+     95
+    ],
+    [
+     "Descartes",
+     83
+    ],
+    [
+     "Fondettes",
+     79
+    ]
+   ],
+   "annee": 16539,
+   "annee_prec": 23537
+  },
+  "38": {
+   "nom": "Isère",
+   "total": 258465,
+   "etiquettes": {
+    "A": 3818,
+    "B": 16196,
+    "C": 91752,
+    "D": 78343,
+    "E": 42382,
+    "F": 15933,
+    "G": 10041
+   },
+   "passoires": 25974,
+   "climat": {
+    "A": 38800,
+    "B": 78421,
+    "C": 77140,
+    "D": 35343,
+    "E": 16610,
+    "F": 8268,
+    "G": 3883
+   },
+   "types": {
+    "Appartement": 185617,
+    "Maison": 67169,
+    "Immeuble": 5679
+   },
+   "communes_fg": [
+    [
+     "Grenoble",
+     4545
+    ],
+    [
+     "Vienne",
+     844
+    ],
+    [
+     "Voiron",
+     566
+    ],
+    [
+     "Bourgoin-Jallieu",
+     551
+    ],
+    [
+     "Les Deux Alpes",
+     508
+    ],
+    [
+     "Saint-Martin-d'Hères",
+     485
+    ],
+    [
+     "Villard-de-Lans",
+     389
+    ],
+    [
+     "Saint-Marcellin",
+     350
+    ],
+    [
+     "Fontaine",
+     347
+    ],
+    [
+     "Huez",
+     291
+    ],
+    [
+     "Allevard",
+     286
+    ],
+    [
+     "Chamrousse",
+     243
+    ],
+    [
+     "La Mure",
+     242
+    ],
+    [
+     "Échirolles",
+     233
+    ],
+    [
+     "La Tronche",
+     219
+    ],
+    [
+     "Roussillon",
+     203
+    ],
+    [
+     "Saint-Égrève",
+     196
+    ],
+    [
+     "Vizille",
+     195
+    ],
+    [
+     "Meylan",
+     190
+    ],
+    [
+     "Le Péage-de-Roussillon",
+     182
+    ]
+   ],
+   "annee": 46604,
+   "annee_prec": 50006
+  },
+  "39": {
+   "nom": "Jura",
+   "total": 50369,
+   "etiquettes": {
+    "A": 587,
+    "B": 1638,
+    "C": 13851,
+    "D": 16454,
+    "E": 10310,
+    "F": 4478,
+    "G": 3051
+   },
+   "passoires": 7529,
+   "climat": {
+    "A": 6062,
+    "B": 11192,
+    "C": 13294,
+    "D": 9710,
+    "E": 5730,
+    "F": 3004,
+    "G": 1377
+   },
+   "types": {
+    "Appartement": 30158,
+    "Maison": 18719,
+    "Immeuble": 1492
+   },
+   "communes_fg": [
+    [
+     "Saint-Claude",
+     549
+    ],
+    [
+     "Dole",
+     515
+    ],
+    [
+     "Champagnole",
+     507
+    ],
+    [
+     "Lons-le-Saunier",
+     360
+    ],
+    [
+     "Hauts de Bienne",
+     214
+    ],
+    [
+     "Poligny",
+     173
+    ],
+    [
+     "Tavaux",
+     155
+    ],
+    [
+     "Les Rousses",
+     135
+    ],
+    [
+     "Saint-Laurent-en-Grandvaux",
+     102
+    ],
+    [
+     "Orgelet",
+     97
+    ],
+    [
+     "Arbois",
+     94
+    ],
+    [
+     "Salins-les-Bains",
+     93
+    ],
+    [
+     "Clairvaux-les-Lacs",
+     76
+    ],
+    [
+     "Lavans-lès-Saint-Claude",
+     76
+    ],
+    [
+     "Moirans-en-Montagne",
+     71
+    ],
+    [
+     "Coteaux du Lizon",
+     69
+    ],
+    [
+     "Arinthod",
+     68
+    ],
+    [
+     "Montmorot",
+     65
+    ],
+    [
+     "Bois-d'Amont",
+     58
+    ],
+    [
+     "Saint-Amour",
+     58
+    ]
+   ],
+   "annee": 7295,
+   "annee_prec": 10550
+  },
+  "40": {
+   "nom": "Landes",
+   "total": 88203,
+   "etiquettes": {
+    "A": 3634,
+    "B": 5962,
+    "C": 36199,
+    "D": 25674,
+    "E": 10628,
+    "F": 4293,
+    "G": 1813
+   },
+   "passoires": 6106,
+   "climat": {
+    "A": 25786,
+    "B": 27932,
+    "C": 18956,
+    "D": 8916,
+    "E": 4271,
+    "F": 1884,
+    "G": 458
+   },
+   "types": {
+    "Maison": 46851,
+    "Appartement": 39564,
+    "Immeuble": 1788
+   },
+   "communes_fg": [
+    [
+     "Dax",
+     596
+    ],
+    [
+     "Mont-de-Marsan",
+     461
+    ],
+    [
+     "Mimizan",
+     274
+    ],
+    [
+     "Capbreton",
+     201
+    ],
+    [
+     "Seignosse",
+     195
+    ],
+    [
+     "Biscarrosse",
+     186
+    ],
+    [
+     "Soorts-Hossegor",
+     169
+    ],
+    [
+     "Saint-Paul-lès-Dax",
+     160
+    ],
+    [
+     "Aire-sur-l'Adour",
+     126
+    ],
+    [
+     "Morcenx-la-Nouvelle",
+     88
+    ],
+    [
+     "Tarnos",
+     88
+    ],
+    [
+     "Vieux-Boucau-les-Bains",
+     83
+    ],
+    [
+     "Soustons",
+     82
+    ],
+    [
+     "Saint-Sever",
+     80
+    ],
+    [
+     "Hagetmau",
+     75
+    ],
+    [
+     "Saint-Vincent-de-Tyrosse",
+     66
+    ],
+    [
+     "Villeneuve-de-Marsan",
+     66
+    ],
+    [
+     "Saint-Pierre-du-Mont",
+     60
+    ],
+    [
+     "Tartas",
+     58
+    ],
+    [
+     "Moliets-et-Maa",
+     56
+    ]
+   ],
+   "annee": 12398,
+   "annee_prec": 15616
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "total": 61938,
+   "etiquettes": {
+    "A": 1016,
+    "B": 2050,
+    "C": 17721,
+    "D": 21986,
+    "E": 10974,
+    "F": 5379,
+    "G": 2812
+   },
+   "passoires": 8191,
+   "climat": {
+    "A": 9537,
+    "B": 17898,
+    "C": 13247,
+    "D": 11090,
+    "E": 5594,
+    "F": 3361,
+    "G": 1211
+   },
+   "types": {
+    "Maison": 36917,
+    "Appartement": 23985,
+    "Immeuble": 1036
+   },
+   "communes_fg": [
+    [
+     "Blois",
+     1309
+    ],
+    [
+     "Vendôme",
+     438
+    ],
+    [
+     "Romorantin-Lanthenay",
+     307
+    ],
+    [
+     "Montrichard Val de Cher",
+     260
+    ],
+    [
+     "Salbris",
+     240
+    ],
+    [
+     "Selles-sur-Cher",
+     146
+    ],
+    [
+     "Montoire-sur-le-Loir",
+     144
+    ],
+    [
+     "Noyers-sur-Cher",
+     143
+    ],
+    [
+     "Le Controis-en-Sologne",
+     122
+    ],
+    [
+     "Lamotte-Beuvron",
+     111
+    ],
+    [
+     "Mer",
+     104
+    ],
+    [
+     "Veuzain-sur-Loire",
+     104
+    ],
+    [
+     "Saint-Aignan",
+     101
+    ],
+    [
+     "Droué",
+     97
+    ],
+    [
+     "Beauce la Romaine",
+     92
+    ],
+    [
+     "Saint-Georges-sur-Cher",
+     91
+    ],
+    [
+     "Oucques La Nouvelle",
+     89
+    ],
+    [
+     "La Chaussée-Saint-Victor",
+     62
+    ],
+    [
+     "Vineuil",
+     61
+    ],
+    [
+     "Nouan-le-Fuzelier",
+     50
+    ]
+   ],
+   "annee": 8597,
+   "annee_prec": 10154
+  },
+  "42": {
+   "nom": "Loire",
+   "total": 184346,
+   "etiquettes": {
+    "A": 1751,
+    "B": 5394,
+    "C": 52733,
+    "D": 67336,
+    "E": 35478,
+    "F": 13621,
+    "G": 8033
+   },
+   "passoires": 21654,
+   "climat": {
+    "A": 15921,
+    "B": 32433,
+    "C": 51164,
+    "D": 46098,
+    "E": 24355,
+    "F": 10467,
+    "G": 3908
+   },
+   "types": {
+    "Appartement": 135804,
+    "Maison": 43768,
+    "Immeuble": 4774
+   },
+   "communes_fg": [
+    [
+     "Saint-Étienne",
+     6455
+    ],
+    [
+     "Roanne",
+     1495
+    ],
+    [
+     "Saint-Chamond",
+     1390
+    ],
+    [
+     "Firminy",
+     533
+    ],
+    [
+     "Montbrison",
+     404
+    ],
+    [
+     "Rive-de-Gier",
+     314
+    ],
+    [
+     "Saint-Just-Saint-Rambert",
+     283
+    ],
+    [
+     "Le Chambon-Feugerolles",
+     278
+    ],
+    [
+     "L'Horme",
+     268
+    ],
+    [
+     "Riorges",
+     258
+    ],
+    [
+     "Roche-la-Molière",
+     254
+    ],
+    [
+     "Le Coteau",
+     232
+    ],
+    [
+     "Unieux",
+     228
+    ],
+    [
+     "La Ricamarie",
+     173
+    ],
+    [
+     "Fraisses",
+     169
+    ],
+    [
+     "Saint-Jean-Bonnefonds",
+     164
+    ],
+    [
+     "Feurs",
+     163
+    ],
+    [
+     "Bourg-Argental",
+     156
+    ],
+    [
+     "Panissières",
+     155
+    ],
+    [
+     "La Talaudière",
+     138
+    ]
+   ],
+   "annee": 23393,
+   "annee_prec": 27205
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "total": 39454,
+   "etiquettes": {
+    "A": 306,
+    "B": 752,
+    "C": 6186,
+    "D": 14080,
+    "E": 9939,
+    "F": 4108,
+    "G": 4083
+   },
+   "passoires": 8191,
+   "climat": {
+    "A": 3219,
+    "B": 9936,
+    "C": 9353,
+    "D": 8014,
+    "E": 4671,
+    "F": 2500,
+    "G": 1761
+   },
+   "types": {
+    "Appartement": 20308,
+    "Maison": 17721,
+    "Immeuble": 1425
+   },
+   "communes_fg": [
+    [
+     "Le Puy-en-Velay",
+     753
+    ],
+    [
+     "Brioude",
+     276
+    ],
+    [
+     "Langeac",
+     266
+    ],
+    [
+     "Monistrol-sur-Loire",
+     210
+    ],
+    [
+     "Aurec-sur-Loire",
+     202
+    ],
+    [
+     "Yssingeaux",
+     193
+    ],
+    [
+     "Bas-en-Basset",
+     184
+    ],
+    [
+     "Sainte-Sigolène",
+     149
+    ],
+    [
+     "Tence",
+     144
+    ],
+    [
+     "Retournac",
+     137
+    ],
+    [
+     "Vals-près-le-Puy",
+     122
+    ],
+    [
+     "Le Chambon-sur-Lignon",
+     119
+    ],
+    [
+     "Brives-Charensac",
+     114
+    ],
+    [
+     "Sainte-Florine",
+     109
+    ],
+    [
+     "Craponne-sur-Arzon",
+     105
+    ],
+    [
+     "Saugues",
+     97
+    ],
+    [
+     "Saint-Just-Malmont",
+     94
+    ],
+    [
+     "Beauzac",
+     93
+    ],
+    [
+     "Espaly-Saint-Marcel",
+     93
+    ],
+    [
+     "Dunières",
+     92
+    ]
+   ],
+   "annee": 5233,
+   "annee_prec": 6269
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "total": 359755,
+   "etiquettes": {
+    "A": 6654,
+    "B": 18697,
+    "C": 161600,
+    "D": 107795,
+    "E": 40959,
+    "F": 16165,
+    "G": 7885
+   },
+   "passoires": 24050,
+   "climat": {
+    "A": 65625,
+    "B": 87729,
+    "C": 118885,
+    "D": 55329,
+    "E": 21315,
+    "F": 8606,
+    "G": 2266
+   },
+   "types": {
+    "Appartement": 229426,
+    "Maison": 122001,
+    "Immeuble": 8328
+   },
+   "communes_fg": [
+    [
+     "Nantes",
+     7378
+    ],
+    [
+     "Saint-Nazaire",
+     1295
+    ],
+    [
+     "La Baule-Escoublac",
+     963
+    ],
+    [
+     "Rezé",
+     700
+    ],
+    [
+     "Saint-Brevin-les-Pins",
+     467
+    ],
+    [
+     "Saint-Herblain",
+     439
+    ],
+    [
+     "Pornic",
+     422
+    ],
+    [
+     "Pornichet",
+     344
+    ],
+    [
+     "Le Pouliguen",
+     316
+    ],
+    [
+     "Châteaubriant",
+     298
+    ],
+    [
+     "Saint-Sébastien-sur-Loire",
+     263
+    ],
+    [
+     "Vertou",
+     251
+    ],
+    [
+     "Saint-Michel-Chef-Chef",
+     248
+    ],
+    [
+     "Blain",
+     240
+    ],
+    [
+     "Orvault",
+     226
+    ],
+    [
+     "Guérande",
+     223
+    ],
+    [
+     "Couëron",
+     222
+    ],
+    [
+     "Donges",
+     178
+    ],
+    [
+     "Le Croisic",
+     172
+    ],
+    [
+     "Ancenis-Saint-Géréon",
+     170
+    ]
+   ],
+   "annee": 45283,
+   "annee_prec": 63148
+  },
+  "45": {
+   "nom": "Loiret",
+   "total": 151473,
+   "etiquettes": {
+    "A": 1600,
+    "B": 3949,
+    "C": 47559,
+    "D": 54948,
+    "E": 26016,
+    "F": 10819,
+    "G": 6582
+   },
+   "passoires": 17401,
+   "climat": {
+    "A": 19196,
+    "B": 41078,
+    "C": 39809,
+    "D": 29546,
+    "E": 12657,
+    "F": 6622,
+    "G": 2565
+   },
+   "types": {
+    "Appartement": 83778,
+    "Maison": 64323,
+    "Immeuble": 3372
+   },
+   "communes_fg": [
+    [
+     "Orléans",
+     3703
+    ],
+    [
+     "Montargis",
+     862
+    ],
+    [
+     "Gien",
+     457
+    ],
+    [
+     "Olivet",
+     440
+    ],
+    [
+     "Pithiviers",
+     384
+    ],
+    [
+     "Châlette-sur-Loing",
+     355
+    ],
+    [
+     "Saint-Jean-de-la-Ruelle",
+     342
+    ],
+    [
+     "Amilly",
+     318
+    ],
+    [
+     "Fleury-les-Aubrais",
+     311
+    ],
+    [
+     "Le Malesherbois",
+     284
+    ],
+    [
+     "Saint-Jean-de-Braye",
+     250
+    ],
+    [
+     "Beaugency",
+     203
+    ],
+    [
+     "Villemandeur",
+     201
+    ],
+    [
+     "Châteauneuf-sur-Loire",
+     198
+    ],
+    [
+     "Sully-sur-Loire",
+     188
+    ],
+    [
+     "Briare",
+     181
+    ],
+    [
+     "La Ferté-Saint-Aubin",
+     167
+    ],
+    [
+     "Saran",
+     166
+    ],
+    [
+     "Châtillon-Coligny",
+     161
+    ],
+    [
+     "La Chapelle-Saint-Mesmin",
+     156
+    ]
+   ],
+   "annee": 20401,
+   "annee_prec": 26467
+  },
+  "46": {
+   "nom": "Lot",
+   "total": 31574,
+   "etiquettes": {
+    "A": 649,
+    "B": 1416,
+    "C": 9518,
+    "D": 9743,
+    "E": 5880,
+    "F": 3039,
+    "G": 1329
+   },
+   "passoires": 4368,
+   "climat": {
+    "A": 6313,
+    "B": 9132,
+    "C": 6742,
+    "D": 4461,
+    "E": 2761,
+    "F": 1673,
+    "G": 492
+   },
+   "types": {
+    "Maison": 20293,
+    "Appartement": 10551,
+    "Immeuble": 730
+   },
+   "communes_fg": [
+    [
+     "Cahors",
+     374
+    ],
+    [
+     "Figeac",
+     198
+    ],
+    [
+     "Gourdon",
+     175
+    ],
+    [
+     "Souillac",
+     131
+    ],
+    [
+     "Gramat",
+     119
+    ],
+    [
+     "Saint-Céré",
+     116
+    ],
+    [
+     "Puy-l'Évêque",
+     84
+    ],
+    [
+     "Prayssac",
+     65
+    ],
+    [
+     "Sousceyrac-en-Quercy",
+     64
+    ],
+    [
+     "Luzech",
+     57
+    ],
+    [
+     "Montcuq-en-Quercy-Blanc",
+     46
+    ],
+    [
+     "Leyme",
+     43
+    ],
+    [
+     "Salviac",
+     41
+    ],
+    [
+     "Biars-sur-Cère",
+     38
+    ],
+    [
+     "Le Vignon-en-Quercy",
+     38
+    ],
+    [
+     "Bretenoux",
+     35
+    ],
+    [
+     "Martel",
+     34
+    ],
+    [
+     "Vayrac",
+     33
+    ],
+    [
+     "Cressensac-Sarrazac",
+     32
+    ],
+    [
+     "Cajarc",
+     31
+    ]
+   ],
+   "annee": 4682,
+   "annee_prec": 6976
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "total": 66069,
+   "etiquettes": {
+    "A": 1420,
+    "B": 4507,
+    "C": 23747,
+    "D": 20201,
+    "E": 10041,
+    "F": 4586,
+    "G": 1567
+   },
+   "passoires": 6153,
+   "climat": {
+    "A": 16051,
+    "B": 17033,
+    "C": 13832,
+    "D": 10467,
+    "E": 5399,
+    "F": 2699,
+    "G": 588
+   },
+   "types": {
+    "Maison": 39015,
+    "Appartement": 25670,
+    "Immeuble": 1384
+   },
+   "communes_fg": [
+    [
+     "Agen",
+     722
+    ],
+    [
+     "Villeneuve-sur-Lot",
+     590
+    ],
+    [
+     "Marmande",
+     342
+    ],
+    [
+     "Tonneins",
+     180
+    ],
+    [
+     "Fumel",
+     151
+    ],
+    [
+     "Sainte-Livrade-sur-Lot",
+     123
+    ],
+    [
+     "Nérac",
+     122
+    ],
+    [
+     "Le Passage",
+     118
+    ],
+    [
+     "Montayral",
+     93
+    ],
+    [
+     "Aiguillon",
+     89
+    ],
+    [
+     "Miramont-de-Guyenne",
+     82
+    ],
+    [
+     "Monflanquin",
+     78
+    ],
+    [
+     "Bon-Encontre",
+     73
+    ],
+    [
+     "Pujols",
+     68
+    ],
+    [
+     "Casteljaloux",
+     67
+    ],
+    [
+     "Penne-d'Agenais",
+     66
+    ],
+    [
+     "Monsempron-Libos",
+     64
+    ],
+    [
+     "Castillonnès",
+     61
+    ],
+    [
+     "Casseneuil",
+     54
+    ],
+    [
+     "Bias",
+     53
+    ]
+   ],
+   "annee": 10254,
+   "annee_prec": 10919
+  },
+  "48": {
+   "nom": "Lozère",
+   "total": 11171,
+   "etiquettes": {
+    "A": 104,
+    "B": 398,
+    "C": 1938,
+    "D": 3077,
+    "E": 2499,
+    "F": 1569,
+    "G": 1586
+   },
+   "passoires": 3155,
+   "climat": {
+    "A": 2005,
+    "B": 3316,
+    "C": 2501,
+    "D": 858,
+    "E": 951,
+    "F": 851,
+    "G": 689
+   },
+   "types": {
+    "Maison": 6023,
+    "Appartement": 4884,
+    "Immeuble": 264
+   },
+   "communes_fg": [
+    [
+     "Mende",
+     293
+    ],
+    [
+     "Marvejols",
+     257
+    ],
+    [
+     "Saint-Chély-d'Apcher",
+     181
+    ],
+    [
+     "Langogne",
+     174
+    ],
+    [
+     "Peyre en Aubrac",
+     119
+    ],
+    [
+     "Saint-Alban-sur-Limagnole",
+     92
+    ],
+    [
+     "Mont Lozère et Goulet",
+     83
+    ],
+    [
+     "Bourgs sur Colagne",
+     82
+    ],
+    [
+     "La Canourgue",
+     80
+    ],
+    [
+     "Florac Trois Rivières",
+     75
+    ],
+    [
+     "Gorges du Tarn Causses",
+     72
+    ],
+    [
+     "Le Malzieu-Ville",
+     50
+    ],
+    [
+     "Vialas",
+     50
+    ],
+    [
+     "Pont de Montvert - Sud Mont Lozère",
+     40
+    ],
+    [
+     "Banassac-Canilhac",
+     39
+    ],
+    [
+     "Chanac",
+     39
+    ],
+    [
+     "Ispagnac",
+     39
+    ],
+    [
+     "Villefort",
+     39
+    ],
+    [
+     "Saint-Germain-de-Calberte",
+     37
+    ],
+    [
+     "Massegros Causses Gorges",
+     35
+    ]
+   ],
+   "annee": 1748,
+   "annee_prec": 2430
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "total": 189385,
+   "etiquettes": {
+    "A": 4134,
+    "B": 14785,
+    "C": 69886,
+    "D": 59259,
+    "E": 26005,
+    "F": 10405,
+    "G": 4911
+   },
+   "passoires": 15316,
+   "climat": {
+    "A": 42139,
+    "B": 48366,
+    "C": 48946,
+    "D": 29696,
+    "E": 12895,
+    "F": 5628,
+    "G": 1715
+   },
+   "types": {
+    "Appartement": 99761,
+    "Maison": 85537,
+    "Immeuble": 4087
+   },
+   "communes_fg": [
+    [
+     "Angers",
+     3903
+    ],
+    [
+     "Saumur",
+     869
+    ],
+    [
+     "Cholet",
+     585
+    ],
+    [
+     "Segré-en-Anjou Bleu",
+     396
+    ],
+    [
+     "Doué-en-Anjou",
+     379
+    ],
+    [
+     "Chemillé-en-Anjou",
+     371
+    ],
+    [
+     "Sèvremoine",
+     369
+    ],
+    [
+     "Beaupréau-en-Mauges",
+     358
+    ],
+    [
+     "Mauges-sur-Loire",
+     345
+    ],
+    [
+     "Baugé-en-Anjou",
+     326
+    ],
+    [
+     "Orée d'Anjou",
+     316
+    ],
+    [
+     "Montrevault-sur-Èvre",
+     306
+    ],
+    [
+     "Noyant-Villages",
+     265
+    ],
+    [
+     "Montreuil-Bellay",
+     233
+    ],
+    [
+     "Lys-Haut-Layon",
+     229
+    ],
+    [
+     "Ombrée d'Anjou",
+     226
+    ],
+    [
+     "Gennes-Val-de-Loire",
+     219
+    ],
+    [
+     "Chalonnes-sur-Loire",
+     188
+    ],
+    [
+     "Loire-Authion",
+     186
+    ],
+    [
+     "Longué-Jumelles",
+     177
+    ]
+   ],
+   "annee": 24177,
+   "annee_prec": 32248
+  },
+  "50": {
+   "nom": "Manche",
+   "total": 118681,
+   "etiquettes": {
+    "A": 2074,
+    "B": 5888,
+    "C": 39072,
+    "D": 40909,
+    "E": 18372,
+    "F": 7936,
+    "G": 4430
+   },
+   "passoires": 12366,
+   "climat": {
+    "A": 20381,
+    "B": 35704,
+    "C": 30164,
+    "D": 18164,
+    "E": 8482,
+    "F": 4164,
+    "G": 1622
+   },
+   "types": {
+    "Maison": 67748,
+    "Appartement": 48299,
+    "Immeuble": 2634
+   },
+   "communes_fg": [
+    [
+     "Cherbourg-en-Cotentin",
+     1323
+    ],
+    [
+     "Saint-Lô",
+     450
+    ],
+    [
+     "Coutances",
+     342
+    ],
+    [
+     "Granville",
+     299
+    ],
+    [
+     "Carentan-les-Marais",
+     261
+    ],
+    [
+     "La Hague",
+     244
+    ],
+    [
+     "Saint-Hilaire-du-Harcouët",
+     242
+    ],
+    [
+     "Avranches",
+     211
+    ],
+    [
+     "Pontorson",
+     210
+    ],
+    [
+     "Valognes",
+     162
+    ],
+    [
+     "Agon-Coutainville",
+     151
+    ],
+    [
+     "Villedieu-les-Poêles-Rouffigny",
+     142
+    ],
+    [
+     "La Haye",
+     139
+    ],
+    [
+     "Barneville-Carteret",
+     137
+    ],
+    [
+     "Sourdeval",
+     127
+    ],
+    [
+     "Mortain-Bocage",
+     123
+    ],
+    [
+     "Bricquebec-en-Cotentin",
+     120
+    ],
+    [
+     "Torigny-les-Villes",
+     120
+    ],
+    [
+     "Saint-James",
+     115
+    ],
+    [
+     "Saint-Vaast-la-Hougue",
+     115
+    ]
+   ],
+   "annee": 11553,
+   "annee_prec": 14792
+  },
+  "51": {
+   "nom": "Marne",
+   "total": 198303,
+   "etiquettes": {
+    "A": 996,
+    "B": 7399,
+    "C": 79507,
+    "D": 61074,
+    "E": 31556,
+    "F": 10141,
+    "G": 7630
+   },
+   "passoires": 17771,
+   "climat": {
+    "A": 16831,
+    "B": 35544,
+    "C": 75955,
+    "D": 37885,
+    "E": 20430,
+    "F": 7526,
+    "G": 4132
+   },
+   "types": {
+    "Appartement": 142194,
+    "Maison": 50042,
+    "Immeuble": 6067
+   },
+   "communes_fg": [
+    [
+     "Reims",
+     8726
+    ],
+    [
+     "Châlons-en-Champagne",
+     1756
+    ],
+    [
+     "Épernay",
+     892
+    ],
+    [
+     "Vitry-le-François",
+     234
+    ],
+    [
+     "Sézanne",
+     151
+    ],
+    [
+     "Tinqueux",
+     148
+    ],
+    [
+     "Fismes",
+     134
+    ],
+    [
+     "Dormans",
+     125
+    ],
+    [
+     "Mourmelon-le-Grand",
+     114
+    ],
+    [
+     "Montmirail",
+     111
+    ],
+    [
+     "Sainte-Menehould",
+     111
+    ],
+    [
+     "Aÿ-Champagne",
+     101
+    ],
+    [
+     "Bétheny",
+     82
+    ],
+    [
+     "Suippes",
+     77
+    ],
+    [
+     "Magenta",
+     74
+    ],
+    [
+     "Esternay",
+     70
+    ],
+    [
+     "Fère-Champenoise",
+     66
+    ],
+    [
+     "Saint-Memmie",
+     63
+    ],
+    [
+     "Blancs-Coteaux",
+     61
+    ],
+    [
+     "Mareuil-le-Port",
+     50
+    ]
+   ],
+   "annee": 15689,
+   "annee_prec": 23489
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "total": 39317,
+   "etiquettes": {
+    "A": 190,
+    "B": 1376,
+    "C": 13673,
+    "D": 13071,
+    "E": 6304,
+    "F": 2696,
+    "G": 2007
+   },
+   "passoires": 4703,
+   "climat": {
+    "A": 3528,
+    "B": 9898,
+    "C": 11952,
+    "D": 8036,
+    "E": 3209,
+    "F": 1788,
+    "G": 906
+   },
+   "types": {
+    "Appartement": 21659,
+    "Maison": 16517,
+    "Immeuble": 1141
+   },
+   "communes_fg": [
+    [
+     "Chaumont",
+     493
+    ],
+    [
+     "Saint-Dizier",
+     433
+    ],
+    [
+     "Langres",
+     179
+    ],
+    [
+     "Nogent",
+     149
+    ],
+    [
+     "La Porte du Der",
+     111
+    ],
+    [
+     "Joinville",
+     99
+    ],
+    [
+     "Bourbonne-les-Bains",
+     82
+    ],
+    [
+     "Andelot-Blancheville",
+     75
+    ],
+    [
+     "Fayl-Billot",
+     61
+    ],
+    [
+     "Wassy",
+     56
+    ],
+    [
+     "Bayard-sur-Marne",
+     49
+    ],
+    [
+     "Eurville-Bienville",
+     47
+    ],
+    [
+     "Doulaincourt-Saucourt",
+     46
+    ],
+    [
+     "Chalindrey",
+     45
+    ],
+    [
+     "Éclaron-Braucourt-Sainte-Livière",
+     44
+    ],
+    [
+     "Val-de-Meuse",
+     42
+    ],
+    [
+     "Châteauvillain",
+     40
+    ],
+    [
+     "Arc-en-Barrois",
+     38
+    ],
+    [
+     "Le Montsaugeonnais",
+     38
+    ],
+    [
+     "Froncles",
+     35
+    ]
+   ],
+   "annee": 3838,
+   "annee_prec": 5388
+  },
+  "53": {
+   "nom": "Mayenne",
+   "total": 54601,
+   "etiquettes": {
+    "A": 776,
+    "B": 2170,
+    "C": 18475,
+    "D": 18701,
+    "E": 8530,
+    "F": 3980,
+    "G": 1969
+   },
+   "passoires": 5949,
+   "climat": {
+    "A": 9613,
+    "B": 18473,
+    "C": 12553,
+    "D": 7142,
+    "E": 3893,
+    "F": 2178,
+    "G": 749
+   },
+   "types": {
+    "Maison": 32349,
+    "Appartement": 21219,
+    "Immeuble": 1033
+   },
+   "communes_fg": [
+    [
+     "Laval",
+     906
+    ],
+    [
+     "Château-Gontier-sur-Mayenne",
+     283
+    ],
+    [
+     "Mayenne",
+     186
+    ],
+    [
+     "Évron",
+     154
+    ],
+    [
+     "Ernée",
+     141
+    ],
+    [
+     "Craon",
+     126
+    ],
+    [
+     "Gorron",
+     101
+    ],
+    [
+     "Ambrières-les-Vallées",
+     91
+    ],
+    [
+     "Pré-en-Pail-Saint-Samson",
+     87
+    ],
+    [
+     "Renazé",
+     87
+    ],
+    [
+     "Lassay-les-Châteaux",
+     81
+    ],
+    [
+     "Villaines-la-Juhel",
+     72
+    ],
+    [
+     "Cossé-le-Vivien",
+     67
+    ],
+    [
+     "Port-Brillet",
+     63
+    ],
+    [
+     "Saint-Berthevin",
+     62
+    ],
+    [
+     "Javron-les-Chapelles",
+     52
+    ],
+    [
+     "Andouillé",
+     43
+    ],
+    [
+     "Vimartin-sur-Orthe",
+     43
+    ],
+    [
+     "Meslay-du-Maine",
+     40
+    ],
+    [
+     "Montsûrs",
+     39
+    ]
+   ],
+   "annee": 8301,
+   "annee_prec": 13298
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "total": 184940,
+   "etiquettes": {
+    "A": 1030,
+    "B": 5798,
+    "C": 68234,
+    "D": 60867,
+    "E": 31951,
+    "F": 11900,
+    "G": 5160
+   },
+   "passoires": 17060,
+   "climat": {
+    "A": 19774,
+    "B": 34527,
+    "C": 59053,
+    "D": 39954,
+    "E": 20656,
+    "F": 8674,
+    "G": 2302
+   },
+   "types": {
+    "Appartement": 132143,
+    "Maison": 46444,
+    "Immeuble": 6353
+   },
+   "communes_fg": [
+    [
+     "Nancy",
+     3916
+    ],
+    [
+     "Longwy",
+     765
+    ],
+    [
+     "Villerupt",
+     646
+    ],
+    [
+     "Vand uvre-lès-Nancy",
+     529
+    ],
+    [
+     "Lunéville",
+     383
+    ],
+    [
+     "Saint-Max",
+     318
+    ],
+    [
+     "Mont-Saint-Martin",
+     292
+    ],
+    [
+     "Pont-à-Mousson",
+     274
+    ],
+    [
+     "Dombasle-sur-Meurthe",
+     243
+    ],
+    [
+     "Toul",
+     241
+    ],
+    [
+     "Frouard",
+     232
+    ],
+    [
+     "Villers-lès-Nancy",
+     223
+    ],
+    [
+     "Laxou",
+     218
+    ],
+    [
+     "Jarny",
+     209
+    ],
+    [
+     "Homécourt",
+     206
+    ],
+    [
+     "Longuyon",
+     186
+    ],
+    [
+     "Jarville-la-Malgrange",
+     183
+    ],
+    [
+     "Vandœuvre-lès-Nancy",
+     182
+    ],
+    [
+     "Saint-Nicolas-de-Port",
+     163
+    ],
+    [
+     "Dieulouard",
+     162
+    ]
+   ],
+   "annee": 24658,
+   "annee_prec": 37458
+  },
+  "55": {
+   "nom": "Meuse",
+   "total": 32930,
+   "etiquettes": {
+    "A": 269,
+    "B": 1020,
+    "C": 9942,
+    "D": 11452,
+    "E": 5745,
+    "F": 2763,
+    "G": 1739
+   },
+   "passoires": 4502,
+   "climat": {
+    "A": 3703,
+    "B": 7184,
+    "C": 8339,
+    "D": 7319,
+    "E": 3610,
+    "F": 1914,
+    "G": 861
+   },
+   "types": {
+    "Maison": 16296,
+    "Appartement": 15754,
+    "Immeuble": 880
+   },
+   "communes_fg": [
+    [
+     "Verdun",
+     551
+    ],
+    [
+     "Bar-le-Duc",
+     297
+    ],
+    [
+     "Étain",
+     141
+    ],
+    [
+     "Commercy",
+     138
+    ],
+    [
+     "Bouligny",
+     137
+    ],
+    [
+     "Saint-Mihiel",
+     102
+    ],
+    [
+     "Belleville-sur-Meuse",
+     78
+    ],
+    [
+     "Montmédy",
+     71
+    ],
+    [
+     "Stenay",
+     71
+    ],
+    [
+     "Ligny-en-Barrois",
+     67
+    ],
+    [
+     "Vaucouleurs",
+     59
+    ],
+    [
+     "Ancerville",
+     52
+    ],
+    [
+     "Revigny-sur-Ornain",
+     49
+    ],
+    [
+     "Clermont-en-Argonne",
+     47
+    ],
+    [
+     "Gondrecourt-le-Château",
+     47
+    ],
+    [
+     "Robert-Espagne",
+     45
+    ],
+    [
+     "Dun-sur-Meuse",
+     42
+    ],
+    [
+     "Fains-Véel",
+     37
+    ],
+    [
+     "Vigneulles-lès-Hattonchâtel",
+     37
+    ],
+    [
+     "Thierville-sur-Meuse",
+     36
+    ]
+   ],
+   "annee": 4233,
+   "annee_prec": 5520
+  },
+  "56": {
+   "nom": "Morbihan",
+   "total": 162786,
+   "etiquettes": {
+    "A": 3907,
+    "B": 8222,
+    "C": 66857,
+    "D": 48630,
+    "E": 20775,
+    "F": 9274,
+    "G": 5121
+   },
+   "passoires": 14395,
+   "climat": {
+    "A": 29974,
+    "B": 49059,
+    "C": 46996,
+    "D": 19889,
+    "E": 9374,
+    "F": 5267,
+    "G": 2227
+   },
+   "types": {
+    "Appartement": 83278,
+    "Maison": 75248,
+    "Immeuble": 4260
+   },
+   "communes_fg": [
+    [
+     "Lorient",
+     1147
+    ],
+    [
+     "Vannes",
+     615
+    ],
+    [
+     "Pontivy",
+     395
+    ],
+    [
+     "Lanester",
+     309
+    ],
+    [
+     "Hennebont",
+     244
+    ],
+    [
+     "Quiberon",
+     213
+    ],
+    [
+     "Ploërmel",
+     203
+    ],
+    [
+     "Gourin",
+     187
+    ],
+    [
+     "Carnac",
+     175
+    ],
+    [
+     "Sarzeau",
+     174
+    ],
+    [
+     "Ploemeur",
+     160
+    ],
+    [
+     "Auray",
+     153
+    ],
+    [
+     "Groix",
+     152
+    ],
+    [
+     "Pluméliau-Bieuzy",
+     139
+    ],
+    [
+     "Carentoir",
+     135
+    ],
+    [
+     "Languidic",
+     132
+    ],
+    [
+     "Mauron",
+     131
+    ],
+    [
+     "Guer",
+     124
+    ],
+    [
+     "Pluvigner",
+     121
+    ],
+    [
+     "Baud",
+     118
+    ]
+   ],
+   "annee": 20992,
+   "annee_prec": 35445
+  },
+  "57": {
+   "nom": "Moselle",
+   "total": 256878,
+   "etiquettes": {
+    "A": 1620,
+    "B": 11320,
+    "C": 109813,
+    "D": 76288,
+    "E": 35796,
+    "F": 15621,
+    "G": 6420
+   },
+   "passoires": 22041,
+   "climat": {
+    "A": 20473,
+    "B": 36855,
+    "C": 98700,
+    "D": 57594,
+    "E": 26709,
+    "F": 13224,
+    "G": 3323
+   },
+   "types": {
+    "Appartement": 185174,
+    "Maison": 58098,
+    "Immeuble": 13606
+   },
+   "communes_fg": [
+    [
+     "Metz",
+     3003
+    ],
+    [
+     "Thionville",
+     790
+    ],
+    [
+     "Freyming-Merlebach",
+     690
+    ],
+    [
+     "Hagondange",
+     639
+    ],
+    [
+     "Stiring-Wendel",
+     639
+    ],
+    [
+     "Montigny-lès-Metz",
+     545
+    ],
+    [
+     "Sarreguemines",
+     484
+    ],
+    [
+     "Amnéville",
+     471
+    ],
+    [
+     "Hayange",
+     439
+    ],
+    [
+     "Saint-Avold",
+     355
+    ],
+    [
+     "Forbach",
+     337
+    ],
+    [
+     "Creutzwald",
+     297
+    ],
+    [
+     "Yutz",
+     277
+    ],
+    [
+     "Sarrebourg",
+     275
+    ],
+    [
+     "Fameck",
+     257
+    ],
+    [
+     "Florange",
+     217
+    ],
+    [
+     "Moyeuvre-Grande",
+     211
+    ],
+    [
+     "Audun-le-Tiche",
+     201
+    ],
+    [
+     "Talange",
+     198
+    ],
+    [
+     "Bitche",
+     194
+    ]
+   ],
+   "annee": 33401,
+   "annee_prec": 68096
+  },
+  "58": {
+   "nom": "Nièvre",
+   "total": 45663,
+   "etiquettes": {
+    "A": 314,
+    "B": 1141,
+    "C": 9327,
+    "D": 15483,
+    "E": 9833,
+    "F": 5166,
+    "G": 4399
+   },
+   "passoires": 9565,
+   "climat": {
+    "A": 3938,
+    "B": 12111,
+    "C": 12553,
+    "D": 7498,
+    "E": 4779,
+    "F": 3063,
+    "G": 1721
+   },
+   "types": {
+    "Maison": 23374,
+    "Appartement": 21146,
+    "Immeuble": 1143
+   },
+   "communes_fg": [
+    [
+     "Nevers",
+     1473
+    ],
+    [
+     "Cosne-Cours-sur-Loire",
+     480
+    ],
+    [
+     "La Charité-sur-Loire",
+     239
+    ],
+    [
+     "Decize",
+     225
+    ],
+    [
+     "La Machine",
+     193
+    ],
+    [
+     "Varennes-Vauzelles",
+     193
+    ],
+    [
+     "Clamecy",
+     180
+    ],
+    [
+     "Château-Chinon (Ville)",
+     154
+    ],
+    [
+     "Imphy",
+     151
+    ],
+    [
+     "Fourchambault",
+     133
+    ],
+    [
+     "Prémery",
+     112
+    ],
+    [
+     "Lormes",
+     105
+    ],
+    [
+     "Guérigny",
+     94
+    ],
+    [
+     "Luzy",
+     93
+    ],
+    [
+     "Saint-Honoré-les-Bains",
+     92
+    ],
+    [
+     "Pouilly-sur-Loire",
+     85
+    ],
+    [
+     "Moulins-Engilbert",
+     82
+    ],
+    [
+     "Cercy-la-Tour",
+     81
+    ],
+    [
+     "Pougues-les-Eaux",
+     77
+    ],
+    [
+     "Neuvy-sur-Loire",
+     76
+    ]
+   ],
+   "annee": 5505,
+   "annee_prec": 6504
+  },
+  "59": {
+   "nom": "Nord",
+   "total": 615841,
+   "etiquettes": {
+    "A": 3261,
+    "B": 13429,
+    "C": 210082,
+    "D": 222515,
+    "E": 111298,
+    "F": 38389,
+    "G": 16867
+   },
+   "passoires": 55256,
+   "climat": {
+    "A": 54213,
+    "B": 119374,
+    "C": 182169,
+    "D": 151710,
+    "E": 73970,
+    "F": 27694,
+    "G": 6711
+   },
+   "types": {
+    "Appartement": 332775,
+    "Maison": 270853,
+    "Immeuble": 12213
+   },
+   "communes_fg": [
+    [
+     "Lille",
+     8129
+    ],
+    [
+     "Dunkerque",
+     1918
+    ],
+    [
+     "Roubaix",
+     1851
+    ],
+    [
+     "Valenciennes",
+     1579
+    ],
+    [
+     "Cambrai",
+     1481
+    ],
+    [
+     "Tourcoing",
+     1463
+    ],
+    [
+     "Douai",
+     1412
+    ],
+    [
+     "Villeneuve-d'Ascq",
+     819
+    ],
+    [
+     "Wattrelos",
+     784
+    ],
+    [
+     "Ronchin",
+     755
+    ],
+    [
+     "Maubeuge",
+     728
+    ],
+    [
+     "La Madeleine",
+     579
+    ],
+    [
+     "Armentières",
+     571
+    ],
+    [
+     "Denain",
+     529
+    ],
+    [
+     "Fourmies",
+     517
+    ],
+    [
+     "Hazebrouck",
+     505
+    ],
+    [
+     "Lambersart",
+     487
+    ],
+    [
+     "Caudry",
+     466
+    ],
+    [
+     "Vieux-Condé",
+     460
+    ],
+    [
+     "Aulnoye-Aymeries",
+     436
+    ]
+   ],
+   "annee": 83506,
+   "annee_prec": 114129
+  },
+  "60": {
+   "nom": "Oise",
+   "total": 157824,
+   "etiquettes": {
+    "A": 975,
+    "B": 4846,
+    "C": 52337,
+    "D": 55102,
+    "E": 28072,
+    "F": 10428,
+    "G": 6064
+   },
+   "passoires": 16492,
+   "climat": {
+    "A": 16245,
+    "B": 41538,
+    "C": 46074,
+    "D": 28651,
+    "E": 15148,
+    "F": 7155,
+    "G": 3013
+   },
+   "types": {
+    "Appartement": 90178,
+    "Maison": 64111,
+    "Immeuble": 3535
+   },
+   "communes_fg": [
+    [
+     "Beauvais",
+     1261
+    ],
+    [
+     "Compiègne",
+     1116
+    ],
+    [
+     "Creil",
+     618
+    ],
+    [
+     "Senlis",
+     476
+    ],
+    [
+     "Chantilly",
+     423
+    ],
+    [
+     "Noyon",
+     364
+    ],
+    [
+     "Nogent-sur-Oise",
+     359
+    ],
+    [
+     "Clermont",
+     332
+    ],
+    [
+     "Chambly",
+     318
+    ],
+    [
+     "Crépy-en-Valois",
+     271
+    ],
+    [
+     "Montataire",
+     236
+    ],
+    [
+     "Gouvieux",
+     235
+    ],
+    [
+     "Méru",
+     207
+    ],
+    [
+     "Lamorlaye",
+     198
+    ],
+    [
+     "Margny-lès-Compiègne",
+     188
+    ],
+    [
+     "Pont-Sainte-Maxence",
+     176
+    ],
+    [
+     "Breteuil",
+     129
+    ],
+    [
+     "Mouy",
+     127
+    ],
+    [
+     "Saint-Just-en-Chaussée",
+     123
+    ],
+    [
+     "Liancourt",
+     122
+    ]
+   ],
+   "annee": 28123,
+   "annee_prec": 37087
+  },
+  "61": {
+   "nom": "Orne",
+   "total": 57759,
+   "etiquettes": {
+    "A": 427,
+    "B": 1550,
+    "C": 11241,
+    "D": 20141,
+    "E": 13268,
+    "F": 6977,
+    "G": 4155
+   },
+   "passoires": 11132,
+   "climat": {
+    "A": 5614,
+    "B": 17735,
+    "C": 13453,
+    "D": 8655,
+    "E": 6267,
+    "F": 4177,
+    "G": 1858
+   },
+   "types": {
+    "Maison": 34371,
+    "Appartement": 22509,
+    "Immeuble": 879
+   },
+   "communes_fg": [
+    [
+     "Alençon",
+     1054
+    ],
+    [
+     "Flers",
+     666
+    ],
+    [
+     "Argentan",
+     393
+    ],
+    [
+     "L'Aigle",
+     332
+    ],
+    [
+     "La Ferté Macé",
+     233
+    ],
+    [
+     "Domfront en Poiraie",
+     221
+    ],
+    [
+     "Mortagne-au-Perche",
+     209
+    ],
+    [
+     "Bagnoles de l'Orne Normandie",
+     202
+    ],
+    [
+     "Tinchebray-Bocage",
+     195
+    ],
+    [
+     "Longny les Villages",
+     174
+    ],
+    [
+     "Sées",
+     174
+    ],
+    [
+     "Rémalard en Perche",
+     158
+    ],
+    [
+     "Tourouvre au Perche",
+     155
+    ],
+    [
+     "Vimoutiers",
+     150
+    ],
+    [
+     "Val-au-Perche",
+     141
+    ],
+    [
+     "Gouffern en Auge",
+     135
+    ],
+    [
+     "La Ferté-en-Ouche",
+     126
+    ],
+    [
+     "Perche en Nocé",
+     126
+    ],
+    [
+     "Gacé",
+     123
+    ],
+    [
+     "Belforêt-en-Perche",
+     115
+    ]
+   ],
+   "annee": 8153,
+   "annee_prec": 9362
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "total": 328987,
+   "etiquettes": {
+    "A": 2242,
+    "B": 7017,
+    "C": 92985,
+    "D": 123114,
+    "E": 65608,
+    "F": 25188,
+    "G": 12833
+   },
+   "passoires": 38021,
+   "climat": {
+    "A": 26750,
+    "B": 60423,
+    "C": 85113,
+    "D": 87032,
+    "E": 44961,
+    "F": 18867,
+    "G": 5841
+   },
+   "types": {
+    "Maison": 199238,
+    "Appartement": 123557,
+    "Immeuble": 6192
+   },
+   "communes_fg": [
+    [
+     "Arras",
+     2219
+    ],
+    [
+     "Boulogne-sur-Mer",
+     1544
+    ],
+    [
+     "Lens",
+     1348
+    ],
+    [
+     "Calais",
+     1202
+    ],
+    [
+     "Liévin",
+     1014
+    ],
+    [
+     "Avion",
+     970
+    ],
+    [
+     "Hénin-Beaumont",
+     902
+    ],
+    [
+     "Berck",
+     705
+    ],
+    [
+     "Béthune",
+     700
+    ],
+    [
+     "Bruay-la-Buissière",
+     598
+    ],
+    [
+     "Carvin",
+     534
+    ],
+    [
+     "Saint-Omer",
+     510
+    ],
+    [
+     "Le Touquet-Paris-Plage",
+     489
+    ],
+    [
+     "Bully-les-Mines",
+     417
+    ],
+    [
+     "Oignies",
+     411
+    ],
+    [
+     "Mazingarbe",
+     393
+    ],
+    [
+     "Auchel",
+     373
+    ],
+    [
+     "Harnes",
+     365
+    ],
+    [
+     "Noyelles-sous-Lens",
+     365
+    ],
+    [
+     "Méricourt",
+     340
+    ]
+   ],
+   "annee": 42965,
+   "annee_prec": 52569
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "total": 146780,
+   "etiquettes": {
+    "A": 1078,
+    "B": 2760,
+    "C": 44561,
+    "D": 46642,
+    "E": 28081,
+    "F": 12880,
+    "G": 10778
+   },
+   "passoires": 23658,
+   "climat": {
+    "A": 15223,
+    "B": 32496,
+    "C": 41258,
+    "D": 28415,
+    "E": 15980,
+    "F": 8548,
+    "G": 4860
+   },
+   "types": {
+    "Appartement": 94718,
+    "Maison": 48135,
+    "Immeuble": 3927
+   },
+   "communes_fg": [
+    [
+     "Clermont-Ferrand",
+     5781
+    ],
+    [
+     "Chamalières",
+     1179
+    ],
+    [
+     "Riom",
+     608
+    ],
+    [
+     "Thiers",
+     540
+    ],
+    [
+     "Beaumont",
+     421
+    ],
+    [
+     "Royat",
+     392
+    ],
+    [
+     "Châtel-Guyon",
+     365
+    ],
+    [
+     "Saint-Éloy-les-Mines",
+     320
+    ],
+    [
+     "Mont-Dore",
+     292
+    ],
+    [
+     "Aubière",
+     288
+    ],
+    [
+     "La Bourboule",
+     285
+    ],
+    [
+     "Ambert",
+     273
+    ],
+    [
+     "Issoire",
+     264
+    ],
+    [
+     "Romagnat",
+     215
+    ],
+    [
+     "Ceyrat",
+     211
+    ],
+    [
+     "Cournon-d'Auvergne",
+     201
+    ],
+    [
+     "Gerzat",
+     189
+    ],
+    [
+     "Saint-Georges-de-Mons",
+     183
+    ],
+    [
+     "Besse-et-Saint-Anastaise",
+     174
+    ],
+    [
+     "Pont-du-Château",
+     164
+    ]
+   ],
+   "annee": 20107,
+   "annee_prec": 23902
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "total": 160190,
+   "etiquettes": {
+    "A": 3037,
+    "B": 8383,
+    "C": 67449,
+    "D": 49815,
+    "E": 21343,
+    "F": 7500,
+    "G": 2663
+   },
+   "passoires": 10163,
+   "climat": {
+    "A": 31389,
+    "B": 34090,
+    "C": 47529,
+    "D": 30442,
+    "E": 12239,
+    "F": 3885,
+    "G": 616
+   },
+   "types": {
+    "Appartement": 114455,
+    "Maison": 40268,
+    "Immeuble": 5467
+   },
+   "communes_fg": [
+    [
+     "Pau",
+     1624
+    ],
+    [
+     "Biarritz",
+     1091
+    ],
+    [
+     "Bayonne",
+     655
+    ],
+    [
+     "Anglet",
+     457
+    ],
+    [
+     "Saint-Jean-de-Luz",
+     305
+    ],
+    [
+     "Hendaye",
+     251
+    ],
+    [
+     "Billère",
+     217
+    ],
+    [
+     "Orthez",
+     205
+    ],
+    [
+     "Eaux-Bonnes",
+     193
+    ],
+    [
+     "Oloron-Sainte-Marie",
+     192
+    ],
+    [
+     "Salies-de-Béarn",
+     148
+    ],
+    [
+     "Jurançon",
+     141
+    ],
+    [
+     "Boucau",
+     135
+    ],
+    [
+     "Ciboure",
+     122
+    ],
+    [
+     "Bizanos",
+     112
+    ],
+    [
+     "Cambo-les-Bains",
+     96
+    ],
+    [
+     "Hasparren",
+     86
+    ],
+    [
+     "Arudy",
+     77
+    ],
+    [
+     "Bidart",
+     75
+    ],
+    [
+     "Arette",
+     74
+    ]
+   ],
+   "annee": 23063,
+   "annee_prec": 30672
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "total": 52859,
+   "etiquettes": {
+    "A": 602,
+    "B": 2161,
+    "C": 18690,
+    "D": 15707,
+    "E": 8821,
+    "F": 4188,
+    "G": 2690
+   },
+   "passoires": 6878,
+   "climat": {
+    "A": 8875,
+    "B": 13417,
+    "C": 15307,
+    "D": 8198,
+    "E": 4257,
+    "F": 2103,
+    "G": 702
+   },
+   "types": {
+    "Appartement": 31924,
+    "Maison": 19192,
+    "Immeuble": 1743
+   },
+   "communes_fg": [
+    [
+     "Tarbes",
+     932
+    ],
+    [
+     "Lourdes",
+     626
+    ],
+    [
+     "Cauterets",
+     491
+    ],
+    [
+     "Bagnères-de-Bigorre",
+     429
+    ],
+    [
+     "Saint-Lary-Soulan",
+     233
+    ],
+    [
+     "Lannemezan",
+     201
+    ],
+    [
+     "Campan",
+     131
+    ],
+    [
+     "Argelès-Gazost",
+     123
+    ],
+    [
+     "Aureilhan",
+     110
+    ],
+    [
+     "Séméac",
+     91
+    ],
+    [
+     "Vic-en-Bigorre",
+     84
+    ],
+    [
+     "Capvern",
+     77
+    ],
+    [
+     "Aragnouet",
+     72
+    ],
+    [
+     "Arreau",
+     62
+    ],
+    [
+     "Loures-Barousse",
+     62
+    ],
+    [
+     "Maubourguet",
+     50
+    ],
+    [
+     "Barèges",
+     49
+    ],
+    [
+     "Luz-Saint-Sauveur",
+     46
+    ],
+    [
+     "Pierrefitte-Nestalas",
+     45
+    ],
+    [
+     "Barbazan-Debat",
+     44
+    ]
+   ],
+   "annee": 7649,
+   "annee_prec": 8793
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "total": 112474,
+   "etiquettes": {
+    "A": 7034,
+    "B": 16151,
+    "C": 46770,
+    "D": 25914,
+    "E": 11344,
+    "F": 3978,
+    "G": 1283
+   },
+   "passoires": 5261,
+   "climat": {
+    "A": 49155,
+    "B": 29973,
+    "C": 18908,
+    "D": 9085,
+    "E": 3519,
+    "F": 1444,
+    "G": 390
+   },
+   "types": {
+    "Appartement": 65405,
+    "Maison": 43807,
+    "Immeuble": 3262
+   },
+   "communes_fg": [
+    [
+     "Perpignan",
+     973
+    ],
+    [
+     "Font-Romeu-Odeillo-Via",
+     316
+    ],
+    [
+     "Les Angles",
+     158
+    ],
+    [
+     "Vernet-les-Bains",
+     156
+    ],
+    [
+     "Argelès-sur-Mer",
+     132
+    ],
+    [
+     "Bolquère",
+     112
+    ],
+    [
+     "Amélie-les-Bains-Palalda",
+     111
+    ],
+    [
+     "Osséja",
+     107
+    ],
+    [
+     "Canet-en-Roussillon",
+     102
+    ],
+    [
+     "Le Barcarès",
+     102
+    ],
+    [
+     "Saillagouse",
+     95
+    ],
+    [
+     "Prades",
+     94
+    ],
+    [
+     "Bourg-Madame",
+     73
+    ],
+    [
+     "Banyuls-sur-Mer",
+     69
+    ],
+    [
+     "Égat",
+     65
+    ],
+    [
+     "Collioure",
+     59
+    ],
+    [
+     "Prats-de-Mollo-la-Preste",
+     58
+    ],
+    [
+     "Glorianes",
+     54
+    ],
+    [
+     "Ille-sur-Têt",
+     54
+    ],
+    [
+     "Saint-Cyprien",
+     54
+    ]
+   ],
+   "annee": 17838,
+   "annee_prec": 21638
+  },
+  "67": {
+   "nom": "Bas-Rhin",
+   "total": 252497,
+   "etiquettes": {
+    "A": 2836,
+    "B": 14314,
+    "C": 104368,
+    "D": 75000,
+    "E": 34228,
+    "F": 14020,
+    "G": 7731
+   },
+   "passoires": 21751,
+   "climat": {
+    "A": 31903,
+    "B": 47899,
+    "C": 86158,
+    "D": 49806,
+    "E": 22733,
+    "F": 10298,
+    "G": 3700
+   },
+   "types": {
+    "Appartement": 200494,
+    "Maison": 43043,
+    "Immeuble": 8960
+   },
+   "communes_fg": [
+    [
+     "Strasbourg",
+     6801
+    ],
+    [
+     "Schiltigheim",
+     735
+    ],
+    [
+     "Haguenau",
+     695
+    ],
+    [
+     "Illkirch-Graffenstaden",
+     373
+    ],
+    [
+     "Sélestat",
+     369
+    ],
+    [
+     "Saverne",
+     274
+    ],
+    [
+     "Bischheim",
+     254
+    ],
+    [
+     "Lingolsheim",
+     244
+    ],
+    [
+     "Bischwiller",
+     236
+    ],
+    [
+     "Erstein",
+     197
+    ],
+    [
+     "Obernai",
+     161
+    ],
+    [
+     "Wissembourg",
+     156
+    ],
+    [
+     "Niederbronn-les-Bains",
+     153
+    ],
+    [
+     "Val-de-Moder",
+     136
+    ],
+    [
+     "Reichshoffen",
+     135
+    ],
+    [
+     "Brumath",
+     134
+    ],
+    [
+     "Ostwald",
+     130
+    ],
+    [
+     "Molsheim",
+     119
+    ],
+    [
+     "Eckbolsheim",
+     112
+    ],
+    [
+     "Schweighouse-sur-Moder",
+     102
+    ]
+   ],
+   "annee": 38286,
+   "annee_prec": 43894
+  },
+  "68": {
+   "nom": "Haut-Rhin",
+   "total": 146457,
+   "etiquettes": {
+    "A": 2180,
+    "B": 6851,
+    "C": 52190,
+    "D": 45234,
+    "E": 25303,
+    "F": 10282,
+    "G": 4417
+   },
+   "passoires": 14699,
+   "climat": {
+    "A": 16608,
+    "B": 23289,
+    "C": 45287,
+    "D": 32812,
+    "E": 18503,
+    "F": 7783,
+    "G": 2175
+   },
+   "types": {
+    "Appartement": 104994,
+    "Maison": 36271,
+    "Immeuble": 5192
+   },
+   "communes_fg": [
+    [
+     "Mulhouse",
+     2995
+    ],
+    [
+     "Colmar",
+     1022
+    ],
+    [
+     "Saint-Louis",
+     488
+    ],
+    [
+     "Wittenheim",
+     350
+    ],
+    [
+     "Riedisheim",
+     273
+    ],
+    [
+     "Wittelsheim",
+     256
+    ],
+    [
+     "Guebwiller",
+     248
+    ],
+    [
+     "Masevaux-Niederbruck",
+     237
+    ],
+    [
+     "Kingersheim",
+     184
+    ],
+    [
+     "Illzach",
+     176
+    ],
+    [
+     "Rixheim",
+     169
+    ],
+    [
+     "Cernay",
+     166
+    ],
+    [
+     "Thann",
+     157
+    ],
+    [
+     "Soultz-Haut-Rhin",
+     145
+    ],
+    [
+     "Brunstatt-Didenheim",
+     142
+    ],
+    [
+     "Pfastatt",
+     140
+    ],
+    [
+     "Ensisheim",
+     136
+    ],
+    [
+     "Munster",
+     134
+    ],
+    [
+     "Huningue",
+     128
+    ],
+    [
+     "Ribeauvillé",
+     127
+    ]
+   ],
+   "annee": 20973,
+   "annee_prec": 23456
+  },
+  "69": {
+   "nom": "Rhône",
+   "total": 522456,
+   "etiquettes": {
+    "A": 2863,
+    "B": 20286,
+    "C": 224798,
+    "D": 163510,
+    "E": 74907,
+    "F": 23430,
+    "G": 12662
+   },
+   "passoires": 36092,
+   "climat": {
+    "A": 71738,
+    "B": 106339,
+    "C": 192544,
+    "D": 98756,
+    "E": 36602,
+    "F": 12535,
+    "G": 3942
+   },
+   "types": {
+    "Appartement": 452127,
+    "Maison": 58063,
+    "Immeuble": 12266
+   },
+   "communes_fg": [
+    [
+     "Lyon",
+     15157
+    ],
+    [
+     "Villeurbanne",
+     2882
+    ],
+    [
+     "Caluire-et-Cuire",
+     760
+    ],
+    [
+     "Vénissieux",
+     730
+    ],
+    [
+     "Villefranche-sur-Saône",
+     673
+    ],
+    [
+     "Bron",
+     659
+    ],
+    [
+     "Vaulx-en-Velin",
+     516
+    ],
+    [
+     "Oullins-Pierre-Bénite",
+     421
+    ],
+    [
+     "Tassin-la-Demi-Lune",
+     417
+    ],
+    [
+     "Oullins",
+     416
+    ],
+    [
+     "Saint-Priest",
+     392
+    ],
+    [
+     "Sainte-Foy-lès-Lyon",
+     389
+    ],
+    [
+     "Écully",
+     354
+    ],
+    [
+     "Décines-Charpieu",
+     337
+    ],
+    [
+     "Saint-Fons",
+     318
+    ],
+    [
+     "Meyzieu",
+     302
+    ],
+    [
+     "Saint-Genis-Laval",
+     271
+    ],
+    [
+     "Givors",
+     266
+    ],
+    [
+     "Rillieux-la-Pape",
+     260
+    ],
+    [
+     "Tarare",
+     229
+    ]
+   ],
+   "annee": 79513,
+   "annee_prec": 94511
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "total": 36224,
+   "etiquettes": {
+    "A": 482,
+    "B": 1037,
+    "C": 9038,
+    "D": 13518,
+    "E": 6815,
+    "F": 3152,
+    "G": 2182
+   },
+   "passoires": 5334,
+   "climat": {
+    "A": 4135,
+    "B": 6725,
+    "C": 8519,
+    "D": 9304,
+    "E": 4501,
+    "F": 2175,
+    "G": 865
+   },
+   "types": {
+    "Maison": 17701,
+    "Appartement": 17495,
+    "Immeuble": 1028
+   },
+   "communes_fg": [
+    [
+     "Vesoul",
+     373
+    ],
+    [
+     "Lure",
+     268
+    ],
+    [
+     "Luxeuil-les-Bains",
+     209
+    ],
+    [
+     "Héricourt",
+     174
+    ],
+    [
+     "Gray",
+     148
+    ],
+    [
+     "Fougerolles-Saint-Valbert",
+     110
+    ],
+    [
+     "Saint-Loup-sur-Semouse",
+     107
+    ],
+    [
+     "Champagney",
+     73
+    ],
+    [
+     "Jussey",
+     73
+    ],
+    [
+     "Mélisey",
+     72
+    ],
+    [
+     "Ronchamp",
+     68
+    ],
+    [
+     "Plancher-les-Mines",
+     62
+    ],
+    [
+     "Échenoz-la-Méline",
+     62
+    ],
+    [
+     "Servance-Miellin",
+     58
+    ],
+    [
+     "Champlitte",
+     51
+    ],
+    [
+     "Arc-lès-Gray",
+     48
+    ],
+    [
+     "Port-sur-Saône",
+     44
+    ],
+    [
+     "Fresse",
+     37
+    ],
+    [
+     "Saint-Sauveur",
+     34
+    ],
+    [
+     "Froideconche",
+     33
+    ]
+   ],
+   "annee": 6347,
+   "annee_prec": 9790
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "total": 103785,
+   "etiquettes": {
+    "A": 912,
+    "B": 2925,
+    "C": 27882,
+    "D": 35598,
+    "E": 20724,
+    "F": 9921,
+    "G": 5823
+   },
+   "passoires": 15744,
+   "climat": {
+    "A": 9755,
+    "B": 21293,
+    "C": 30784,
+    "D": 20612,
+    "E": 12300,
+    "F": 6688,
+    "G": 2353
+   },
+   "types": {
+    "Appartement": 55063,
+    "Maison": 46647,
+    "Immeuble": 2075
+   },
+   "communes_fg": [
+    [
+     "Chalon-sur-Saône",
+     1354
+    ],
+    [
+     "Le Creusot",
+     820
+    ],
+    [
+     "Mâcon",
+     801
+    ],
+    [
+     "Montceau-les-Mines",
+     628
+    ],
+    [
+     "Paray-le-Monial",
+     295
+    ],
+    [
+     "Autun",
+     289
+    ],
+    [
+     "Gueugnon",
+     287
+    ],
+    [
+     "Digoin",
+     279
+    ],
+    [
+     "Saint-Vallier",
+     260
+    ],
+    [
+     "Louhans",
+     255
+    ],
+    [
+     "Tournus",
+     214
+    ],
+    [
+     "Bourbon-Lancy",
+     212
+    ],
+    [
+     "Chauffailles",
+     167
+    ],
+    [
+     "Marcigny",
+     140
+    ],
+    [
+     "Chagny",
+     131
+    ],
+    [
+     "Saint-Rémy",
+     128
+    ],
+    [
+     "Charnay-lès-Mâcon",
+     127
+    ],
+    [
+     "Châtenoy-le-Royal",
+     114
+    ],
+    [
+     "Montchanin",
+     114
+    ],
+    [
+     "Charolles",
+     108
+    ]
+   ],
+   "annee": 15830,
+   "annee_prec": 18650
+  },
+  "72": {
+   "nom": "Sarthe",
+   "total": 110965,
+   "etiquettes": {
+    "A": 970,
+    "B": 4256,
+    "C": 38415,
+    "D": 39529,
+    "E": 17672,
+    "F": 6733,
+    "G": 3390
+   },
+   "passoires": 10123,
+   "climat": {
+    "A": 19935,
+    "B": 28023,
+    "C": 26120,
+    "D": 21803,
+    "E": 9720,
+    "F": 4102,
+    "G": 1262
+   },
+   "types": {
+    "Maison": 55327,
+    "Appartement": 53405,
+    "Immeuble": 2233
+   },
+   "communes_fg": [
+    [
+     "Le Mans",
+     2576
+    ],
+    [
+     "La Flèche",
+     278
+    ],
+    [
+     "Sablé-sur-Sarthe",
+     238
+    ],
+    [
+     "Montval-sur-Loir",
+     166
+    ],
+    [
+     "La Ferté-Bernard",
+     154
+    ],
+    [
+     "Mamers",
+     153
+    ],
+    [
+     "Le Lude",
+     141
+    ],
+    [
+     "Fresnay-sur-Sarthe",
+     112
+    ],
+    [
+     "Saint-Calais",
+     104
+    ],
+    [
+     "Bonnétable",
+     97
+    ],
+    [
+     "Sillé-le-Guillaume",
+     83
+    ],
+    [
+     "Bouloire",
+     81
+    ],
+    [
+     "Loir en Vallée",
+     75
+    ],
+    [
+     "Mayet",
+     75
+    ],
+    [
+     "Noyen-sur-Sarthe",
+     75
+    ],
+    [
+     "La Chartre-sur-le-Loir",
+     72
+    ],
+    [
+     "Connerré",
+     70
+    ],
+    [
+     "Saint-Cosme-en-Vairais",
+     70
+    ],
+    [
+     "Changé",
+     67
+    ],
+    [
+     "Écommoy",
+     65
+    ]
+   ],
+   "annee": 12307,
+   "annee_prec": 17686
+  },
+  "73": {
+   "nom": "Savoie",
+   "total": 131755,
+   "etiquettes": {
+    "A": 1259,
+    "B": 6062,
+    "C": 39456,
+    "D": 36977,
+    "E": 29827,
+    "F": 10061,
+    "G": 8113
+   },
+   "passoires": 18174,
+   "climat": {
+    "A": 15354,
+    "B": 36529,
+    "C": 46415,
+    "D": 15953,
+    "E": 9041,
+    "F": 4874,
+    "G": 3589
+   },
+   "types": {
+    "Appartement": 103976,
+    "Maison": 23552,
+    "Immeuble": 4227
+   },
+   "communes_fg": [
+    [
+     "Chambéry",
+     1255
+    ],
+    [
+     "Aix-les-Bains",
+     999
+    ],
+    [
+     "Saint-Jean-de-Maurienne",
+     746
+    ],
+    [
+     "La Plagne Tarentaise",
+     596
+    ],
+    [
+     "Albertville",
+     589
+    ],
+    [
+     "Bourg-Saint-Maurice",
+     588
+    ],
+    [
+     "Les Belleville",
+     579
+    ],
+    [
+     "Courchevel",
+     573
+    ],
+    [
+     "Ugine",
+     559
+    ],
+    [
+     "Modane",
+     551
+    ],
+    [
+     "Tignes",
+     533
+    ],
+    [
+     "Saint-Michel-de-Maurienne",
+     409
+    ],
+    [
+     "Les Allues",
+     386
+    ],
+    [
+     "Val-d'Isère",
+     262
+    ],
+    [
+     "Les Avanchers-Valmorel",
+     237
+    ],
+    [
+     "Aime-la-Plagne",
+     234
+    ],
+    [
+     "La Léchère",
+     225
+    ],
+    [
+     "Villarembert",
+     215
+    ],
+    [
+     "Fontcouverte-la-Toussuire",
+     198
+    ],
+    [
+     "Valloire",
+     197
+    ]
+   ],
+   "annee": 17734,
+   "annee_prec": 27005
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "total": 206671,
+   "etiquettes": {
+    "A": 1894,
+    "B": 5227,
+    "C": 68003,
+    "D": 61613,
+    "E": 42398,
+    "F": 15767,
+    "G": 11769
+   },
+   "passoires": 27536,
+   "climat": {
+    "A": 20058,
+    "B": 48904,
+    "C": 71739,
+    "D": 30991,
+    "E": 18646,
+    "F": 9614,
+    "G": 6719
+   },
+   "types": {
+    "Appartement": 162810,
+    "Maison": 36820,
+    "Immeuble": 7041
+   },
+   "communes_fg": [
+    [
+     "Annecy",
+     3498
+    ],
+    [
+     "Thonon-les-Bains",
+     1897
+    ],
+    [
+     "Annemasse",
+     1300
+    ],
+    [
+     "Chamonix-Mont-Blanc",
+     746
+    ],
+    [
+     "Gaillard",
+     721
+    ],
+    [
+     "Megève",
+     661
+    ],
+    [
+     "Cluses",
+     640
+    ],
+    [
+     "Morzine",
+     561
+    ],
+    [
+     "Sallanches",
+     496
+    ],
+    [
+     "Passy",
+     495
+    ],
+    [
+     "La Clusaz",
+     477
+    ],
+    [
+     "Saint-Gervais-les-Bains",
+     465
+    ],
+    [
+     "Évian-les-Bains",
+     437
+    ],
+    [
+     "Bonneville",
+     372
+    ],
+    [
+     "Ambilly",
+     341
+    ],
+    [
+     "Les Gets",
+     317
+    ],
+    [
+     "Châtel",
+     314
+    ],
+    [
+     "La Roche-sur-Foron",
+     293
+    ],
+    [
+     "Faverges-Seythenex",
+     282
+    ],
+    [
+     "Arâches-la-Frasse",
+     268
+    ]
+   ],
+   "annee": 29837,
+   "annee_prec": 39314
+  },
+  "75": {
+   "nom": "Paris",
+   "total": 869129,
+   "etiquettes": {
+    "A": 1069,
+    "B": 10222,
+    "C": 193715,
+    "D": 269309,
+    "E": 235929,
+    "F": 97851,
+    "G": 61034
+   },
+   "passoires": 158885,
+   "climat": {
+    "A": 55772,
+    "B": 169549,
+    "C": 266780,
+    "D": 192954,
+    "E": 125340,
+    "F": 45580,
+    "G": 13154
+   },
+   "types": {
+    "Appartement": 846203,
+    "Immeuble": 18457,
+    "Maison": 4469
+   },
+   "communes_fg": [
+    [
+     "Paris",
+     158798
+    ],
+    [
+     "PARIS",
+     24
+    ],
+    [
+     "Paris 20e Arrondissement",
+     6
+    ],
+    [
+     "Paris 11e Arrondissement",
+     5
+    ],
+    [
+     "Paris 14e Arrondissement",
+     5
+    ],
+    [
+     "Paris 15e Arrondissement",
+     5
+    ],
+    [
+     "Paris 17e Arrondissement",
+     5
+    ],
+    [
+     "Paris 12e Arrondissement",
+     4
+    ],
+    [
+     "Paris 13e Arrondissement",
+     4
+    ],
+    [
+     "Paris 16e Arrondissement",
+     4
+    ],
+    [
+     "Paris 18e Arrondissement",
+     4
+    ],
+    [
+     "Paris 9e Arrondissement",
+     4
+    ],
+    [
+     "Paris 19e Arrondissement",
+     3
+    ],
+    [
+     "Paris 1er Arrondissement",
+     3
+    ],
+    [
+     "Paris 4e Arrondissement",
+     3
+    ],
+    [
+     "Paris 10e Arrondissement",
+     2
+    ],
+    [
+     "Paris 5e Arrondissement",
+     2
+    ],
+    [
+     "Paris 6e Arrondissement",
+     2
+    ],
+    [
+     "Paris 2e Arrondissement",
+     1
+    ],
+    [
+     "Paris 8e Arrondissement",
+     1
+    ]
+   ],
+   "annee": 125763,
+   "annee_prec": 186432
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "total": 354535,
+   "etiquettes": {
+    "A": 3320,
+    "B": 14616,
+    "C": 127091,
+    "D": 115590,
+    "E": 59803,
+    "F": 21475,
+    "G": 12640
+   },
+   "passoires": 34115,
+   "climat": {
+    "A": 44927,
+    "B": 76386,
+    "C": 108874,
+    "D": 70461,
+    "E": 34597,
+    "F": 14233,
+    "G": 5057
+   },
+   "types": {
+    "Appartement": 240335,
+    "Maison": 104174,
+    "Immeuble": 10026
+   },
+   "communes_fg": [
+    [
+     "Le Havre",
+     6583
+    ],
+    [
+     "Rouen",
+     6497
+    ],
+    [
+     "Dieppe",
+     1040
+    ],
+    [
+     "Sotteville-lès-Rouen",
+     959
+    ],
+    [
+     "Elbeuf",
+     618
+    ],
+    [
+     "Fécamp",
+     543
+    ],
+    [
+     "Saint-Étienne-du-Rouvray",
+     531
+    ],
+    [
+     "Le Petit-Quevilly",
+     527
+    ],
+    [
+     "Mont-Saint-Aignan",
+     360
+    ],
+    [
+     "Montivilliers",
+     353
+    ],
+    [
+     "Bolbec",
+     345
+    ],
+    [
+     "Caudebec-lès-Elbeuf",
+     337
+    ],
+    [
+     "Yvetot",
+     315
+    ],
+    [
+     "Le Tréport",
+     313
+    ],
+    [
+     "Gournay-en-Bray",
+     288
+    ],
+    [
+     "Déville-lès-Rouen",
+     286
+    ],
+    [
+     "Lillebonne",
+     272
+    ],
+    [
+     "Bois-Guillaume",
+     262
+    ],
+    [
+     "Le Grand-Quevilly",
+     261
+    ],
+    [
+     "Port-Jérôme-sur-Seine",
+     241
+    ]
+   ],
+   "annee": 36241,
+   "annee_prec": 66122
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "total": 282958,
+   "etiquettes": {
+    "A": 2284,
+    "B": 14247,
+    "C": 109123,
+    "D": 91918,
+    "E": 39622,
+    "F": 15729,
+    "G": 10035
+   },
+   "passoires": 25764,
+   "climat": {
+    "A": 43485,
+    "B": 70871,
+    "C": 89399,
+    "D": 46245,
+    "E": 18907,
+    "F": 10006,
+    "G": 4045
+   },
+   "types": {
+    "Appartement": 189839,
+    "Maison": 85853,
+    "Immeuble": 7266
+   },
+   "communes_fg": [
+    [
+     "Melun",
+     1351
+    ],
+    [
+     "Fontainebleau",
+     1234
+    ],
+    [
+     "Meaux",
+     1037
+    ],
+    [
+     "Chelles",
+     934
+    ],
+    [
+     "Lagny-sur-Marne",
+     569
+    ],
+    [
+     "Villeparisis",
+     523
+    ],
+    [
+     "Montereau-Fault-Yonne",
+     505
+    ],
+    [
+     "Coulommiers",
+     494
+    ],
+    [
+     "Provins",
+     489
+    ],
+    [
+     "Avon",
+     467
+    ],
+    [
+     "La Ferté-sous-Jouarre",
+     434
+    ],
+    [
+     "Moret-Loing-et-Orvanne",
+     425
+    ],
+    [
+     "Mitry-Mory",
+     409
+    ],
+    [
+     "Champagne-sur-Seine",
+     366
+    ],
+    [
+     "Dammarie-les-Lys",
+     331
+    ],
+    [
+     "Nemours",
+     319
+    ],
+    [
+     "Pontault-Combault",
+     310
+    ],
+    [
+     "Saint-Fargeau-Ponthierry",
+     306
+    ],
+    [
+     "Champs-sur-Marne",
+     298
+    ],
+    [
+     "Thorigny-sur-Marne",
+     288
+    ]
+   ],
+   "annee": 38289,
+   "annee_prec": 50891
+  },
+  "78": {
+   "nom": "Yvelines",
+   "total": 347061,
+   "etiquettes": {
+    "A": 2076,
+    "B": 7576,
+    "C": 114528,
+    "D": 125495,
+    "E": 62089,
+    "F": 22761,
+    "G": 12536
+   },
+   "passoires": 35297,
+   "climat": {
+    "A": 30182,
+    "B": 59998,
+    "C": 103947,
+    "D": 88962,
+    "E": 41870,
+    "F": 16381,
+    "G": 5721
+   },
+   "types": {
+    "Appartement": 265477,
+    "Maison": 71228,
+    "Immeuble": 10356
+   },
+   "communes_fg": [
+    [
+     "Versailles",
+     4553
+    ],
+    [
+     "Saint-Germain-en-Laye",
+     2159
+    ],
+    [
+     "Mantes-la-Jolie",
+     1924
+    ],
+    [
+     "Maisons-Laffitte",
+     1274
+    ],
+    [
+     "Sartrouville",
+     1171
+    ],
+    [
+     "Chatou",
+     1057
+    ],
+    [
+     "Houilles",
+     1024
+    ],
+    [
+     "Conflans-Sainte-Honorine",
+     984
+    ],
+    [
+     "Le Vésinet",
+     935
+    ],
+    [
+     "Poissy",
+     771
+    ],
+    [
+     "Viroflay",
+     683
+    ],
+    [
+     "Saint-Cyr-l'École",
+     669
+    ],
+    [
+     "Le Chesnay-Rocquencourt",
+     666
+    ],
+    [
+     "Rambouillet",
+     640
+    ],
+    [
+     "Marly-le-Roi",
+     611
+    ],
+    [
+     "La Celle-Saint-Cloud",
+     438
+    ],
+    [
+     "Mantes-la-Ville",
+     433
+    ],
+    [
+     "Les Mureaux",
+     421
+    ],
+    [
+     "Trappes",
+     416
+    ],
+    [
+     "Limay",
+     390
+    ]
+   ],
+   "annee": 46202,
+   "annee_prec": 66542
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "total": 67770,
+   "etiquettes": {
+    "A": 1080,
+    "B": 2681,
+    "C": 21117,
+    "D": 25928,
+    "E": 10841,
+    "F": 4408,
+    "G": 1715
+   },
+   "passoires": 6123,
+   "climat": {
+    "A": 11962,
+    "B": 21616,
+    "C": 12224,
+    "D": 12471,
+    "E": 5948,
+    "F": 2820,
+    "G": 729
+   },
+   "types": {
+    "Maison": 46925,
+    "Appartement": 19397,
+    "Immeuble": 1448
+   },
+   "communes_fg": [
+    [
+     "Niort",
+     808
+    ],
+    [
+     "Thouars",
+     481
+    ],
+    [
+     "Bressuire",
+     218
+    ],
+    [
+     "Parthenay",
+     186
+    ],
+    [
+     "Melle",
+     127
+    ],
+    [
+     "Saint-Maixent-l'École",
+     120
+    ],
+    [
+     "Airvault",
+     111
+    ],
+    [
+     "Mauléon",
+     110
+    ],
+    [
+     "Moncoutant-sur-Sèvre",
+     91
+    ],
+    [
+     "Nueil-les-Aubiers",
+     74
+    ],
+    [
+     "Chef-Boutonne",
+     72
+    ],
+    [
+     "Plaine-et-Vallées",
+     70
+    ],
+    [
+     "Argentonnay",
+     64
+    ],
+    [
+     "Cerizay",
+     63
+    ],
+    [
+     "Loretz-d'Argenton",
+     63
+    ],
+    [
+     "Celles-sur-Belle",
+     54
+    ],
+    [
+     "Saint-Varent",
+     54
+    ],
+    [
+     "Lezay",
+     53
+    ],
+    [
+     "Mauzé-sur-le-Mignon",
+     51
+    ],
+    [
+     "La Crèche",
+     50
+    ]
+   ],
+   "annee": 10688,
+   "annee_prec": 11705
+  },
+  "80": {
+   "nom": "Somme",
+   "total": 114550,
+   "etiquettes": {
+    "A": 1110,
+    "B": 2877,
+    "C": 36689,
+    "D": 38528,
+    "E": 20008,
+    "F": 8770,
+    "G": 6568
+   },
+   "passoires": 15338,
+   "climat": {
+    "A": 11850,
+    "B": 29065,
+    "C": 32117,
+    "D": 20959,
+    "E": 11508,
+    "F": 5819,
+    "G": 3232
+   },
+   "types": {
+    "Appartement": 58087,
+    "Maison": 54095,
+    "Immeuble": 2368
+   },
+   "communes_fg": [
+    [
+     "Amiens",
+     3504
+    ],
+    [
+     "Abbeville",
+     578
+    ],
+    [
+     "Péronne",
+     378
+    ],
+    [
+     "Albert",
+     303
+    ],
+    [
+     "Mers-les-Bains",
+     287
+    ],
+    [
+     "Ault",
+     233
+    ],
+    [
+     "Cayeux-sur-Mer",
+     228
+    ],
+    [
+     "Roye",
+     189
+    ],
+    [
+     "Montdidier",
+     183
+    ],
+    [
+     "Doullens",
+     175
+    ],
+    [
+     "Fort-Mahon-Plage",
+     167
+    ],
+    [
+     "Le Crotoy",
+     148
+    ],
+    [
+     "Ham",
+     129
+    ],
+    [
+     "Moreuil",
+     126
+    ],
+    [
+     "Corbie",
+     124
+    ],
+    [
+     "Gamaches",
+     121
+    ],
+    [
+     "Longueau",
+     119
+    ],
+    [
+     "Saint-Valery-sur-Somme",
+     116
+    ],
+    [
+     "Quend",
+     113
+    ],
+    [
+     "Friville-Escarbotin",
+     109
+    ]
+   ],
+   "annee": 15157,
+   "annee_prec": 19157
+  },
+  "81": {
+   "nom": "Tarn",
+   "total": 72643,
+   "etiquettes": {
+    "A": 1861,
+    "B": 5361,
+    "C": 24877,
+    "D": 22685,
+    "E": 11123,
+    "F": 4677,
+    "G": 2059
+   },
+   "passoires": 6736,
+   "climat": {
+    "A": 18364,
+    "B": 20963,
+    "C": 12948,
+    "D": 11172,
+    "E": 5653,
+    "F": 2728,
+    "G": 815
+   },
+   "types": {
+    "Maison": 37983,
+    "Appartement": 32938,
+    "Immeuble": 1722
+   },
+   "communes_fg": [
+    [
+     "Albi",
+     1018
+    ],
+    [
+     "Castres",
+     620
+    ],
+    [
+     "Mazamet",
+     269
+    ],
+    [
+     "Graulhet",
+     266
+    ],
+    [
+     "Carmaux",
+     250
+    ],
+    [
+     "Saint-Benoît-de-Carmaux",
+     203
+    ],
+    [
+     "Lacaune",
+     167
+    ],
+    [
+     "Lavaur",
+     152
+    ],
+    [
+     "Gaillac",
+     144
+    ],
+    [
+     "Blaye-les-Mines",
+     100
+    ],
+    [
+     "Labastide-Rouairoux",
+     100
+    ],
+    [
+     "Saint-Juéry",
+     99
+    ],
+    [
+     "Fontrieu",
+     90
+    ],
+    [
+     "Montredon-Labessonnié",
+     80
+    ],
+    [
+     "Brassac",
+     79
+    ],
+    [
+     "Labruguière",
+     63
+    ],
+    [
+     "Aussillon",
+     62
+    ],
+    [
+     "Rabastens",
+     60
+    ],
+    [
+     "Réalmont",
+     57
+    ],
+    [
+     "Lescure-d'Albigeois",
+     48
+    ]
+   ],
+   "annee": 10115,
+   "annee_prec": 14880
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "total": 46161,
+   "etiquettes": {
+    "A": 1893,
+    "B": 3781,
+    "C": 18247,
+    "D": 13222,
+    "E": 5734,
+    "F": 2386,
+    "G": 898
+   },
+   "passoires": 3284,
+   "climat": {
+    "A": 14643,
+    "B": 12936,
+    "C": 8493,
+    "D": 6028,
+    "E": 2682,
+    "F": 1114,
+    "G": 265
+   },
+   "types": {
+    "Maison": 26193,
+    "Appartement": 18886,
+    "Immeuble": 1082
+   },
+   "communes_fg": [
+    [
+     "Montauban",
+     751
+    ],
+    [
+     "Moissac",
+     204
+    ],
+    [
+     "Castelsarrasin",
+     184
+    ],
+    [
+     "Caussade",
+     120
+    ],
+    [
+     "Valence",
+     98
+    ],
+    [
+     "Beaumont-de-Lomagne",
+     75
+    ],
+    [
+     "Caylus",
+     74
+    ],
+    [
+     "Saint-Antonin-Noble-Val",
+     67
+    ],
+    [
+     "Verdun-sur-Garonne",
+     59
+    ],
+    [
+     "Varen",
+     57
+    ],
+    [
+     "Montaigu-de-Quercy",
+     46
+    ],
+    [
+     "Laguépie",
+     42
+    ],
+    [
+     "Lauzerte",
+     42
+    ],
+    [
+     "Montpezat-de-Quercy",
+     36
+    ],
+    [
+     "Nègrepelisse",
+     36
+    ],
+    [
+     "Grisolles",
+     35
+    ],
+    [
+     "Montech",
+     34
+    ],
+    [
+     "Roquecor",
+     33
+    ],
+    [
+     "Albias",
+     32
+    ],
+    [
+     "Septfonds",
+     32
+    ]
+   ],
+   "annee": 7089,
+   "annee_prec": 9209
+  },
+  "83": {
+   "nom": "Var",
+   "total": 269383,
+   "etiquettes": {
+    "A": 13234,
+    "B": 37906,
+    "C": 121595,
+    "D": 63257,
+    "E": 23884,
+    "F": 7521,
+    "G": 1986
+   },
+   "passoires": 9507,
+   "climat": {
+    "A": 115345,
+    "B": 69827,
+    "C": 48195,
+    "D": 23753,
+    "E": 8685,
+    "F": 3001,
+    "G": 577
+   },
+   "types": {
+    "Appartement": 185962,
+    "Maison": 75581,
+    "Immeuble": 7840
+   },
+   "communes_fg": [
+    [
+     "Toulon",
+     1972
+    ],
+    [
+     "La Seyne-sur-Mer",
+     472
+    ],
+    [
+     "Hyères",
+     433
+    ],
+    [
+     "Fréjus",
+     364
+    ],
+    [
+     "Six-Fours-les-Plages",
+     353
+    ],
+    [
+     "Saint-Raphaël",
+     351
+    ],
+    [
+     "Brignoles",
+     213
+    ],
+    [
+     "Draguignan",
+     210
+    ],
+    [
+     "Sainte-Maxime",
+     192
+    ],
+    [
+     "Sanary-sur-Mer",
+     168
+    ],
+    [
+     "Saint-Tropez",
+     157
+    ],
+    [
+     "Roquebrune-sur-Argens",
+     135
+    ],
+    [
+     "Cavalaire-sur-Mer",
+     134
+    ],
+    [
+     "La Valette-du-Var",
+     131
+    ],
+    [
+     "Bormes-les-Mimosas",
+     130
+    ],
+    [
+     "Bandol",
+     125
+    ],
+    [
+     "Ollioules",
+     118
+    ],
+    [
+     "Saint-Cyr-sur-Mer",
+     114
+    ],
+    [
+     "Le Lavandou",
+     107
+    ],
+    [
+     "La Garde",
+     100
+    ]
+   ],
+   "annee": 41011,
+   "annee_prec": 52954
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "total": 121683,
+   "etiquettes": {
+    "A": 3258,
+    "B": 8422,
+    "C": 43895,
+    "D": 35701,
+    "E": 17992,
+    "F": 8177,
+    "G": 4238
+   },
+   "passoires": 12415,
+   "climat": {
+    "A": 32047,
+    "B": 36343,
+    "C": 26508,
+    "D": 14849,
+    "E": 6856,
+    "F": 3787,
+    "G": 1293
+   },
+   "types": {
+    "Appartement": 69525,
+    "Maison": 49588,
+    "Immeuble": 2570
+   },
+   "communes_fg": [
+    [
+     "Avignon",
+     2902
+    ],
+    [
+     "Carpentras",
+     919
+    ],
+    [
+     "Cavaillon",
+     590
+    ],
+    [
+     "Orange",
+     568
+    ],
+    [
+     "Apt",
+     436
+    ],
+    [
+     "Sorgues",
+     327
+    ],
+    [
+     "Pertuis",
+     313
+    ],
+    [
+     "L'Isle-sur-la-Sorgue",
+     310
+    ],
+    [
+     "Valréas",
+     211
+    ],
+    [
+     "Pernes-les-Fontaines",
+     193
+    ],
+    [
+     "Le Pontet",
+     186
+    ],
+    [
+     "Bollène",
+     183
+    ],
+    [
+     "Vaison-la-Romaine",
+     179
+    ],
+    [
+     "Le Thor",
+     154
+    ],
+    [
+     "Monteux",
+     139
+    ],
+    [
+     "Mazan",
+     119
+    ],
+    [
+     "Bédoin",
+     111
+    ],
+    [
+     "Cadenet",
+     106
+    ],
+    [
+     "Sault",
+     102
+    ],
+    [
+     "Malaucène",
+     101
+    ]
+   ],
+   "annee": 19293,
+   "annee_prec": 25725
+  },
+  "85": {
+   "nom": "Vendée",
+   "total": 132863,
+   "etiquettes": {
+    "A": 3835,
+    "B": 5181,
+    "C": 40601,
+    "D": 47834,
+    "E": 21239,
+    "F": 9495,
+    "G": 4678
+   },
+   "passoires": 14173,
+   "climat": {
+    "A": 23571,
+    "B": 48146,
+    "C": 30622,
+    "D": 17400,
+    "E": 7579,
+    "F": 4176,
+    "G": 1369
+   },
+   "types": {
+    "Maison": 90336,
+    "Appartement": 40127,
+    "Immeuble": 2400
+   },
+   "communes_fg": [
+    [
+     "Les Sables-d'Olonne",
+     1096
+    ],
+    [
+     "Saint-Hilaire-de-Riez",
+     921
+    ],
+    [
+     "Saint-Jean-de-Monts",
+     622
+    ],
+    [
+     "La Roche-sur-Yon",
+     617
+    ],
+    [
+     "Montaigu-Vendée",
+     330
+    ],
+    [
+     "Fontenay-le-Comte",
+     325
+    ],
+    [
+     "Bretignolles-sur-Mer",
+     320
+    ],
+    [
+     "Challans",
+     312
+    ],
+    [
+     "L'Île-d'Yeu",
+     296
+    ],
+    [
+     "Noirmoutier-en-l'Île",
+     263
+    ],
+    [
+     "La Tranche-sur-Mer",
+     261
+    ],
+    [
+     "Saint-Gilles-Croix-de-Vie",
+     236
+    ],
+    [
+     "Luçon",
+     213
+    ],
+    [
+     "Talmont-Saint-Hilaire",
+     203
+    ],
+    [
+     "Les Herbiers",
+     185
+    ],
+    [
+     "Jard-sur-Mer",
+     179
+    ],
+    [
+     "L'Aiguillon-la-Presqu'île",
+     165
+    ],
+    [
+     "Notre-Dame-de-Monts",
+     164
+    ],
+    [
+     "Chantonnay",
+     157
+    ],
+    [
+     "La Guérinière",
+     139
+    ]
+   ],
+   "annee": 19839,
+   "annee_prec": 25363
+  },
+  "86": {
+   "nom": "Vienne",
+   "total": 96122,
+   "etiquettes": {
+    "A": 1499,
+    "B": 3816,
+    "C": 34618,
+    "D": 33343,
+    "E": 14183,
+    "F": 6006,
+    "G": 2657
+   },
+   "passoires": 8663,
+   "climat": {
+    "A": 14753,
+    "B": 30216,
+    "C": 24874,
+    "D": 14162,
+    "E": 7240,
+    "F": 3683,
+    "G": 1194
+   },
+   "types": {
+    "Appartement": 47053,
+    "Maison": 46750,
+    "Immeuble": 2319
+   },
+   "communes_fg": [
+    [
+     "Poitiers",
+     1956
+    ],
+    [
+     "Châtellerault",
+     650
+    ],
+    [
+     "Montmorillon",
+     251
+    ],
+    [
+     "Loudun",
+     218
+    ],
+    [
+     "Chauvigny",
+     141
+    ],
+    [
+     "Civray",
+     140
+    ],
+    [
+     "Jaunay-Marigny",
+     116
+    ],
+    [
+     "Valence-en-Poitou",
+     108
+    ],
+    [
+     "Saint-Benoît",
+     93
+    ],
+    [
+     "Buxerolles",
+     84
+    ],
+    [
+     "La Roche-Posay",
+     79
+    ],
+    [
+     "Vivonne",
+     78
+    ],
+    [
+     "Chasseneuil-du-Poitou",
+     73
+    ],
+    [
+     "La Trimouille",
+     73
+    ],
+    [
+     "L'Isle-Jourdain",
+     65
+    ],
+    [
+     "Ligugé",
+     64
+    ],
+    [
+     "Availles-Limouzine",
+     61
+    ],
+    [
+     "Migné-Auxances",
+     60
+    ],
+    [
+     "Charroux",
+     57
+    ],
+    [
+     "Valdivienne",
+     54
+    ]
+   ],
+   "annee": 11988,
+   "annee_prec": 20725
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "total": 96082,
+   "etiquettes": {
+    "A": 1100,
+    "B": 3995,
+    "C": 31579,
+    "D": 33058,
+    "E": 14954,
+    "F": 6918,
+    "G": 4478
+   },
+   "passoires": 11396,
+   "climat": {
+    "A": 15103,
+    "B": 22013,
+    "C": 25956,
+    "D": 17623,
+    "E": 8930,
+    "F": 4486,
+    "G": 1971
+   },
+   "types": {
+    "Appartement": 59635,
+    "Maison": 33458,
+    "Immeuble": 2989
+   },
+   "communes_fg": [
+    [
+     "Limoges",
+     3265
+    ],
+    [
+     "Saint-Junien",
+     290
+    ],
+    [
+     "Eymoutiers",
+     234
+    ],
+    [
+     "Saint-Yrieix-la-Perche",
+     226
+    ],
+    [
+     "Ambazac",
+     155
+    ],
+    [
+     "Saint-Léonard-de-Noblat",
+     155
+    ],
+    [
+     "Bellac",
+     143
+    ],
+    [
+     "Panazol",
+     141
+    ],
+    [
+     "Rochechouart",
+     135
+    ],
+    [
+     "Aixe-sur-Vienne",
+     133
+    ],
+    [
+     "Val-d'Oire-et-Gartempe",
+     133
+    ],
+    [
+     "Isle",
+     125
+    ],
+    [
+     "Peyrat-le-Château",
+     121
+    ],
+    [
+     "Bessines-sur-Gartempe",
+     110
+    ],
+    [
+     "Châteauponsac",
+     104
+    ],
+    [
+     "Bussière-Galant",
+     99
+    ],
+    [
+     "Châteauneuf-la-Forêt",
+     97
+    ],
+    [
+     "Magnac-Laval",
+     97
+    ],
+    [
+     "Oradour-sur-Vayres",
+     96
+    ],
+    [
+     "Couzeix",
+     93
+    ]
+   ],
+   "annee": 12059,
+   "annee_prec": 13007
+  },
+  "88": {
+   "nom": "Vosges",
+   "total": 73018,
+   "etiquettes": {
+    "A": 835,
+    "B": 2136,
+    "C": 23963,
+    "D": 24545,
+    "E": 12153,
+    "F": 5530,
+    "G": 3856
+   },
+   "passoires": 9386,
+   "climat": {
+    "A": 8256,
+    "B": 14985,
+    "C": 21648,
+    "D": 15632,
+    "E": 7163,
+    "F": 3627,
+    "G": 1707
+   },
+   "types": {
+    "Appartement": 43966,
+    "Maison": 26179,
+    "Immeuble": 2873
+   },
+   "communes_fg": [
+    [
+     "Épinal",
+     717
+    ],
+    [
+     "Saint-Dié-des-Vosges",
+     450
+    ],
+    [
+     "Gérardmer",
+     362
+    ],
+    [
+     "Remiremont",
+     298
+    ],
+    [
+     "La Bresse",
+     262
+    ],
+    [
+     "Le Thillot",
+     202
+    ],
+    [
+     "Le Val-d'Ajol",
+     161
+    ],
+    [
+     "Cornimont",
+     159
+    ],
+    [
+     "Rambervillers",
+     159
+    ],
+    [
+     "Plombières-les-Bains",
+     152
+    ],
+    [
+     "La Vôge-les-Bains",
+     136
+    ],
+    [
+     "Raon-l'Étape",
+     131
+    ],
+    [
+     "Thaon-les-Vosges",
+     128
+    ],
+    [
+     "Fraize",
+     126
+    ],
+    [
+     "Neufchâteau",
+     120
+    ],
+    [
+     "Mirecourt",
+     115
+    ],
+    [
+     "Rupt-sur-Moselle",
+     113
+    ],
+    [
+     "Bruyères",
+     112
+    ],
+    [
+     "Golbey",
+     108
+    ],
+    [
+     "Saulxures-sur-Moselotte",
+     106
+    ]
+   ],
+   "annee": 9824,
+   "annee_prec": 11422
+  },
+  "89": {
+   "nom": "Yonne",
+   "total": 67568,
+   "etiquettes": {
+    "A": 391,
+    "B": 1484,
+    "C": 17679,
+    "D": 22482,
+    "E": 13401,
+    "F": 6762,
+    "G": 5369
+   },
+   "passoires": 12131,
+   "climat": {
+    "A": 6700,
+    "B": 16917,
+    "C": 19137,
+    "D": 11609,
+    "E": 6698,
+    "F": 4183,
+    "G": 2324
+   },
+   "types": {
+    "Maison": 33898,
+    "Appartement": 32135,
+    "Immeuble": 1535
+   },
+   "communes_fg": [
+    [
+     "Auxerre",
+     1326
+    ],
+    [
+     "Sens",
+     654
+    ],
+    [
+     "Joigny",
+     417
+    ],
+    [
+     "Migennes",
+     315
+    ],
+    [
+     "Charny Orée de Puisaye",
+     260
+    ],
+    [
+     "Saint-Florentin",
+     252
+    ],
+    [
+     "Avallon",
+     249
+    ],
+    [
+     "Tonnerre",
+     202
+    ],
+    [
+     "Villeneuve-sur-Yonne",
+     201
+    ],
+    [
+     "Toucy",
+     114
+    ],
+    [
+     "Brienon-sur-Armançon",
+     111
+    ],
+    [
+     "Pont-sur-Yonne",
+     102
+    ],
+    [
+     "Saint-Fargeau",
+     99
+    ],
+    [
+     "Vergigny",
+     99
+    ],
+    [
+     "Monéteau",
+     97
+    ],
+    [
+     "Saint-Georges-sur-Baulche",
+     97
+    ],
+    [
+     "Montholon",
+     93
+    ],
+    [
+     "Ancy-le-Franc",
+     88
+    ],
+    [
+     "Villeneuve-la-Guyard",
+     86
+    ],
+    [
+     "Chablis",
+     85
+    ]
+   ],
+   "annee": 10020,
+   "annee_prec": 13631
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "total": 37318,
+   "etiquettes": {
+    "A": 414,
+    "B": 1493,
+    "C": 11587,
+    "D": 12106,
+    "E": 7702,
+    "F": 2634,
+    "G": 1382
+   },
+   "passoires": 4016,
+   "climat": {
+    "A": 3800,
+    "B": 4624,
+    "C": 10199,
+    "D": 9525,
+    "E": 6365,
+    "F": 2115,
+    "G": 690
+   },
+   "types": {
+    "Appartement": 28817,
+    "Maison": 7006,
+    "Immeuble": 1495
+   },
+   "communes_fg": [
+    [
+     "Belfort",
+     1942
+    ],
+    [
+     "Beaucourt",
+     244
+    ],
+    [
+     "Giromagny",
+     177
+    ],
+    [
+     "Delle",
+     131
+    ],
+    [
+     "Valdoie",
+     131
+    ],
+    [
+     "Bavilliers",
+     82
+    ],
+    [
+     "Grandvillars",
+     77
+    ],
+    [
+     "Étueffont",
+     68
+    ],
+    [
+     "Châtenois-les-Forges",
+     60
+    ],
+    [
+     "Essert",
+     56
+    ],
+    [
+     "Danjoutin",
+     53
+    ],
+    [
+     "Cravanche",
+     52
+    ],
+    [
+     "Rougemont-le-Château",
+     52
+    ],
+    [
+     "Lepuix",
+     39
+    ],
+    [
+     "Offemont",
+     37
+    ],
+    [
+     "Évette-Salbert",
+     30
+    ],
+    [
+     "Chaux",
+     29
+    ],
+    [
+     "Joncherey",
+     29
+    ],
+    [
+     "Méziré",
+     27
+    ],
+    [
+     "Pérouse",
+     27
+    ]
+   ],
+   "annee": 8807,
+   "annee_prec": 8711
+  },
+  "91": {
+   "nom": "Essonne",
+   "total": 306024,
+   "etiquettes": {
+    "A": 1517,
+    "B": 13928,
+    "C": 121439,
+    "D": 102516,
+    "E": 42666,
+    "F": 15367,
+    "G": 8591
+   },
+   "passoires": 23958,
+   "climat": {
+    "A": 28143,
+    "B": 62388,
+    "C": 114086,
+    "D": 62685,
+    "E": 24072,
+    "F": 10509,
+    "G": 4141
+   },
+   "types": {
+    "Appartement": 236187,
+    "Maison": 61375,
+    "Immeuble": 8462
+   },
+   "communes_fg": [
+    [
+     "Corbeil-Essonnes",
+     1509
+    ],
+    [
+     "Athis-Mons",
+     984
+    ],
+    [
+     "Savigny-sur-Orge",
+     913
+    ],
+    [
+     "Brunoy",
+     847
+    ],
+    [
+     "Massy",
+     821
+    ],
+    [
+     "Palaiseau",
+     779
+    ],
+    [
+     "Étampes",
+     772
+    ],
+    [
+     "Montgeron",
+     736
+    ],
+    [
+     "Yerres",
+     729
+    ],
+    [
+     "Sainte-Geneviève-des-Bois",
+     722
+    ],
+    [
+     "Draveil",
+     686
+    ],
+    [
+     "Juvisy-sur-Orge",
+     608
+    ],
+    [
+     "Orsay",
+     542
+    ],
+    [
+     "Viry-Châtillon",
+     532
+    ],
+    [
+     "Vigneux-sur-Seine",
+     465
+    ],
+    [
+     "Verrières-le-Buisson",
+     464
+    ],
+    [
+     "Ris-Orangis",
+     422
+    ],
+    [
+     "Morsang-sur-Orge",
+     405
+    ],
+    [
+     "Saint-Michel-sur-Orge",
+     343
+    ],
+    [
+     "Longjumeau",
+     327
+    ]
+   ],
+   "annee": 36633,
+   "annee_prec": 55916
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "total": 506005,
+   "etiquettes": {
+    "A": 1490,
+    "B": 11189,
+    "C": 182525,
+    "D": 149477,
+    "E": 97316,
+    "F": 39901,
+    "G": 24107
+   },
+   "passoires": 64008,
+   "climat": {
+    "A": 43000,
+    "B": 76488,
+    "C": 172092,
+    "D": 109269,
+    "E": 66713,
+    "F": 28167,
+    "G": 10276
+   },
+   "types": {
+    "Appartement": 469102,
+    "Maison": 24448,
+    "Immeuble": 12455
+   },
+   "communes_fg": [
+    [
+     "Boulogne-Billancourt",
+     6439
+    ],
+    [
+     "Asnières-sur-Seine",
+     4820
+    ],
+    [
+     "Neuilly-sur-Seine",
+     4245
+    ],
+    [
+     "Colombes",
+     3807
+    ],
+    [
+     "Levallois-Perret",
+     3696
+    ],
+    [
+     "Courbevoie",
+     3151
+    ],
+    [
+     "Nanterre",
+     2469
+    ],
+    [
+     "Clichy",
+     2454
+    ],
+    [
+     "Suresnes",
+     2248
+    ],
+    [
+     "Montrouge",
+     2240
+    ],
+    [
+     "Issy-les-Moulineaux",
+     2177
+    ],
+    [
+     "Clamart",
+     2172
+    ],
+    [
+     "Rueil-Malmaison",
+     2090
+    ],
+    [
+     "Antony",
+     2049
+    ],
+    [
+     "Meudon",
+     1895
+    ],
+    [
+     "Bois-Colombes",
+     1702
+    ],
+    [
+     "La Garenne-Colombes",
+     1579
+    ],
+    [
+     "Puteaux",
+     1463
+    ],
+    [
+     "Saint-Cloud",
+     1328
+    ],
+    [
+     "Vanves",
+     1328
+    ]
+   ],
+   "annee": 60212,
+   "annee_prec": 119071
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "total": 421339,
+   "etiquettes": {
+    "A": 1119,
+    "B": 16994,
+    "C": 167259,
+    "D": 124423,
+    "E": 72007,
+    "F": 24285,
+    "G": 15252
+   },
+   "passoires": 39537,
+   "climat": {
+    "A": 33714,
+    "B": 68913,
+    "C": 162764,
+    "D": 86420,
+    "E": 45294,
+    "F": 17907,
+    "G": 6327
+   },
+   "types": {
+    "Appartement": 374619,
+    "Maison": 36403,
+    "Immeuble": 10317
+   },
+   "communes_fg": [
+    [
+     "Montreuil",
+     3961
+    ],
+    [
+     "Aubervilliers",
+     2809
+    ],
+    [
+     "Pantin",
+     2267
+    ],
+    [
+     "Saint-Denis",
+     2039
+    ],
+    [
+     "Saint-Ouen-sur-Seine",
+     1919
+    ],
+    [
+     "Drancy",
+     1816
+    ],
+    [
+     "Aulnay-sous-Bois",
+     1581
+    ],
+    [
+     "Épinay-sur-Seine",
+     1496
+    ],
+    [
+     "Noisy-le-Sec",
+     1471
+    ],
+    [
+     "Villemomble",
+     1451
+    ],
+    [
+     "Livry-Gargan",
+     1323
+    ],
+    [
+     "Stains",
+     1102
+    ],
+    [
+     "Les Lilas",
+     1042
+    ],
+    [
+     "Gagny",
+     992
+    ],
+    [
+     "Les Pavillons-sous-Bois",
+     985
+    ],
+    [
+     "Bondy",
+     978
+    ],
+    [
+     "Bagnolet",
+     974
+    ],
+    [
+     "Le Blanc-Mesnil",
+     847
+    ],
+    [
+     "Rosny-sous-Bois",
+     847
+    ],
+    [
+     "Le Raincy",
+     835
+    ]
+   ],
+   "annee": 81751,
+   "annee_prec": 89472
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "total": 410135,
+   "etiquettes": {
+    "A": 1550,
+    "B": 15844,
+    "C": 152279,
+    "D": 125516,
+    "E": 69567,
+    "F": 28843,
+    "G": 16536
+   },
+   "passoires": 45379,
+   "climat": {
+    "A": 39301,
+    "B": 74875,
+    "C": 152073,
+    "D": 78083,
+    "E": 39939,
+    "F": 18674,
+    "G": 7190
+   },
+   "types": {
+    "Appartement": 366253,
+    "Maison": 32868,
+    "Immeuble": 11014
+   },
+   "communes_fg": [
+    [
+     "Saint-Maur-des-Fossés",
+     3733
+    ],
+    [
+     "Vincennes",
+     3439
+    ],
+    [
+     "Maisons-Alfort",
+     3159
+    ],
+    [
+     "Champigny-sur-Marne",
+     3104
+    ],
+    [
+     "Vitry-sur-Seine",
+     2740
+    ],
+    [
+     "Ivry-sur-Seine",
+     2665
+    ],
+    [
+     "Villeneuve-Saint-Georges",
+     2069
+    ],
+    [
+     "Fontenay-sous-Bois",
+     2064
+    ],
+    [
+     "Saint-Mandé",
+     1589
+    ],
+    [
+     "Créteil",
+     1571
+    ],
+    [
+     "Villejuif",
+     1521
+    ],
+    [
+     "Alfortville",
+     1482
+    ],
+    [
+     "Le Perreux-sur-Marne",
+     1450
+    ],
+    [
+     "Charenton-le-Pont",
+     1318
+    ],
+    [
+     "Nogent-sur-Marne",
+     1216
+    ],
+    [
+     "Choisy-le-Roi",
+     1187
+    ],
+    [
+     "Cachan",
+     876
+    ],
+    [
+     "Gentilly",
+     732
+    ],
+    [
+     "Sucy-en-Brie",
+     703
+    ],
+    [
+     "Villeneuve-le-Roi",
+     703
+    ]
+   ],
+   "annee": 49839,
+   "annee_prec": 79637
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "total": 273709,
+   "etiquettes": {
+    "A": 831,
+    "B": 9892,
+    "C": 105910,
+    "D": 89063,
+    "E": 43304,
+    "F": 15000,
+    "G": 9709
+   },
+   "passoires": 24709,
+   "climat": {
+    "A": 23446,
+    "B": 54665,
+    "C": 101814,
+    "D": 54694,
+    "E": 23634,
+    "F": 11084,
+    "G": 4372
+   },
+   "types": {
+    "Appartement": 210939,
+    "Maison": 56435,
+    "Immeuble": 6335
+   },
+   "communes_fg": [
+    [
+     "Argenteuil",
+     2907
+    ],
+    [
+     "Sarcelles",
+     1428
+    ],
+    [
+     "Pontoise",
+     942
+    ],
+    [
+     "Bezons",
+     845
+    ],
+    [
+     "Montmorency",
+     789
+    ],
+    [
+     "Enghien-les-Bains",
+     766
+    ],
+    [
+     "Deuil-la-Barre",
+     716
+    ],
+    [
+     "Cormeilles-en-Parisis",
+     709
+    ],
+    [
+     "Ermont",
+     648
+    ],
+    [
+     "Franconville",
+     629
+    ],
+    [
+     "Sannois",
+     577
+    ],
+    [
+     "Eaubonne",
+     538
+    ],
+    [
+     "Goussainville",
+     504
+    ],
+    [
+     "Garges-lès-Gonesse",
+     499
+    ],
+    [
+     "Taverny",
+     490
+    ],
+    [
+     "SOISY-SOUS-MONTMORENCY",
+     480
+    ],
+    [
+     "Saint-Leu-la-Forêt",
+     440
+    ],
+    [
+     "Villiers-le-Bel",
+     436
+    ],
+    [
+     "Herblay-sur-Seine",
+     427
+    ],
+    [
+     "Soisy-sous-Montmorency",
+     414
+    ]
+   ],
+   "annee": 36508,
+   "annee_prec": 57579
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "total": 647,
+   "etiquettes": {
+    "A": 12,
+    "B": 48,
+    "C": 322,
+    "D": 199,
+    "E": 39,
+    "F": 15,
+    "G": 12
+   },
+   "passoires": 27,
+   "climat": {
+    "A": 151,
+    "B": 135,
+    "C": 216,
+    "D": 123,
+    "E": 13,
+    "F": 7,
+    "G": 2
+   },
+   "types": {
+    "Appartement": 386,
+    "Maison": 257,
+    "Immeuble": 4
+   },
+   "communes_fg": [
+    [
+     "Les Abymes",
+     8
+    ],
+    [
+     "Baie-Mahault",
+     4
+    ],
+    [
+     "Pointe-Noire",
+     4
+    ],
+    [
+     "Sainte-Anne",
+     4
+    ],
+    [
+     "Capesterre-Belle-Eau",
+     2
+    ],
+    [
+     "Pointe-à-Pitre",
+     2
+    ],
+    [
+     "Le Moule",
+     1
+    ],
+    [
+     "Sainte-Rose",
+     1
+    ],
+    [
+     "Trois-Rivières",
+     1
+    ]
+   ],
+   "annee": 5,
+   "annee_prec": 113
+  },
+  "972": {
+   "nom": "Martinique",
+   "total": 7100,
+   "etiquettes": {
+    "A": 55,
+    "B": 611,
+    "C": 4141,
+    "D": 1750,
+    "E": 397,
+    "F": 108,
+    "G": 38
+   },
+   "passoires": 146,
+   "climat": {
+    "A": 711,
+    "B": 1200,
+    "C": 3633,
+    "D": 1205,
+    "E": 269,
+    "F": 70,
+    "G": 12
+   },
+   "types": {
+    "Appartement": 6855,
+    "Maison": 226,
+    "Immeuble": 19
+   },
+   "communes_fg": [
+    [
+     "Sainte-Marie",
+     110
+    ],
+    [
+     "Fort-de-France",
+     16
+    ],
+    [
+     "Le François",
+     5
+    ],
+    [
+     "Saint-Joseph",
+     4
+    ],
+    [
+     "Sainte-Anne",
+     3
+    ],
+    [
+     "Le Robert",
+     2
+    ],
+    [
+     "Le Lamentin",
+     1
+    ],
+    [
+     "Le Lorrain",
+     1
+    ],
+    [
+     "Les Trois-ÃŽlets",
+     1
+    ],
+    [
+     "Sainte-Luce",
+     1
+    ],
+    [
+     "SchÅ lcher",
+     1
+    ],
+    [
+     "Schœlcher",
+     1
+    ]
+   ],
+   "annee": 13,
+   "annee_prec": 108
+  },
+  "973": {
+   "nom": "Guyane",
+   "total": 104,
+   "etiquettes": {
+    "A": 1,
+    "B": 8,
+    "C": 42,
+    "D": 37,
+    "E": 6,
+    "F": 8,
+    "G": 2
+   },
+   "passoires": 10,
+   "climat": {
+    "A": 29,
+    "B": 22,
+    "C": 28,
+    "D": 19,
+    "E": 5,
+    "F": 1,
+    "G": 0
+   },
+   "types": {
+    "Appartement": 88,
+    "Maison": 15,
+    "Immeuble": 1
+   },
+   "communes_fg": [
+    [
+     "Remire-Montjoly",
+     5
+    ],
+    [
+     "Montsinéry-Tonnegrande",
+     2
+    ],
+    [
+     "Cayenne",
+     1
+    ],
+    [
+     "Matoury",
+     1
+    ],
+    [
+     "Saint-Georges",
+     1
+    ]
+   ],
+   "annee": 5,
+   "annee_prec": 25
+  },
+  "974": {
+   "nom": "La Réunion",
+   "total": 916,
+   "etiquettes": {
+    "A": 15,
+    "B": 22,
+    "C": 482,
+    "D": 217,
+    "E": 137,
+    "F": 25,
+    "G": 18
+   },
+   "passoires": 43,
+   "climat": {
+    "A": 109,
+    "B": 224,
+    "C": 436,
+    "D": 64,
+    "E": 66,
+    "F": 11,
+    "G": 6
+   },
+   "types": {
+    "Appartement": 612,
+    "Maison": 293,
+    "Immeuble": 11
+   },
+   "communes_fg": [
+    [
+     "Saint-Paul",
+     14
+    ],
+    [
+     "Saint-Pierre",
+     8
+    ],
+    [
+     "Saint-Denis",
+     7
+    ],
+    [
+     "Le Tampon",
+     3
+    ],
+    [
+     "Saint-Leu",
+     3
+    ],
+    [
+     "Le Port",
+     2
+    ],
+    [
+     "Saint-André",
+     2
+    ],
+    [
+     "Sainte-Marie",
+     2
+    ],
+    [
+     "Les Trois-Bassins",
+     1
+    ],
+    [
+     "Saint-Louis",
+     1
+    ]
+   ],
+   "annee": 23,
+   "annee_prec": 443
+  },
+  "975": {
+   "nom": "Saint-Pierre-et-Miquelon",
+   "total": 2,
+   "etiquettes": {
+    "A": 0,
+    "B": 0,
+    "C": 2,
+    "D": 0,
+    "E": 0,
+    "F": 0,
+    "G": 0
+   },
+   "passoires": 0,
+   "climat": {
+    "A": 2,
+    "B": 0,
+    "C": 0,
+    "D": 0,
+    "E": 0,
+    "F": 0,
+    "G": 0
+   },
+   "types": {
+    "Appartement": 2
+   },
+   "communes_fg": [],
+   "annee": 0,
+   "annee_prec": 0
+  },
+  "976": {
+   "nom": "Mayotte",
+   "total": 38,
+   "etiquettes": {
+    "A": 5,
+    "B": 0,
+    "C": 5,
+    "D": 19,
+    "E": 4,
+    "F": 3,
+    "G": 2
+   },
+   "passoires": 5,
+   "climat": {
+    "A": 6,
+    "B": 5,
+    "C": 5,
+    "D": 16,
+    "E": 5,
+    "F": 1,
+    "G": 0
+   },
+   "types": {
+    "Appartement": 20,
+    "Maison": 16,
+    "Immeuble": 2
+   },
+   "communes_fg": [
+    [
+     "Ouangani",
+     2
+    ],
+    [
+     "Tsingoni",
+     2
+    ],
+    [
+     "Pamandzi",
+     1
+    ]
+   ],
+   "annee": 2,
+   "annee_prec": 3
+  },
+  "978": {
+   "nom": "Saint-Martin",
+   "total": 4,
+   "etiquettes": {
+    "A": 0,
+    "B": 2,
+    "C": 2,
+    "D": 0,
+    "E": 0,
+    "F": 0,
+    "G": 0
+   },
+   "passoires": 0,
+   "climat": {
+    "A": 3,
+    "B": 1,
+    "C": 0,
+    "D": 0,
+    "E": 0,
+    "F": 0,
+    "G": 0
+   },
+   "types": {
+    "Appartement": 2,
+    "Maison": 2
+   },
+   "communes_fg": [],
+   "annee": 0,
+   "annee_prec": 1
+  },
+  "988": {
+   "nom": "Nouvelle-Calédonie",
+   "total": 22,
+   "etiquettes": {
+    "A": 0,
+    "B": 1,
+    "C": 7,
+    "D": 8,
+    "E": 3,
+    "F": 2,
+    "G": 1
+   },
+   "passoires": 3,
+   "climat": {
+    "A": 5,
+    "B": 9,
+    "C": 5,
+    "D": 1,
+    "E": 1,
+    "F": 1,
+    "G": 0
+   },
+   "types": {
+    "Appartement": 17,
+    "Maison": 4,
+    "Immeuble": 1
+   },
+   "communes_fg": [
+    [
+     "Nouméa",
+     3
+    ]
+   ],
+   "annee": 6,
+   "annee_prec": 3
+  }
+ }
+}
