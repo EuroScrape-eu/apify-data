@@ -1,0 +1,7571 @@
+{
+ "countedOn": "2026-11-28",
+ "source": "Atout France, liste des hébergements touristiques classés (data.gouv.fr, ressource 3ce290bf-07ec-4d63-b12b-d0496193a535), Licence Ouverte 2.0",
+ "note": "Classements en cours de validité le jour du relevé, par département du code postal ; agrégats seulement. Les hébergements non classés ne figurent pas dans la liste officielle.",
+ "lignes": 21380,
+ "inconnus": 2,
+ "total": 21378,
+ "types": {
+  "Hôtels de tourisme": 13266,
+  "Campings": 5687,
+  "Résidences de tourisme": 1600,
+  "Villages de vacances": 535,
+  "Parcs résidentiels de loisirs": 169,
+  "Auberges collectives": 121
+ },
+ "etoiles": {
+  "5": 921,
+  "4": 4676,
+  "3": 10106,
+  "2": 4552,
+  "1": 971,
+  "autre": 152
+ },
+ "hotels_etoiles": {
+  "5": 547,
+  "4": 2756,
+  "3": 6465,
+  "2": 3044,
+  "1": 454,
+  "autre": 0
+ },
+ "capacite": 4451422,
+ "chambres": 611473,
+ "emplacements": 760030,
+ "annee": 2383,
+ "annee_prec": 2085,
+ "hotels": 13266,
+ "campings": 5687,
+ "hotels_4_5": 3303,
+ "departements": {
+  "01": {
+   "nom": "Ain",
+   "total": 148,
+   "types": {
+    "Hôtels de tourisme": 88,
+    "Campings": 45,
+    "Résidences de tourisme": 11,
+    "Parcs résidentiels de loisirs": 4
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 23,
+    "3": 81,
+    "2": 34,
+    "1": 8,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 10,
+    "3": 46,
+    "2": 25,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 28264,
+   "chambres": 3321,
+   "emplacements": 5175,
+   "annee": 11,
+   "annee_prec": 20,
+   "hotels": 88,
+   "campings": 45,
+   "hotels_4_5": 12,
+   "communes": [
+    [
+     "Bourg-en-Bresse",
+     12
+    ],
+    [
+     "Divonne-les-Bains",
+     7
+    ],
+    [
+     "Ferney-Voltaire",
+     6
+    ],
+    [
+     "Gex",
+     5
+    ],
+    [
+     "Châtillon-sur-Chalaronne",
+     5
+    ],
+    [
+     "Plateau d'Hauteville",
+     4
+    ],
+    [
+     "Vonnas",
+     4
+    ],
+    [
+     "Poncin",
+     3
+    ],
+    [
+     "Crozet",
+     3
+    ],
+    [
+     "Saint-Genis-Pouilly",
+     3
+    ]
+   ]
+  },
+  "02": {
+   "nom": "Aisne",
+   "total": 55,
+   "types": {
+    "Hôtels de tourisme": 36,
+    "Campings": 18,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 7,
+    "3": 29,
+    "2": 14,
+    "1": 3,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 5,
+    "3": 21,
+    "2": 7,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 12599,
+   "chambres": 1361,
+   "emplacements": 1825,
+   "annee": 2,
+   "annee_prec": 3,
+   "hotels": 36,
+   "campings": 18,
+   "hotels_4_5": 6,
+   "communes": [
+    [
+     "Saint-Quentin",
+     9
+    ],
+    [
+     "Laon",
+     6
+    ],
+    [
+     "Soissons",
+     4
+    ],
+    [
+     "Essômes-sur-Marne",
+     3
+    ],
+    [
+     "Le Nouvion-en-Thiérache",
+     2
+    ],
+    [
+     "Fère-en-Tardenois",
+     2
+    ],
+    [
+     "Chamouille",
+     2
+    ],
+    [
+     "Vervins",
+     2
+    ]
+   ]
+  },
+  "03": {
+   "nom": "Allier",
+   "total": 90,
+   "types": {
+    "Hôtels de tourisme": 63,
+    "Campings": 22,
+    "Résidences de tourisme": 3,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 11,
+    "3": 48,
+    "2": 21,
+    "1": 8,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 6,
+    "3": 36,
+    "2": 18,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 10354,
+   "chambres": 2421,
+   "emplacements": 1361,
+   "annee": 9,
+   "annee_prec": 8,
+   "hotels": 63,
+   "campings": 22,
+   "hotels_4_5": 8,
+   "communes": [
+    [
+     "Vichy",
+     22
+    ],
+    [
+     "Bellerive-sur-Allier",
+     7
+    ],
+    [
+     "Moulins",
+     6
+    ],
+    [
+     "Saint-Victor",
+     5
+    ],
+    [
+     "Montluçon",
+     5
+    ],
+    [
+     "Dompierre-sur-Besbre",
+     4
+    ],
+    [
+     "Néris-les-Bains",
+     4
+    ],
+    [
+     "Avermes",
+     3
+    ],
+    [
+     "Montmarault",
+     3
+    ],
+    [
+     "Saint-Yorre",
+     2
+    ]
+   ]
+  },
+  "04": {
+   "nom": "Alpes-de-Haute-Provence",
+   "total": 206,
+   "types": {
+    "Hôtels de tourisme": 98,
+    "Campings": 89,
+    "Résidences de tourisme": 11,
+    "Villages de vacances": 8
+   },
+   "etoiles": {
+    "5": 9,
+    "4": 34,
+    "3": 98,
+    "2": 57,
+    "1": 7,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 13,
+    "3": 46,
+    "2": 37,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 42253,
+   "chambres": 2564,
+   "emplacements": 10415,
+   "annee": 30,
+   "annee_prec": 17,
+   "hotels": 98,
+   "campings": 89,
+   "hotels_4_5": 15,
+   "communes": [
+    [
+     "Gréoux-les-Bains",
+     18
+    ],
+    [
+     "Castellane",
+     16
+    ],
+    [
+     "Moustiers-Sainte-Marie",
+     15
+    ],
+    [
+     "Manosque",
+     11
+    ],
+    [
+     "Uvernet-Fours",
+     9
+    ],
+    [
+     "Digne-les-Bains",
+     9
+    ],
+    [
+     "Barcelonnette",
+     7
+    ],
+    [
+     "Sisteron",
+     6
+    ],
+    [
+     "Esparron-de-Verdon",
+     5
+    ],
+    [
+     "Enchastrayes",
+     5
+    ]
+   ]
+  },
+  "05": {
+   "nom": "Hautes-Alpes",
+   "total": 255,
+   "types": {
+    "Hôtels de tourisme": 112,
+    "Campings": 92,
+    "Résidences de tourisme": 27,
+    "Villages de vacances": 23,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 43,
+    "3": 113,
+    "2": 78,
+    "1": 18,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 13,
+    "3": 43,
+    "2": 51,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 57453,
+   "chambres": 2817,
+   "emplacements": 9369,
+   "annee": 33,
+   "annee_prec": 32,
+   "hotels": 112,
+   "campings": 92,
+   "hotels_4_5": 13,
+   "communes": [
+    [
+     "Briançon",
+     14
+    ],
+    [
+     "Gap",
+     12
+    ],
+    [
+     "Vars",
+     12
+    ],
+    [
+     "Embrun",
+     10
+    ],
+    [
+     "Le Monêtier-les-Bains",
+     9
+    ],
+    [
+     "Savines-le-Lac",
+     9
+    ],
+    [
+     "Chorges",
+     8
+    ],
+    [
+     "Orcières",
+     8
+    ],
+    [
+     "La Salle-les-Alpes",
+     7
+    ],
+    [
+     "Montgenèvre",
+     7
+    ]
+   ]
+  },
+  "06": {
+   "nom": "Alpes-Maritimes",
+   "total": 615,
+   "types": {
+    "Hôtels de tourisme": 496,
+    "Résidences de tourisme": 59,
+    "Campings": 46,
+    "Villages de vacances": 10,
+    "Auberges collectives": 4
+   },
+   "etoiles": {
+    "5": 36,
+    "4": 201,
+    "3": 266,
+    "2": 89,
+    "1": 18,
+    "autre": 5
+   },
+   "hotels_etoiles": {
+    "5": 35,
+    "4": 160,
+    "3": 214,
+    "2": 76,
+    "1": 11,
+    "autre": 0
+   },
+   "capacite": 89744,
+   "chambres": 26196,
+   "emplacements": 4166,
+   "annee": 88,
+   "annee_prec": 46,
+   "hotels": 496,
+   "campings": 46,
+   "hotels_4_5": 195,
+   "communes": [
+    [
+     "Nice",
+     157
+    ],
+    [
+     "Cannes",
+     101
+    ],
+    [
+     "Antibes",
+     46
+    ],
+    [
+     "Menton",
+     28
+    ],
+    [
+     "Juan les Pins",
+     16
+    ],
+    [
+     "Mandelieu-la-Napoule",
+     16
+    ],
+    [
+     "Cagnes-sur-Mer",
+     15
+    ],
+    [
+     "Villeneuve-Loubet",
+     14
+    ],
+    [
+     "Vence",
+     12
+    ],
+    [
+     "Mougins",
+     11
+    ]
+   ]
+  },
+  "07": {
+   "nom": "Ardèche",
+   "total": 320,
+   "types": {
+    "Campings": 218,
+    "Hôtels de tourisme": 80,
+    "Résidences de tourisme": 9,
+    "Villages de vacances": 7,
+    "Parcs résidentiels de loisirs": 5,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 20,
+    "4": 59,
+    "3": 165,
+    "2": 60,
+    "1": 15,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 8,
+    "3": 46,
+    "2": 24,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 76540,
+   "chambres": 1882,
+   "emplacements": 21010,
+   "annee": 53,
+   "annee_prec": 30,
+   "hotels": 80,
+   "campings": 218,
+   "hotels_4_5": 8,
+   "communes": [
+    [
+     "Vallon-Pont-d'Arc",
+     20
+    ],
+    [
+     "Rosières",
+     10
+    ],
+    [
+     "Ruoms",
+     10
+    ],
+    [
+     "Salavas",
+     10
+    ],
+    [
+     "Tournon-sur-Rhône",
+     10
+    ],
+    [
+     "Berrias-et-Casteljau",
+     9
+    ],
+    [
+     "Saint-Martin-d'Ardèche",
+     8
+    ],
+    [
+     "Sampzon",
+     7
+    ],
+    [
+     "Vals-les-Bains",
+     7
+    ],
+    [
+     "Lagorce",
+     6
+    ]
+   ]
+  },
+  "08": {
+   "nom": "Ardennes",
+   "total": 39,
+   "types": {
+    "Hôtels de tourisme": 26,
+    "Campings": 13
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 21,
+    "2": 10,
+    "1": 1,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 3,
+    "3": 17,
+    "2": 6,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 5085,
+   "chambres": 716,
+   "emplacements": 1217,
+   "annee": 3,
+   "annee_prec": 6,
+   "hotels": 26,
+   "campings": 13,
+   "hotels_4_5": 3,
+   "communes": [
+    [
+     "Charleville-Mézières",
+     7
+    ],
+    [
+     "Givet",
+     4
+    ],
+    [
+     "Sedan",
+     4
+    ],
+    [
+     "Signy-l'Abbaye",
+     2
+    ],
+    [
+     "Signy-le-Petit",
+     2
+    ],
+    [
+     "Remilly-Aillicourt",
+     2
+    ],
+    [
+     "Monthermé",
+     2
+    ]
+   ]
+  },
+  "09": {
+   "nom": "Ariège",
+   "total": 92,
+   "types": {
+    "Campings": 44,
+    "Hôtels de tourisme": 33,
+    "Résidences de tourisme": 9,
+    "Parcs résidentiels de loisirs": 3,
+    "Villages de vacances": 3
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 13,
+    "3": 49,
+    "2": 28,
+    "1": 1,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 14,
+    "2": 18,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 15597,
+   "chambres": 658,
+   "emplacements": 3832,
+   "annee": 15,
+   "annee_prec": 7,
+   "hotels": 33,
+   "campings": 44,
+   "hotels_4_5": 1,
+   "communes": [
+    [
+     "Ax-les-Thermes",
+     13
+    ],
+    [
+     "Foix",
+     6
+    ],
+    [
+     "Tarascon-sur-Ariège",
+     5
+    ],
+    [
+     "La Bastide-de-Sérou",
+     4
+    ],
+    [
+     "Mirepoix",
+     4
+    ],
+    [
+     "Pamiers",
+     4
+    ],
+    [
+     "Mazères",
+     3
+    ],
+    [
+     "Saint-Girons",
+     3
+    ],
+    [
+     "Oust",
+     3
+    ],
+    [
+     "Seix",
+     2
+    ]
+   ]
+  },
+  "10": {
+   "nom": "Aube",
+   "total": 67,
+   "types": {
+    "Hôtels de tourisme": 56,
+    "Campings": 9,
+    "Parcs résidentiels de loisirs": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 13,
+    "3": 31,
+    "2": 19,
+    "1": 1,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 10,
+    "3": 27,
+    "2": 16,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 8247,
+   "chambres": 2182,
+   "emplacements": 975,
+   "annee": 8,
+   "annee_prec": 9,
+   "hotels": 56,
+   "campings": 9,
+   "hotels_4_5": 13,
+   "communes": [
+    [
+     "Troyes",
+     18
+    ],
+    [
+     "Mesnil-Saint-Père",
+     5
+    ],
+    [
+     "Dolancourt",
+     3
+    ],
+    [
+     "Saint-André-les-Vergers",
+     2
+    ],
+    [
+     "Romilly-sur-Seine",
+     2
+    ],
+    [
+     "Dienville",
+     2
+    ],
+    [
+     "Les Riceys",
+     2
+    ],
+    [
+     "La Chapelle-Saint-Luc",
+     2
+    ],
+    [
+     "Nogent-sur-Seine",
+     2
+    ],
+    [
+     "Barberey-Saint-Sulpice",
+     2
+    ]
+   ]
+  },
+  "11": {
+   "nom": "Aude",
+   "total": 190,
+   "types": {
+    "Hôtels de tourisme": 101,
+    "Campings": 66,
+    "Résidences de tourisme": 13,
+    "Villages de vacances": 7,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 9,
+    "4": 36,
+    "3": 94,
+    "2": 41,
+    "1": 7,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 6,
+    "4": 16,
+    "3": 46,
+    "2": 28,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 43461,
+   "chambres": 3470,
+   "emplacements": 9527,
+   "annee": 19,
+   "annee_prec": 17,
+   "hotels": 101,
+   "campings": 66,
+   "hotels_4_5": 22,
+   "communes": [
+    [
+     "Carcassonne",
+     36
+    ],
+    [
+     "Narbonne",
+     32
+    ],
+    [
+     "Leucate",
+     12
+    ],
+    [
+     "Gruissan",
+     12
+    ],
+    [
+     "Castelnaudary",
+     8
+    ],
+    [
+     "Port-la-Nouvelle",
+     7
+    ],
+    [
+     "Fleury",
+     4
+    ],
+    [
+     "Sigean",
+     4
+    ],
+    [
+     "Lézignan-Corbières",
+     4
+    ],
+    [
+     "Montferrand",
+     2
+    ]
+   ]
+  },
+  "12": {
+   "nom": "Aveyron",
+   "total": 203,
+   "types": {
+    "Hôtels de tourisme": 97,
+    "Campings": 82,
+    "Villages de vacances": 10,
+    "Parcs résidentiels de loisirs": 7,
+    "Résidences de tourisme": 5,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 30,
+    "3": 107,
+    "2": 51,
+    "1": 9,
+    "autre": 4
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 11,
+    "3": 48,
+    "2": 35,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 31383,
+   "chambres": 2425,
+   "emplacements": 7329,
+   "annee": 18,
+   "annee_prec": 23,
+   "hotels": 97,
+   "campings": 82,
+   "hotels_4_5": 11,
+   "communes": [
+    [
+     "Millau",
+     21
+    ],
+    [
+     "Rodez",
+     13
+    ],
+    [
+     "Mostuéjouls",
+     8
+    ],
+    [
+     "Salles-Curan",
+     7
+    ],
+    [
+     "Laguiole",
+     5
+    ],
+    [
+     "Nant",
+     5
+    ],
+    [
+     "Najac",
+     5
+    ],
+    [
+     "Conques",
+     5
+    ],
+    [
+     "Entraygues-sur-Truyère",
+     5
+    ],
+    [
+     "Rivière-sur-Tarn",
+     4
+    ]
+   ]
+  },
+  "13": {
+   "nom": "Bouches-du-Rhône",
+   "total": 516,
+   "types": {
+    "Hôtels de tourisme": 397,
+    "Campings": 60,
+    "Résidences de tourisme": 48,
+    "Villages de vacances": 5,
+    "Auberges collectives": 3,
+    "Parcs résidentiels de loisirs": 3
+   },
+   "etoiles": {
+    "5": 26,
+    "4": 108,
+    "3": 272,
+    "2": 90,
+    "1": 17,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 25,
+    "4": 84,
+    "3": 198,
+    "2": 78,
+    "1": 12,
+    "autre": 0
+   },
+   "capacite": 89935,
+   "chambres": 20105,
+   "emplacements": 8940,
+   "annee": 56,
+   "annee_prec": 46,
+   "hotels": 397,
+   "campings": 60,
+   "hotels_4_5": 109,
+   "communes": [
+    [
+     "Marseille",
+     114
+    ],
+    [
+     "Aix-en-Provence",
+     53
+    ],
+    [
+     "Arles",
+     38
+    ],
+    [
+     "Saintes-Maries-de-la-Mer",
+     37
+    ],
+    [
+     "Martigues",
+     21
+    ],
+    [
+     "Saint-Rémy-de-Provence",
+     19
+    ],
+    [
+     "Salon-de-Provence",
+     17
+    ],
+    [
+     "Cassis",
+     16
+    ],
+    [
+     "La Ciotat",
+     14
+    ],
+    [
+     "Vitrolles",
+     12
+    ]
+   ]
+  },
+  "14": {
+   "nom": "Calvados",
+   "total": 332,
+   "types": {
+    "Hôtels de tourisme": 221,
+    "Campings": 76,
+    "Résidences de tourisme": 24,
+    "Villages de vacances": 5,
+    "Parcs résidentiels de loisirs": 4,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 22,
+    "4": 72,
+    "3": 144,
+    "2": 75,
+    "1": 15,
+    "autre": 4
+   },
+   "hotels_etoiles": {
+    "5": 12,
+    "4": 45,
+    "3": 103,
+    "2": 53,
+    "1": 8,
+    "autre": 0
+   },
+   "capacite": 73656,
+   "chambres": 9662,
+   "emplacements": 12883,
+   "annee": 40,
+   "annee_prec": 34,
+   "hotels": 221,
+   "campings": 76,
+   "hotels_4_5": 57,
+   "communes": [
+    [
+     "Caen",
+     29
+    ],
+    [
+     "Honfleur",
+     23
+    ],
+    [
+     "Bayeux",
+     17
+    ],
+    [
+     "Deauville",
+     17
+    ],
+    [
+     "Trouville-sur-Mer",
+     14
+    ],
+    [
+     "Cabourg",
+     14
+    ],
+    [
+     "Lisieux",
+     11
+    ],
+    [
+     "Ouistreham",
+     10
+    ],
+    [
+     "Merville-Franceville-Plage",
+     10
+    ],
+    [
+     "Houlgate",
+     7
+    ]
+   ]
+  },
+  "15": {
+   "nom": "Cantal",
+   "total": 112,
+   "types": {
+    "Hôtels de tourisme": 63,
+    "Campings": 38,
+    "Villages de vacances": 7,
+    "Parcs résidentiels de loisirs": 2,
+    "Auberges collectives": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 11,
+    "3": 64,
+    "2": 34,
+    "1": 2,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 4,
+    "3": 35,
+    "2": 24,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 13726,
+   "chambres": 1431,
+   "emplacements": 2648,
+   "annee": 11,
+   "annee_prec": 7,
+   "hotels": 63,
+   "campings": 38,
+   "hotels_4_5": 4,
+   "communes": [
+    [
+     "Aurillac",
+     9
+    ],
+    [
+     "Vic-sur-Cère",
+     5
+    ],
+    [
+     "Chaudes-Aigues",
+     4
+    ],
+    [
+     "Saint-Flour",
+     4
+    ],
+    [
+     "Saint-Jacques-des-Blats",
+     4
+    ],
+    [
+     "Mauriac",
+     3
+    ],
+    [
+     "Champs-sur-Tarentaine-Marchal",
+     3
+    ],
+    [
+     "Neuvéglise",
+     3
+    ],
+    [
+     "Thiézac",
+     3
+    ],
+    [
+     "Saint-Martin-Valmeroux",
+     3
+    ]
+   ]
+  },
+  "16": {
+   "nom": "Charente",
+   "total": 63,
+   "types": {
+    "Hôtels de tourisme": 44,
+    "Campings": 16,
+    "Auberges collectives": 1,
+    "Résidences de tourisme": 1,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 8,
+    "3": 29,
+    "2": 20,
+    "1": 2,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 5,
+    "3": 20,
+    "2": 14,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 8243,
+   "chambres": 1674,
+   "emplacements": 1278,
+   "annee": 13,
+   "annee_prec": 6,
+   "hotels": 44,
+   "campings": 16,
+   "hotels_4_5": 8,
+   "communes": [
+    [
+     "Angoulême",
+     12
+    ],
+    [
+     "Cognac",
+     11
+    ],
+    [
+     "Champniers",
+     5
+    ],
+    [
+     "Châteaubernard",
+     4
+    ],
+    [
+     "Bourg-Charente",
+     2
+    ],
+    [
+     "Jarnac",
+     2
+    ],
+    [
+     "Confolens",
+     2
+    ],
+    [
+     "Manot",
+     2
+    ],
+    [
+     "Saint-Yrieix-sur-Charente",
+     2
+    ],
+    [
+     "Roullet-Saint-Estèphe",
+     2
+    ]
+   ]
+  },
+  "17": {
+   "nom": "Charente-Maritime",
+   "total": 525,
+   "types": {
+    "Campings": 255,
+    "Hôtels de tourisme": 213,
+    "Résidences de tourisme": 31,
+    "Villages de vacances": 21,
+    "Parcs résidentiels de loisirs": 3,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 28,
+    "4": 111,
+    "3": 224,
+    "2": 127,
+    "1": 32,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 5,
+    "4": 27,
+    "3": 103,
+    "2": 66,
+    "1": 12,
+    "autre": 0
+   },
+   "capacite": 167355,
+   "chambres": 7038,
+   "emplacements": 42370,
+   "annee": 58,
+   "annee_prec": 47,
+   "hotels": 213,
+   "campings": 255,
+   "hotels_4_5": 32,
+   "communes": [
+    [
+     "La Rochelle",
+     48
+    ],
+    [
+     "Les Mathes",
+     28
+    ],
+    [
+     "Royan",
+     26
+    ],
+    [
+     "Saint-Georges-d'Oléron",
+     26
+    ],
+    [
+     "Saint-Pierre-d'Oléron",
+     23
+    ],
+    [
+     "Saint-Palais-sur-Mer",
+     20
+    ],
+    [
+     "Saint-Georges-de-Didonne",
+     18
+    ],
+    [
+     "Le Bois-Plage-en-Ré",
+     17
+    ],
+    [
+     "La Flotte",
+     15
+    ],
+    [
+     "Saint-Trojan-les-Bains",
+     14
+    ]
+   ]
+  },
+  "18": {
+   "nom": "Cher",
+   "total": 65,
+   "types": {
+    "Hôtels de tourisme": 47,
+    "Campings": 15,
+    "Villages de vacances": 1,
+    "Parcs résidentiels de loisirs": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 7,
+    "3": 32,
+    "2": 22,
+    "1": 3,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 6,
+    "3": 24,
+    "2": 13,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 7483,
+   "chambres": 1878,
+   "emplacements": 1015,
+   "annee": 13,
+   "annee_prec": 6,
+   "hotels": 47,
+   "campings": 15,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Bourges",
+     19
+    ],
+    [
+     "Vierzon",
+     9
+    ],
+    [
+     "Saint-Amand-Montrond",
+     5
+    ],
+    [
+     "Saint-Doulchard",
+     3
+    ],
+    [
+     "Aubigny-sur-Nère",
+     3
+    ],
+    [
+     "Le Subdray",
+     3
+    ],
+    [
+     "Sancerre",
+     3
+    ],
+    [
+     "Bannay",
+     2
+    ],
+    [
+     "Saint-Satur",
+     2
+    ],
+    [
+     "Mehun-sur-Yèvre",
+     2
+    ]
+   ]
+  },
+  "19": {
+   "nom": "Corrèze",
+   "total": 129,
+   "types": {
+    "Hôtels de tourisme": 61,
+    "Campings": 57,
+    "Villages de vacances": 6,
+    "Résidences de tourisme": 3,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 16,
+    "3": 75,
+    "2": 30,
+    "1": 6,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 37,
+    "2": 16,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 20389,
+   "chambres": 1667,
+   "emplacements": 4441,
+   "annee": 9,
+   "annee_prec": 15,
+   "hotels": 61,
+   "campings": 57,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Brive-la-Gaillarde",
+     18
+    ],
+    [
+     "Monceaux-sur-Dordogne",
+     5
+    ],
+    [
+     "Neuvic",
+     5
+    ],
+    [
+     "Beaulieu-sur-Dordogne",
+     5
+    ],
+    [
+     "Bort-les-Orgues",
+     4
+    ],
+    [
+     "Chamberet",
+     3
+    ],
+    [
+     "Corrèze",
+     3
+    ],
+    [
+     "Collonges-la-Rouge",
+     3
+    ],
+    [
+     "Liginiac",
+     2
+    ],
+    [
+     "Treignac",
+     2
+    ]
+   ]
+  },
+  "21": {
+   "nom": "Côte-d'Or",
+   "total": 204,
+   "types": {
+    "Hôtels de tourisme": 173,
+    "Campings": 21,
+    "Résidences de tourisme": 8,
+    "Auberges collectives": 1,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 12,
+    "4": 45,
+    "3": 101,
+    "2": 36,
+    "1": 9,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 12,
+    "4": 41,
+    "3": 79,
+    "2": 34,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 25840,
+   "chambres": 7480,
+   "emplacements": 1871,
+   "annee": 17,
+   "annee_prec": 28,
+   "hotels": 173,
+   "campings": 21,
+   "hotels_4_5": 53,
+   "communes": [
+    [
+     "Dijon",
+     46
+    ],
+    [
+     "Beaune",
+     41
+    ],
+    [
+     "Marsannay-la-Côte",
+     7
+    ],
+    [
+     "Nuits-Saint-Georges",
+     6
+    ],
+    [
+     "Santenay",
+     4
+    ],
+    [
+     "Saulieu",
+     4
+    ],
+    [
+     "Longvic",
+     4
+    ],
+    [
+     "Semur-en-Auxois",
+     4
+    ],
+    [
+     "Gevrey-Chambertin",
+     4
+    ],
+    [
+     "Savigny-Lès-Beaune",
+     3
+    ]
+   ]
+  },
+  "22": {
+   "nom": "Côtes-d'Armor",
+   "total": 243,
+   "types": {
+    "Hôtels de tourisme": 125,
+    "Campings": 103,
+    "Résidences de tourisme": 7,
+    "Villages de vacances": 5,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 4,
+    "4": 40,
+    "3": 116,
+    "2": 65,
+    "1": 16,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 18,
+    "3": 66,
+    "2": 36,
+    "1": 4,
+    "autre": 0
+   },
+   "capacite": 49156,
+   "chambres": 3807,
+   "emplacements": 12525,
+   "annee": 21,
+   "annee_prec": 29,
+   "hotels": 125,
+   "campings": 103,
+   "hotels_4_5": 19,
+   "communes": [
+    [
+     "Perros-Guirec",
+     26
+    ],
+    [
+     "Erquy",
+     14
+    ],
+    [
+     "Saint-Cast-le-Guildo",
+     14
+    ],
+    [
+     "Dinan",
+     10
+    ],
+    [
+     "Saint-Brieuc",
+     9
+    ],
+    [
+     "Trébeurden",
+     9
+    ],
+    [
+     "Lannion",
+     8
+    ],
+    [
+     "Pleumeur-Bodou",
+     7
+    ],
+    [
+     "Pléneuf-Val-André",
+     7
+    ],
+    [
+     "Ploubazlanec",
+     7
+    ]
+   ]
+  },
+  "23": {
+   "nom": "Creuse",
+   "total": 34,
+   "types": {
+    "Hôtels de tourisme": 16,
+    "Campings": 15,
+    "Auberges collectives": 3
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 2,
+    "3": 20,
+    "2": 6,
+    "1": 3,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 0,
+    "3": 12,
+    "2": 3,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 4463,
+   "chambres": 489,
+   "emplacements": 1097,
+   "annee": 3,
+   "annee_prec": 5,
+   "hotels": 16,
+   "campings": 15,
+   "hotels_4_5": 0,
+   "communes": [
+    [
+     "Guéret",
+     7
+    ],
+    [
+     "La Souterraine",
+     4
+    ],
+    [
+     "Royère-de-Vassivière",
+     3
+    ],
+    [
+     "Boussac-Bourg",
+     2
+    ],
+    [
+     "Évaux-les-Bains",
+     2
+    ],
+    [
+     "Aubusson",
+     2
+    ]
+   ]
+  },
+  "24": {
+   "nom": "Dordogne",
+   "total": 342,
+   "types": {
+    "Campings": 179,
+    "Hôtels de tourisme": 131,
+    "Parcs résidentiels de loisirs": 16,
+    "Résidences de tourisme": 9,
+    "Villages de vacances": 6,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 13,
+    "4": 82,
+    "3": 187,
+    "2": 52,
+    "1": 7,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 26,
+    "3": 66,
+    "2": 36,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 71218,
+   "chambres": 3214,
+   "emplacements": 19144,
+   "annee": 40,
+   "annee_prec": 33,
+   "hotels": 131,
+   "campings": 179,
+   "hotels_4_5": 27,
+   "communes": [
+    [
+     "Sarlat-la-Canéda",
+     26
+    ],
+    [
+     "Bergerac",
+     11
+    ],
+    [
+     "Les Eyzies-de-Tayac-Sireuil",
+     10
+    ],
+    [
+     "Montignac",
+     8
+    ],
+    [
+     "Carsac-Aillac",
+     7
+    ],
+    [
+     "Brantôme en Périgord",
+     7
+    ],
+    [
+     "Le Bugue",
+     7
+    ],
+    [
+     "Domme",
+     7
+    ],
+    [
+     "Vitrac",
+     6
+    ],
+    [
+     "Le Buisson-de-Cadouin",
+     5
+    ]
+   ]
+  },
+  "25": {
+   "nom": "Doubs",
+   "total": 110,
+   "types": {
+    "Hôtels de tourisme": 83,
+    "Campings": 18,
+    "Villages de vacances": 4,
+    "Résidences de tourisme": 3,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 13,
+    "3": 72,
+    "2": 19,
+    "1": 3,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 10,
+    "3": 58,
+    "2": 12,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 14000,
+   "chambres": 3075,
+   "emplacements": 1904,
+   "annee": 5,
+   "annee_prec": 16,
+   "hotels": 83,
+   "campings": 18,
+   "hotels_4_5": 10,
+   "communes": [
+    [
+     "Besançon",
+     19
+    ],
+    [
+     "Pontarlier",
+     7
+    ],
+    [
+     "Malbuisson",
+     7
+    ],
+    [
+     "Montbéliard",
+     7
+    ],
+    [
+     "Ornans",
+     5
+    ],
+    [
+     "Arc-et-Senans",
+     3
+    ],
+    [
+     "École-Valentin",
+     3
+    ],
+    [
+     "Sochaux",
+     3
+    ],
+    [
+     "Villers-le-Lac",
+     3
+    ],
+    [
+     "Métabief",
+     3
+    ]
+   ]
+  },
+  "26": {
+   "nom": "Drôme",
+   "total": 223,
+   "types": {
+    "Hôtels de tourisme": 114,
+    "Campings": 91,
+    "Villages de vacances": 8,
+    "Résidences de tourisme": 6,
+    "Parcs résidentiels de loisirs": 4
+   },
+   "etoiles": {
+    "5": 7,
+    "4": 45,
+    "3": 103,
+    "2": 59,
+    "1": 9,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 19,
+    "3": 53,
+    "2": 36,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 38349,
+   "chambres": 3614,
+   "emplacements": 8714,
+   "annee": 26,
+   "annee_prec": 21,
+   "hotels": 114,
+   "campings": 91,
+   "hotels_4_5": 22,
+   "communes": [
+    [
+     "Valence",
+     20
+    ],
+    [
+     "Die",
+     11
+    ],
+    [
+     "Montélimar",
+     10
+    ],
+    [
+     "Buis-les-Baronnies",
+     8
+    ],
+    [
+     "Dieulefit",
+     6
+    ],
+    [
+     "Nyons",
+     6
+    ],
+    [
+     "Grignan",
+     5
+    ],
+    [
+     "Bourg-Lès-Valence",
+     5
+    ],
+    [
+     "Pierrelatte",
+     5
+    ],
+    [
+     "Saint-Paul-Trois-Châteaux",
+     4
+    ]
+   ]
+  },
+  "27": {
+   "nom": "Eure",
+   "total": 76,
+   "types": {
+    "Hôtels de tourisme": 53,
+    "Campings": 20,
+    "Résidences de tourisme": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 14,
+    "3": 41,
+    "2": 17,
+    "1": 2,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 10,
+    "3": 29,
+    "2": 14,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 16868,
+   "chambres": 1792,
+   "emplacements": 2542,
+   "annee": 9,
+   "annee_prec": 4,
+   "hotels": 53,
+   "campings": 20,
+   "hotels_4_5": 10,
+   "communes": [
+    [
+     "Évreux",
+     9
+    ],
+    [
+     "Les Andelys",
+     4
+    ],
+    [
+     "Val-de-Reuil",
+     4
+    ],
+    [
+     "Pont-Audemer",
+     3
+    ],
+    [
+     "Saint-Marcel",
+     3
+    ],
+    [
+     "Bernay",
+     2
+    ],
+    [
+     "Bourg-Achard",
+     2
+    ],
+    [
+     "Beuzeville",
+     2
+    ],
+    [
+     "Poses",
+     2
+    ],
+    [
+     "Vernon",
+     2
+    ]
+   ]
+  },
+  "28": {
+   "nom": "Eure-et-Loir",
+   "total": 66,
+   "types": {
+    "Hôtels de tourisme": 51,
+    "Campings": 14,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 8,
+    "3": 38,
+    "2": 17,
+    "1": 2,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 6,
+    "3": 29,
+    "2": 13,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 10030,
+   "chambres": 2262,
+   "emplacements": 1517,
+   "annee": 5,
+   "annee_prec": 5,
+   "hotels": 51,
+   "campings": 14,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Chartres",
+     18
+    ],
+    [
+     "Dreux",
+     7
+    ],
+    [
+     "Le Coudray",
+     4
+    ],
+    [
+     "Cloyes-sur-le-Loir",
+     3
+    ],
+    [
+     "Illiers-Combray",
+     2
+    ],
+    [
+     "Brou",
+     2
+    ],
+    [
+     "Lucé",
+     2
+    ],
+    [
+     "Barjouville",
+     2
+    ]
+   ]
+  },
+  "29": {
+   "nom": "Finistère",
+   "total": 409,
+   "types": {
+    "Campings": 192,
+    "Hôtels de tourisme": 178,
+    "Résidences de tourisme": 25,
+    "Villages de vacances": 10,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 12,
+    "4": 90,
+    "3": 176,
+    "2": 109,
+    "1": 19,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 38,
+    "3": 87,
+    "2": 47,
+    "1": 6,
+    "autre": 0
+   },
+   "capacite": 105460,
+   "chambres": 6120,
+   "emplacements": 26077,
+   "annee": 52,
+   "annee_prec": 30,
+   "hotels": 178,
+   "campings": 192,
+   "hotels_4_5": 38,
+   "communes": [
+    [
+     "Brest",
+     31
+    ],
+    [
+     "Fouesnant",
+     20
+    ],
+    [
+     "Quimper",
+     19
+    ],
+    [
+     "Crozon",
+     17
+    ],
+    [
+     "Douarnenez",
+     15
+    ],
+    [
+     "Concarneau",
+     15
+    ],
+    [
+     "Bénodet",
+     14
+    ],
+    [
+     "Roscoff",
+     14
+    ],
+    [
+     "Clohars-Carnoët",
+     11
+    ],
+    [
+     "Névez",
+     11
+    ]
+   ]
+  },
+  "2A": {
+   "nom": "Corse-du-Sud",
+   "total": 393,
+   "types": {
+    "Hôtels de tourisme": 207,
+    "Résidences de tourisme": 100,
+    "Campings": 77,
+    "Villages de vacances": 6,
+    "Parcs résidentiels de loisirs": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 25,
+    "4": 107,
+    "3": 183,
+    "2": 56,
+    "1": 20,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 20,
+    "4": 56,
+    "3": 97,
+    "2": 26,
+    "1": 8,
+    "autre": 0
+   },
+   "capacite": 61292,
+   "chambres": 6145,
+   "emplacements": 9791,
+   "annee": 34,
+   "annee_prec": 55,
+   "hotels": 207,
+   "campings": 77,
+   "hotels_4_5": 76,
+   "communes": [
+    [
+     "Porto-Vecchio",
+     75
+    ],
+    [
+     "Bonifacio",
+     44
+    ],
+    [
+     "Ajaccio",
+     33
+    ],
+    [
+     "Zonza",
+     21
+    ],
+    [
+     "Ota",
+     21
+    ],
+    [
+     "Olmeto",
+     19
+    ],
+    [
+     "Propriano",
+     18
+    ],
+    [
+     "Cargèse",
+     16
+    ],
+    [
+     "Lecci",
+     15
+    ],
+    [
+     "Sartène",
+     14
+    ]
+   ]
+  },
+  "2B": {
+   "nom": "Haute-Corse",
+   "total": 317,
+   "types": {
+    "Hôtels de tourisme": 183,
+    "Campings": 62,
+    "Résidences de tourisme": 56,
+    "Villages de vacances": 14,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 17,
+    "4": 63,
+    "3": 163,
+    "2": 58,
+    "1": 16,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 9,
+    "4": 38,
+    "3": 105,
+    "2": 29,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 56231,
+   "chambres": 5024,
+   "emplacements": 8142,
+   "annee": 32,
+   "annee_prec": 47,
+   "hotels": 183,
+   "campings": 62,
+   "hotels_4_5": 47,
+   "communes": [
+    [
+     "Calvi",
+     52
+    ],
+    [
+     "L'Île-Rousse",
+     25
+    ],
+    [
+     "Bastia",
+     22
+    ],
+    [
+     "Saint-Florent",
+     18
+    ],
+    [
+     "Corte",
+     16
+    ],
+    [
+     "Belgodère",
+     10
+    ],
+    [
+     "Algajola",
+     9
+    ],
+    [
+     "Monticello",
+     9
+    ],
+    [
+     "Lucciana",
+     8
+    ],
+    [
+     "Ghisonaccia",
+     7
+    ]
+   ]
+  },
+  "30": {
+   "nom": "Gard",
+   "total": 279,
+   "types": {
+    "Hôtels de tourisme": 137,
+    "Campings": 114,
+    "Résidences de tourisme": 16,
+    "Villages de vacances": 6,
+    "Auberges collectives": 3,
+    "Parcs résidentiels de loisirs": 3
+   },
+   "etoiles": {
+    "5": 24,
+    "4": 66,
+    "3": 125,
+    "2": 52,
+    "1": 7,
+    "autre": 5
+   },
+   "hotels_etoiles": {
+    "5": 10,
+    "4": 25,
+    "3": 69,
+    "2": 29,
+    "1": 4,
+    "autre": 0
+   },
+   "capacite": 76723,
+   "chambres": 4391,
+   "emplacements": 17855,
+   "annee": 27,
+   "annee_prec": 30,
+   "hotels": 137,
+   "campings": 114,
+   "hotels_4_5": 35,
+   "communes": [
+    [
+     "Nîmes",
+     39
+    ],
+    [
+     "Le Grau-du-Roi",
+     28
+    ],
+    [
+     "Aigues-Mortes",
+     12
+    ],
+    [
+     "Villeneuve-Lès-Avignon",
+     10
+    ],
+    [
+     "Anduze",
+     7
+    ],
+    [
+     "Saint-Jean-du-Gard",
+     7
+    ],
+    [
+     "Uzès",
+     7
+    ],
+    [
+     "Saint-Privat-de-Champclos",
+     4
+    ],
+    [
+     "Barjac",
+     4
+    ],
+    [
+     "Bagnols-sur-Cèze",
+     4
+    ]
+   ]
+  },
+  "31": {
+   "nom": "Haute-Garonne",
+   "total": 221,
+   "types": {
+    "Hôtels de tourisme": 155,
+    "Résidences de tourisme": 32,
+    "Campings": 29,
+    "Villages de vacances": 4,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 53,
+    "3": 105,
+    "2": 48,
+    "1": 12,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 35,
+    "3": 72,
+    "2": 37,
+    "1": 9,
+    "autre": 0
+   },
+   "capacite": 38989,
+   "chambres": 9808,
+   "emplacements": 2281,
+   "annee": 32,
+   "annee_prec": 13,
+   "hotels": 155,
+   "campings": 29,
+   "hotels_4_5": 37,
+   "communes": [
+    [
+     "Toulouse",
+     104
+    ],
+    [
+     "Blagnac",
+     20
+    ],
+    [
+     "Bagnères-de-Luchon",
+     12
+    ],
+    [
+     "Labège",
+     7
+    ],
+    [
+     "Colomiers",
+     4
+    ],
+    [
+     "Saint-Mamet",
+     4
+    ],
+    [
+     "Portet-sur-Garonne",
+     4
+    ],
+    [
+     "Revel",
+     3
+    ],
+    [
+     "Montréjeau",
+     3
+    ],
+    [
+     "L'Union",
+     3
+    ]
+   ]
+  },
+  "32": {
+   "nom": "Gers",
+   "total": 75,
+   "types": {
+    "Hôtels de tourisme": 35,
+    "Campings": 31,
+    "Parcs résidentiels de loisirs": 4,
+    "Résidences de tourisme": 3,
+    "Villages de vacances": 2
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 11,
+    "3": 50,
+    "2": 9,
+    "1": 2,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 3,
+    "3": 24,
+    "2": 7,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 12317,
+   "chambres": 774,
+   "emplacements": 3022,
+   "annee": 6,
+   "annee_prec": 6,
+   "hotels": 35,
+   "campings": 31,
+   "hotels_4_5": 4,
+   "communes": [
+    [
+     "Auch",
+     8
+    ],
+    [
+     "Cazaubon",
+     6
+    ],
+    [
+     "Condom",
+     5
+    ],
+    [
+     "Marciac",
+     3
+    ],
+    [
+     "Gondrin",
+     3
+    ],
+    [
+     "Castéra-Verduzan",
+     3
+    ],
+    [
+     "Lectoure",
+     3
+    ],
+    [
+     "Eauze",
+     3
+    ],
+    [
+     "Fleurance",
+     3
+    ],
+    [
+     "Montesquiou",
+     2
+    ]
+   ]
+  },
+  "33": {
+   "nom": "Gironde",
+   "total": 442,
+   "types": {
+    "Hôtels de tourisme": 261,
+    "Campings": 120,
+    "Résidences de tourisme": 46,
+    "Villages de vacances": 8,
+    "Auberges collectives": 4,
+    "Parcs résidentiels de loisirs": 3
+   },
+   "etoiles": {
+    "5": 25,
+    "4": 104,
+    "3": 198,
+    "2": 92,
+    "1": 19,
+    "autre": 4
+   },
+   "hotels_etoiles": {
+    "5": 17,
+    "4": 60,
+    "3": 112,
+    "2": 61,
+    "1": 11,
+    "autre": 0
+   },
+   "capacite": 146884,
+   "chambres": 14447,
+   "emplacements": 29860,
+   "annee": 81,
+   "annee_prec": 40,
+   "hotels": 261,
+   "campings": 120,
+   "hotels_4_5": 77,
+   "communes": [
+    [
+     "Bordeaux",
+     95
+    ],
+    [
+     "Mérignac",
+     24
+    ],
+    [
+     "Arcachon",
+     20
+    ],
+    [
+     "Soulac-sur-Mer",
+     17
+    ],
+    [
+     "Lège-Cap-Ferret",
+     15
+    ],
+    [
+     "La Teste-de-Buch",
+     13
+    ],
+    [
+     "Lacanau",
+     13
+    ],
+    [
+     "Hourtin",
+     13
+    ],
+    [
+     "Vendays-Montalivet",
+     12
+    ],
+    [
+     "Carcans",
+     12
+    ]
+   ]
+  },
+  "34": {
+   "nom": "Hérault",
+   "total": 495,
+   "types": {
+    "Hôtels de tourisme": 222,
+    "Campings": 206,
+    "Résidences de tourisme": 46,
+    "Villages de vacances": 14,
+    "Auberges collectives": 5,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 30,
+    "4": 129,
+    "3": 195,
+    "2": 111,
+    "1": 23,
+    "autre": 7
+   },
+   "hotels_etoiles": {
+    "5": 6,
+    "4": 32,
+    "3": 103,
+    "2": 71,
+    "1": 10,
+    "autre": 0
+   },
+   "capacite": 188206,
+   "chambres": 9635,
+   "emplacements": 44248,
+   "annee": 49,
+   "annee_prec": 45,
+   "hotels": 222,
+   "campings": 206,
+   "hotels_4_5": 38,
+   "communes": [
+    [
+     "Montpellier",
+     60
+    ],
+    [
+     "Agde",
+     58
+    ],
+    [
+     "Vias",
+     32
+    ],
+    [
+     "La Grande-Motte",
+     23
+    ],
+    [
+     "Marseillan",
+     21
+    ],
+    [
+     "Balaruc-les-Bains",
+     18
+    ],
+    [
+     "Sérignan",
+     18
+    ],
+    [
+     "Sète",
+     16
+    ],
+    [
+     "Palavas-les-Flots",
+     13
+    ],
+    [
+     "Vendres",
+     12
+    ]
+   ]
+  },
+  "35": {
+   "nom": "Ille-et-Vilaine",
+   "total": 280,
+   "types": {
+    "Hôtels de tourisme": 208,
+    "Campings": 51,
+    "Résidences de tourisme": 17,
+    "Auberges collectives": 3,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 8,
+    "4": 45,
+    "3": 138,
+    "2": 69,
+    "1": 17,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 5,
+    "4": 35,
+    "3": 110,
+    "2": 50,
+    "1": 8,
+    "autre": 0
+   },
+   "capacite": 47652,
+   "chambres": 8920,
+   "emplacements": 6290,
+   "annee": 31,
+   "annee_prec": 23,
+   "hotels": 208,
+   "campings": 51,
+   "hotels_4_5": 40,
+   "communes": [
+    [
+     "Saint-Malo",
+     71
+    ],
+    [
+     "Rennes",
+     37
+    ],
+    [
+     "Cancale",
+     20
+    ],
+    [
+     "Dinard",
+     15
+    ],
+    [
+     "Cesson-Sévigné",
+     10
+    ],
+    [
+     "Vitré",
+     8
+    ],
+    [
+     "Chantepie",
+     8
+    ],
+    [
+     "Saint-Briac-sur-Mer",
+     6
+    ],
+    [
+     "Bruz",
+     5
+    ],
+    [
+     "Saint-Coulomb",
+     5
+    ]
+   ]
+  },
+  "36": {
+   "nom": "Indre",
+   "total": 55,
+   "types": {
+    "Hôtels de tourisme": 31,
+    "Campings": 21,
+    "Résidences de tourisme": 1,
+    "Parcs résidentiels de loisirs": 1,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 6,
+    "3": 28,
+    "2": 17,
+    "1": 4,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 4,
+    "3": 16,
+    "2": 9,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 7575,
+   "chambres": 1234,
+   "emplacements": 1418,
+   "annee": 6,
+   "annee_prec": 5,
+   "hotels": 31,
+   "campings": 21,
+   "hotels_4_5": 4,
+   "communes": [
+    [
+     "Châteauroux",
+     10
+    ],
+    [
+     "Déols",
+     5
+    ],
+    [
+     "Éguzon-Chantôme",
+     3
+    ],
+    [
+     "Coings",
+     2
+    ],
+    [
+     "Buzançais",
+     2
+    ],
+    [
+     "Argenton-sur-Creuse",
+     2
+    ],
+    [
+     "Valençay",
+     2
+    ],
+    [
+     "Pouligny-Notre-Dame",
+     2
+    ],
+    [
+     "Montgivray",
+     2
+    ],
+    [
+     "Lignac",
+     2
+    ]
+   ]
+  },
+  "37": {
+   "nom": "Indre-et-Loire",
+   "total": 204,
+   "types": {
+    "Hôtels de tourisme": 148,
+    "Campings": 40,
+    "Résidences de tourisme": 10,
+    "Villages de vacances": 3,
+    "Parcs résidentiels de loisirs": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 6,
+    "4": 44,
+    "3": 93,
+    "2": 51,
+    "1": 9,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 5,
+    "4": 31,
+    "3": 66,
+    "2": 39,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 28888,
+   "chambres": 5351,
+   "emplacements": 4144,
+   "annee": 24,
+   "annee_prec": 25,
+   "hotels": 148,
+   "campings": 40,
+   "hotels_4_5": 36,
+   "communes": [
+    [
+     "Tours",
+     47
+    ],
+    [
+     "Amboise",
+     20
+    ],
+    [
+     "Chinon",
+     13
+    ],
+    [
+     "Chambray-Lès-Tours",
+     9
+    ],
+    [
+     "Azay-le-Rideau",
+     8
+    ],
+    [
+     "Joué-Lès-Tours",
+     7
+    ],
+    [
+     "Loches",
+     5
+    ],
+    [
+     "Chenonceaux",
+     3
+    ],
+    [
+     "Ballan-Miré",
+     3
+    ],
+    [
+     "Montlouis-sur-Loire",
+     3
+    ]
+   ]
+  },
+  "38": {
+   "nom": "Isère",
+   "total": 318,
+   "types": {
+    "Hôtels de tourisme": 189,
+    "Campings": 76,
+    "Résidences de tourisme": 36,
+    "Villages de vacances": 12,
+    "Auberges collectives": 3,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 7,
+    "4": 62,
+    "3": 161,
+    "2": 62,
+    "1": 22,
+    "autre": 4
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 32,
+    "3": 100,
+    "2": 42,
+    "1": 12,
+    "autre": 0
+   },
+   "capacite": 58325,
+   "chambres": 7910,
+   "emplacements": 6721,
+   "annee": 31,
+   "annee_prec": 34,
+   "hotels": 189,
+   "campings": 76,
+   "hotels_4_5": 35,
+   "communes": [
+    [
+     "Grenoble",
+     33
+    ],
+    [
+     "Les Deux Alpes",
+     14
+    ],
+    [
+     "Huez",
+     13
+    ],
+    [
+     "Mont-de-Lans",
+     11
+    ],
+    [
+     "Villard-de-Lans",
+     11
+    ],
+    [
+     "Le Bourg-d'Oisans",
+     9
+    ],
+    [
+     "Alpe d'Huez",
+     9
+    ],
+    [
+     "Autrans-Méaudre en Vercors",
+     8
+    ],
+    [
+     "Vaujany",
+     8
+    ],
+    [
+     "Gresse-en-Vercors",
+     4
+    ]
+   ]
+  },
+  "39": {
+   "nom": "Jura",
+   "total": 109,
+   "types": {
+    "Hôtels de tourisme": 52,
+    "Campings": 43,
+    "Villages de vacances": 12,
+    "Auberges collectives": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 10,
+    "3": 73,
+    "2": 15,
+    "1": 7,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 3,
+    "3": 37,
+    "2": 9,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 21778,
+   "chambres": 1293,
+   "emplacements": 5378,
+   "annee": 7,
+   "annee_prec": 11,
+   "hotels": 52,
+   "campings": 43,
+   "hotels_4_5": 5,
+   "communes": [
+    [
+     "Les Rousses",
+     8
+    ],
+    [
+     "Lons-le-Saunier",
+     7
+    ],
+    [
+     "Dole",
+     7
+    ],
+    [
+     "Arbois",
+     4
+    ],
+    [
+     "Clairvaux-les-Lacs",
+     4
+    ],
+    [
+     "Salins-les-Bains",
+     3
+    ],
+    [
+     "Maisod",
+     3
+    ],
+    [
+     "Poligny",
+     3
+    ],
+    [
+     "Moirans-en-Montagne",
+     2
+    ],
+    [
+     "Ranchot",
+     2
+    ]
+   ]
+  },
+  "40": {
+   "nom": "Landes",
+   "total": 320,
+   "types": {
+    "Campings": 139,
+    "Hôtels de tourisme": 124,
+    "Résidences de tourisme": 32,
+    "Villages de vacances": 20,
+    "Parcs résidentiels de loisirs": 4,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 22,
+    "4": 57,
+    "3": 136,
+    "2": 84,
+    "1": 15,
+    "autre": 6
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 10,
+    "3": 58,
+    "2": 52,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 142588,
+   "chambres": 3884,
+   "emplacements": 36732,
+   "annee": 45,
+   "annee_prec": 26,
+   "hotels": 124,
+   "campings": 139,
+   "hotels_4_5": 11,
+   "communes": [
+    [
+     "Biscarrosse",
+     35
+    ],
+    [
+     "Mimizan",
+     24
+    ],
+    [
+     "Dax",
+     22
+    ],
+    [
+     "Soorts-Hossegor",
+     14
+    ],
+    [
+     "Capbreton",
+     14
+    ],
+    [
+     "Saint-Paul-Lès-Dax",
+     13
+    ],
+    [
+     "Seignosse",
+     13
+    ],
+    [
+     "Messanges",
+     11
+    ],
+    [
+     "Parentis-en-Born",
+     10
+    ],
+    [
+     "Mont-de-Marsan",
+     9
+    ]
+   ]
+  },
+  "41": {
+   "nom": "Loir-et-Cher",
+   "total": 146,
+   "types": {
+    "Hôtels de tourisme": 98,
+    "Campings": 37,
+    "Parcs résidentiels de loisirs": 5,
+    "Résidences de tourisme": 4,
+    "Auberges collectives": 1,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 8,
+    "4": 18,
+    "3": 72,
+    "2": 42,
+    "1": 5,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 11,
+    "3": 51,
+    "2": 30,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 28171,
+   "chambres": 3308,
+   "emplacements": 4912,
+   "annee": 24,
+   "annee_prec": 15,
+   "hotels": 98,
+   "campings": 37,
+   "hotels_4_5": 14,
+   "communes": [
+    [
+     "Blois",
+     24
+    ],
+    [
+     "Saint-Aignan",
+     6
+    ],
+    [
+     "Vendôme",
+     5
+    ],
+    [
+     "Salbris",
+     5
+    ],
+    [
+     "Romorantin-Lanthenay",
+     5
+    ],
+    [
+     "Bracieux",
+     4
+    ],
+    [
+     "Onzain",
+     4
+    ],
+    [
+     "Muides-sur-Loire",
+     3
+    ],
+    [
+     "Cour-Cheverny",
+     3
+    ],
+    [
+     "Cheverny",
+     3
+    ]
+   ]
+  },
+  "42": {
+   "nom": "Loire",
+   "total": 87,
+   "types": {
+    "Hôtels de tourisme": 61,
+    "Campings": 21,
+    "Résidences de tourisme": 3,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 9,
+    "3": 48,
+    "2": 23,
+    "1": 4,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 33,
+    "2": 17,
+    "1": 4,
+    "autre": 0
+   },
+   "capacite": 10260,
+   "chambres": 2564,
+   "emplacements": 1287,
+   "annee": 4,
+   "annee_prec": 8,
+   "hotels": 61,
+   "campings": 21,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Saint-Étienne",
+     20
+    ],
+    [
+     "Roanne",
+     5
+    ],
+    [
+     "Villars",
+     3
+    ],
+    [
+     "Andrézieux-Bouthéon",
+     3
+    ],
+    [
+     "Saint-Just-en-Chevalet",
+     3
+    ],
+    [
+     "Saint-Galmier",
+     3
+    ],
+    [
+     "Mably",
+     2
+    ],
+    [
+     "Saint-Chamond",
+     2
+    ],
+    [
+     "Charlieu",
+     2
+    ],
+    [
+     "Saint-Bonnet-le-Château",
+     2
+    ]
+   ]
+  },
+  "43": {
+   "nom": "Haute-Loire",
+   "total": 79,
+   "types": {
+    "Hôtels de tourisme": 43,
+    "Campings": 27,
+    "Villages de vacances": 6,
+    "Résidences de tourisme": 2,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 7,
+    "3": 50,
+    "2": 19,
+    "1": 2,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 1,
+    "3": 28,
+    "2": 13,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 12086,
+   "chambres": 986,
+   "emplacements": 2666,
+   "annee": 7,
+   "annee_prec": 8,
+   "hotels": 43,
+   "campings": 27,
+   "hotels_4_5": 2,
+   "communes": [
+    [
+     "Le Puy-en-Velay",
+     9
+    ],
+    [
+     "Le Chambon-sur-Lignon",
+     6
+    ],
+    [
+     "Brioude",
+     4
+    ],
+    [
+     "Le Monastier-sur-Gazeille",
+     3
+    ],
+    [
+     "Vorey",
+     3
+    ],
+    [
+     "Tence",
+     3
+    ],
+    [
+     "Saint-Julien-Chapteuil",
+     3
+    ],
+    [
+     "Saint-Bonnet-le-Froid",
+     2
+    ],
+    [
+     "Chamalières-sur-Loire",
+     2
+    ],
+    [
+     "Bas-en-Basset",
+     2
+    ]
+   ]
+  },
+  "44": {
+   "nom": "Loire-Atlantique",
+   "total": 370,
+   "types": {
+    "Hôtels de tourisme": 204,
+    "Campings": 115,
+    "Résidences de tourisme": 37,
+    "Villages de vacances": 9,
+    "Auberges collectives": 3,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 11,
+    "4": 89,
+    "3": 163,
+    "2": 82,
+    "1": 22,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 6,
+    "4": 40,
+    "3": 87,
+    "2": 59,
+    "1": 12,
+    "autre": 0
+   },
+   "capacite": 92549,
+   "chambres": 10248,
+   "emplacements": 18441,
+   "annee": 42,
+   "annee_prec": 27,
+   "hotels": 204,
+   "campings": 115,
+   "hotels_4_5": 46,
+   "communes": [
+    [
+     "Nantes",
+     64
+    ],
+    [
+     "La Baule-Escoublac",
+     30
+    ],
+    [
+     "Pornichet",
+     18
+    ],
+    [
+     "Pornic",
+     16
+    ],
+    [
+     "Saint-Herblain",
+     15
+    ],
+    [
+     "Saint-Nazaire",
+     14
+    ],
+    [
+     "Piriac-sur-Mer",
+     12
+    ],
+    [
+     "Le Croisic",
+     11
+    ],
+    [
+     "Saint-Brevin-les-Pins",
+     11
+    ],
+    [
+     "Carquefou",
+     10
+    ]
+   ]
+  },
+  "45": {
+   "nom": "Loiret",
+   "total": 135,
+   "types": {
+    "Hôtels de tourisme": 104,
+    "Campings": 26,
+    "Résidences de tourisme": 3,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 14,
+    "3": 67,
+    "2": 46,
+    "1": 5,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 12,
+    "3": 55,
+    "2": 33,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 17550,
+   "chambres": 4148,
+   "emplacements": 2388,
+   "annee": 12,
+   "annee_prec": 6,
+   "hotels": 104,
+   "campings": 26,
+   "hotels_4_5": 14,
+   "communes": [
+    [
+     "Orléans",
+     23
+    ],
+    [
+     "Saran",
+     9
+    ],
+    [
+     "Beaugency",
+     6
+    ],
+    [
+     "La Chapelle-Saint-Mesmin",
+     6
+    ],
+    [
+     "Montargis",
+     5
+    ],
+    [
+     "Olivet",
+     5
+    ],
+    [
+     "Saint-Jean-de-Braye",
+     4
+    ],
+    [
+     "Sully-sur-Loire",
+     4
+    ],
+    [
+     "Amilly",
+     4
+    ],
+    [
+     "Meung-sur-Loire",
+     3
+    ]
+   ]
+  },
+  "46": {
+   "nom": "Lot",
+   "total": 182,
+   "types": {
+    "Hôtels de tourisme": 81,
+    "Campings": 81,
+    "Villages de vacances": 9,
+    "Résidences de tourisme": 6,
+    "Parcs résidentiels de loisirs": 4,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 4,
+    "4": 33,
+    "3": 97,
+    "2": 41,
+    "1": 5,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 7,
+    "3": 42,
+    "2": 29,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 26914,
+   "chambres": 1911,
+   "emplacements": 6309,
+   "annee": 18,
+   "annee_prec": 16,
+   "hotels": 81,
+   "campings": 81,
+   "hotels_4_5": 9,
+   "communes": [
+    [
+     "Rocamadour",
+     20
+    ],
+    [
+     "Cahors",
+     12
+    ],
+    [
+     "Souillac",
+     9
+    ],
+    [
+     "Gramat",
+     8
+    ],
+    [
+     "Figeac",
+     5
+    ],
+    [
+     "Martel",
+     5
+    ],
+    [
+     "Lacave",
+     4
+    ],
+    [
+     "Gourdon",
+     4
+    ],
+    [
+     "Saint-Céré",
+     4
+    ],
+    [
+     "Cajarc",
+     3
+    ]
+   ]
+  },
+  "47": {
+   "nom": "Lot-et-Garonne",
+   "total": 82,
+   "types": {
+    "Hôtels de tourisme": 44,
+    "Campings": 24,
+    "Résidences de tourisme": 7,
+    "Villages de vacances": 4,
+    "Parcs résidentiels de loisirs": 3
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 15,
+    "3": 48,
+    "2": 13,
+    "1": 4,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 6,
+    "3": 26,
+    "2": 10,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 14963,
+   "chambres": 1528,
+   "emplacements": 2314,
+   "annee": 9,
+   "annee_prec": 9,
+   "hotels": 44,
+   "campings": 24,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Agen",
+     9
+    ],
+    [
+     "Casteljaloux",
+     6
+    ],
+    [
+     "Marmande",
+     5
+    ],
+    [
+     "Fumel",
+     3
+    ],
+    [
+     "Rives",
+     3
+    ],
+    [
+     "Villeneuve-sur-Lot",
+     3
+    ],
+    [
+     "Barbaste",
+     3
+    ],
+    [
+     "Le Passage",
+     2
+    ],
+    [
+     "Le Temple-sur-Lot",
+     2
+    ],
+    [
+     "Tournon-d'Agenais",
+     2
+    ]
+   ]
+  },
+  "48": {
+   "nom": "Lozère",
+   "total": 127,
+   "types": {
+    "Hôtels de tourisme": 55,
+    "Campings": 51,
+    "Villages de vacances": 15,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 2,
+    "Résidences de tourisme": 2
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 71,
+    "2": 43,
+    "1": 4,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 3,
+    "3": 27,
+    "2": 25,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 17264,
+   "chambres": 1256,
+   "emplacements": 3591,
+   "annee": 10,
+   "annee_prec": 11,
+   "hotels": 55,
+   "campings": 51,
+   "hotels_4_5": 3,
+   "communes": [
+    [
+     "Meyrueis",
+     12
+    ],
+    [
+     "Sainte-Enimie",
+     8
+    ],
+    [
+     "Mende",
+     7
+    ],
+    [
+     "Ispagnac",
+     6
+    ],
+    [
+     "Langogne",
+     5
+    ],
+    [
+     "Marvejols",
+     4
+    ],
+    [
+     "Le Malzieu-Ville",
+     4
+    ],
+    [
+     "Florac",
+     4
+    ],
+    [
+     "La Malène",
+     3
+    ],
+    [
+     "Le Rozier",
+     3
+    ]
+   ]
+  },
+  "49": {
+   "nom": "Maine-et-Loire",
+   "total": 159,
+   "types": {
+    "Hôtels de tourisme": 106,
+    "Campings": 45,
+    "Résidences de tourisme": 5,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 30,
+    "3": 77,
+    "2": 40,
+    "1": 9,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 18,
+    "3": 58,
+    "2": 27,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 22028,
+   "chambres": 4090,
+   "emplacements": 3734,
+   "annee": 18,
+   "annee_prec": 14,
+   "hotels": 106,
+   "campings": 45,
+   "hotels_4_5": 18,
+   "communes": [
+    [
+     "Angers",
+     26
+    ],
+    [
+     "Saumur",
+     21
+    ],
+    [
+     "Cholet",
+     14
+    ],
+    [
+     "Les Ponts-de-Cé",
+     6
+    ],
+    [
+     "Beaucouzé",
+     5
+    ],
+    [
+     "Doué-la-Fontaine",
+     4
+    ],
+    [
+     "Saint-Sylvain-d'Anjou",
+     3
+    ],
+    [
+     "Montsoreau",
+     3
+    ],
+    [
+     "Orée d'Anjou",
+     3
+    ],
+    [
+     "Mauges-sur-Loire",
+     3
+    ]
+   ]
+  },
+  "50": {
+   "nom": "Manche",
+   "total": 205,
+   "types": {
+    "Hôtels de tourisme": 100,
+    "Campings": 94,
+    "Villages de vacances": 4,
+    "Résidences de tourisme": 3,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 2
+   },
+   "etoiles": {
+    "5": 8,
+    "4": 28,
+    "3": 93,
+    "2": 60,
+    "1": 13,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 8,
+    "3": 55,
+    "2": 31,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 50215,
+   "chambres": 3405,
+   "emplacements": 13132,
+   "annee": 17,
+   "annee_prec": 15,
+   "hotels": 100,
+   "campings": 94,
+   "hotels_4_5": 9,
+   "communes": [
+    [
+     "Le Mont-Saint-Michel",
+     15
+    ],
+    [
+     "Cherbourg-Octeville",
+     14
+    ],
+    [
+     "Cherbourg-en-Cotentin",
+     9
+    ],
+    [
+     "Agon-Coutainville",
+     9
+    ],
+    [
+     "Granville",
+     7
+    ],
+    [
+     "Barneville-Carteret",
+     7
+    ],
+    [
+     "Saint-Lô",
+     6
+    ],
+    [
+     "Jullouville",
+     6
+    ],
+    [
+     "Pontorson",
+     5
+    ],
+    [
+     "Saint-Pair-sur-Mer",
+     5
+    ]
+   ]
+  },
+  "51": {
+   "nom": "Marne",
+   "total": 111,
+   "types": {
+    "Hôtels de tourisme": 95,
+    "Campings": 10,
+    "Résidences de tourisme": 6
+   },
+   "etoiles": {
+    "5": 8,
+    "4": 20,
+    "3": 53,
+    "2": 24,
+    "1": 6,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 8,
+    "4": 19,
+    "3": 45,
+    "2": 19,
+    "1": 4,
+    "autre": 0
+   },
+   "capacite": 14914,
+   "chambres": 4972,
+   "emplacements": 866,
+   "annee": 8,
+   "annee_prec": 9,
+   "hotels": 95,
+   "campings": 10,
+   "hotels_4_5": 27,
+   "communes": [
+    [
+     "Reims",
+     42
+    ],
+    [
+     "Épernay",
+     11
+    ],
+    [
+     "Tinqueux",
+     8
+    ],
+    [
+     "Châlons-en-Champagne",
+     7
+    ],
+    [
+     "Bezannes",
+     3
+    ],
+    [
+     "Vitry-le-François",
+     3
+    ],
+    [
+     "Dizy",
+     2
+    ],
+    [
+     "Sézanne",
+     2
+    ],
+    [
+     "Taissy",
+     2
+    ],
+    [
+     "Saint-Martin-sur-le-Pré",
+     2
+    ]
+   ]
+  },
+  "52": {
+   "nom": "Haute-Marne",
+   "total": 51,
+   "types": {
+    "Hôtels de tourisme": 39,
+    "Campings": 11,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 5,
+    "4": 2,
+    "3": 29,
+    "2": 13,
+    "1": 2,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 1,
+    "3": 23,
+    "2": 12,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 6636,
+   "chambres": 1111,
+   "emplacements": 1191,
+   "annee": 5,
+   "annee_prec": 6,
+   "hotels": 39,
+   "campings": 11,
+   "hotels_4_5": 2,
+   "communes": [
+    [
+     "Saint-Dizier",
+     7
+    ],
+    [
+     "Langres",
+     6
+    ],
+    [
+     "Bourbonne-les-Bains",
+     5
+    ],
+    [
+     "Chaumont",
+     5
+    ],
+    [
+     "Peigney",
+     2
+    ],
+    [
+     "Andelot-Blancheville",
+     2
+    ],
+    [
+     "Éclaron-Braucourt-Sainte-Livière",
+     2
+    ],
+    [
+     "Joinville",
+     2
+    ]
+   ]
+  },
+  "53": {
+   "nom": "Mayenne",
+   "total": 45,
+   "types": {
+    "Hôtels de tourisme": 32,
+    "Campings": 11,
+    "Auberges collectives": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 26,
+    "2": 15,
+    "1": 2,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 17,
+    "2": 12,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 4420,
+   "chambres": 1087,
+   "emplacements": 580,
+   "annee": 3,
+   "annee_prec": 4,
+   "hotels": 32,
+   "campings": 11,
+   "hotels_4_5": 1,
+   "communes": [
+    [
+     "Laval",
+     13
+    ],
+    [
+     "Mayenne",
+     3
+    ],
+    [
+     "Changé",
+     3
+    ],
+    [
+     "Ambrières-les-Vallées",
+     2
+    ],
+    [
+     "Château-Gontier",
+     2
+    ],
+    [
+     "Moulay",
+     2
+    ]
+   ]
+  },
+  "54": {
+   "nom": "Meurthe-et-Moselle",
+   "total": 68,
+   "types": {
+    "Hôtels de tourisme": 57,
+    "Résidences de tourisme": 7,
+    "Campings": 4
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 10,
+    "3": 40,
+    "2": 15,
+    "1": 3,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 8,
+    "3": 32,
+    "2": 14,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 9850,
+   "chambres": 3016,
+   "emplacements": 583,
+   "annee": 3,
+   "annee_prec": 7,
+   "hotels": 57,
+   "campings": 4,
+   "hotels_4_5": 8,
+   "communes": [
+    [
+     "Nancy",
+     27
+    ],
+    [
+     "Laxou",
+     5
+    ],
+    [
+     "Pont-À-Mousson",
+     5
+    ],
+    [
+     "Houdemont",
+     3
+    ],
+    [
+     "Longwy",
+     2
+    ],
+    [
+     "Pierre-Percée",
+     2
+    ],
+    [
+     "Frouard",
+     2
+    ],
+    [
+     "Toul",
+     2
+    ],
+    [
+     "Vandœuvre-Lès-Nancy",
+     2
+    ],
+    [
+     "Ludres",
+     2
+    ]
+   ]
+  },
+  "55": {
+   "nom": "Meuse",
+   "total": 36,
+   "types": {
+    "Hôtels de tourisme": 27,
+    "Campings": 9
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 2,
+    "3": 17,
+    "2": 17,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 2,
+    "3": 14,
+    "2": 11,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 4181,
+   "chambres": 689,
+   "emplacements": 879,
+   "annee": 4,
+   "annee_prec": 0,
+   "hotels": 27,
+   "campings": 9,
+   "hotels_4_5": 2,
+   "communes": [
+    [
+     "Verdun",
+     8
+    ],
+    [
+     "Dun-sur-Meuse",
+     2
+    ],
+    [
+     "Marville",
+     2
+    ]
+   ]
+  },
+  "56": {
+   "nom": "Morbihan",
+   "total": 382,
+   "types": {
+    "Campings": 187,
+    "Hôtels de tourisme": 166,
+    "Résidences de tourisme": 13,
+    "Villages de vacances": 10,
+    "Auberges collectives": 3,
+    "Parcs résidentiels de loisirs": 3
+   },
+   "etoiles": {
+    "5": 11,
+    "4": 60,
+    "3": 173,
+    "2": 115,
+    "1": 20,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 25,
+    "3": 84,
+    "2": 48,
+    "1": 6,
+    "autre": 0
+   },
+   "capacite": 100106,
+   "chambres": 5660,
+   "emplacements": 25781,
+   "annee": 47,
+   "annee_prec": 27,
+   "hotels": 166,
+   "campings": 187,
+   "hotels_4_5": 28,
+   "communes": [
+    [
+     "Carnac",
+     27
+    ],
+    [
+     "Vannes",
+     26
+    ],
+    [
+     "Quiberon",
+     20
+    ],
+    [
+     "Ambon",
+     16
+    ],
+    [
+     "Sarzeau",
+     15
+    ],
+    [
+     "Lorient",
+     13
+    ],
+    [
+     "Damgan",
+     12
+    ],
+    [
+     "Erdeven",
+     12
+    ],
+    [
+     "Le Palais",
+     11
+    ],
+    [
+     "Auray",
+     10
+    ]
+   ]
+  },
+  "57": {
+   "nom": "Moselle",
+   "total": 111,
+   "types": {
+    "Hôtels de tourisme": 83,
+    "Campings": 18,
+    "Résidences de tourisme": 5,
+    "Auberges collectives": 2,
+    "Parcs résidentiels de loisirs": 2,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 24,
+    "3": 50,
+    "2": 30,
+    "1": 4,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 18,
+    "3": 38,
+    "2": 23,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 26398,
+   "chambres": 4698,
+   "emplacements": 3384,
+   "annee": 10,
+   "annee_prec": 22,
+   "hotels": 83,
+   "campings": 18,
+   "hotels_4_5": 19,
+   "communes": [
+    [
+     "Metz",
+     26
+    ],
+    [
+     "Amnéville",
+     8
+    ],
+    [
+     "Thionville",
+     7
+    ],
+    [
+     "Saint-Avold",
+     5
+    ],
+    [
+     "Woippy",
+     4
+    ],
+    [
+     "Baerenthal",
+     3
+    ],
+    [
+     "Yutz",
+     3
+    ],
+    [
+     "Jouy-aux-Arches",
+     3
+    ],
+    [
+     "Forbach",
+     3
+    ],
+    [
+     "Sarreguemines",
+     2
+    ]
+   ]
+  },
+  "58": {
+   "nom": "Nièvre",
+   "total": 77,
+   "types": {
+    "Hôtels de tourisme": 49,
+    "Campings": 24,
+    "Parcs résidentiels de loisirs": 3,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 41,
+    "2": 24,
+    "1": 5,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 3,
+    "3": 25,
+    "2": 19,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 8806,
+   "chambres": 1281,
+   "emplacements": 1901,
+   "annee": 9,
+   "annee_prec": 9,
+   "hotels": 49,
+   "campings": 24,
+   "hotels_4_5": 3,
+   "communes": [
+    [
+     "Nevers",
+     13
+    ],
+    [
+     "Varennes-Vauzelles",
+     8
+    ],
+    [
+     "Montsauche-les-Settons",
+     5
+    ],
+    [
+     "Moux-en-Morvan",
+     4
+    ],
+    [
+     "Pouilly-sur-Loire",
+     4
+    ],
+    [
+     "La Charité-sur-Loire",
+     4
+    ],
+    [
+     "Saint-Honoré-les-Bains",
+     3
+    ],
+    [
+     "Magny-Cours",
+     3
+    ],
+    [
+     "Planchez",
+     2
+    ],
+    [
+     "Pougues-les-Eaux",
+     2
+    ]
+   ]
+  },
+  "59": {
+   "nom": "Nord",
+   "total": 276,
+   "types": {
+    "Hôtels de tourisme": 187,
+    "Campings": 66,
+    "Résidences de tourisme": 13,
+    "Parcs résidentiels de loisirs": 6,
+    "Auberges collectives": 3,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 46,
+    "3": 142,
+    "2": 61,
+    "1": 21,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 33,
+    "3": 109,
+    "2": 33,
+    "1": 9,
+    "autre": 0
+   },
+   "capacite": 53326,
+   "chambres": 12104,
+   "emplacements": 8046,
+   "annee": 27,
+   "annee_prec": 22,
+   "hotels": 187,
+   "campings": 66,
+   "hotels_4_5": 36,
+   "communes": [
+    [
+     "Lille",
+     59
+    ],
+    [
+     "Dunkerque",
+     14
+    ],
+    [
+     "Villeneuve-d'Ascq",
+     12
+    ],
+    [
+     "Valenciennes",
+     11
+    ],
+    [
+     "Ghyvelde",
+     9
+    ],
+    [
+     "Seclin",
+     5
+    ],
+    [
+     "Bray-Dunes",
+     5
+    ],
+    [
+     "Tourcoing",
+     5
+    ],
+    [
+     "Maubeuge",
+     4
+    ],
+    [
+     "Roubaix",
+     4
+    ]
+   ]
+  },
+  "60": {
+   "nom": "Oise",
+   "total": 92,
+   "types": {
+    "Hôtels de tourisme": 70,
+    "Campings": 22
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 11,
+    "3": 48,
+    "2": 22,
+    "1": 8,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 11,
+    "3": 39,
+    "2": 12,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 17409,
+   "chambres": 4268,
+   "emplacements": 2421,
+   "annee": 7,
+   "annee_prec": 15,
+   "hotels": 70,
+   "campings": 22,
+   "hotels_4_5": 14,
+   "communes": [
+    [
+     "Beauvais",
+     11
+    ],
+    [
+     "Compiègne",
+     9
+    ],
+    [
+     "Senlis",
+     6
+    ],
+    [
+     "Gouvieux",
+     5
+    ],
+    [
+     "Chantilly",
+     5
+    ],
+    [
+     "Villers-Saint-Paul",
+     4
+    ],
+    [
+     "Saint-Leu-d'Esserent",
+     3
+    ],
+    [
+     "Pierrefonds",
+     3
+    ],
+    [
+     "Plailly",
+     3
+    ],
+    [
+     "Cires-Lès-Mello",
+     2
+    ]
+   ]
+  },
+  "61": {
+   "nom": "Orne",
+   "total": 52,
+   "types": {
+    "Hôtels de tourisme": 39,
+    "Campings": 10,
+    "Résidences de tourisme": 2,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 3,
+    "3": 30,
+    "2": 17,
+    "1": 2,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 25,
+    "2": 13,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 5853,
+   "chambres": 1043,
+   "emplacements": 878,
+   "annee": 2,
+   "annee_prec": 6,
+   "hotels": 39,
+   "campings": 10,
+   "hotels_4_5": 1,
+   "communes": [
+    [
+     "Bagnoles-de-l'Orne",
+     7
+    ],
+    [
+     "Bagnoles de l'Orne Normandie",
+     7
+    ],
+    [
+     "Flers",
+     4
+    ],
+    [
+     "Alençon",
+     3
+    ],
+    [
+     "Bellême",
+     3
+    ],
+    [
+     "La Ferté Macé",
+     2
+    ],
+    [
+     "Sées",
+     2
+    ],
+    [
+     "Argentan",
+     2
+    ],
+    [
+     "Valframbert",
+     2
+    ]
+   ]
+  },
+  "62": {
+   "nom": "Pas-de-Calais",
+   "total": 307,
+   "types": {
+    "Hôtels de tourisme": 153,
+    "Campings": 138,
+    "Villages de vacances": 7,
+    "Résidences de tourisme": 6,
+    "Auberges collectives": 3
+   },
+   "etoiles": {
+    "5": 4,
+    "4": 39,
+    "3": 131,
+    "2": 104,
+    "1": 26,
+    "autre": 3
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 21,
+    "3": 77,
+    "2": 46,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 80101,
+   "chambres": 7066,
+   "emplacements": 19533,
+   "annee": 26,
+   "annee_prec": 27,
+   "hotels": 153,
+   "campings": 138,
+   "hotels_4_5": 23,
+   "communes": [
+    [
+     "Berck",
+     19
+    ],
+    [
+     "Le Touquet-Paris-Plage",
+     19
+    ],
+    [
+     "Boulogne-sur-Mer",
+     11
+    ],
+    [
+     "Calais",
+     11
+    ],
+    [
+     "Oye-Plage",
+     9
+    ],
+    [
+     "Arras",
+     8
+    ],
+    [
+     "Coquelles",
+     8
+    ],
+    [
+     "Cucq",
+     8
+    ],
+    [
+     "Noyelles-Godault",
+     7
+    ],
+    [
+     "Rang-du-Fliers",
+     7
+    ]
+   ]
+  },
+  "63": {
+   "nom": "Puy-de-Dôme",
+   "total": 264,
+   "types": {
+    "Hôtels de tourisme": 152,
+    "Campings": 81,
+    "Résidences de tourisme": 12,
+    "Villages de vacances": 11,
+    "Parcs résidentiels de loisirs": 6,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 5,
+    "4": 27,
+    "3": 140,
+    "2": 79,
+    "1": 11,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 14,
+    "3": 75,
+    "2": 58,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 43803,
+   "chambres": 5816,
+   "emplacements": 7268,
+   "annee": 14,
+   "annee_prec": 21,
+   "hotels": 152,
+   "campings": 81,
+   "hotels_4_5": 16,
+   "communes": [
+    [
+     "Clermont-Ferrand",
+     44
+    ],
+    [
+     "Mont-Dore",
+     19
+    ],
+    [
+     "Besse-et-Saint-Anastaise",
+     14
+    ],
+    [
+     "Murol",
+     10
+    ],
+    [
+     "La Bourboule",
+     9
+    ],
+    [
+     "Chambon-sur-Lac",
+     8
+    ],
+    [
+     "Issoire",
+     6
+    ],
+    [
+     "Riom",
+     6
+    ],
+    [
+     "Aubière",
+     6
+    ],
+    [
+     "Aydat",
+     5
+    ]
+   ]
+  },
+  "64": {
+   "nom": "Pyrénées-Atlantiques",
+   "total": 427,
+   "types": {
+    "Hôtels de tourisme": 278,
+    "Campings": 101,
+    "Résidences de tourisme": 31,
+    "Villages de vacances": 13,
+    "Auberges collectives": 3,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 11,
+    "4": 93,
+    "3": 194,
+    "2": 110,
+    "1": 13,
+    "autre": 6
+   },
+   "hotels_etoiles": {
+    "5": 9,
+    "4": 55,
+    "3": 124,
+    "2": 86,
+    "1": 4,
+    "autre": 0
+   },
+   "capacite": 66484,
+   "chambres": 8392,
+   "emplacements": 11171,
+   "annee": 51,
+   "annee_prec": 40,
+   "hotels": 278,
+   "campings": 101,
+   "hotels_4_5": 64,
+   "communes": [
+    [
+     "Biarritz",
+     61
+    ],
+    [
+     "Saint-Jean-de-Luz",
+     44
+    ],
+    [
+     "Pau",
+     25
+    ],
+    [
+     "Hendaye",
+     23
+    ],
+    [
+     "Bayonne",
+     21
+    ],
+    [
+     "Bidart",
+     20
+    ],
+    [
+     "Urrugne",
+     15
+    ],
+    [
+     "Anglet",
+     15
+    ],
+    [
+     "Saint-Pée-sur-Nivelle",
+     13
+    ],
+    [
+     "Lescar",
+     7
+    ]
+   ]
+  },
+  "65": {
+   "nom": "Hautes-Pyrénées",
+   "total": 295,
+   "types": {
+    "Hôtels de tourisme": 182,
+    "Campings": 76,
+    "Résidences de tourisme": 26,
+    "Villages de vacances": 8,
+    "Parcs résidentiels de loisirs": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 51,
+    "3": 146,
+    "2": 78,
+    "1": 15,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 30,
+    "3": 96,
+    "2": 50,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 51114,
+   "chambres": 10465,
+   "emplacements": 6303,
+   "annee": 37,
+   "annee_prec": 28,
+   "hotels": 182,
+   "campings": 76,
+   "hotels_4_5": 31,
+   "communes": [
+    [
+     "Lourdes",
+     106
+    ],
+    [
+     "Cauterets",
+     14
+    ],
+    [
+     "Saint-Lary-Soulan",
+     13
+    ],
+    [
+     "Bagnères-de-Bigorre",
+     12
+    ],
+    [
+     "Tarbes",
+     11
+    ],
+    [
+     "Luz-Saint-Sauveur",
+     8
+    ],
+    [
+     "Argelès-Gazost",
+     7
+    ],
+    [
+     "Campan",
+     6
+    ],
+    [
+     "Esquièze-Sère",
+     6
+    ],
+    [
+     "Agos-Vidalos",
+     5
+    ]
+   ]
+  },
+  "66": {
+   "nom": "Pyrénées-Orientales",
+   "total": 356,
+   "types": {
+    "Campings": 162,
+    "Hôtels de tourisme": 144,
+    "Résidences de tourisme": 30,
+    "Villages de vacances": 14,
+    "Parcs résidentiels de loisirs": 6
+   },
+   "etoiles": {
+    "5": 28,
+    "4": 84,
+    "3": 165,
+    "2": 62,
+    "1": 17,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 31,
+    "3": 67,
+    "2": 36,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 127100,
+   "chambres": 5041,
+   "emplacements": 32286,
+   "annee": 50,
+   "annee_prec": 32,
+   "hotels": 144,
+   "campings": 162,
+   "hotels_4_5": 34,
+   "communes": [
+    [
+     "Argelès-sur-Mer",
+     72
+    ],
+    [
+     "Perpignan",
+     30
+    ],
+    [
+     "Canet-en-Roussillon",
+     18
+    ],
+    [
+     "Collioure",
+     15
+    ],
+    [
+     "Le Barcarès",
+     15
+    ],
+    [
+     "Saint-Cyprien",
+     12
+    ],
+    [
+     "Font-Romeu-Odeillo-Via",
+     12
+    ],
+    [
+     "Rivesaltes",
+     8
+    ],
+    [
+     "Prats-de-Mollo-la-Preste",
+     8
+    ],
+    [
+     "Torreilles",
+     8
+    ]
+   ]
+  },
+  "67": {
+   "nom": "Bas-Rhin",
+   "total": 280,
+   "types": {
+    "Hôtels de tourisme": 226,
+    "Campings": 29,
+    "Résidences de tourisme": 19,
+    "Villages de vacances": 4,
+    "Auberges collectives": 2
+   },
+   "etoiles": {
+    "5": 7,
+    "4": 73,
+    "3": 132,
+    "2": 58,
+    "1": 8,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 7,
+    "4": 63,
+    "3": 107,
+    "2": 44,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 41216,
+   "chambres": 11409,
+   "emplacements": 3528,
+   "annee": 20,
+   "annee_prec": 24,
+   "hotels": 226,
+   "campings": 29,
+   "hotels_4_5": 70,
+   "communes": [
+    [
+     "Strasbourg",
+     96
+    ],
+    [
+     "Obernai",
+     12
+    ],
+    [
+     "Haguenau",
+     6
+    ],
+    [
+     "Ostwald",
+     6
+    ],
+    [
+     "Ottrott",
+     6
+    ],
+    [
+     "Sélestat",
+     6
+    ],
+    [
+     "Illkirch-Graffenstaden",
+     5
+    ],
+    [
+     "Schiltigheim",
+     5
+    ],
+    [
+     "Saverne",
+     5
+    ],
+    [
+     "Lembach",
+     4
+    ]
+   ]
+  },
+  "68": {
+   "nom": "Haut-Rhin",
+   "total": 247,
+   "types": {
+    "Hôtels de tourisme": 190,
+    "Campings": 35,
+    "Résidences de tourisme": 15,
+    "Villages de vacances": 4,
+    "Parcs résidentiels de loisirs": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 5,
+    "4": 47,
+    "3": 145,
+    "2": 45,
+    "1": 4,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 5,
+    "4": 33,
+    "3": 114,
+    "2": 36,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 36265,
+   "chambres": 7669,
+   "emplacements": 4501,
+   "annee": 25,
+   "annee_prec": 23,
+   "hotels": 190,
+   "campings": 35,
+   "hotels_4_5": 38,
+   "communes": [
+    [
+     "Colmar",
+     32
+    ],
+    [
+     "Mulhouse",
+     19
+    ],
+    [
+     "Eguisheim",
+     8
+    ],
+    [
+     "Munster",
+     8
+    ],
+    [
+     "Ribeauvillé",
+     8
+    ],
+    [
+     "Riquewihr",
+     6
+    ],
+    [
+     "Orbey",
+     6
+    ],
+    [
+     "Turckheim",
+     5
+    ],
+    [
+     "Lapoutroie",
+     5
+    ],
+    [
+     "Saint-Louis",
+     5
+    ]
+   ]
+  },
+  "69": {
+   "nom": "Rhône",
+   "total": 296,
+   "types": {
+    "Hôtels de tourisme": 250,
+    "Résidences de tourisme": 30,
+    "Campings": 16
+   },
+   "etoiles": {
+    "5": 10,
+    "4": 76,
+    "3": 135,
+    "2": 60,
+    "1": 15,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 9,
+    "4": 64,
+    "3": 114,
+    "2": 54,
+    "1": 9,
+    "autre": 0
+   },
+   "capacite": 51150,
+   "chambres": 17693,
+   "emplacements": 1495,
+   "annee": 23,
+   "annee_prec": 40,
+   "hotels": 250,
+   "campings": 16,
+   "hotels_4_5": 73,
+   "communes": [
+    [
+     "Lyon",
+     127
+    ],
+    [
+     "Saint-Priest",
+     11
+    ],
+    [
+     "Villefranche-sur-Saône",
+     10
+    ],
+    [
+     "Bron",
+     10
+    ],
+    [
+     "Dardilly",
+     8
+    ],
+    [
+     "Vénissieux",
+     6
+    ],
+    [
+     "Villeurbanne",
+     6
+    ],
+    [
+     "Caluire-et-Cuire",
+     5
+    ],
+    [
+     "Meyzieu",
+     5
+    ],
+    [
+     "Chassieu",
+     4
+    ]
+   ]
+  },
+  "70": {
+   "nom": "Haute-Saône",
+   "total": 23,
+   "types": {
+    "Hôtels de tourisme": 12,
+    "Campings": 9,
+    "Parcs résidentiels de loisirs": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 19,
+    "2": 3,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 0,
+    "3": 10,
+    "2": 2,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 3136,
+   "chambres": 387,
+   "emplacements": 712,
+   "annee": 3,
+   "annee_prec": 2,
+   "hotels": 12,
+   "campings": 9,
+   "hotels_4_5": 0,
+   "communes": [
+    [
+     "Luxeuil-les-Bains",
+     5
+    ],
+    [
+     "Villersexel",
+     3
+    ],
+    [
+     "Gray",
+     2
+    ],
+    [
+     "Vesoul",
+     2
+    ]
+   ]
+  },
+  "71": {
+   "nom": "Saône-et-Loire",
+   "total": 162,
+   "types": {
+    "Hôtels de tourisme": 118,
+    "Campings": 42,
+    "Parcs résidentiels de loisirs": 1,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 19,
+    "3": 86,
+    "2": 46,
+    "1": 8,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 12,
+    "3": 61,
+    "2": 41,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 19328,
+   "chambres": 3997,
+   "emplacements": 3266,
+   "annee": 15,
+   "annee_prec": 22,
+   "hotels": 118,
+   "campings": 42,
+   "hotels_4_5": 14,
+   "communes": [
+    [
+     "Chalon-sur-Saône",
+     13
+    ],
+    [
+     "Mâcon",
+     11
+    ],
+    [
+     "Tournus",
+     9
+    ],
+    [
+     "Paray-le-Monial",
+     8
+    ],
+    [
+     "Autun",
+     7
+    ],
+    [
+     "Cluny",
+     6
+    ],
+    [
+     "Bourbon-Lancy",
+     5
+    ],
+    [
+     "Digoin",
+     5
+    ],
+    [
+     "Crêches-sur-Saône",
+     4
+    ],
+    [
+     "Chaintré",
+     4
+    ]
+   ]
+  },
+  "72": {
+   "nom": "Sarthe",
+   "total": 105,
+   "types": {
+    "Hôtels de tourisme": 64,
+    "Campings": 36,
+    "Résidences de tourisme": 3,
+    "Auberges collectives": 1,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 12,
+    "3": 66,
+    "2": 17,
+    "1": 8,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 44,
+    "2": 11,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 15867,
+   "chambres": 2805,
+   "emplacements": 2829,
+   "annee": 13,
+   "annee_prec": 10,
+   "hotels": 64,
+   "campings": 36,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Le Mans",
+     25
+    ],
+    [
+     "Saint-Saturnin",
+     9
+    ],
+    [
+     "La Flèche",
+     5
+    ],
+    [
+     "Arnage",
+     4
+    ],
+    [
+     "La Ferté-Bernard",
+     3
+    ],
+    [
+     "Sablé-sur-Sarthe",
+     3
+    ],
+    [
+     "Sillé-le-Guillaume",
+     3
+    ],
+    [
+     "Le Lude",
+     3
+    ],
+    [
+     "Yvré-l'Évêque",
+     2
+    ],
+    [
+     "La Chartre-sur-le-Loir",
+     2
+    ]
+   ]
+  },
+  "73": {
+   "nom": "Savoie",
+   "total": 669,
+   "types": {
+    "Hôtels de tourisme": 341,
+    "Résidences de tourisme": 191,
+    "Campings": 74,
+    "Villages de vacances": 59,
+    "Auberges collectives": 4
+   },
+   "etoiles": {
+    "5": 80,
+    "4": 171,
+    "3": 283,
+    "2": 108,
+    "1": 23,
+    "autre": 4
+   },
+   "hotels_etoiles": {
+    "5": 50,
+    "4": 74,
+    "3": 140,
+    "2": 69,
+    "1": 8,
+    "autre": 0
+   },
+   "capacite": 147096,
+   "chambres": 13629,
+   "emplacements": 6086,
+   "annee": 84,
+   "annee_prec": 76,
+   "hotels": 341,
+   "campings": 74,
+   "hotels_4_5": 124,
+   "communes": [
+    [
+     "Courchevel",
+     47
+    ],
+    [
+     "Tignes",
+     44
+    ],
+    [
+     "Val-d'Isère",
+     44
+    ],
+    [
+     "Bourg-Saint-Maurice",
+     29
+    ],
+    [
+     "Aix-les-Bains",
+     28
+    ],
+    [
+     "La Plagne Tarentaise",
+     23
+    ],
+    [
+     "Saint-Martin-de-Belleville",
+     22
+    ],
+    [
+     "Montvalezan",
+     20
+    ],
+    [
+     "Val Thorens",
+     19
+    ],
+    [
+     "Brides-les-Bains",
+     16
+    ]
+   ]
+  },
+  "74": {
+   "nom": "Haute-Savoie",
+   "total": 579,
+   "types": {
+    "Hôtels de tourisme": 388,
+    "Campings": 79,
+    "Résidences de tourisme": 79,
+    "Villages de vacances": 29,
+    "Auberges collectives": 4
+   },
+   "etoiles": {
+    "5": 40,
+    "4": 142,
+    "3": 260,
+    "2": 120,
+    "1": 13,
+    "autre": 4
+   },
+   "hotels_etoiles": {
+    "5": 26,
+    "4": 93,
+    "3": 182,
+    "2": 80,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 99278,
+   "chambres": 14561,
+   "emplacements": 9017,
+   "annee": 59,
+   "annee_prec": 52,
+   "hotels": 388,
+   "campings": 79,
+   "hotels_4_5": 119,
+   "communes": [
+    [
+     "Chamonix-Mont-Blanc",
+     62
+    ],
+    [
+     "Morzine",
+     39
+    ],
+    [
+     "Annecy",
+     33
+    ],
+    [
+     "Megève",
+     31
+    ],
+    [
+     "La Clusaz",
+     29
+    ],
+    [
+     "Châtel",
+     24
+    ],
+    [
+     "Le Grand-Bornand",
+     20
+    ],
+    [
+     "Évian-les-Bains",
+     17
+    ],
+    [
+     "Samoëns",
+     17
+    ],
+    [
+     "Saint-Gervais-les-Bains",
+     14
+    ]
+   ]
+  },
+  "75": {
+   "nom": "Paris",
+   "total": 1667,
+   "types": {
+    "Hôtels de tourisme": 1593,
+    "Résidences de tourisme": 60,
+    "Auberges collectives": 13,
+    "Campings": 1
+   },
+   "etoiles": {
+    "5": 129,
+    "4": 614,
+    "3": 708,
+    "2": 150,
+    "1": 53,
+    "autre": 13
+   },
+   "hotels_etoiles": {
+    "5": 123,
+    "4": 583,
+    "3": 689,
+    "2": 146,
+    "1": 52,
+    "autre": 0
+   },
+   "capacite": 197797,
+   "chambres": 86805,
+   "emplacements": 410,
+   "annee": 160,
+   "annee_prec": 157,
+   "hotels": 1593,
+   "campings": 1,
+   "hotels_4_5": 706,
+   "communes": [
+    [
+     "Paris",
+     1666
+    ]
+   ]
+  },
+  "76": {
+   "nom": "Seine-Maritime",
+   "total": 223,
+   "types": {
+    "Hôtels de tourisme": 156,
+    "Campings": 53,
+    "Résidences de tourisme": 11,
+    "Villages de vacances": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 38,
+    "3": 102,
+    "2": 64,
+    "1": 17,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 28,
+    "3": 67,
+    "2": 49,
+    "1": 11,
+    "autre": 0
+   },
+   "capacite": 36351,
+   "chambres": 7408,
+   "emplacements": 5234,
+   "annee": 26,
+   "annee_prec": 15,
+   "hotels": 156,
+   "campings": 53,
+   "hotels_4_5": 29,
+   "communes": [
+    [
+     "Rouen",
+     32
+    ],
+    [
+     "Le Havre",
+     25
+    ],
+    [
+     "Dieppe",
+     12
+    ],
+    [
+     "Étretat",
+     8
+    ],
+    [
+     "Saint-Étienne-du-Rouvray",
+     8
+    ],
+    [
+     "Fécamp",
+     7
+    ],
+    [
+     "Forges-les-Eaux",
+     6
+    ],
+    [
+     "Le Tréport",
+     6
+    ],
+    [
+     "Criel-sur-Mer",
+     5
+    ],
+    [
+     "Saint-Aubin-sur-Scie",
+     4
+    ]
+   ]
+  },
+  "77": {
+   "nom": "Seine-et-Marne",
+   "total": 168,
+   "types": {
+    "Hôtels de tourisme": 116,
+    "Campings": 30,
+    "Résidences de tourisme": 18,
+    "Parcs résidentiels de loisirs": 3,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 43,
+    "3": 77,
+    "2": 30,
+    "1": 17,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 30,
+    "3": 55,
+    "2": 21,
+    "1": 9,
+    "autre": 0
+   },
+   "capacite": 77323,
+   "chambres": 15053,
+   "emplacements": 5509,
+   "annee": 23,
+   "annee_prec": 19,
+   "hotels": 116,
+   "campings": 30,
+   "hotels_4_5": 31,
+   "communes": [
+    [
+     "Fontainebleau",
+     9
+    ],
+    [
+     "Serris",
+     8
+    ],
+    [
+     "Torcy",
+     6
+    ],
+    [
+     "Le Mesnil-Amelot",
+     6
+    ],
+    [
+     "Montévrain",
+     6
+    ],
+    [
+     "Magny-le-Hongre",
+     6
+    ],
+    [
+     "Bailly-Romainvilliers",
+     5
+    ],
+    [
+     "Chelles",
+     5
+    ],
+    [
+     "Meaux",
+     5
+    ],
+    [
+     "Chessy",
+     4
+    ]
+   ]
+  },
+  "78": {
+   "nom": "Yvelines",
+   "total": 146,
+   "types": {
+    "Hôtels de tourisme": 120,
+    "Résidences de tourisme": 15,
+    "Campings": 10,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 29,
+    "3": 72,
+    "2": 30,
+    "1": 12,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 25,
+    "3": 61,
+    "2": 24,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 25753,
+   "chambres": 7571,
+   "emplacements": 1504,
+   "annee": 22,
+   "annee_prec": 10,
+   "hotels": 120,
+   "campings": 10,
+   "hotels_4_5": 28,
+   "communes": [
+    [
+     "Versailles",
+     18
+    ],
+    [
+     "Montigny-le-Bretonneux",
+     8
+    ],
+    [
+     "Vélizy-Villacoublay",
+     8
+    ],
+    [
+     "Saint-Germain-en-Laye",
+     7
+    ],
+    [
+     "Rambouillet",
+     6
+    ],
+    [
+     "Saint-Cyr-l'École",
+     6
+    ],
+    [
+     "Plaisir",
+     6
+    ],
+    [
+     "Épône",
+     4
+    ],
+    [
+     "Maurepas",
+     3
+    ],
+    [
+     "Le Chesnay",
+     3
+    ]
+   ]
+  },
+  "79": {
+   "nom": "Deux-Sèvres",
+   "total": 67,
+   "types": {
+    "Hôtels de tourisme": 46,
+    "Campings": 15,
+    "Résidences de tourisme": 5,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 5,
+    "3": 38,
+    "2": 21,
+    "1": 2,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 2,
+    "3": 27,
+    "2": 15,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 6970,
+   "chambres": 1507,
+   "emplacements": 951,
+   "annee": 5,
+   "annee_prec": 6,
+   "hotels": 46,
+   "campings": 15,
+   "hotels_4_5": 3,
+   "communes": [
+    [
+     "Niort",
+     19
+    ],
+    [
+     "Thouars",
+     3
+    ],
+    [
+     "Coulon",
+     3
+    ],
+    [
+     "La Crèche",
+     3
+    ],
+    [
+     "Parthenay",
+     3
+    ],
+    [
+     "Chauray",
+     2
+    ],
+    [
+     "Moncoutant",
+     2
+    ],
+    [
+     "Cerizay",
+     2
+    ],
+    [
+     "Bressuire",
+     2
+    ]
+   ]
+  },
+  "80": {
+   "nom": "Somme",
+   "total": 165,
+   "types": {
+    "Campings": 96,
+    "Hôtels de tourisme": 59,
+    "Résidences de tourisme": 8,
+    "Auberges collectives": 1,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 3,
+    "4": 34,
+    "3": 68,
+    "2": 48,
+    "1": 11,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 8,
+    "3": 35,
+    "2": 14,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 54069,
+   "chambres": 2732,
+   "emplacements": 13422,
+   "annee": 14,
+   "annee_prec": 15,
+   "hotels": 59,
+   "campings": 96,
+   "hotels_4_5": 8,
+   "communes": [
+    [
+     "Amiens",
+     21
+    ],
+    [
+     "Le Crotoy",
+     14
+    ],
+    [
+     "Saint-Valery-sur-Somme",
+     11
+    ],
+    [
+     "Quend",
+     10
+    ],
+    [
+     "Fort-Mahon-Plage",
+     7
+    ],
+    [
+     "Cayeux-sur-Mer",
+     6
+    ],
+    [
+     "Mers-les-Bains",
+     5
+    ],
+    [
+     "Saint-Quentin-en-Tourmont",
+     5
+    ],
+    [
+     "Albert",
+     5
+    ],
+    [
+     "Ault",
+     4
+    ]
+   ]
+  },
+  "81": {
+   "nom": "Tarn",
+   "total": 100,
+   "types": {
+    "Hôtels de tourisme": 50,
+    "Campings": 37,
+    "Parcs résidentiels de loisirs": 9,
+    "Résidences de tourisme": 3,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 23,
+    "3": 44,
+    "2": 28,
+    "1": 3,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 10,
+    "3": 18,
+    "2": 21,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 11649,
+   "chambres": 1448,
+   "emplacements": 2332,
+   "annee": 10,
+   "annee_prec": 7,
+   "hotels": 50,
+   "campings": 37,
+   "hotels_4_5": 11,
+   "communes": [
+    [
+     "Albi",
+     17
+    ],
+    [
+     "Castres",
+     10
+    ],
+    [
+     "Nages",
+     5
+    ],
+    [
+     "Castelnau-de-Montmiral",
+     3
+    ],
+    [
+     "Gaillac",
+     3
+    ],
+    [
+     "Rivières",
+     3
+    ],
+    [
+     "Saint-Pierre-de-Trivisy",
+     2
+    ],
+    [
+     "Livers-Cazelles",
+     2
+    ],
+    [
+     "Lacaune",
+     2
+    ],
+    [
+     "Trébas",
+     2
+    ]
+   ]
+  },
+  "82": {
+   "nom": "Tarn-et-Garonne",
+   "total": 62,
+   "types": {
+    "Hôtels de tourisme": 33,
+    "Campings": 28,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 9,
+    "3": 35,
+    "2": 17,
+    "1": 1,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 5,
+    "3": 16,
+    "2": 11,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 7836,
+   "chambres": 1140,
+   "emplacements": 1548,
+   "annee": 7,
+   "annee_prec": 9,
+   "hotels": 33,
+   "campings": 28,
+   "hotels_4_5": 5,
+   "communes": [
+    [
+     "Montauban",
+     12
+    ],
+    [
+     "Moissac",
+     5
+    ],
+    [
+     "Saint-Antonin-Noble-Val",
+     3
+    ],
+    [
+     "Vaïssac",
+     2
+    ],
+    [
+     "Caylus",
+     2
+    ],
+    [
+     "Molières",
+     2
+    ],
+    [
+     "Lafrançaise",
+     2
+    ],
+    [
+     "Lauzerte",
+     2
+    ],
+    [
+     "Montricoux",
+     2
+    ],
+    [
+     "Beaumont-de-Lomagne",
+     2
+    ]
+   ]
+  },
+  "83": {
+   "nom": "Var",
+   "total": 659,
+   "types": {
+    "Hôtels de tourisme": 368,
+    "Campings": 200,
+    "Résidences de tourisme": 55,
+    "Villages de vacances": 33,
+    "Parcs résidentiels de loisirs": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 56,
+    "4": 199,
+    "3": 271,
+    "2": 104,
+    "1": 28,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 34,
+    "4": 90,
+    "3": 164,
+    "2": 69,
+    "1": 11,
+    "autre": 0
+   },
+   "capacite": 188317,
+   "chambres": 12641,
+   "emplacements": 39472,
+   "annee": 77,
+   "annee_prec": 66,
+   "hotels": 368,
+   "campings": 200,
+   "hotels_4_5": 124,
+   "communes": [
+    [
+     "Hyères",
+     61
+    ],
+    [
+     "Saint-Raphaël",
+     45
+    ],
+    [
+     "Le Lavandou",
+     43
+    ],
+    [
+     "Fréjus",
+     35
+    ],
+    [
+     "Saint-Tropez",
+     32
+    ],
+    [
+     "Sainte-Maxime",
+     24
+    ],
+    [
+     "Bormes-les-Mimosas",
+     21
+    ],
+    [
+     "Grimaud",
+     21
+    ],
+    [
+     "Ramatuelle",
+     20
+    ],
+    [
+     "Toulon",
+     19
+    ]
+   ]
+  },
+  "84": {
+   "nom": "Vaucluse",
+   "total": 256,
+   "types": {
+    "Hôtels de tourisme": 173,
+    "Campings": 65,
+    "Résidences de tourisme": 11,
+    "Villages de vacances": 5,
+    "Auberges collectives": 1,
+    "Parcs résidentiels de loisirs": 1
+   },
+   "etoiles": {
+    "5": 18,
+    "4": 56,
+    "3": 118,
+    "2": 54,
+    "1": 9,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 12,
+    "4": 33,
+    "3": 88,
+    "2": 33,
+    "1": 7,
+    "autre": 0
+   },
+   "capacite": 44558,
+   "chambres": 6398,
+   "emplacements": 7529,
+   "annee": 33,
+   "annee_prec": 29,
+   "hotels": 173,
+   "campings": 65,
+   "hotels_4_5": 45,
+   "communes": [
+    [
+     "Avignon",
+     40
+    ],
+    [
+     "Orange",
+     17
+    ],
+    [
+     "Apt",
+     11
+    ],
+    [
+     "L'Isle-sur-la-Sorgue",
+     11
+    ],
+    [
+     "Le Pontet",
+     10
+    ],
+    [
+     "Gordes",
+     9
+    ],
+    [
+     "Bédoin",
+     9
+    ],
+    [
+     "Vaison-la-Romaine",
+     8
+    ],
+    [
+     "Bollène",
+     7
+    ],
+    [
+     "Roussillon",
+     6
+    ]
+   ]
+  },
+  "85": {
+   "nom": "Vendée",
+   "total": 478,
+   "types": {
+    "Campings": 310,
+    "Hôtels de tourisme": 127,
+    "Résidences de tourisme": 18,
+    "Villages de vacances": 17,
+    "Parcs résidentiels de loisirs": 5,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 25,
+    "4": 155,
+    "3": 178,
+    "2": 94,
+    "1": 24,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 18,
+    "3": 69,
+    "2": 39,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 195997,
+   "chambres": 4936,
+   "emplacements": 54744,
+   "annee": 94,
+   "annee_prec": 38,
+   "hotels": 127,
+   "campings": 310,
+   "hotels_4_5": 18,
+   "communes": [
+    [
+     "Saint-Jean-de-Monts",
+     46
+    ],
+    [
+     "Saint-Hilaire-de-Riez",
+     41
+    ],
+    [
+     "La Tranche-sur-Mer",
+     28
+    ],
+    [
+     "Les Sables-d'Olonne",
+     26
+    ],
+    [
+     "Noirmoutier-en-l'Île",
+     17
+    ],
+    [
+     "Notre-Dame-de-Monts",
+     15
+    ],
+    [
+     "Longeville-sur-Mer",
+     14
+    ],
+    [
+     "Talmont-Saint-Hilaire",
+     13
+    ],
+    [
+     "La Roche-sur-Yon",
+     13
+    ],
+    [
+     "Bretignolles-sur-Mer",
+     12
+    ]
+   ]
+  },
+  "86": {
+   "nom": "Vienne",
+   "total": 107,
+   "types": {
+    "Hôtels de tourisme": 66,
+    "Campings": 31,
+    "Résidences de tourisme": 5,
+    "Parcs résidentiels de loisirs": 2,
+    "Villages de vacances": 2,
+    "Auberges collectives": 1
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 16,
+    "3": 51,
+    "2": 30,
+    "1": 8,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 7,
+    "3": 36,
+    "2": 17,
+    "1": 6,
+    "autre": 0
+   },
+   "capacite": 25894,
+   "chambres": 4241,
+   "emplacements": 2323,
+   "annee": 9,
+   "annee_prec": 9,
+   "hotels": 66,
+   "campings": 31,
+   "hotels_4_5": 7,
+   "communes": [
+    [
+     "Poitiers",
+     19
+    ],
+    [
+     "Chasseneuil-du-Poitou",
+     19
+    ],
+    [
+     "La Roche-Posay",
+     9
+    ],
+    [
+     "Châtellerault",
+     4
+    ],
+    [
+     "Chauvigny",
+     4
+    ],
+    [
+     "Dienné",
+     3
+    ],
+    [
+     "Ligugé",
+     2
+    ],
+    [
+     "Montmorillon",
+     2
+    ],
+    [
+     "Availles-Limouzine",
+     2
+    ],
+    [
+     "Vivonne",
+     2
+    ]
+   ]
+  },
+  "87": {
+   "nom": "Haute-Vienne",
+   "total": 85,
+   "types": {
+    "Hôtels de tourisme": 56,
+    "Campings": 26,
+    "Villages de vacances": 2,
+    "Résidences de tourisme": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 9,
+    "3": 41,
+    "2": 28,
+    "1": 6,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 5,
+    "3": 27,
+    "2": 21,
+    "1": 3,
+    "autre": 0
+   },
+   "capacite": 10986,
+   "chambres": 2285,
+   "emplacements": 1653,
+   "annee": 6,
+   "annee_prec": 7,
+   "hotels": 56,
+   "campings": 26,
+   "hotels_4_5": 5,
+   "communes": [
+    [
+     "Limoges",
+     35
+    ],
+    [
+     "Saint-Junien",
+     3
+    ],
+    [
+     "Peyrat-le-Château",
+     3
+    ],
+    [
+     "Bessines-sur-Gartempe",
+     3
+    ],
+    [
+     "Feytiat",
+     3
+    ],
+    [
+     "Saint-Martin-Terressus",
+     2
+    ],
+    [
+     "Saint-Yrieix-la-Perche",
+     2
+    ],
+    [
+     "Saint-Léonard-de-Noblat",
+     2
+    ],
+    [
+     "Rochechouart",
+     2
+    ],
+    [
+     "Eymoutiers",
+     2
+    ]
+   ]
+  },
+  "88": {
+   "nom": "Vosges",
+   "total": 139,
+   "types": {
+    "Hôtels de tourisme": 80,
+    "Campings": 46,
+    "Villages de vacances": 7,
+    "Parcs résidentiels de loisirs": 3,
+    "Résidences de tourisme": 3
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 26,
+    "3": 63,
+    "2": 41,
+    "1": 7,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 12,
+    "3": 35,
+    "2": 30,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 20909,
+   "chambres": 2362,
+   "emplacements": 4268,
+   "annee": 16,
+   "annee_prec": 21,
+   "hotels": 80,
+   "campings": 46,
+   "hotels_4_5": 13,
+   "communes": [
+    [
+     "Gérardmer",
+     22
+    ],
+    [
+     "La Bresse",
+     16
+    ],
+    [
+     "Xonrupt-Longemer",
+     13
+    ],
+    [
+     "Épinal",
+     6
+    ],
+    [
+     "Contrexéville",
+     6
+    ],
+    [
+     "Vittel",
+     5
+    ],
+    [
+     "Corcieux",
+     4
+    ],
+    [
+     "Plombières-les-Bains",
+     4
+    ],
+    [
+     "Granges-sur-Vologne",
+     4
+    ],
+    [
+     "Remiremont",
+     3
+    ]
+   ]
+  },
+  "89": {
+   "nom": "Yonne",
+   "total": 80,
+   "types": {
+    "Hôtels de tourisme": 56,
+    "Campings": 23,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 2,
+    "4": 9,
+    "3": 45,
+    "2": 23,
+    "1": 1,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 2,
+    "4": 6,
+    "3": 32,
+    "2": 15,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 9223,
+   "chambres": 2169,
+   "emplacements": 1407,
+   "annee": 8,
+   "annee_prec": 9,
+   "hotels": 56,
+   "campings": 23,
+   "hotels_4_5": 8,
+   "communes": [
+    [
+     "Avallon",
+     7
+    ],
+    [
+     "Auxerre",
+     7
+    ],
+    [
+     "Sens",
+     5
+    ],
+    [
+     "Monéteau",
+     5
+    ],
+    [
+     "Joigny",
+     3
+    ],
+    [
+     "Saint-Fargeau",
+     3
+    ],
+    [
+     "Chablis",
+     3
+    ],
+    [
+     "Appoigny",
+     3
+    ],
+    [
+     "Tonnerre",
+     2
+    ],
+    [
+     "Coulanges-sur-Yonne",
+     2
+    ]
+   ]
+  },
+  "90": {
+   "nom": "Territoire de Belfort",
+   "total": 19,
+   "types": {
+    "Hôtels de tourisme": 17,
+    "Campings": 2
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 5,
+    "3": 10,
+    "2": 3,
+    "1": 1,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 5,
+    "3": 8,
+    "2": 3,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 2712,
+   "chambres": 926,
+   "emplacements": 220,
+   "annee": 2,
+   "annee_prec": 3,
+   "hotels": 17,
+   "campings": 2,
+   "hotels_4_5": 5,
+   "communes": [
+    [
+     "Belfort",
+     14
+    ]
+   ]
+  },
+  "91": {
+   "nom": "Essonne",
+   "total": 105,
+   "types": {
+    "Hôtels de tourisme": 78,
+    "Résidences de tourisme": 14,
+    "Campings": 11,
+    "Auberges collectives": 1,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 18,
+    "3": 55,
+    "2": 14,
+    "1": 17,
+    "autre": 1
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 16,
+    "3": 42,
+    "2": 11,
+    "1": 9,
+    "autre": 0
+   },
+   "capacite": 21889,
+   "chambres": 6437,
+   "emplacements": 1817,
+   "annee": 15,
+   "annee_prec": 17,
+   "hotels": 78,
+   "campings": 11,
+   "hotels_4_5": 16,
+   "communes": [
+    [
+     "Massy",
+     8
+    ],
+    [
+     "Les Ulis",
+     5
+    ],
+    [
+     "Paray-Vieille-Poste",
+     5
+    ],
+    [
+     "Palaiseau",
+     4
+    ],
+    [
+     "Lisses",
+     4
+    ],
+    [
+     "Évry",
+     4
+    ],
+    [
+     "Brétigny-sur-Orge",
+     3
+    ],
+    [
+     "Gif-sur-Yvette",
+     3
+    ],
+    [
+     "Villejust",
+     3
+    ],
+    [
+     "Chilly-Mazarin",
+     3
+    ]
+   ]
+  },
+  "92": {
+   "nom": "Hauts-de-Seine",
+   "total": 229,
+   "types": {
+    "Hôtels de tourisme": 187,
+    "Résidences de tourisme": 42
+   },
+   "etoiles": {
+    "5": 4,
+    "4": 77,
+    "3": 112,
+    "2": 30,
+    "1": 6,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 3,
+    "4": 61,
+    "3": 90,
+    "2": 28,
+    "1": 5,
+    "autre": 0
+   },
+   "capacite": 49630,
+   "chambres": 18085,
+   "emplacements": 0,
+   "annee": 28,
+   "annee_prec": 17,
+   "hotels": 187,
+   "campings": 0,
+   "hotels_4_5": 64,
+   "communes": [
+    [
+     "Boulogne-Billancourt",
+     24
+    ],
+    [
+     "Courbevoie",
+     21
+    ],
+    [
+     "Issy-les-Moulineaux",
+     20
+    ],
+    [
+     "Clichy",
+     18
+    ],
+    [
+     "Levallois-Perret",
+     14
+    ],
+    [
+     "Puteaux",
+     13
+    ],
+    [
+     "Nanterre",
+     12
+    ],
+    [
+     "Gennevilliers",
+     10
+    ],
+    [
+     "Rueil-Malmaison",
+     9
+    ],
+    [
+     "Malakoff",
+     9
+    ]
+   ]
+  },
+  "93": {
+   "nom": "Seine-Saint-Denis",
+   "total": 101,
+   "types": {
+    "Hôtels de tourisme": 93,
+    "Résidences de tourisme": 7,
+    "Campings": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 22,
+    "3": 52,
+    "2": 18,
+    "1": 9,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 21,
+    "3": 47,
+    "2": 16,
+    "1": 9,
+    "autre": 0
+   },
+   "capacite": 26855,
+   "chambres": 11325,
+   "emplacements": 111,
+   "annee": 11,
+   "annee_prec": 18,
+   "hotels": 93,
+   "campings": 1,
+   "hotels_4_5": 21,
+   "communes": [
+    [
+     "Saint-Denis",
+     15
+    ],
+    [
+     "Saint-Ouen-sur-Seine",
+     10
+    ],
+    [
+     "Villepinte",
+     8
+    ],
+    [
+     "Tremblay-en-France",
+     6
+    ],
+    [
+     "Pantin",
+     6
+    ],
+    [
+     "Noisy-le-Grand",
+     5
+    ],
+    [
+     "Le Blanc-Mesnil",
+     5
+    ],
+    [
+     "Aulnay-sous-Bois",
+     5
+    ],
+    [
+     "Bagnolet",
+     5
+    ],
+    [
+     "Montreuil",
+     5
+    ]
+   ]
+  },
+  "94": {
+   "nom": "Val-de-Marne",
+   "total": 108,
+   "types": {
+    "Hôtels de tourisme": 85,
+    "Résidences de tourisme": 20,
+    "Auberges collectives": 2,
+    "Campings": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 19,
+    "3": 59,
+    "2": 25,
+    "1": 3,
+    "autre": 2
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 17,
+    "3": 44,
+    "2": 22,
+    "1": 2,
+    "autre": 0
+   },
+   "capacite": 25180,
+   "chambres": 8099,
+   "emplacements": 371,
+   "annee": 10,
+   "annee_prec": 14,
+   "hotels": 85,
+   "campings": 1,
+   "hotels_4_5": 17,
+   "communes": [
+    [
+     "Ivry-sur-Seine",
+     13
+    ],
+    [
+     "Rungis",
+     11
+    ],
+    [
+     "Créteil",
+     7
+    ],
+    [
+     "Le Kremlin-Bicêtre",
+     7
+    ],
+    [
+     "Villejuif",
+     6
+    ],
+    [
+     "Vincennes",
+     6
+    ],
+    [
+     "Chevilly-Larue",
+     6
+    ],
+    [
+     "Maisons-Alfort",
+     4
+    ],
+    [
+     "Nogent-sur-Marne",
+     4
+    ],
+    [
+     "Charenton-le-Pont",
+     4
+    ]
+   ]
+  },
+  "95": {
+   "nom": "Val-d'Oise",
+   "total": 106,
+   "types": {
+    "Hôtels de tourisme": 93,
+    "Résidences de tourisme": 7,
+    "Campings": 6
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 34,
+    "3": 42,
+    "2": 20,
+    "1": 10,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 29,
+    "3": 40,
+    "2": 16,
+    "1": 8,
+    "autre": 0
+   },
+   "capacite": 32990,
+   "chambres": 11876,
+   "emplacements": 771,
+   "annee": 11,
+   "annee_prec": 15,
+   "hotels": 93,
+   "campings": 6,
+   "hotels_4_5": 29,
+   "communes": [
+    [
+     "Roissy-en-France",
+     36
+    ],
+    [
+     "Cergy",
+     9
+    ],
+    [
+     "Saint-Witz",
+     7
+    ],
+    [
+     "Goussainville",
+     6
+    ],
+    [
+     "Gonesse",
+     4
+    ],
+    [
+     "Argenteuil",
+     4
+    ],
+    [
+     "Asnières-sur-Oise",
+     3
+    ],
+    [
+     "L'Isle-Adam",
+     3
+    ],
+    [
+     "Chaumontel",
+     3
+    ],
+    [
+     "Auvers-sur-Oise",
+     2
+    ]
+   ]
+  },
+  "971": {
+   "nom": "Guadeloupe",
+   "total": 56,
+   "types": {
+    "Hôtels de tourisme": 48,
+    "Résidences de tourisme": 7,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 12,
+    "4": 21,
+    "3": 19,
+    "2": 4,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 12,
+    "4": 14,
+    "3": 18,
+    "2": 4,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 9259,
+   "chambres": 2879,
+   "emplacements": 0,
+   "annee": 4,
+   "annee_prec": 3,
+   "hotels": 48,
+   "campings": 0,
+   "hotels_4_5": 26,
+   "communes": [
+    [
+     "Saint-Barthélemy",
+     12
+    ],
+    [
+     "Deshaies",
+     9
+    ],
+    [
+     "Le Gosier",
+     8
+    ],
+    [
+     "Saint-François",
+     7
+    ],
+    [
+     "Sainte-Anne",
+     6
+    ],
+    [
+     "Terre-de-Haut",
+     2
+    ],
+    [
+     "Capesterre-de-Marie-Galante",
+     2
+    ]
+   ]
+  },
+  "972": {
+   "nom": "Martinique",
+   "total": 35,
+   "types": {
+    "Hôtels de tourisme": 30,
+    "Résidences de tourisme": 4,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 12,
+    "3": 19,
+    "2": 4,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 9,
+    "3": 18,
+    "2": 3,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 6796,
+   "chambres": 2075,
+   "emplacements": 0,
+   "annee": 2,
+   "annee_prec": 5,
+   "hotels": 30,
+   "campings": 0,
+   "hotels_4_5": 9,
+   "communes": [
+    [
+     "Les Trois-Îlets",
+     8
+    ],
+    [
+     "Fort-de-France",
+     8
+    ],
+    [
+     "Sainte-Luce",
+     5
+    ],
+    [
+     "Le François",
+     2
+    ],
+    [
+     "La Trinité",
+     2
+    ],
+    [
+     "Le Prêcheur",
+     2
+    ]
+   ]
+  },
+  "973": {
+   "nom": "Guyane",
+   "total": 16,
+   "types": {
+    "Hôtels de tourisme": 16
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 4,
+    "3": 8,
+    "2": 4,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 4,
+    "3": 8,
+    "2": 4,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 2128,
+   "chambres": 970,
+   "emplacements": 0,
+   "annee": 0,
+   "annee_prec": 1,
+   "hotels": 16,
+   "campings": 0,
+   "hotels_4_5": 4,
+   "communes": [
+    [
+     "Cayenne",
+     7
+    ],
+    [
+     "Kourou",
+     3
+    ],
+    [
+     "Saint-Laurent-du-Maroni",
+     2
+    ],
+    [
+     "Matoury",
+     2
+    ]
+   ]
+  },
+  "974": {
+   "nom": "La Réunion",
+   "total": 67,
+   "types": {
+    "Hôtels de tourisme": 60,
+    "Résidences de tourisme": 5,
+    "Campings": 1,
+    "Villages de vacances": 1
+   },
+   "etoiles": {
+    "5": 5,
+    "4": 18,
+    "3": 29,
+    "2": 12,
+    "1": 3,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 5,
+    "4": 16,
+    "3": 26,
+    "2": 12,
+    "1": 1,
+    "autre": 0
+   },
+   "capacite": 8054,
+   "chambres": 2903,
+   "emplacements": 106,
+   "annee": 9,
+   "annee_prec": 7,
+   "hotels": 60,
+   "campings": 1,
+   "hotels_4_5": 21,
+   "communes": [
+    [
+     "Saint-Paul",
+     12
+    ],
+    [
+     "Saint-Gilles-les-Bains",
+     10
+    ],
+    [
+     "Saint-Denis",
+     8
+    ],
+    [
+     "Saint-Pierre",
+     7
+    ],
+    [
+     "Cilaos",
+     4
+    ],
+    [
+     "Le Tampon",
+     4
+    ],
+    [
+     "Saint-Leu",
+     3
+    ],
+    [
+     "Salazie",
+     3
+    ],
+    [
+     "Saint Gilles les Bains",
+     2
+    ],
+    [
+     "L'Étang-Salé",
+     2
+    ]
+   ]
+  },
+  "975": {
+   "nom": "Saint-Pierre-et-Miquelon",
+   "total": 3,
+   "types": {
+    "Hôtels de tourisme": 3
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 2,
+    "2": 0,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 2,
+    "2": 0,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 80,
+   "chambres": 31,
+   "emplacements": 0,
+   "annee": 0,
+   "annee_prec": 0,
+   "hotels": 3,
+   "campings": 0,
+   "hotels_4_5": 1,
+   "communes": [
+    [
+     "Saint-Pierre et Miquelon",
+     1
+    ]
+   ]
+  },
+  "976": {
+   "nom": "Mayotte",
+   "total": 3,
+   "types": {
+    "Hôtels de tourisme": 3
+   },
+   "etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 2,
+    "2": 0,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 0,
+    "4": 1,
+    "3": 2,
+    "2": 0,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 426,
+   "chambres": 194,
+   "emplacements": 0,
+   "annee": 0,
+   "annee_prec": 0,
+   "hotels": 3,
+   "campings": 0,
+   "hotels_4_5": 1,
+   "communes": [
+    [
+     "Chirongui",
+     1
+    ]
+   ]
+  },
+  "988": {
+   "nom": "Nouvelle-Calédonie",
+   "total": 8,
+   "types": {
+    "Hôtels de tourisme": 8
+   },
+   "etoiles": {
+    "5": 1,
+    "4": 2,
+    "3": 5,
+    "2": 0,
+    "1": 0,
+    "autre": 0
+   },
+   "hotels_etoiles": {
+    "5": 1,
+    "4": 2,
+    "3": 5,
+    "2": 0,
+    "1": 0,
+    "autre": 0
+   },
+   "capacite": 1355,
+   "chambres": 537,
+   "emplacements": 0,
+   "annee": 3,
+   "annee_prec": 5,
+   "hotels": 8,
+   "campings": 0,
+   "hotels_4_5": 3,
+   "communes": [
+    [
+     "Nouméa",
+     6
+    ]
+   ]
+  }
+ }
+}

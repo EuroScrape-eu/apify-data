@@ -549,5 +549,12 @@
    "titre": "Energy performance of French homes, by department: share of F and G ratings (28 November 2026)",
    "resume": "Energy performance certificates (DPE) of existing homes recorded by the ADEME since 1 July 2021, counted per department of the address: 16,091,409…"
   }
+ ],
+ "france-classified-accommodation-by-department": [
+  {
+   "date": "2026-11-28",
+   "titre": "Classified hotels, campsites and holiday accommodation in France, by department (28 November 2026)",
+   "resume": "Tourist accommodation holding an official Atout France star classification, counted per department of the postcode: 21,378 establishments, of which 13,266…"
+  }
  ]
 }
