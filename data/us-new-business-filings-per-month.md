@@ -7,24 +7,24 @@ The number of new business entities registered each month in New York, Colorado 
 
 | Month | New York | Colorado | Connecticut | Total |
 |---|---|---|---|---|
-| November 2026 (so far, to 28 November) | 17,998 | 10,306 | 4,340 | 32,644 |
-| October 2026 | 22,622 | 15,234 | 5,109 | 42,965 |
-| September 2026 | 21,893 | 14,401 | 5,359 | 41,653 |
-| August 2026 | 21,987 | 15,500 | 5,299 | 42,786 |
-| July 2026 | 22,454 | 16,443 | 5,362 | 44,259 |
+| November 2026 (so far, to 28 November) | 18,374 | 10,306 | 4,340 | 33,020 |
+| October 2026 | 22,623 | 15,234 | 5,109 | 42,966 |
+| September 2026 | 21,890 | 14,401 | 5,359 | 41,650 |
+| August 2026 | 21,988 | 15,500 | 5,299 | 42,787 |
+| July 2026 | 22,451 | 16,443 | 5,362 | 44,256 |
 | June 2026 | 23,428 | 16,428 | 5,652 | 45,508 |
-| May 2026 | 23,158 | 18,855 | 5,540 | 47,553 |
+| May 2026 | 23,157 | 18,855 | 5,540 | 47,552 |
 | April 2026 | 24,311 | 21,315 | 5,918 | 51,544 |
-| March 2026 | 26,302 | 19,980 | 6,393 | 52,675 |
-| February 2026 | 21,413 | 16,262 | 5,305 | 42,980 |
-| January 2026 | 24,401 | 17,847 | 5,728 | 47,976 |
-| December 2025 | 21,164 | 13,952 | 4,710 | 39,826 |
+| March 2026 | 26,301 | 19,980 | 6,393 | 52,674 |
+| February 2026 | 21,412 | 16,262 | 5,305 | 42,979 |
+| January 2026 | 24,399 | 17,847 | 5,728 | 47,974 |
+| December 2025 | 21,162 | 13,952 | 4,710 | 39,824 |
 | November 2025 | 19,221 | 13,352 | 4,726 | 37,299 |
-| October 2025 | 21,877 | 14,989 | 5,141 | 42,007 |
+| October 2025 | 21,876 | 14,989 | 5,141 | 42,006 |
 
 ## October 2026 against October 2025
 
-New York 22,622 against 21,877 (+3.4 %); Colorado 15,234 against 14,989 (+1.6 %); Connecticut 5,109 against 5,141 (-0.6 %).
+New York 22,623 against 21,876 (+3.4 %); Colorado 15,234 against 14,989 (+1.6 %); Connecticut 5,109 against 5,141 (-0.6 %).
 
 Read these with care. The New York file only lists entities that are still active, so an older month loses entities as they dissolve and the New York gap overstates growth. Colorado and Connecticut publish their registrations whatever the current status. In every state the latest months can still rise a little while late filings are published.
 

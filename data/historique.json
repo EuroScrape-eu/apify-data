@@ -500,5 +500,12 @@
    "titre": "Building permits granted to companies in France, by department (1 May 2026 to 13 October 2026)",
    "resume": "Housing building permits granted to legal entities (developers, social landlords, property companies) in France since 1 May 2026, counted per department…"
   }
+ ],
+ "france-organic-operators-by-department": [
+  {
+   "date": "2026-11-28",
+   "titre": "Certified organic operators in France, by department (28 November 2026)",
+   "resume": "Farms, processors, distributors, storage companies, importers and exporters holding a current organic certificate in France, counted per department of…"
+  }
  ]
 }
