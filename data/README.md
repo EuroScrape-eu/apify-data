@@ -16,6 +16,7 @@ Small tables built each day from official open data with the EuroScrape Actors. 
 - [RGE-certified companies by French department](france-rge-companies-by-department): companies holding an RGE qualification in force per department, from the ADEME directory (weekly).
 - [Public tenders by French department](france-public-tenders-by-department): BOAMP tender notices of the last 30 days per department, open ones and buyer types (weekly).
 - [Energy ratings of French homes by department](france-energy-ratings-by-department): DPE certificates since July 2021 per department and the share of F and G ratings (ADEME, weekly).
+- [Classified hotels and campsites by French department](france-classified-accommodation-by-department): Atout France star-classified accommodation per department, hotels by stars, campsites and capacity (weekly).
 - [New UK companies by city](/uk/new-companies/): companies incorporated at Companies House in the last 30 days, the 30 days before, and companies in liquidation, for 25 UK cities.
 - [New Swiss companies by canton](/de/neue-firmen/): new commercial register entries and deletions in the SOGC (SHAB) over the last 30 days, canton by canton (in German).
 - [New Spanish companies by province](/es/empresas-nuevas/): incorporations published in the BORME over the last 30 days, province by province and day by day (in Spanish).
