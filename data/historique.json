@@ -507,5 +507,12 @@
    "titre": "Certified organic operators in France, by department (28 November 2026)",
    "resume": "Farms, processors, distributors, storage companies, importers and exporters holding a current organic certificate in France, counted per department of…"
   }
+ ],
+ "france-food-hygiene-by-department": [
+  {
+   "date": "2026-11-28",
+   "titre": "Food hygiene inspection results in France, by department (29 November 2025 to 27 November 2026)",
+   "resume": "Official hygiene inspection results published by the French Ministry of Agriculture (Alim'confiance scheme) for restaurants, bakeries, butchers, food…"
+  }
  ]
 }
