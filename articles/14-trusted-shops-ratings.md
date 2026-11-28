@@ -66,7 +66,7 @@ Each row also carries `negativeSharePct`, so the two lines above are only there 
 
 One design choice worth stating: reviews are exported without anything about the people who wrote them - no name, no city, no profile - and the contact details of sole traders are left out unless you ask for them.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

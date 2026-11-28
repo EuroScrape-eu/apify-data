@@ -1,0 +1,713 @@
+{
+ "period": {
+  "dateFrom": "2026-10-30",
+  "dateTo": "2026-11-28"
+ },
+ "cities": {
+  "new-york": {
+   "label": "New York City",
+   "state": "NY",
+   "source": "NYC Department of Buildings, DOB NOW: Build – Approved Permits (NYC Open Data)",
+   "permits": 13210,
+   "byCategory": {
+    "addition_alteration": 5669,
+    "other": 4385,
+    "plumbing": 1641,
+    "mechanical": 1187,
+    "sign": 190,
+    "demolition": 138
+   },
+   "byUseClass": {
+    "unknown": 13210
+   },
+   "totalEstimatedCost": 3494575290.0800004,
+   "withEstimatedCost": 11173,
+   "housingUnits": 0,
+   "withContractor": 13208,
+   "topContractors": [
+    {
+     "name": "Andamio Scaffolding LLC",
+     "permits": 173
+    },
+    {
+     "name": "Spring Scaffolding LLC",
+     "permits": 169
+    },
+    {
+     "name": "Platinum Services NY LLC",
+     "permits": 142
+    },
+    {
+     "name": "Core Scaffold Systems Inc",
+     "permits": 125
+    },
+    {
+     "name": "Mc Superstructure Inc",
+     "permits": 95
+    },
+    {
+     "name": "Titan Services USA Inc",
+     "permits": 90
+    },
+    {
+     "name": "Kings Group NY Corp",
+     "permits": 81
+    },
+    {
+     "name": "Phoenix Sutton Str Inc",
+     "permits": 79
+    },
+    {
+     "name": "Hartzion Enterprises Corp",
+     "permits": 72
+    },
+    {
+     "name": "Streamline Consultants NY",
+     "permits": 72
+    }
+   ],
+   "largest": [
+    {
+     "cost": 64528511,
+     "category": "addition_alteration",
+     "description": "Alteration-CO for changes in use, occupancy, and egress on floors sub-cellar, cellar, 1, 1M, 2-11, 18, & 19 as part of full building renovation. Chang",
+     "zip": "10017",
+     "contractor": "Tishman Interiors Corp",
+     "issueDate": "2026-11-16",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M01277980-I1-GC%27"
+    },
+    {
+     "cost": 56000000,
+     "category": "addition_alteration",
+     "description": "REDEVELOPMENT OF FLOOR BARRIER SYSTEM (STRUCTURAL WORK) PACKAGE 4. NO CHANGE OF USE EGRESS OR OCCUPANCY UNDER THIS APPLICATION",
+     "zip": "10004",
+     "contractor": "Battery Park Constr LLC",
+     "issueDate": "2026-11-10",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M00894641-I1-ST%27"
+    },
+    {
+     "cost": 43413707,
+     "category": "addition_alteration",
+     "description": "A new 8 story building with affordable housing.",
+     "zip": "11212",
+     "contractor": "L & M Builders Group LLC",
+     "issueDate": "2026-11-06",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27B00568816-I1-GC%27"
+    },
+    {
+     "cost": 41553401,
+     "category": "other",
+     "description": "REACH 4 - New flood wall construction per BPCR Project. Scope includes excavation, grading, landscaping, soil improvement, utility and drainage upgrad",
+     "zip": "10280",
+     "contractor": "Turner Spc A Joint Ventu*",
+     "issueDate": "2026-11-09",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M01249540-I1-GC-CX%27"
+    },
+    {
+     "cost": 41553401,
+     "category": "addition_alteration",
+     "description": "REACH 4 - New flood wall construction per BPCR Project. Scope includes excavation, grading, landscaping, soil improvement, utility and drainage upgrad",
+     "zip": "10280",
+     "contractor": "Turner Spc A Joint Ventu*",
+     "issueDate": "2026-11-09",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M01249540-I1-GC-CX%27"
+    },
+    {
+     "cost": 29600000,
+     "category": "plumbing",
+     "description": "Plumbing work associated with New Building Application Q00713415-I1",
+     "zip": "11374",
+     "contractor": "Maccarone Plumbing Inc",
+     "issueDate": "2026-11-05",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27Q00713415-S1-PL%27"
+    },
+    {
+     "cost": 25000000,
+     "category": "addition_alteration",
+     "description": "NB filed to construct a new 23 story with cellar mixed use building of residential and commercial uses.",
+     "zip": "10021",
+     "contractor": "Avdoo & Partners Constru*",
+     "issueDate": "2026-11-13",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M00665110-I1-GC%27"
+    },
+    {
+     "cost": 20000000,
+     "category": "addition_alteration",
+     "description": "X022-REPLACEMENT OF PARAPET, ROOF & WINDOWS. EXTERIOR MASONRY WORK & INTERIOR FINISHES & GYM FLOOR REPLACEMENT.",
+     "zip": "10456",
+     "contractor": "Kel-Tech Construction Inc",
+     "issueDate": "2026-11-05",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27X00956605-I1-GC-CX%27"
+    }
+   ]
+  },
+  "chicago": {
+   "label": "Chicago",
+   "state": "IL",
+   "source": "City of Chicago, Building Permits (Chicago Data Portal)",
+   "permits": 2256,
+   "byCategory": {
+    "addition_alteration": 1439,
+    "electrical": 380,
+    "sign": 153,
+    "new_building": 102,
+    "demolition": 73,
+    "other": 67,
+    "plumbing": 42
+   },
+   "byUseClass": {
+    "unknown": 2256
+   },
+   "totalEstimatedCost": 682485277.0999999,
+   "withEstimatedCost": 1931,
+   "housingUnits": 0,
+   "withContractor": 1860,
+   "topContractors": [
+    {
+     "name": "Sunrun Installation Services",
+     "permits": 69
+    },
+    {
+     "name": "Sunrun Installation Services Inc",
+     "permits": 33
+    },
+    {
+     "name": "Frackiel Builders, Incorporated",
+     "permits": 27
+    },
+    {
+     "name": "Current Communications Corp.",
+     "permits": 20
+    },
+    {
+     "name": "Chavez Electric",
+     "permits": 18
+    },
+    {
+     "name": "D.c.l. Electric",
+     "permits": 17
+    },
+    {
+     "name": "Kdn Signs Inc",
+     "permits": 13
+    },
+    {
+     "name": "Campanile Construction & Desig",
+     "permits": 12
+    },
+    {
+     "name": "City Service Electric Inc.",
+     "permits": 12
+    },
+    {
+     "name": "Maron Electric Company",
+     "permits": 12
+    }
+   ],
+   "largest": [
+    {
+     "cost": 134000000,
+     "category": "new_building",
+     "description": "DDS 2019 CBC: FULL BUILDING PERMIT FOR A 33-STORY, 383 DWELLING UNIT MIXED OCCUPANCY BUILDING (OCCUPANCY GROUPS: R-2, M, S-2; TYPE 1A CONSTRUCTION). C",
+     "zip": "",
+     "contractor": "Titan Electric LLC",
+     "issueDate": "2026-11-18",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101077422%27"
+    },
+    {
+     "cost": 52166550,
+     "category": "new_building",
+     "description": "DDS 2019 CBC: FULL BUILDING PERMIT FOR A NEW 11-STORY HIGH RISE RESIDENTIAL APARTMENT BUILDING WITH 90 DWELLING UNITS, BUILDING MANAGEMENT OFFICES, AM",
+     "zip": "",
+     "contractor": "Superior One Electric, Inc.",
+     "issueDate": "2026-11-06",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101069804%27"
+    },
+    {
+     "cost": 40000000,
+     "category": "addition_alteration",
+     "description": "SELFCERT 2019 CBRC: INTERIOR ALTERATIONS TO EXISTING 39TH, 40TH AND PARTIAL 41ST FLOOR OFFICE SPACE. STRUCTURAL PEER REVIEW INCLUDED FOR NEW INTERCONN",
+     "zip": "",
+     "contractor": "Lombardi Electric, Inc.",
+     "issueDate": "2026-11-19",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101088941%27"
+    },
+    {
+     "cost": 25278858,
+     "category": "addition_alteration",
+     "description": "SPR 2019 CBRC: ADDITION AND ALTERATIONS TO EXITING 1-STORY BUILDING AT A WASTE TRANSFER FACILITY AS PER PLANS. (OCCUPANCY GROUP S1; TYPE IIB CONSTRUCT",
+     "zip": "",
+     "contractor": null,
+     "issueDate": "2026-11-20",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101072168%27"
+    },
+    {
+     "cost": 21275000,
+     "category": "addition_alteration",
+     "description": "RECONSTRUCTION OF LOGAN SQUARE HEADHOUSE (CANOPY) AND AN ADDITION OF CTA EMPLOYEE BATHROOM AND ELECTRICAL CLOSET ADJACENT TO EXISTING ELEVATOR ABOVE G",
+     "zip": "",
+     "contractor": "D N D Electric, Inc.",
+     "issueDate": "2026-11-06",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101090538%27"
+    },
+    {
+     "cost": 17328986,
+     "category": "addition_alteration",
+     "description": "SELF-CERT 2019 CBC: FIRST-TIME OFFICE TENANT BUILD-OUT ON FLOORS 11-13 FOR (MARS WRIGLEY CONFECTIONERY US, LLC) WITHIN AN EXISTING COMMERCIAL BUILDING",
+     "zip": "",
+     "contractor": "Kelso-Burnett Co.",
+     "issueDate": "2026-11-09",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101090181%27"
+    },
+    {
+     "cost": 16000000,
+     "category": "new_building",
+     "description": "DDS 2019 CBC: CAISSONS ONLY FOR PROPOSED 11 STORY BUILDING. CONSULTANT REVIEWER: V3 COMPANIES OF IL",
+     "zip": "",
+     "contractor": "Leopardo Construction Inc",
+     "issueDate": "2026-11-05",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101069803%27"
+    },
+    {
+     "cost": 12950000,
+     "category": "addition_alteration",
+     "description": "DDS 2019 CBC: REVISION TO PERMIT 101080905 FOR DEPAUL UNIVERSITY WELCOME CENTER. INCLUDES INCLUDE UPDATES TO STRUCTURAL DETAILS AND SLAB PENETRATION, ",
+     "zip": "",
+     "contractor": "Blade Electric &",
+     "issueDate": "2026-11-12",
+     "url": "https://data.cityofchicago.org/Buildings/Building-Permits/ydr8-5enu/explore/query/SELECT%20*%20WHERE%20permit_%20%3D%20%27101088435%27"
+    }
+   ]
+  },
+  "los-angeles": {
+   "label": "Los Angeles",
+   "state": "CA",
+   "source": "Los Angeles Department of Building and Safety, Building Permits (LA Open Data)",
+   "permits": 3965,
+   "byCategory": {
+    "addition_alteration": 3044,
+    "new_building": 386,
+    "grading": 210,
+    "pool": 148,
+    "demolition": 100,
+    "sign": 77
+   },
+   "byUseClass": {
+    "residential": 3509,
+    "commercial": 379,
+    "unknown": 77
+   },
+   "totalEstimatedCost": 278946477.66999996,
+   "withEstimatedCost": 3704,
+   "housingUnits": 0,
+   "withContractor": 0,
+   "topContractors": [],
+   "largest": [
+    {
+     "cost": 14205000,
+     "category": "new_building",
+     "description": "New 7-story, 59 unit (7 VL = 11%) mixed-use affordable housing apartment with 4 levels of Type IIIA apartments over 2 levels of Type IA apartments ove",
+     "zip": "90069",
+     "contractor": null,
+     "issueDate": "2026-11-02",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=21010-10000-05159"
+    },
+    {
+     "cost": 11000000,
+     "category": "new_building",
+     "description": "**ePlan****CONSTRUCTION OF A NEW TWO-STORY, TYPE III-A/V-A COMMERCIAL BUILDING. THE GROUND FLOOR INCLUDES COMMERCIAL SPACES, COMMUNITY AREAS, AND OFFI",
+     "zip": "90027",
+     "contractor": null,
+     "issueDate": "2026-11-17",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=25010-10000-00619"
+    },
+    {
+     "cost": 9600000,
+     "category": "new_building",
+     "description": "Proposed 3 story self-storage facilitywith attached dwelling unit and accessory office.",
+     "zip": "90045",
+     "contractor": null,
+     "issueDate": "2026-11-03",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=25010-10000-01919"
+    },
+    {
+     "cost": 5986380,
+     "category": "addition_alteration",
+     "description": "Supplemental to 23010-10000-01557. Early-Start Foundation for New Apartment.",
+     "zip": "91335",
+     "contractor": null,
+     "issueDate": "2026-11-06",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=23010-10002-01557"
+    },
+    {
+     "cost": 5000000,
+     "category": "addition_alteration",
+     "description": "ePlan:Major tenant improvement to existing retail building to add grocery area, remodel existing restrooms - new fixtures, finishes, etc., no addition",
+     "zip": "90501",
+     "contractor": null,
+     "issueDate": "2026-11-20",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=25016-10000-37359"
+    },
+    {
+     "cost": 5000000,
+     "category": "addition_alteration",
+     "description": "Eplan Equipment Replacement at roof of existing office building.",
+     "zip": "90017",
+     "contractor": null,
+     "issueDate": "2026-11-13",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=25016-10000-31473"
+    },
+    {
+     "cost": 5000000,
+     "category": "new_building",
+     "description": "EPLANNEW 4 STORY 69 UNITS (2 VLI, 57 LI, 9 MI) 100% AFFORDABLE HOUSING APARTMENT , 12.22 A 25 INCENTIVESCalOSHA permit must be obtained before constru",
+     "zip": "90018",
+     "contractor": null,
+     "issueDate": "2026-11-18",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=24010-10000-04362"
+    },
+    {
+     "cost": 4000000,
+     "category": "new_building",
+     "description": "ePlan CONSTRUCTION OF NEW 46 UNITS APARTMENT BUILDING 5 STORIES 100% AFFORDABLE HOUSING (4VLI, 35LI, 6MI UNITS)",
+     "zip": "90033",
+     "contractor": null,
+     "issueDate": "2026-11-12",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=23010-10000-03166"
+    }
+   ]
+  },
+  "san-francisco": {
+   "label": "San Francisco",
+   "state": "CA",
+   "source": "San Francisco Department of Building Inspection, Building Permits (DataSF)",
+   "permits": 1209,
+   "byCategory": {
+    "addition_alteration": 1186,
+    "other": 14,
+    "new_building": 4,
+    "demolition": 3,
+    "sign": 2
+   },
+   "byUseClass": {
+    "residential": 853,
+    "commercial": 349,
+    "unknown": 7
+   },
+   "totalEstimatedCost": 267698743,
+   "withEstimatedCost": 1209,
+   "housingUnits": 171,
+   "withContractor": 0,
+   "topContractors": [],
+   "largest": [
+    {
+     "cost": 48000000,
+     "category": "new_building",
+     "description": "to erect 9 stories, 1 basement, type i-b, 168 residential units with retail & commercial building. (r-2,m,a-3,s-2)",
+     "zip": "94110",
+     "contractor": null,
+     "issueDate": "2026-11-06",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202010287628"
+    },
+    {
+     "cost": 30000000,
+     "category": "addition_alteration",
+     "description": "ed13-01 priority: renovation to units of 100% affordable housing: voluntary seismic upgrades, accessibility upgrades, mep upgrades, facade repair, rel",
+     "zip": "94102",
+     "contractor": null,
+     "issueDate": "2026-11-17",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202511038742"
+    },
+    {
+     "cost": 6700000,
+     "category": "addition_alteration",
+     "description": "24 & 25/fl: ti, non-structural partitions, ceilings, fixtures, finishes & associated mep.",
+     "zip": "94111",
+     "contractor": null,
+     "issueDate": "2026-11-06",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202609258636"
+    },
+    {
+     "cost": 6048657,
+     "category": "addition_alteration",
+     "description": "2nd fl - ti to existing office. includes improvements to arch, mech, electrical and plumbing",
+     "zip": "94105",
+     "contractor": null,
+     "issueDate": "2026-11-06",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202608257157"
+    },
+    {
+     "cost": 6000000,
+     "category": "addition_alteration",
+     "description": "15th flr: office t.i. of an existing space includes new partitions, mechanical, electrical upgrade. demo under separate permit. restroom upgrade. sepe",
+     "zip": "94105",
+     "contractor": null,
+     "issueDate": "2026-11-12",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202609168214"
+    },
+    {
+     "cost": 4800000,
+     "category": "addition_alteration",
+     "description": "l12-tenant improvement includes non-structural partitions, structural strengthening, new interior acoustic ceilings, millwork and finishes. mep includ",
+     "zip": "94111",
+     "contractor": null,
+     "issueDate": "2026-11-17",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202610099284"
+    },
+    {
+     "cost": 4100000,
+     "category": "addition_alteration",
+     "description": "23/f: ti including office layout,restrooms and break room, structural strengthening at assembly areas. mep included",
+     "zip": "94104",
+     "contractor": null,
+     "issueDate": "2026-11-20",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202610229764"
+    },
+    {
+     "cost": 4100000,
+     "category": "addition_alteration",
+     "description": "21/f: ti including office layout,restrooms and break room, structural strengthening at assembly areas. mep included",
+     "zip": "94104",
+     "contractor": null,
+     "issueDate": "2026-11-20",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202610229763"
+    }
+   ]
+  },
+  "austin": {
+   "label": "Austin",
+   "state": "TX",
+   "source": "City of Austin, Issued Construction Permits (Austin Open Data)",
+   "permits": 4399,
+   "byCategory": {
+    "electrical": 1468,
+    "plumbing": 1175,
+    "mechanical": 856,
+    "addition_alteration": 445,
+    "new_building": 264,
+    "other": 143,
+    "demolition": 48
+   },
+   "byUseClass": {
+    "residential": 3315,
+    "commercial": 1084
+   },
+   "totalEstimatedCost": 125398482,
+   "withEstimatedCost": 339,
+   "housingUnits": 1487,
+   "withContractor": 4010,
+   "topContractors": [
+    {
+     "name": "Base Power",
+     "permits": 336
+    },
+    {
+     "name": "Ies Residential, Inc.",
+     "permits": 157
+    },
+    {
+     "name": "Strand Brothers Service Experts",
+     "permits": 73
+    },
+    {
+     "name": "Texas Multifamily Solution, LLC",
+     "permits": 73
+    },
+    {
+     "name": "Victory Plumbing Company",
+     "permits": 48
+    },
+    {
+     "name": "In Charge Electrical Services, LLC",
+     "permits": 44
+    },
+    {
+     "name": "Radiant Plumbing & Ac",
+     "permits": 42
+    },
+    {
+     "name": "Protex Plumbing & Mechanical, LP",
+     "permits": 41
+    },
+    {
+     "name": "Protex Plumbing And Mechanical",
+     "permits": 41
+    },
+    {
+     "name": "Radiant Plumbing And Air Conditioning",
+     "permits": 40
+    }
+   ],
+   "largest": [
+    {
+     "cost": 60000000,
+     "category": "new_building",
+     "description": "ePlan: BAUS Review - New Construction of New Six Gate Satellite Concourse at ABIA (38224 SF).",
+     "zip": "78719",
+     "contractor": "Hensel Phelps Construction Co.",
+     "issueDate": "2026-11-17",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13730311"
+    },
+    {
+     "cost": 20000000,
+     "category": "other",
+     "description": "ePlan: Expedited - Accessory Retail Shell **NOT FOR OCCUPANCY (2809 sf.) jack 785-761-6615",
+     "zip": "78702",
+     "contractor": "Carleton Companies",
+     "issueDate": "2026-11-02",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12700699"
+    },
+    {
+     "cost": 6800000,
+     "category": "addition_alteration",
+     "description": "ePlan: Commercial Expedited Review - Renovation and Addition to 2 Existing Dugouts Installation of New Lightning and New Batting Cages and Replacement",
+     "zip": "78752",
+     "contractor": "Cadence Mcshane Construction",
+     "issueDate": "2026-11-04",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13800382"
+    },
+    {
+     "cost": 4000000,
+     "category": "new_building",
+     "description": "new construction of a new hotel",
+     "zip": "78744",
+     "contractor": "A&m Developers",
+     "issueDate": "2026-11-12",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12478713"
+    },
+    {
+     "cost": 4000000,
+     "category": "new_building",
+     "description": "ePlan: Expedited Review - New Construction Indoor Entertainment / (Live) Theater 1 story W/ mezzanine 26260 SF.",
+     "zip": "78752",
+     "contractor": "Constructinople LLC",
+     "issueDate": "2026-11-12",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12569430"
+    },
+    {
+     "cost": 4000000,
+     "category": "new_building",
+     "description": "ePlan: Expedited Review - New Construction accessory Dumpster Enclosure (270 sf.)",
+     "zip": "78752",
+     "contractor": "Constructinople LLC",
+     "issueDate": "2026-11-12",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12569431"
+    },
+    {
+     "cost": 3500000,
+     "category": "new_building",
+     "description": "New Construction of (4) Multi-Family Buildings and (1) Detached Garage. (Bldgs. 13141516 and G3)",
+     "zip": "78724",
+     "contractor": "Blackburn Construction, Inc.",
+     "issueDate": "2026-11-06",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13177848"
+    },
+    {
+     "cost": 2400000,
+     "category": "new_building",
+     "description": "Ground-up pavilion of approximately 2000sf footprint single-level steel-frame exterior performance pavilion with interior conditioned support spaces.",
+     "zip": "78754",
+     "contractor": "Flintco LLC",
+     "issueDate": "2026-11-03",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13708944"
+    }
+   ]
+  },
+  "seattle": {
+   "label": "Seattle",
+   "state": "WA",
+   "source": "Seattle Department of Construction and Inspections, Building Permits (Seattle Open Data)",
+   "permits": 424,
+   "byCategory": {
+    "addition_alteration": 264,
+    "new_building": 87,
+    "other": 47,
+    "demolition": 26
+   },
+   "byUseClass": {
+    "residential": 313,
+    "commercial": 111
+   },
+   "totalEstimatedCost": 265955763.4,
+   "withEstimatedCost": 421,
+   "housingUnits": 169,
+   "withContractor": 0,
+   "topContractors": [],
+   "largest": [
+    {
+     "cost": 100000000,
+     "category": "other",
+     "description": "Erect (6) temporary structures for 2026 Christmas Market at Seattle Center from 11/20 - 12/27/2026 per plan. All components provided and assembled by ",
+     "zip": "98109",
+     "contractor": null,
+     "issueDate": "2026-11-13",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7163182-CN"
+    },
+    {
+     "cost": 21424875,
+     "category": "demolition",
+     "description": "Demo multi-family structure per plan",
+     "zip": "98118",
+     "contractor": null,
+     "issueDate": "2026-11-05",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6936152-DM"
+    },
+    {
+     "cost": 14000000,
+     "category": "demolition",
+     "description": "Demolish mixed-use apartment building [THE KENNEDY BUILDING] per plan.",
+     "zip": "98105",
+     "contractor": null,
+     "issueDate": "2026-11-16",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7133002-DM"
+    },
+    {
+     "cost": 14000000,
+     "category": "demolition",
+     "description": "Demolish existing commercial building per plan.",
+     "zip": "98105",
+     "contractor": null,
+     "issueDate": "2026-11-16",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7141676-DM"
+    },
+    {
+     "cost": 11933088,
+     "category": "new_building",
+     "description": "Construct mixed-use apartment building with below-grade parking occupy per plan.",
+     "zip": "98103",
+     "contractor": null,
+     "issueDate": "2026-11-16",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=6620777-CN"
+    },
+    {
+     "cost": 5800000,
+     "category": "other",
+     "description": "Construct blanket permit tenant improvements to Wilson Sonsini on the 40th and 41st floors of existing commercial building per plan.",
+     "zip": "98101",
+     "contractor": null,
+     "issueDate": "2026-11-20",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7160694-BK"
+    },
+    {
+     "cost": 2711178,
+     "category": "new_building",
+     "description": "Establish use as office and warehouse (storage) per land use code. Construct new commercial building (Building A) occupy per plan.",
+     "zip": "98199",
+     "contractor": null,
+     "issueDate": "2026-11-19",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136526-CN"
+    },
+    {
+     "cost": 2165180,
+     "category": "other",
+     "description": "Construct grading drainage infrastructure and repaving of a commercial lot per plans",
+     "zip": "98108",
+     "contractor": null,
+     "issueDate": "2026-11-02",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7152723-GR"
+    }
+   ]
+  }
+ },
+ "countedOn": "2026-11-28"
+}

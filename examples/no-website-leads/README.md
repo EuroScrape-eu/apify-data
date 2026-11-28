@@ -1,6 +1,6 @@
 # No-Website Leads: New Businesses Without a Website (US, UK, FR)
 
-No-website leads API: newly registered companies without website, from registers of UK, France and 5 US states (Oregon, Texas, New York, Colorado, Connecticut). New business leads, new company leads, web design leads, web agency leads: newly incorporated companies, businesses without website.
+Leads from public registers, not Google Maps: newly registered companies without website in UK, France and the US (6 states, 4 cities). US new business leads, new company leads, new LLC leads, new business licenses, web design leads, web agency leads, new business list: businesses without website.
 
 **Run it on Apify:** [apify.com/euroscrape/no-website-leads](https://apify.com/euroscrape/no-website-leads) (full documentation, pay per result, no subscription).
 

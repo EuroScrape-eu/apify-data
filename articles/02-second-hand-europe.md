@@ -84,7 +84,7 @@ for x in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 It costs $0.002 per listing ($2 per 1,000) and $0.003 per run; the market summary is free.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

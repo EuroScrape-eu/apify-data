@@ -1,6 +1,6 @@
-# Google Flights Scraper: Cheapest Dates, Prices & Price History
+# Google Flights Scraper 💰$0.10/1K: Cheapest Dates & Prices
 
-Unofficial Google Flights API and flight price tracker to find cheap flight tickets: airfare from Google Flights for any route and dates — airlines, times, stops, CO2, typical price range and flight price history, cheapest day to fly (flight price calendar), round trips and price-drop alerts.
+Scrapes Google Flights prices for any route and dates: airlines, times, stops, CO2, typical price range and price history. Checks up to 60 departure dates for the cheapest day to fly, one way or round trip, with price-drop alerts. Pay per flight, run start free.
 
 **Run it on Apify:** [apify.com/euroscrape/google-flights-prices](https://apify.com/euroscrape/google-flights-prices) (full documentation, pay per result, no subscription).
 
@@ -86,8 +86,8 @@ One real result, shortened ([`output-sample.json`](output-sample.json) has the f
 
 | Event | Price |
 |---|---|
-| Run start | $0.003 |
-| Flight delivered | $0.002 |
+| Run start | $0.0005 |
+| Flight delivered | $0.0001 |
 
 Apify subscribers get 10–30% off depending on their plan.
 

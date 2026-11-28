@@ -1,6 +1,6 @@
-# France Energy Ratings (DPE): Homes, Energy Certificates, Sieves
+# DPE Scraper (France): Energy Certificates by Address, F/G List
 
-DPE scraper & DPE API: official energy performance certificates (EPC, diagnostic de performance énergétique) of French homes (ADEME data) — energy efficiency class & CO2 class, address, surface, consumption, yearly bill, insulation. Find F/G energy sieves (passoires thermiques); alerts on new ones.
+Energy performance certificates (DPE, EPC) of French homes, official ADEME data: look up an address or radius, a city or postal code; energy & CO2 class, surface, consumption, yearly bill, insulation. Class statistics per location, F/G energy sieves for renovation leads, alerts on new ones.
 
 **Run it on Apify:** [apify.com/euroscrape/france-energy-ratings](https://apify.com/euroscrape/france-energy-ratings) (full documentation, pay per result, no subscription).
 

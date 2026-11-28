@@ -1,6 +1,6 @@
-# EU Electricity Prices API: Day-Ahead Power Prices & Cheap Hours
+# Electricity Prices API (EU): Day-Ahead Hourly & Cheap Hours
 
-Electricity prices scraper & API: hourly (or 15-minute) day-ahead spot prices of the European electricity market (Strompreise, prix de l'électricité), 40+ bidding zones, official data — energy prices, cheapest hours, negative-price and spike alerts, history. For Home Assistant, Slack, webhooks.
+Electricity prices scraper & API: hourly (or 15-minute) day-ahead prices of the European electricity market (Strompreise, prix de l'électricité), 40+ bidding zones — cheapest hours, negative-price and spike alerts, history, generation mix and renewable share. For Home Assistant, Slack, webhooks.
 
 **Run it on Apify:** [apify.com/euroscrape/eu-electricity-prices](https://apify.com/euroscrape/eu-electricity-prices) (full documentation, pay per result, no subscription).
 

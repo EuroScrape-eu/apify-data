@@ -1,6 +1,6 @@
-# EU Public Tenders Scraper: TED, BOAMP, Awards & Tender Alerts
+# EU Tenders Scraper: TED Tenders, BOAMP & Tender Alerts
 
-Public tenders in Europe and contract awards (appels d'offres, marchés publics, Ausschreibungen): EU tenders and procurement notices from TED, plus French tenders (BOAMP) and awarded contracts (DECP). Deadlines, values in €, buyer contacts, winners per lot with bids received, daily tender alerts.
+Finds public tenders and awarded contracts in Europe: EU notices from TED, French tenders (BOAMP) and contract awards (DECP), UK Find a Tender. Filter by keyword, country, CPV code, value. Returns deadlines, values, buyer contacts, winners. Daily alerts.
 
 **Run it on Apify:** [apify.com/euroscrape/eu-public-tenders](https://apify.com/euroscrape/eu-public-tenders) (full documentation, pay per result, no subscription).
 

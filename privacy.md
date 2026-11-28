@@ -4,11 +4,11 @@ description: What the EuroScrape MCP server and the EuroScrape Actors do with yo
 ---
 # Privacy policy
 
-Last updated: 7 October 2026. This page covers the [EuroScrape MCP server](https://github.com/EuroScrape/euroscrape-mcp) and the [EuroScrape Actors](https://apify.com/euroscrape) on Apify.
+Last updated: 16 November 2026. This page covers the [EuroScrape MCP server](https://github.com/EuroScrape-eu/euroscrape-mcp) and the [EuroScrape Actors](https://apify.com/euroscrape) on Apify.
 
 ## Data collection
 
-The MCP server runs on your own computer. EuroScrape collects nothing through it: no analytics, no telemetry, no account, no cookies. This website is a static site hosted on GitHub Pages and sets no cookies of its own.
+The MCP server runs on your own computer. EuroScrape collects nothing through it: no analytics, no telemetry, no account, no cookies. This website (euroscrape.com) is hosted on Cloudflare and sets no cookies. It counts page views and clicks on outgoing links in an aggregate, cookie-free way: for each view it keeps the page, the referring site (domain only), the country, the device type (mobile or desktop) and a daily visitor fingerprint computed from a random salt that is deleted after two days, so a visitor cannot be recognised from one day to the next. IP addresses are never stored. These counts are used only to see which pages are read.
 
 ## Usage and storage
 
@@ -26,6 +26,18 @@ As the publisher of the Actors, EuroScrape sees only aggregate statistics provid
 
 EuroScrape retains none of your data. Runs and datasets in your Apify account are kept for the retention period of your Apify plan, and you can delete them at any time in Apify Console.
 
+## Personal data in public sources (GDPR)
+
+Some Actors return information about people as it appears in official or public sources: for example the names and roles of company directors published in the French company registers (INSEE Sirene, RNE), or the contact details a business shows on its own website. EuroScrape does not build or keep a database of people. Each run reads the source at that moment and writes the results only to the Apify account of the person who started it. EuroScrape keeps no copy.
+
+Whoever runs an Actor decides what to do with its results and is responsible for that use under the GDPR and local law: a lawful basis (often legitimate interest for business-to-business prospecting), informing the people concerned, and honouring objections. Data from a person who has asked an official register to keep their details private (for example the INSEE "diffusion partielle" status) is not published by that register, so the Actors do not return it either.
+
+If you are named in a result and want it gone, the lasting fix is at the source: the register or website that publishes it. You can also write to euroscrape@proton.me: we will tell you which source the Actor reads and, on request, filter your name out of future results.
+
+## Terms of use and copyright
+
+The Actors' code, the texts of this website and of the Actor pages, and the method notes are © EuroScrape, all rights reserved; copying them to publish a competing product or page is not allowed. The figures in our guides and reports can be quoted freely with the source "EuroScrape" and a link. Links from this website to apify.com carry EuroScrape's Apify affiliate code (`fpr=53ztcw`): if you later subscribe to a paid Apify plan, Apify may pay EuroScrape a commission, at no cost to you; prices are the same with or without it. The data returned by the Actors stays under the licence of its source (for example the Licence Ouverte 2.0 for French open data), which usually requires naming that source.
+
 ## Contact
 
-Questions about this policy: open an issue at [github.com/EuroScrape/euroscrape-mcp/issues](https://github.com/EuroScrape/euroscrape-mcp/issues).
+Questions about this policy: write to euroscrape@proton.me or open an issue at [github.com/EuroScrape-eu/euroscrape-mcp/issues](https://github.com/EuroScrape-eu/euroscrape-mcp/issues).

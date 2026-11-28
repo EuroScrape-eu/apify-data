@@ -1,6 +1,6 @@
-# France Fuel Prices: Gas Station Prices, Diesel Prices & Alerts
+# Gas Station Prices France: Diesel, E10, SP98 & Cheapest Alerts
 
-Live fuel prices in France (prix des carburants, gas prices France, petrol prices, gasoline prices): diesel prices, SP95/98, E10, E85 and LPG of all ~10,000 French fuel stations (official government feed) — cheapest around any city or point, with distances, median, local spread, price-drop alerts.
+Fuel prices in France: diesel, SP95, SP98, E10, E85 and LPG at all ~10,000 stations (official government feed). Enter a city, postal code or GPS point; get the cheapest stations by distance, local median and price-drop alerts.
 
 **Run it on Apify:** [apify.com/euroscrape/france-fuel-prices](https://apify.com/euroscrape/france-fuel-prices) (full documentation, pay per result, no subscription).
 

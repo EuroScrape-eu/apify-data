@@ -1,6 +1,6 @@
 # EU Second-Hand Marketplaces Scraper: Vinted, OLX & More
 
-Second-hand price comparison for used items across the top European marketplaces (18 countries): Kleinanzeigen, Vinted, OLX, Marktplaats, Subito, Wallapop, willhaben, Blocket, DBA, FINN… Second-hand prices in €, deal score vs. the European market, cheapest country, resale margin (arbitrage), alerts.
+Second-hand price comparison for used items on top European marketplaces: Kleinanzeigen, Vinted, Marktplaats, Subito, Wallapop, willhaben, Blocket, DBA, FINN, and an OLX scraper for OLX Poland, OLX Portugal, OLX Romania & OLX Bulgaria. 18 countries, € prices, deal score, resale margin, alerts.
 
 **Run it on Apify:** [apify.com/euroscrape/eu-marketplace-deals](https://apify.com/euroscrape/eu-marketplace-deals) (full documentation, pay per result, no subscription).
 
@@ -87,7 +87,7 @@ One real result, shortened ([`output-sample.json`](output-sample.json) has the f
 | Event | Price |
 |---|---|
 | Run start | $0.003 |
-| Listing delivered | $0.002 |
+| Listing delivered | $0.001 |
 
 Apify subscribers get 10–30% off depending on their plan.
 

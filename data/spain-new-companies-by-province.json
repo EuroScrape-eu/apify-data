@@ -1,0 +1,3555 @@
+{
+ "countedOn": "2026-11-28",
+ "note": "Incorporations (constituciones) published in the BORME, section A, counted by publication day and province with the EuroScrape spain-companies Actor run locally. n: incorporations; sl: of which sociedades limitadas. No names kept.",
+ "source": "https://www.boe.es/diario_borme/",
+ "perDay": {
+  "2026-10-15": {
+   "ALICANTE/ALACANT": {
+    "n": 20,
+    "sl": 20
+   },
+   "CIUDAD REAL": {
+    "n": 5,
+    "sl": 5
+   },
+   "MADRID": {
+    "n": 107,
+    "sl": 106
+   },
+   "TOLEDO": {
+    "n": 7,
+    "sl": 7
+   },
+   "BARCELONA": {
+    "n": 67,
+    "sl": 66
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "MÁLAGA": {
+    "n": 34,
+    "sl": 34
+   },
+   "HUESCA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ZAMORA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ILLES BALEARS": {
+    "n": 29,
+    "sl": 29
+   },
+   "GRANADA": {
+    "n": 10,
+    "sl": 9
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "GIRONA": {
+    "n": 11,
+    "sl": 11
+   },
+   "TARRAGONA": {
+    "n": 17,
+    "sl": 17
+   },
+   "LA RIOJA": {
+    "n": 14,
+    "sl": 14
+   },
+   "MURCIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "BURGOS": {
+    "n": 9,
+    "sl": 9
+   },
+   "NAVARRA": {
+    "n": 9,
+    "sl": 8
+   },
+   "LAS PALMAS": {
+    "n": 11,
+    "sl": 11
+   },
+   "ZARAGOZA": {
+    "n": 13,
+    "sl": 12
+   },
+   "SEVILLA": {
+    "n": 15,
+    "sl": 15
+   },
+   "CÁCERES": {
+    "n": 13,
+    "sl": 13
+   },
+   "CÁDIZ": {
+    "n": 12,
+    "sl": 12
+   },
+   "PONTEVEDRA": {
+    "n": 10,
+    "sl": 10
+   },
+   "JAÉN": {
+    "n": 10,
+    "sl": 10
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALBACETE": {
+    "n": 6,
+    "sl": 6
+   },
+   "SORIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALMERÍA": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   },
+   "A CORUÑA": {
+    "n": 3,
+    "sl": 3
+   }
+  },
+  "2026-10-16": {
+   "MADRID": {
+    "n": 119,
+    "sl": 116
+   },
+   "ALMERÍA": {
+    "n": 12,
+    "sl": 12
+   },
+   "TOLEDO": {
+    "n": 8,
+    "sl": 8
+   },
+   "MÁLAGA": {
+    "n": 89,
+    "sl": 89
+   },
+   "BARCELONA": {
+    "n": 80,
+    "sl": 79
+   },
+   "PONTEVEDRA": {
+    "n": 6,
+    "sl": 6
+   },
+   "HUELVA": {
+    "n": 9,
+    "sl": 9
+   },
+   "ARABA/ÁLAVA": {
+    "n": 13,
+    "sl": 13
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 13,
+    "sl": 13
+   },
+   "SEVILLA": {
+    "n": 26,
+    "sl": 26
+   },
+   "TARRAGONA": {
+    "n": 13,
+    "sl": 13
+   },
+   "ALICANTE/ALACANT": {
+    "n": 27,
+    "sl": 26
+   },
+   "CUENCA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ASTURIAS": {
+    "n": 18,
+    "sl": 18
+   },
+   "LAS PALMAS": {
+    "n": 9,
+    "sl": 9
+   },
+   "ZARAGOZA": {
+    "n": 9,
+    "sl": 9
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 32,
+    "sl": 32
+   },
+   "LUGO": {
+    "n": 13,
+    "sl": 11
+   },
+   "BIZKAIA": {
+    "n": 22,
+    "sl": 22
+   },
+   "ILLES BALEARS": {
+    "n": 21,
+    "sl": 21
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   },
+   "GRANADA": {
+    "n": 10,
+    "sl": 9
+   },
+   "GUADALAJARA": {
+    "n": 7,
+    "sl": 7
+   },
+   "GIRONA": {
+    "n": 6,
+    "sl": 6
+   },
+   "CÁDIZ": {
+    "n": 10,
+    "sl": 10
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "CÓRDOBA": {
+    "n": 6,
+    "sl": 6
+   },
+   "PALENCIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "OURENSE": {
+    "n": 3,
+    "sl": 3
+   },
+   "HUESCA": {
+    "n": 1,
+    "sl": 1
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-10-19": {
+   "MADRID": {
+    "n": 124,
+    "sl": 121
+   },
+   "CÁDIZ": {
+    "n": 11,
+    "sl": 11
+   },
+   "BARCELONA": {
+    "n": 73,
+    "sl": 72
+   },
+   "LLEIDA": {
+    "n": 34,
+    "sl": 34
+   },
+   "TERUEL": {
+    "n": 4,
+    "sl": 4
+   },
+   "ILLES BALEARS": {
+    "n": 21,
+    "sl": 21
+   },
+   "A CORUÑA": {
+    "n": 13,
+    "sl": 13
+   },
+   "LAS PALMAS": {
+    "n": 9,
+    "sl": 4
+   },
+   "ALMERÍA": {
+    "n": 8,
+    "sl": 8
+   },
+   "SEGOVIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 44,
+    "sl": 41
+   },
+   "SALAMANCA": {
+    "n": 8,
+    "sl": 8
+   },
+   "SEVILLA": {
+    "n": 18,
+    "sl": 18
+   },
+   "CANTABRIA": {
+    "n": 12,
+    "sl": 12
+   },
+   "ALBACETE": {
+    "n": 3,
+    "sl": 3
+   },
+   "MURCIA": {
+    "n": 7,
+    "sl": 7
+   },
+   "LEÓN": {
+    "n": 5,
+    "sl": 5
+   },
+   "CIUDAD REAL": {
+    "n": 5,
+    "sl": 5
+   },
+   "PONTEVEDRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "TARRAGONA": {
+    "n": 6,
+    "sl": 6
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "NAVARRA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-10-20": {
+   "MADRID": {
+    "n": 129,
+    "sl": 126
+   },
+   "BARCELONA": {
+    "n": 77,
+    "sl": 77
+   },
+   "GIRONA": {
+    "n": 16,
+    "sl": 16
+   },
+   "ALICANTE/ALACANT": {
+    "n": 22,
+    "sl": 22
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 26,
+    "sl": 26
+   },
+   "ILLES BALEARS": {
+    "n": 9,
+    "sl": 9
+   },
+   "SEVILLA": {
+    "n": 21,
+    "sl": 21
+   },
+   "MÁLAGA": {
+    "n": 27,
+    "sl": 27
+   },
+   "ALBACETE": {
+    "n": 3,
+    "sl": 3
+   },
+   "LAS PALMAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "CIUDAD REAL": {
+    "n": 2,
+    "sl": 2
+   },
+   "TARRAGONA": {
+    "n": 10,
+    "sl": 10
+   },
+   "BIZKAIA": {
+    "n": 12,
+    "sl": 12
+   },
+   "CÓRDOBA": {
+    "n": 18,
+    "sl": 18
+   },
+   "VALLADOLID": {
+    "n": 4,
+    "sl": 4
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "MURCIA": {
+    "n": 12,
+    "sl": 12
+   },
+   "SALAMANCA": {
+    "n": 10,
+    "sl": 10
+   },
+   "CÁDIZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 7,
+    "sl": 7
+   },
+   "A CORUÑA": {
+    "n": 3,
+    "sl": 3
+   },
+   "TOLEDO": {
+    "n": 7,
+    "sl": 7
+   },
+   "ALMERÍA": {
+    "n": 6,
+    "sl": 6
+   },
+   "PONTEVEDRA": {
+    "n": 4,
+    "sl": 4
+   },
+   "HUESCA": {
+    "n": 1,
+    "sl": 1
+   },
+   "LEÓN": {
+    "n": 1,
+    "sl": 1
+   },
+   "ASTURIAS": {
+    "n": 2,
+    "sl": 2
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-10-21": {
+   "MADRID": {
+    "n": 129,
+    "sl": 129
+   },
+   "GRANADA": {
+    "n": 20,
+    "sl": 20
+   },
+   "MURCIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "LAS PALMAS": {
+    "n": 16,
+    "sl": 16
+   },
+   "MÁLAGA": {
+    "n": 34,
+    "sl": 34
+   },
+   "BARCELONA": {
+    "n": 72,
+    "sl": 72
+   },
+   "OURENSE": {
+    "n": 7,
+    "sl": 7
+   },
+   "ALICANTE/ALACANT": {
+    "n": 25,
+    "sl": 25
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 38,
+    "sl": 38
+   },
+   "SEVILLA": {
+    "n": 29,
+    "sl": 29
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 8,
+    "sl": 8
+   },
+   "CÁDIZ": {
+    "n": 9,
+    "sl": 9
+   },
+   "ALMERÍA": {
+    "n": 9,
+    "sl": 9
+   },
+   "PONTEVEDRA": {
+    "n": 9,
+    "sl": 9
+   },
+   "ZAMORA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ZARAGOZA": {
+    "n": 17,
+    "sl": 17
+   },
+   "TOLEDO": {
+    "n": 6,
+    "sl": 6
+   },
+   "TARRAGONA": {
+    "n": 5,
+    "sl": 5
+   },
+   "CÁCERES": {
+    "n": 8,
+    "sl": 8
+   },
+   "BURGOS": {
+    "n": 7,
+    "sl": 7
+   },
+   "PALENCIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "LLEIDA": {
+    "n": 3,
+    "sl": 3
+   },
+   "A CORUÑA": {
+    "n": 3,
+    "sl": 3
+   },
+   "CUENCA": {
+    "n": 3,
+    "sl": 3
+   }
+  },
+  "2026-10-22": {
+   "CÁDIZ": {
+    "n": 11,
+    "sl": 11
+   },
+   "BIZKAIA": {
+    "n": 24,
+    "sl": 23
+   },
+   "NAVARRA": {
+    "n": 16,
+    "sl": 16
+   },
+   "ILLES BALEARS": {
+    "n": 39,
+    "sl": 39
+   },
+   "ALICANTE/ALACANT": {
+    "n": 28,
+    "sl": 28
+   },
+   "MÁLAGA": {
+    "n": 70,
+    "sl": 70
+   },
+   "BARCELONA": {
+    "n": 74,
+    "sl": 73
+   },
+   "SEVILLA": {
+    "n": 24,
+    "sl": 24
+   },
+   "MADRID": {
+    "n": 123,
+    "sl": 120
+   },
+   "TOLEDO": {
+    "n": 12,
+    "sl": 12
+   },
+   "A CORUÑA": {
+    "n": 23,
+    "sl": 23
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 28,
+    "sl": 28
+   },
+   "TARRAGONA": {
+    "n": 14,
+    "sl": 14
+   },
+   "ALMERÍA": {
+    "n": 4,
+    "sl": 4
+   },
+   "VALLADOLID": {
+    "n": 9,
+    "sl": 9
+   },
+   "GIRONA": {
+    "n": 18,
+    "sl": 18
+   },
+   "ARABA/ÁLAVA": {
+    "n": 3,
+    "sl": 3
+   },
+   "ZARAGOZA": {
+    "n": 17,
+    "sl": 17
+   },
+   "CÓRDOBA": {
+    "n": 12,
+    "sl": 12
+   },
+   "CUENCA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALBACETE": {
+    "n": 6,
+    "sl": 6
+   },
+   "LEÓN": {
+    "n": 5,
+    "sl": 5
+   },
+   "LA RIOJA": {
+    "n": 5,
+    "sl": 5
+   },
+   "BADAJOZ": {
+    "n": 6,
+    "sl": 6
+   },
+   "GRANADA": {
+    "n": 15,
+    "sl": 15
+   },
+   "GUADALAJARA": {
+    "n": 5,
+    "sl": 5
+   },
+   "LUGO": {
+    "n": 7,
+    "sl": 7
+   },
+   "PONTEVEDRA": {
+    "n": 4,
+    "sl": 4
+   },
+   "LAS PALMAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 2,
+    "sl": 2
+   },
+   "HUESCA": {
+    "n": 2,
+    "sl": 2
+   }
+  },
+  "2026-10-23": {
+   "LAS PALMAS": {
+    "n": 11,
+    "sl": 11
+   },
+   "MADRID": {
+    "n": 123,
+    "sl": 120
+   },
+   "GIPUZKOA": {
+    "n": 44,
+    "sl": 43
+   },
+   "ALICANTE/ALACANT": {
+    "n": 30,
+    "sl": 30
+   },
+   "MURCIA": {
+    "n": 40,
+    "sl": 40
+   },
+   "ASTURIAS": {
+    "n": 18,
+    "sl": 18
+   },
+   "GIRONA": {
+    "n": 12,
+    "sl": 12
+   },
+   "BARCELONA": {
+    "n": 75,
+    "sl": 73
+   },
+   "SEVILLA": {
+    "n": 29,
+    "sl": 29
+   },
+   "JAÉN": {
+    "n": 16,
+    "sl": 16
+   },
+   "CANTABRIA": {
+    "n": 16,
+    "sl": 16
+   },
+   "SALAMANCA": {
+    "n": 6,
+    "sl": 6
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 17,
+    "sl": 17
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 31,
+    "sl": 31
+   },
+   "NAVARRA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CÓRDOBA": {
+    "n": 11,
+    "sl": 11
+   },
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALMERÍA": {
+    "n": 8,
+    "sl": 8
+   },
+   "CIUDAD REAL": {
+    "n": 6,
+    "sl": 6
+   },
+   "PONTEVEDRA": {
+    "n": 10,
+    "sl": 10
+   },
+   "SEGOVIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LLEIDA": {
+    "n": 10,
+    "sl": 10
+   },
+   "HUESCA": {
+    "n": 3,
+    "sl": 2
+   },
+   "GRANADA": {
+    "n": 1,
+    "sl": 1
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "CÁDIZ": {
+    "n": 1,
+    "sl": 1
+   },
+   "SORIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-10-26": {
+   "VALENCIA/VALÈNCIA": {
+    "n": 32,
+    "sl": 32
+   },
+   "ALMERÍA": {
+    "n": 13,
+    "sl": 13
+   },
+   "SEVILLA": {
+    "n": 16,
+    "sl": 16
+   },
+   "MÁLAGA": {
+    "n": 21,
+    "sl": 21
+   },
+   "MURCIA": {
+    "n": 18,
+    "sl": 18
+   },
+   "BARCELONA": {
+    "n": 77,
+    "sl": 77
+   },
+   "MADRID": {
+    "n": 121,
+    "sl": 117
+   },
+   "ZARAGOZA": {
+    "n": 13,
+    "sl": 13
+   },
+   "LEÓN": {
+    "n": 3,
+    "sl": 3
+   },
+   "ALICANTE/ALACANT": {
+    "n": 22,
+    "sl": 22
+   },
+   "ILLES BALEARS": {
+    "n": 9,
+    "sl": 9
+   },
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   },
+   "GIRONA": {
+    "n": 8,
+    "sl": 8
+   },
+   "LAS PALMAS": {
+    "n": 18,
+    "sl": 13
+   },
+   "TOLEDO": {
+    "n": 13,
+    "sl": 13
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "CÁDIZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "CIUDAD REAL": {
+    "n": 4,
+    "sl": 4
+   },
+   "GRANADA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ÁVILA": {
+    "n": 8,
+    "sl": 8
+   },
+   "TARRAGONA": {
+    "n": 9,
+    "sl": 8
+   },
+   "PONTEVEDRA": {
+    "n": 1,
+    "sl": 1
+   },
+   "ASTURIAS": {
+    "n": 7,
+    "sl": 7
+   },
+   "SORIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "HUESCA": {
+    "n": 1,
+    "sl": 1
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 6,
+    "sl": 6
+   },
+   "VALLADOLID": {
+    "n": 2,
+    "sl": 2
+   },
+   "JAÉN": {
+    "n": 3,
+    "sl": 3
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "LLEIDA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CUENCA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-10-27": {
+   "A CORUÑA": {
+    "n": 16,
+    "sl": 16
+   },
+   "VALLADOLID": {
+    "n": 6,
+    "sl": 6
+   },
+   "BARCELONA": {
+    "n": 70,
+    "sl": 70
+   },
+   "TARRAGONA": {
+    "n": 9,
+    "sl": 8
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 33,
+    "sl": 33
+   },
+   "MADRID": {
+    "n": 154,
+    "sl": 150
+   },
+   "ILLES BALEARS": {
+    "n": 31,
+    "sl": 31
+   },
+   "ALMERÍA": {
+    "n": 13,
+    "sl": 13
+   },
+   "NAVARRA": {
+    "n": 6,
+    "sl": 6
+   },
+   "TOLEDO": {
+    "n": 6,
+    "sl": 6
+   },
+   "MÁLAGA": {
+    "n": 20,
+    "sl": 20
+   },
+   "BIZKAIA": {
+    "n": 31,
+    "sl": 30
+   },
+   "ALICANTE/ALACANT": {
+    "n": 34,
+    "sl": 34
+   },
+   "PONTEVEDRA": {
+    "n": 10,
+    "sl": 10
+   },
+   "SEVILLA": {
+    "n": 21,
+    "sl": 21
+   },
+   "MURCIA": {
+    "n": 17,
+    "sl": 17
+   },
+   "GIRONA": {
+    "n": 13,
+    "sl": 13
+   },
+   "ASTURIAS": {
+    "n": 14,
+    "sl": 13
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 4,
+    "sl": 4
+   },
+   "LAS PALMAS": {
+    "n": 12,
+    "sl": 12
+   },
+   "ALBACETE": {
+    "n": 13,
+    "sl": 13
+   },
+   "ZARAGOZA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CÓRDOBA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LLEIDA": {
+    "n": 1,
+    "sl": 1
+   },
+   "LUGO": {
+    "n": 3,
+    "sl": 3
+   },
+   "GRANADA": {
+    "n": 1,
+    "sl": 1
+   },
+   "CÁDIZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "HUESCA": {
+    "n": 2,
+    "sl": 2
+   }
+  },
+  "2026-10-28": {
+   "MADRID": {
+    "n": 98,
+    "sl": 97
+   },
+   "BARCELONA": {
+    "n": 77,
+    "sl": 77
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 39,
+    "sl": 39
+   },
+   "ALMERÍA": {
+    "n": 8,
+    "sl": 8
+   },
+   "HUELVA": {
+    "n": 32,
+    "sl": 32
+   },
+   "ILLES BALEARS": {
+    "n": 26,
+    "sl": 26
+   },
+   "ALICANTE/ALACANT": {
+    "n": 33,
+    "sl": 33
+   },
+   "LLEIDA": {
+    "n": 3,
+    "sl": 3
+   },
+   "NAVARRA": {
+    "n": 6,
+    "sl": 6
+   },
+   "MURCIA": {
+    "n": 22,
+    "sl": 22
+   },
+   "SEVILLA": {
+    "n": 22,
+    "sl": 22
+   },
+   "TARRAGONA": {
+    "n": 13,
+    "sl": 12
+   },
+   "PONTEVEDRA": {
+    "n": 6,
+    "sl": 6
+   },
+   "TOLEDO": {
+    "n": 7,
+    "sl": 7
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "ZAMORA": {
+    "n": 3,
+    "sl": 3
+   },
+   "GIRONA": {
+    "n": 7,
+    "sl": 7
+   },
+   "JAÉN": {
+    "n": 11,
+    "sl": 11
+   },
+   "CEUTA": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   },
+   "OURENSE": {
+    "n": 13,
+    "sl": 13
+   },
+   "LEÓN": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALBACETE": {
+    "n": 1,
+    "sl": 1
+   },
+   "SORIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "PALENCIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-10-29": {
+   "MURCIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "BARCELONA": {
+    "n": 111,
+    "sl": 110
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 26,
+    "sl": 26
+   },
+   "MADRID": {
+    "n": 116,
+    "sl": 116
+   },
+   "ALMERÍA": {
+    "n": 6,
+    "sl": 6
+   },
+   "MÁLAGA": {
+    "n": 75,
+    "sl": 75
+   },
+   "ILLES BALEARS": {
+    "n": 19,
+    "sl": 19
+   },
+   "LAS PALMAS": {
+    "n": 16,
+    "sl": 16
+   },
+   "A CORUÑA": {
+    "n": 19,
+    "sl": 18
+   },
+   "ASTURIAS": {
+    "n": 7,
+    "sl": 7
+   },
+   "CÁDIZ": {
+    "n": 16,
+    "sl": 16
+   },
+   "ALICANTE/ALACANT": {
+    "n": 26,
+    "sl": 26
+   },
+   "LLEIDA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CIUDAD REAL": {
+    "n": 7,
+    "sl": 7
+   },
+   "GIRONA": {
+    "n": 12,
+    "sl": 12
+   },
+   "TOLEDO": {
+    "n": 6,
+    "sl": 6
+   },
+   "BIZKAIA": {
+    "n": 16,
+    "sl": 16
+   },
+   "PONTEVEDRA": {
+    "n": 10,
+    "sl": 10
+   },
+   "HUELVA": {
+    "n": 5,
+    "sl": 5
+   },
+   "ARABA/ÁLAVA": {
+    "n": 9,
+    "sl": 9
+   },
+   "LEÓN": {
+    "n": 1,
+    "sl": 1
+   },
+   "LUGO": {
+    "n": 4,
+    "sl": 4
+   },
+   "BURGOS": {
+    "n": 8,
+    "sl": 8
+   },
+   "BADAJOZ": {
+    "n": 1,
+    "sl": 1
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALBACETE": {
+    "n": 1,
+    "sl": 1
+   },
+   "HUESCA": {
+    "n": 2,
+    "sl": 2
+   }
+  },
+  "2026-10-30": {
+   "VALENCIA/VALÈNCIA": {
+    "n": 33,
+    "sl": 33
+   },
+   "GUADALAJARA": {
+    "n": 12,
+    "sl": 12
+   },
+   "BARCELONA": {
+    "n": 83,
+    "sl": 83
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 80,
+    "sl": 73
+   },
+   "MADRID": {
+    "n": 122,
+    "sl": 122
+   },
+   "OURENSE": {
+    "n": 4,
+    "sl": 4
+   },
+   "LAS PALMAS": {
+    "n": 14,
+    "sl": 14
+   },
+   "VALLADOLID": {
+    "n": 7,
+    "sl": 7
+   },
+   "TARRAGONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "SALAMANCA": {
+    "n": 14,
+    "sl": 14
+   },
+   "LLEIDA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALICANTE/ALACANT": {
+    "n": 33,
+    "sl": 33
+   },
+   "MURCIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "CANTABRIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "SEVILLA": {
+    "n": 38,
+    "sl": 38
+   },
+   "PONTEVEDRA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ZAMORA": {
+    "n": 2,
+    "sl": 2
+   },
+   "A CORUÑA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ASTURIAS": {
+    "n": 7,
+    "sl": 7
+   },
+   "BADAJOZ": {
+    "n": 2,
+    "sl": 2
+   },
+   "ILLES BALEARS": {
+    "n": 5,
+    "sl": 5
+   },
+   "CÁDIZ": {
+    "n": 15,
+    "sl": 15
+   },
+   "LA RIOJA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CIUDAD REAL": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALMERÍA": {
+    "n": 11,
+    "sl": 11
+   },
+   "HUESCA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LEÓN": {
+    "n": 2,
+    "sl": 2
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-03": {
+   "GIRONA": {
+    "n": 16,
+    "sl": 16
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 35,
+    "sl": 34
+   },
+   "MADRID": {
+    "n": 127,
+    "sl": 113
+   },
+   "ALICANTE/ALACANT": {
+    "n": 33,
+    "sl": 33
+   },
+   "TARRAGONA": {
+    "n": 15,
+    "sl": 15
+   },
+   "ALMERÍA": {
+    "n": 3,
+    "sl": 3
+   },
+   "GIPUZKOA": {
+    "n": 21,
+    "sl": 21
+   },
+   "BARCELONA": {
+    "n": 56,
+    "sl": 56
+   },
+   "MURCIA": {
+    "n": 22,
+    "sl": 22
+   },
+   "CÁCERES": {
+    "n": 13,
+    "sl": 13
+   },
+   "JAÉN": {
+    "n": 5,
+    "sl": 5
+   },
+   "ZARAGOZA": {
+    "n": 24,
+    "sl": 24
+   },
+   "PONTEVEDRA": {
+    "n": 6,
+    "sl": 6
+   },
+   "ILLES BALEARS": {
+    "n": 24,
+    "sl": 24
+   },
+   "LA RIOJA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CÓRDOBA": {
+    "n": 13,
+    "sl": 13
+   },
+   "TOLEDO": {
+    "n": 7,
+    "sl": 7
+   },
+   "MÁLAGA": {
+    "n": 16,
+    "sl": 16
+   },
+   "LEÓN": {
+    "n": 4,
+    "sl": 4
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 8,
+    "sl": 8
+   },
+   "SEGOVIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALBACETE": {
+    "n": 4,
+    "sl": 4
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "SORIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "LAS PALMAS": {
+    "n": 1,
+    "sl": 1
+   },
+   "A CORUÑA": {
+    "n": 1,
+    "sl": 1
+   },
+   "LLEIDA": {
+    "n": 1,
+    "sl": 1
+   },
+   "CUENCA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-04": {
+   "PALENCIA": {
+    "n": 5,
+    "sl": 5
+   },
+   "MADRID": {
+    "n": 166,
+    "sl": 149
+   },
+   "ZARAGOZA": {
+    "n": 7,
+    "sl": 7
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 41,
+    "sl": 41
+   },
+   "ALICANTE/ALACANT": {
+    "n": 30,
+    "sl": 30
+   },
+   "A CORUÑA": {
+    "n": 19,
+    "sl": 19
+   },
+   "GIRONA": {
+    "n": 6,
+    "sl": 6
+   },
+   "LAS PALMAS": {
+    "n": 11,
+    "sl": 11
+   },
+   "ALMERÍA": {
+    "n": 8,
+    "sl": 8
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 5,
+    "sl": 5
+   },
+   "MURCIA": {
+    "n": 23,
+    "sl": 23
+   },
+   "ASTURIAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "BIZKAIA": {
+    "n": 25,
+    "sl": 25
+   },
+   "BARCELONA": {
+    "n": 73,
+    "sl": 71
+   },
+   "GRANADA": {
+    "n": 46,
+    "sl": 46
+   },
+   "MÁLAGA": {
+    "n": 16,
+    "sl": 15
+   },
+   "HUELVA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ILLES BALEARS": {
+    "n": 25,
+    "sl": 24
+   },
+   "LLEIDA": {
+    "n": 7,
+    "sl": 7
+   },
+   "CÓRDOBA": {
+    "n": 10,
+    "sl": 10
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 6,
+    "sl": 6
+   },
+   "LUGO": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 6,
+    "sl": 6
+   },
+   "TARRAGONA": {
+    "n": 5,
+    "sl": 5
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "LEÓN": {
+    "n": 5,
+    "sl": 5
+   },
+   "CIUDAD REAL": {
+    "n": 3,
+    "sl": 3
+   },
+   "TOLEDO": {
+    "n": 9,
+    "sl": 9
+   },
+   "OURENSE": {
+    "n": 6,
+    "sl": 6
+   },
+   "PONTEVEDRA": {
+    "n": 9,
+    "sl": 9
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   }
+  },
+  "2026-11-05": {
+   "BARCELONA": {
+    "n": 115,
+    "sl": 113
+   },
+   "CEUTA": {
+    "n": 3,
+    "sl": 3
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "TOLEDO": {
+    "n": 7,
+    "sl": 7
+   },
+   "MADRID": {
+    "n": 117,
+    "sl": 117
+   },
+   "ASTURIAS": {
+    "n": 17,
+    "sl": 17
+   },
+   "ALMERÍA": {
+    "n": 12,
+    "sl": 12
+   },
+   "LAS PALMAS": {
+    "n": 16,
+    "sl": 16
+   },
+   "ZARAGOZA": {
+    "n": 16,
+    "sl": 16
+   },
+   "BURGOS": {
+    "n": 9,
+    "sl": 9
+   },
+   "TARRAGONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "ILLES BALEARS": {
+    "n": 26,
+    "sl": 26
+   },
+   "MURCIA": {
+    "n": 22,
+    "sl": 22
+   },
+   "SORIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "GIRONA": {
+    "n": 16,
+    "sl": 16
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 33,
+    "sl": 33
+   },
+   "MÁLAGA": {
+    "n": 33,
+    "sl": 33
+   },
+   "CÁDIZ": {
+    "n": 27,
+    "sl": 27
+   },
+   "LLEIDA": {
+    "n": 3,
+    "sl": 3
+   },
+   "PONTEVEDRA": {
+    "n": 15,
+    "sl": 15
+   },
+   "JAÉN": {
+    "n": 7,
+    "sl": 7
+   },
+   "MELILLA": {
+    "n": 6,
+    "sl": 6
+   },
+   "ALBACETE": {
+    "n": 4,
+    "sl": 4
+   },
+   "HUESCA": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 4,
+    "sl": 4
+   },
+   "CUENCA": {
+    "n": 2,
+    "sl": 2
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-06": {
+   "MADRID": {
+    "n": 117,
+    "sl": 111
+   },
+   "ALICANTE/ALACANT": {
+    "n": 73,
+    "sl": 73
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 73,
+    "sl": 37
+   },
+   "SEVILLA": {
+    "n": 88,
+    "sl": 88
+   },
+   "LEÓN": {
+    "n": 8,
+    "sl": 8
+   },
+   "MÁLAGA": {
+    "n": 80,
+    "sl": 80
+   },
+   "LAS PALMAS": {
+    "n": 21,
+    "sl": 19
+   },
+   "ZARAGOZA": {
+    "n": 11,
+    "sl": 11
+   },
+   "CUENCA": {
+    "n": 1,
+    "sl": 1
+   },
+   "ARABA/ÁLAVA": {
+    "n": 13,
+    "sl": 13
+   },
+   "CÓRDOBA": {
+    "n": 14,
+    "sl": 14
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 39,
+    "sl": 39
+   },
+   "ÁVILA": {
+    "n": 8,
+    "sl": 8
+   },
+   "GRANADA": {
+    "n": 14,
+    "sl": 14
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "GUADALAJARA": {
+    "n": 5,
+    "sl": 5
+   },
+   "TERUEL": {
+    "n": 7,
+    "sl": 7
+   },
+   "ILLES BALEARS": {
+    "n": 10,
+    "sl": 10
+   },
+   "BIZKAIA": {
+    "n": 20,
+    "sl": 20
+   },
+   "JAÉN": {
+    "n": 5,
+    "sl": 5
+   },
+   "ZAMORA": {
+    "n": 1,
+    "sl": 1
+   },
+   "A CORUÑA": {
+    "n": 19,
+    "sl": 19
+   },
+   "HUELVA": {
+    "n": 11,
+    "sl": 10
+   },
+   "SALAMANCA": {
+    "n": 10,
+    "sl": 10
+   },
+   "VALLADOLID": {
+    "n": 4,
+    "sl": 4
+   },
+   "TARRAGONA": {
+    "n": 6,
+    "sl": 6
+   },
+   "ALMERÍA": {
+    "n": 7,
+    "sl": 7
+   },
+   "LUGO": {
+    "n": 3,
+    "sl": 3
+   },
+   "PONTEVEDRA": {
+    "n": 7,
+    "sl": 7
+   },
+   "LA RIOJA": {
+    "n": 3,
+    "sl": 3
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "TOLEDO": {
+    "n": 10,
+    "sl": 10
+   },
+   "PALENCIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "LLEIDA": {
+    "n": 3,
+    "sl": 3
+   },
+   "ALBACETE": {
+    "n": 2,
+    "sl": 2
+   }
+  },
+  "2026-11-10": {
+   "CÁDIZ": {
+    "n": 26,
+    "sl": 26
+   },
+   "TARRAGONA": {
+    "n": 16,
+    "sl": 16
+   },
+   "BARCELONA": {
+    "n": 211,
+    "sl": 210
+   },
+   "ALICANTE/ALACANT": {
+    "n": 60,
+    "sl": 60
+   },
+   "MADRID": {
+    "n": 137,
+    "sl": 118
+   },
+   "PONTEVEDRA": {
+    "n": 20,
+    "sl": 20
+   },
+   "GIPUZKOA": {
+    "n": 15,
+    "sl": 15
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 65,
+    "sl": 65
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "GIRONA": {
+    "n": 18,
+    "sl": 17
+   },
+   "ILLES BALEARS": {
+    "n": 28,
+    "sl": 28
+   },
+   "A CORUÑA": {
+    "n": 11,
+    "sl": 11
+   },
+   "CANTABRIA": {
+    "n": 18,
+    "sl": 18
+   },
+   "LAS PALMAS": {
+    "n": 9,
+    "sl": 9
+   },
+   "BURGOS": {
+    "n": 5,
+    "sl": 5
+   },
+   "NAVARRA": {
+    "n": 28,
+    "sl": 24
+   },
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   },
+   "HUELVA": {
+    "n": 3,
+    "sl": 3
+   },
+   "ASTURIAS": {
+    "n": 11,
+    "sl": 11
+   },
+   "HUESCA": {
+    "n": 6,
+    "sl": 6
+   },
+   "LEÓN": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALMERÍA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ZAMORA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LLEIDA": {
+    "n": 3,
+    "sl": 3
+   },
+   "ALBACETE": {
+    "n": 4,
+    "sl": 4
+   },
+   "OURENSE": {
+    "n": 4,
+    "sl": 4
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-11": {
+   "SEVILLA": {
+    "n": 19,
+    "sl": 19
+   },
+   "ILLES BALEARS": {
+    "n": 32,
+    "sl": 32
+   },
+   "LAS PALMAS": {
+    "n": 19,
+    "sl": 19
+   },
+   "A CORUÑA": {
+    "n": 12,
+    "sl": 12
+   },
+   "MADRID": {
+    "n": 158,
+    "sl": 154
+   },
+   "GIRONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "BARCELONA": {
+    "n": 78,
+    "sl": 78
+   },
+   "MURCIA": {
+    "n": 49,
+    "sl": 48
+   },
+   "GRANADA": {
+    "n": 14,
+    "sl": 14
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 33,
+    "sl": 32
+   },
+   "ALICANTE/ALACANT": {
+    "n": 34,
+    "sl": 34
+   },
+   "PALENCIA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 37,
+    "sl": 36
+   },
+   "TARRAGONA": {
+    "n": 4,
+    "sl": 4
+   },
+   "LEÓN": {
+    "n": 5,
+    "sl": 5
+   },
+   "BIZKAIA": {
+    "n": 15,
+    "sl": 14
+   },
+   "CÁDIZ": {
+    "n": 14,
+    "sl": 14
+   },
+   "ALBACETE": {
+    "n": 5,
+    "sl": 5
+   },
+   "LLEIDA": {
+    "n": 9,
+    "sl": 9
+   },
+   "JAÉN": {
+    "n": 8,
+    "sl": 8
+   },
+   "NAVARRA": {
+    "n": 3,
+    "sl": 3
+   },
+   "TOLEDO": {
+    "n": 13,
+    "sl": 13
+   },
+   "CÓRDOBA": {
+    "n": 9,
+    "sl": 9
+   },
+   "ZARAGOZA": {
+    "n": 7,
+    "sl": 7
+   },
+   "ALMERÍA": {
+    "n": 5,
+    "sl": 5
+   },
+   "SEGOVIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "BADAJOZ": {
+    "n": 2,
+    "sl": 2
+   },
+   "PONTEVEDRA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LA RIOJA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-12": {
+   "MURCIA": {
+    "n": 33,
+    "sl": 33
+   },
+   "ALICANTE/ALACANT": {
+    "n": 34,
+    "sl": 34
+   },
+   "BARCELONA": {
+    "n": 91,
+    "sl": 90
+   },
+   "SEVILLA": {
+    "n": 52,
+    "sl": 51
+   },
+   "PONTEVEDRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "MADRID": {
+    "n": 142,
+    "sl": 126
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 31,
+    "sl": 31
+   },
+   "GRANADA": {
+    "n": 13,
+    "sl": 12
+   },
+   "ILLES BALEARS": {
+    "n": 18,
+    "sl": 18
+   },
+   "GIRONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "MÁLAGA": {
+    "n": 75,
+    "sl": 75
+   },
+   "ALMERÍA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ASTURIAS": {
+    "n": 20,
+    "sl": 20
+   },
+   "ARABA/ÁLAVA": {
+    "n": 12,
+    "sl": 12
+   },
+   "HUESCA": {
+    "n": 5,
+    "sl": 5
+   },
+   "TOLEDO": {
+    "n": 10,
+    "sl": 10
+   },
+   "CÁCERES": {
+    "n": 4,
+    "sl": 4
+   },
+   "OURENSE": {
+    "n": 8,
+    "sl": 8
+   },
+   "ZAMORA": {
+    "n": 2,
+    "sl": 2
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   },
+   "LAS PALMAS": {
+    "n": 4,
+    "sl": 4
+   },
+   "LA RIOJA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CIUDAD REAL": {
+    "n": 9,
+    "sl": 9
+   },
+   "TARRAGONA": {
+    "n": 8,
+    "sl": 8
+   },
+   "A CORUÑA": {
+    "n": 2,
+    "sl": 2
+   },
+   "LLEIDA": {
+    "n": 3,
+    "sl": 3
+   },
+   "SORIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "CUENCA": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 2,
+    "sl": 2
+   }
+  },
+  "2026-11-13": {
+   "BARCELONA": {
+    "n": 71,
+    "sl": 70
+   },
+   "MADRID": {
+    "n": 112,
+    "sl": 107
+   },
+   "BIZKAIA": {
+    "n": 15,
+    "sl": 14
+   },
+   "GIPUZKOA": {
+    "n": 18,
+    "sl": 17
+   },
+   "ZARAGOZA": {
+    "n": 17,
+    "sl": 17
+   },
+   "CÓRDOBA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ASTURIAS": {
+    "n": 8,
+    "sl": 8
+   },
+   "ALICANTE/ALACANT": {
+    "n": 40,
+    "sl": 40
+   },
+   "LAS PALMAS": {
+    "n": 16,
+    "sl": 16
+   },
+   "CÁDIZ": {
+    "n": 20,
+    "sl": 20
+   },
+   "ALMERÍA": {
+    "n": 1,
+    "sl": 1
+   },
+   "MURCIA": {
+    "n": 12,
+    "sl": 12
+   },
+   "TARRAGONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "ILLES BALEARS": {
+    "n": 32,
+    "sl": 32
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 51,
+    "sl": 51
+   },
+   "GRANADA": {
+    "n": 8,
+    "sl": 8
+   },
+   "CUENCA": {
+    "n": 6,
+    "sl": 6
+   },
+   "A CORUÑA": {
+    "n": 17,
+    "sl": 17
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "ALBACETE": {
+    "n": 8,
+    "sl": 8
+   },
+   "JAÉN": {
+    "n": 7,
+    "sl": 7
+   },
+   "LEÓN": {
+    "n": 7,
+    "sl": 7
+   },
+   "VALLADOLID": {
+    "n": 7,
+    "sl": 7
+   },
+   "TOLEDO": {
+    "n": 9,
+    "sl": 9
+   },
+   "NAVARRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "HUELVA": {
+    "n": 10,
+    "sl": 10
+   },
+   "LA RIOJA": {
+    "n": 1,
+    "sl": 1
+   },
+   "LUGO": {
+    "n": 4,
+    "sl": 4
+   },
+   "GUADALAJARA": {
+    "n": 8,
+    "sl": 8
+   },
+   "PONTEVEDRA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CÁCERES": {
+    "n": 2,
+    "sl": 2
+   },
+   "TERUEL": {
+    "n": 2,
+    "sl": 2
+   },
+   "SEGOVIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "PALENCIA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-16": {
+   "MADRID": {
+    "n": 105,
+    "sl": 102
+   },
+   "ALICANTE/ALACANT": {
+    "n": 58,
+    "sl": 58
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 52,
+    "sl": 43
+   },
+   "ZARAGOZA": {
+    "n": 23,
+    "sl": 23
+   },
+   "BARCELONA": {
+    "n": 174,
+    "sl": 173
+   },
+   "MÁLAGA": {
+    "n": 106,
+    "sl": 106
+   },
+   "GIRONA": {
+    "n": 25,
+    "sl": 25
+   },
+   "SEVILLA": {
+    "n": 22,
+    "sl": 22
+   },
+   "GRANADA": {
+    "n": 14,
+    "sl": 14
+   },
+   "MURCIA": {
+    "n": 32,
+    "sl": 29
+   },
+   "ALMERÍA": {
+    "n": 17,
+    "sl": 17
+   },
+   "TARRAGONA": {
+    "n": 13,
+    "sl": 13
+   },
+   "CÁDIZ": {
+    "n": 15,
+    "sl": 15
+   },
+   "A CORUÑA": {
+    "n": 3,
+    "sl": 3
+   },
+   "TOLEDO": {
+    "n": 8,
+    "sl": 8
+   },
+   "ILLES BALEARS": {
+    "n": 16,
+    "sl": 16
+   },
+   "PONTEVEDRA": {
+    "n": 16,
+    "sl": 16
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 57,
+    "sl": 57
+   },
+   "SALAMANCA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ARABA/ÁLAVA": {
+    "n": 4,
+    "sl": 4
+   },
+   "JAÉN": {
+    "n": 5,
+    "sl": 5
+   },
+   "TERUEL": {
+    "n": 5,
+    "sl": 5
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 14,
+    "sl": 14
+   },
+   "LAS PALMAS": {
+    "n": 15,
+    "sl": 15
+   },
+   "BADAJOZ": {
+    "n": 8,
+    "sl": 8
+   },
+   "OURENSE": {
+    "n": 8,
+    "sl": 8
+   },
+   "CIUDAD REAL": {
+    "n": 6,
+    "sl": 6
+   },
+   "VALLADOLID": {
+    "n": 10,
+    "sl": 10
+   },
+   "NAVARRA": {
+    "n": 10,
+    "sl": 10
+   },
+   "SORIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "HUESCA": {
+    "n": 5,
+    "sl": 5
+   },
+   "LUGO": {
+    "n": 4,
+    "sl": 4
+   },
+   "LA RIOJA": {
+    "n": 5,
+    "sl": 5
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-17": {
+   "BARCELONA": {
+    "n": 83,
+    "sl": 82
+   },
+   "MADRID": {
+    "n": 114,
+    "sl": 112
+   },
+   "GRANADA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ALMERÍA": {
+    "n": 10,
+    "sl": 10
+   },
+   "SEVILLA": {
+    "n": 47,
+    "sl": 46
+   },
+   "CÁDIZ": {
+    "n": 16,
+    "sl": 16
+   },
+   "ALICANTE/ALACANT": {
+    "n": 34,
+    "sl": 34
+   },
+   "CÁCERES": {
+    "n": 4,
+    "sl": 4
+   },
+   "MURCIA": {
+    "n": 11,
+    "sl": 11
+   },
+   "ZARAGOZA": {
+    "n": 6,
+    "sl": 6
+   },
+   "HUELVA": {
+    "n": 19,
+    "sl": 19
+   },
+   "TARRAGONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "BADAJOZ": {
+    "n": 7,
+    "sl": 7
+   },
+   "LAS PALMAS": {
+    "n": 7,
+    "sl": 7
+   },
+   "A CORUÑA": {
+    "n": 16,
+    "sl": 16
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 28,
+    "sl": 28
+   },
+   "MÁLAGA": {
+    "n": 31,
+    "sl": 30
+   },
+   "BIZKAIA": {
+    "n": 24,
+    "sl": 24
+   },
+   "ASTURIAS": {
+    "n": 10,
+    "sl": 10
+   },
+   "ILLES BALEARS": {
+    "n": 16,
+    "sl": 16
+   },
+   "TOLEDO": {
+    "n": 6,
+    "sl": 6
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 4,
+    "sl": 4
+   },
+   "JAÉN": {
+    "n": 4,
+    "sl": 4
+   },
+   "NAVARRA": {
+    "n": 7,
+    "sl": 5
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 2,
+    "sl": 2
+   },
+   "PONTEVEDRA": {
+    "n": 4,
+    "sl": 4
+   },
+   "LEÓN": {
+    "n": 2,
+    "sl": 2
+   },
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALBACETE": {
+    "n": 1,
+    "sl": 1
+   },
+   "ZAMORA": {
+    "n": 4,
+    "sl": 4
+   }
+  },
+  "2026-11-18": {
+   "MADRID": {
+    "n": 103,
+    "sl": 103
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 34,
+    "sl": 34
+   },
+   "MURCIA": {
+    "n": 19,
+    "sl": 19
+   },
+   "BURGOS": {
+    "n": 14,
+    "sl": 14
+   },
+   "CÁDIZ": {
+    "n": 13,
+    "sl": 13
+   },
+   "VALLADOLID": {
+    "n": 6,
+    "sl": 6
+   },
+   "ALICANTE/ALACANT": {
+    "n": 47,
+    "sl": 47
+   },
+   "BARCELONA": {
+    "n": 77,
+    "sl": 77
+   },
+   "TOLEDO": {
+    "n": 5,
+    "sl": 5
+   },
+   "GRANADA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ILLES BALEARS": {
+    "n": 19,
+    "sl": 19
+   },
+   "PONTEVEDRA": {
+    "n": 11,
+    "sl": 11
+   },
+   "TARRAGONA": {
+    "n": 14,
+    "sl": 14
+   },
+   "GIRONA": {
+    "n": 18,
+    "sl": 17
+   },
+   "ASTURIAS": {
+    "n": 5,
+    "sl": 5
+   },
+   "HUESCA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALMERÍA": {
+    "n": 5,
+    "sl": 5
+   },
+   "LAS PALMAS": {
+    "n": 16,
+    "sl": 15
+   },
+   "ARABA/ÁLAVA": {
+    "n": 9,
+    "sl": 9
+   },
+   "LEÓN": {
+    "n": 6,
+    "sl": 6
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "ALBACETE": {
+    "n": 3,
+    "sl": 3
+   },
+   "SEGOVIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LUGO": {
+    "n": 2,
+    "sl": 2
+   },
+   "JAÉN": {
+    "n": 2,
+    "sl": 2
+   },
+   "A CORUÑA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-19": {
+   "MÁLAGA": {
+    "n": 137,
+    "sl": 137
+   },
+   "ILLES BALEARS": {
+    "n": 34,
+    "sl": 34
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 21,
+    "sl": 21
+   },
+   "SEVILLA": {
+    "n": 78,
+    "sl": 77
+   },
+   "PONTEVEDRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "BARCELONA": {
+    "n": 90,
+    "sl": 89
+   },
+   "MADRID": {
+    "n": 105,
+    "sl": 103
+   },
+   "TARRAGONA": {
+    "n": 13,
+    "sl": 13
+   },
+   "GRANADA": {
+    "n": 7,
+    "sl": 7
+   },
+   "A CORUÑA": {
+    "n": 16,
+    "sl": 16
+   },
+   "ASTURIAS": {
+    "n": 9,
+    "sl": 9
+   },
+   "JAÉN": {
+    "n": 5,
+    "sl": 5
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 30,
+    "sl": 30
+   },
+   "BIZKAIA": {
+    "n": 17,
+    "sl": 17
+   },
+   "ALMERÍA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ZARAGOZA": {
+    "n": 12,
+    "sl": 12
+   },
+   "ALICANTE/ALACANT": {
+    "n": 27,
+    "sl": 27
+   },
+   "LUGO": {
+    "n": 8,
+    "sl": 7
+   },
+   "ÁVILA": {
+    "n": 4,
+    "sl": 4
+   },
+   "CIUDAD REAL": {
+    "n": 10,
+    "sl": 10
+   },
+   "HUESCA": {
+    "n": 3,
+    "sl": 2
+   },
+   "GIRONA": {
+    "n": 9,
+    "sl": 9
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALBACETE": {
+    "n": 5,
+    "sl": 5
+   },
+   "PALENCIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "LEÓN": {
+    "n": 5,
+    "sl": 5
+   },
+   "GUADALAJARA": {
+    "n": 12,
+    "sl": 12
+   },
+   "TOLEDO": {
+    "n": 12,
+    "sl": 12
+   },
+   "LAS PALMAS": {
+    "n": 3,
+    "sl": 3
+   },
+   "CUENCA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CÁDIZ": {
+    "n": 6,
+    "sl": 6
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-20": {
+   "LAS PALMAS": {
+    "n": 17,
+    "sl": 16
+   },
+   "BARCELONA": {
+    "n": 77,
+    "sl": 77
+   },
+   "TARRAGONA": {
+    "n": 7,
+    "sl": 7
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 48,
+    "sl": 47
+   },
+   "ALMERÍA": {
+    "n": 11,
+    "sl": 11
+   },
+   "MADRID": {
+    "n": 127,
+    "sl": 125
+   },
+   "GIRONA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ALICANTE/ALACANT": {
+    "n": 33,
+    "sl": 33
+   },
+   "CÁDIZ": {
+    "n": 11,
+    "sl": 11
+   },
+   "PONTEVEDRA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ASTURIAS": {
+    "n": 17,
+    "sl": 17
+   },
+   "ILLES BALEARS": {
+    "n": 4,
+    "sl": 4
+   },
+   "GIPUZKOA": {
+    "n": 19,
+    "sl": 19
+   },
+   "MURCIA": {
+    "n": 25,
+    "sl": 25
+   },
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CANTABRIA": {
+    "n": 35,
+    "sl": 35
+   },
+   "BADAJOZ": {
+    "n": 2,
+    "sl": 2
+   },
+   "OURENSE": {
+    "n": 7,
+    "sl": 7
+   },
+   "SALAMANCA": {
+    "n": 6,
+    "sl": 6
+   },
+   "ARABA/ÁLAVA": {
+    "n": 5,
+    "sl": 5
+   },
+   "NAVARRA": {
+    "n": 12,
+    "sl": 12
+   },
+   "HUELVA": {
+    "n": 10,
+    "sl": 10
+   },
+   "CUENCA": {
+    "n": 6,
+    "sl": 6
+   },
+   "GRANADA": {
+    "n": 11,
+    "sl": 11
+   },
+   "ZAMORA": {
+    "n": 5,
+    "sl": 5
+   },
+   "A CORUÑA": {
+    "n": 5,
+    "sl": 5
+   },
+   "VALLADOLID": {
+    "n": 4,
+    "sl": 4
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   },
+   "CIUDAD REAL": {
+    "n": 3,
+    "sl": 3
+   },
+   "SEGOVIA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-23": {
+   "SEVILLA": {
+    "n": 30,
+    "sl": 30
+   },
+   "BARCELONA": {
+    "n": 90,
+    "sl": 89
+   },
+   "CÓRDOBA": {
+    "n": 31,
+    "sl": 31
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 62,
+    "sl": 61
+   },
+   "MADRID": {
+    "n": 110,
+    "sl": 105
+   },
+   "LLEIDA": {
+    "n": 56,
+    "sl": 56
+   },
+   "SANTA CRUZ DE TENERIFE": {
+    "n": 9,
+    "sl": 9
+   },
+   "GIRONA": {
+    "n": 7,
+    "sl": 7
+   },
+   "CÁDIZ": {
+    "n": 9,
+    "sl": 9
+   },
+   "TOLEDO": {
+    "n": 11,
+    "sl": 11
+   },
+   "MÁLAGA": {
+    "n": 18,
+    "sl": 18
+   },
+   "MURCIA": {
+    "n": 16,
+    "sl": 16
+   },
+   "ILLES BALEARS": {
+    "n": 9,
+    "sl": 9
+   },
+   "ASTURIAS": {
+    "n": 5,
+    "sl": 5
+   },
+   "ALICANTE/ALACANT": {
+    "n": 29,
+    "sl": 29
+   },
+   "CIUDAD REAL": {
+    "n": 11,
+    "sl": 11
+   },
+   "LA RIOJA": {
+    "n": 8,
+    "sl": 8
+   },
+   "PONTEVEDRA": {
+    "n": 12,
+    "sl": 12
+   },
+   "LAS PALMAS": {
+    "n": 11,
+    "sl": 11
+   },
+   "LEÓN": {
+    "n": 6,
+    "sl": 6
+   },
+   "SORIA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ALMERÍA": {
+    "n": 4,
+    "sl": 4
+   },
+   "A CORUÑA": {
+    "n": 14,
+    "sl": 14
+   },
+   "JAÉN": {
+    "n": 3,
+    "sl": 3
+   },
+   "GRANADA": {
+    "n": 7,
+    "sl": 7
+   },
+   "TARRAGONA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ALBACETE": {
+    "n": 5,
+    "sl": 5
+   },
+   "NAVARRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 2,
+    "sl": 2
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   },
+   "PALENCIA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-24": {
+   "BARCELONA": {
+    "n": 56,
+    "sl": 56
+   },
+   "MADRID": {
+    "n": 129,
+    "sl": 117
+   },
+   "HUESCA": {
+    "n": 6,
+    "sl": 6
+   },
+   "BADAJOZ": {
+    "n": 3,
+    "sl": 3
+   },
+   "TARRAGONA": {
+    "n": 11,
+    "sl": 11
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 33,
+    "sl": 33
+   },
+   "A CORUÑA": {
+    "n": 7,
+    "sl": 7
+   },
+   "ALMERÍA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ALICANTE/ALACANT": {
+    "n": 25,
+    "sl": 25
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 14,
+    "sl": 14
+   },
+   "MURCIA": {
+    "n": 15,
+    "sl": 15
+   },
+   "LLEIDA": {
+    "n": 11,
+    "sl": 11
+   },
+   "BIZKAIA": {
+    "n": 31,
+    "sl": 26
+   },
+   "ILLES BALEARS": {
+    "n": 40,
+    "sl": 40
+   },
+   "PONTEVEDRA": {
+    "n": 7,
+    "sl": 7
+   },
+   "GRANADA": {
+    "n": 10,
+    "sl": 10
+   },
+   "MÁLAGA": {
+    "n": 35,
+    "sl": 34
+   },
+   "ZARAGOZA": {
+    "n": 15,
+    "sl": 15
+   },
+   "LAS PALMAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "LEÓN": {
+    "n": 4,
+    "sl": 4
+   },
+   "TOLEDO": {
+    "n": 5,
+    "sl": 5
+   },
+   "HUELVA": {
+    "n": 13,
+    "sl": 13
+   },
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CÁDIZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "GIRONA": {
+    "n": 2,
+    "sl": 2
+   },
+   "SEGOVIA": {
+    "n": 3,
+    "sl": 3
+   },
+   "VALLADOLID": {
+    "n": 5,
+    "sl": 5
+   },
+   "CUENCA": {
+    "n": 2,
+    "sl": 2
+   },
+   "CÓRDOBA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-25": {
+   "VALLADOLID": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALICANTE/ALACANT": {
+    "n": 30,
+    "sl": 30
+   },
+   "BARCELONA": {
+    "n": 100,
+    "sl": 99
+   },
+   "MADRID": {
+    "n": 115,
+    "sl": 112
+   },
+   "MÁLAGA": {
+    "n": 33,
+    "sl": 33
+   },
+   "ZARAGOZA": {
+    "n": 5,
+    "sl": 5
+   },
+   "GRANADA": {
+    "n": 8,
+    "sl": 8
+   },
+   "ILLES BALEARS": {
+    "n": 12,
+    "sl": 12
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 34,
+    "sl": 33
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "CÁDIZ": {
+    "n": 12,
+    "sl": 12
+   },
+   "PALENCIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "PONTEVEDRA": {
+    "n": 6,
+    "sl": 6
+   },
+   "TARRAGONA": {
+    "n": 10,
+    "sl": 10
+   },
+   "LAS PALMAS": {
+    "n": 18,
+    "sl": 18
+   },
+   "GIRONA": {
+    "n": 7,
+    "sl": 7
+   },
+   "CÓRDOBA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ZAMORA": {
+    "n": 2,
+    "sl": 2
+   },
+   "ASTURIAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "ALMERÍA": {
+    "n": 7,
+    "sl": 7
+   },
+   "LA RIOJA": {
+    "n": 4,
+    "sl": 4
+   },
+   "SEGOVIA": {
+    "n": 6,
+    "sl": 6
+   },
+   "OURENSE": {
+    "n": 8,
+    "sl": 8
+   },
+   "ALBACETE": {
+    "n": 3,
+    "sl": 3
+   },
+   "LEÓN": {
+    "n": 2,
+    "sl": 2
+   },
+   "A CORUÑA": {
+    "n": 3,
+    "sl": 3
+   },
+   "SORIA": {
+    "n": 1,
+    "sl": 1
+   },
+   "BURGOS": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-26": {
+   "BIZKAIA": {
+    "n": 23,
+    "sl": 23
+   },
+   "BARCELONA": {
+    "n": 64,
+    "sl": 63
+   },
+   "MADRID": {
+    "n": 97,
+    "sl": 95
+   },
+   "A CORUÑA": {
+    "n": 11,
+    "sl": 11
+   },
+   "ALBACETE": {
+    "n": 6,
+    "sl": 6
+   },
+   "SEVILLA": {
+    "n": 52,
+    "sl": 52
+   },
+   "ZARAGOZA": {
+    "n": 22,
+    "sl": 21
+   },
+   "MÁLAGA": {
+    "n": 63,
+    "sl": 63
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 44,
+    "sl": 43
+   },
+   "GIRONA": {
+    "n": 6,
+    "sl": 6
+   },
+   "TARRAGONA": {
+    "n": 16,
+    "sl": 16
+   },
+   "ALICANTE/ALACANT": {
+    "n": 25,
+    "sl": 25
+   },
+   "NAVARRA": {
+    "n": 7,
+    "sl": 7
+   },
+   "BURGOS": {
+    "n": 12,
+    "sl": 12
+   },
+   "TOLEDO": {
+    "n": 18,
+    "sl": 18
+   },
+   "ILLES BALEARS": {
+    "n": 26,
+    "sl": 26
+   },
+   "JAÉN": {
+    "n": 13,
+    "sl": 12
+   },
+   "LUGO": {
+    "n": 4,
+    "sl": 4
+   },
+   "ALMERÍA": {
+    "n": 12,
+    "sl": 12
+   },
+   "GUADALAJARA": {
+    "n": 5,
+    "sl": 5
+   },
+   "BADAJOZ": {
+    "n": 6,
+    "sl": 6
+   },
+   "HUESCA": {
+    "n": 2,
+    "sl": 2
+   },
+   "GRANADA": {
+    "n": 5,
+    "sl": 5
+   },
+   "PONTEVEDRA": {
+    "n": 5,
+    "sl": 5
+   },
+   "LAS PALMAS": {
+    "n": 1,
+    "sl": 1
+   },
+   "LEÓN": {
+    "n": 2,
+    "sl": 2
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   },
+   "CEUTA": {
+    "n": 1,
+    "sl": 1
+   },
+   "CUENCA": {
+    "n": 1,
+    "sl": 1
+   }
+  },
+  "2026-11-27": {
+   "BARCELONA": {
+    "n": 87,
+    "sl": 85
+   },
+   "SALAMANCA": {
+    "n": 12,
+    "sl": 12
+   },
+   "MADRID": {
+    "n": 136,
+    "sl": 131
+   },
+   "LA RIOJA": {
+    "n": 6,
+    "sl": 6
+   },
+   "GIPUZKOA": {
+    "n": 30,
+    "sl": 28
+   },
+   "VALLADOLID": {
+    "n": 1,
+    "sl": 1
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 27,
+    "sl": 26
+   },
+   "ALICANTE/ALACANT": {
+    "n": 19,
+    "sl": 19
+   },
+   "CANTABRIA": {
+    "n": 21,
+    "sl": 20
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 13,
+    "sl": 13
+   },
+   "LAS PALMAS": {
+    "n": 9,
+    "sl": 9
+   },
+   "MURCIA": {
+    "n": 48,
+    "sl": 48
+   },
+   "CÁDIZ": {
+    "n": 23,
+    "sl": 23
+   },
+   "GIRONA": {
+    "n": 7,
+    "sl": 7
+   },
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
+   },
+   "CUENCA": {
+    "n": 2,
+    "sl": 2
+   },
+   "LLEIDA": {
+    "n": 10,
+    "sl": 10
+   },
+   "CÓRDOBA": {
+    "n": 13,
+    "sl": 13
+   },
+   "ILLES BALEARS": {
+    "n": 5,
+    "sl": 5
+   },
+   "PONTEVEDRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "TARRAGONA": {
+    "n": 5,
+    "sl": 5
+   },
+   "LEÓN": {
+    "n": 1,
+    "sl": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "countedOn": "2026-11-28",
+ "period": {
+  "from": "2024-10",
+  "to": "2026-11"
+ },
+ "currentMonthIsPartial": "2026-11",
+ "note": "New business entities registered per month, as published by each state portal on the day of counting. The current month is partial. The New York file only lists entities still active, so older months shrink over time. null = not published yet.",
+ "states": [
+  {
+   "code": "NY",
+   "name": "New York",
+   "portal": "data.ny.gov",
+   "page": "https://data.ny.gov/d/n9v6-gdp6",
+   "what": "active corporations and LLCs, by initial filing date with the Department of State"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "portal": "data.colorado.gov",
+   "page": "https://data.colorado.gov/d/4ykn-tg5h",
+   "what": "business entities, by formation date with the Secretary of State"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "portal": "data.ct.gov",
+   "page": "https://data.ct.gov/d/n7gp-d28j",
+   "what": "business registrations, by registration date with the Secretary of the State"
+  }
+ ],
+ "actor": "https://apify.com/euroscrape/us-new-companies",
+ "perMonth": {
+  "2024-10": {
+   "NY": 19805,
+   "CO": 14332,
+   "CT": 4613
+  },
+  "2024-11": {
+   "NY": 17908,
+   "CO": 12764,
+   "CT": 4220
+  },
+  "2024-12": {
+   "NY": 18009,
+   "CO": 13344,
+   "CT": 4159
+  },
+  "2025-01": {
+   "NY": 24000,
+   "CO": 16904,
+   "CT": 5383
+  },
+  "2025-02": {
+   "NY": 20650,
+   "CO": 14571,
+   "CT": 4907
+  },
+  "2025-03": {
+   "NY": 23577,
+   "CO": 16646,
+   "CT": 5781
+  },
+  "2025-04": {
+   "NY": 22489,
+   "CO": 16943,
+   "CT": 5284
+  },
+  "2025-05": {
+   "NY": 22455,
+   "CO": 15999,
+   "CT": 5192
+  },
+  "2025-06": {
+   "NY": 20723,
+   "CO": 17760,
+   "CT": 4766
+  },
+  "2025-07": {
+   "NY": 22006,
+   "CO": 14814,
+   "CT": 5161
+  },
+  "2025-08": {
+   "NY": 21069,
+   "CO": 14580,
+   "CT": 4900
+  },
+  "2025-09": {
+   "NY": 21688,
+   "CO": 14747,
+   "CT": 5028
+  },
+  "2025-10": {
+   "NY": 21877,
+   "CO": 14989,
+   "CT": 5141
+  },
+  "2025-11": {
+   "NY": 19221,
+   "CO": 13352,
+   "CT": 4726
+  },
+  "2025-12": {
+   "NY": 21164,
+   "CO": 13952,
+   "CT": 4710
+  },
+  "2026-01": {
+   "NY": 24401,
+   "CO": 17847,
+   "CT": 5728
+  },
+  "2026-02": {
+   "NY": 21413,
+   "CO": 16262,
+   "CT": 5305
+  },
+  "2026-03": {
+   "NY": 26302,
+   "CO": 19980,
+   "CT": 6393
+  },
+  "2026-04": {
+   "NY": 24311,
+   "CO": 21315,
+   "CT": 5918
+  },
+  "2026-05": {
+   "NY": 23158,
+   "CO": 18855,
+   "CT": 5540
+  },
+  "2026-06": {
+   "NY": 23428,
+   "CO": 16428,
+   "CT": 5652
+  },
+  "2026-07": {
+   "NY": 22454,
+   "CO": 16443,
+   "CT": 5362
+  },
+  "2026-08": {
+   "NY": 21987,
+   "CO": 15500,
+   "CT": 5299
+  },
+  "2026-09": {
+   "NY": 21893,
+   "CO": 14401,
+   "CT": 5359
+  },
+  "2026-10": {
+   "NY": 22622,
+   "CO": 15234,
+   "CT": 5109
+  },
+  "2026-11": {
+   "NY": 17998,
+   "CO": 10306,
+   "CT": 4340
+  }
+ }
+}

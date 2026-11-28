@@ -21,5 +21,13 @@ Real numbers, real code, from building and running the EuroScrape Actors.
 - [Fridays cost 25% more than Mondays on Ryanair - what the November fare calendars of three routes look like as data](17-ryanair-fridays.md)
 - [Duolingo is rated 4.7 in both app stores, and its newest reviews in Germany average 3.1 - what a store rating hides, country by country](18-duolingo-reviews-by-country.md)
 - [A month after registration, 18% of new Manchester companies have a website, up from 15% in their first week - how long a "no website" lead stays a lead](19-new-companies-website-after-a-month.md)
+- [4,598 companies were filed in New York State last week, and Albany is the second county - what US state registers really say about new businesses](20-us-new-companies-four-states.md)
+- [1,050 companies were registered in Switzerland last week, and every one of them was published three days after the fact - reading the Swiss commercial register as open data](21-switzerland-new-companies-week.md)
+- [Manchester's median sold price in September 2026 was £257,000, and the register still has a third of the month to publish - what Land Registry Price Paid Data really tells you](22-uk-sold-prices-manchester.md)
+- [Spain registered 2,293 companies in four issues of the BORME, and 68% of them started with exactly €3,000 - what the Spanish gazette gives you that a company database does not](23-spain-new-companies-borme.md)
+- [370 US companies declared $10.6 billion of private fundraising in one week, and 179 of them were incorporated this year - what SEC Form D filings look like as data](24-us-startup-funding-form-d.md)
+- [Six US cities issued 6,102 building permits in one week, and only 121 were for new buildings - what city open data says about construction right now](25-us-building-permits-six-cities.md)
+- [Australia registered 5,995 companies in one week and deregistered 4,341, two thirds of them in two batches - what the weekly ASIC register says about company births and deaths](26-australia-new-companies-asic.md)
+- [France opened 5,505 liquidations in October 2026, and most of those companies still look "active" in the register - what the BODACC says, month by month](27-french-liquidations-bodacc.md)
 
 [All EuroScrape Actors](../README.md)

@@ -102,7 +102,7 @@ You pay per result: $0.002 per hotel and date, +$0.003 when you want every booki
 
 If you try it, I'd love feedback on the fields you'd want next.
 
-Input templates and real sample outputs for this and other EuroScrape Actors are on GitHub: [EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and real sample outputs for this and other EuroScrape Actors are on [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

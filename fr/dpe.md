@@ -1,10 +1,10 @@
 ---
 lang: fr
+title: API DPE ADEME : liste des DPE F et G d'une ville
 description: >-
-  Les diagnostics de performance énergétique (DPE) officiels d'une ville : classe énergie, classe CO2, surface,
-  consommation, facture estimée. Trouver les passoires thermiques avec un robot Apify, payé au résultat.
+  Lisez la base DPE de l'ADEME par ville ou code postal : classes F et G, surface, consommation, facture estimée. Payé au résultat, essai gratuit.
 ---
-# DPE : les diagnostics énergie officiels d'une ville, et ses passoires thermiques
+# API DPE ADEME : les diagnostics énergie d'une ville, et la liste de ses passoires thermiques
 
 Chaque diagnostic de performance énergétique est enregistré par l'ADEME et publié en données ouvertes. Ce robot les lit pour une ville ou un code postal, et peut ne garder que les classes qui vous intéressent, par exemple F et G, les logements que la loi interdit progressivement à la location.
 
@@ -43,6 +43,18 @@ Une ligne de résultat ressemble à ceci :
 }
 ```
 
+## Les solutions gratuites, et ce que le robot ajoute
+
+La base des DPE est ouverte : l'ADEME la publie sur data.ademe.fr avec une API et des fichiers à télécharger, et c'est gratuit. Si vous savez écrire une requête avec filtres, vous pouvez y trouver les logements F et G d'une commune. La difficulté est pratique : les champs portent des noms techniques, il faut paginer, et une liste « à jour » demande de relancer la requête chaque semaine.
+
+Le robot sert quand vous voulez **le résultat plutôt que l'API brute** : une ville ou un code postal en entrée, les classes voulues (par exemple F et G), un rayon autour d'une adresse, une date minimale de diagnostic, une surface, puis un tableau lisible avec l'année d'interdiction de louer, la facture annuelle estimée et un résumé de la ville (part des passoires). Avec un `monitorName`, il ne livre que les nouveaux diagnostics depuis le dernier lancement.
+
+## Comment obtenir la liste des passoires thermiques en 3 étapes
+
+1. **Choisir la zone** : une ville, un code postal, ou une adresse avec un rayon en mètres.
+2. **Choisir les classes** : F et G pour les passoires, ou toutes les classes pour mesurer le parc d'une commune.
+3. **Lancer et exporter** : depuis Apify ou avec l'appel `curl` ci-dessous, puis récupérez le résultat en JSON, CSV ou Excel. Pour une veille, ajoutez un `monitorName` et programmez le lancement.
+
 ## Ce que ça coûte
 
 0,001 $ par diagnostic livré, plus 0,003 $ par lancement. Mille diagnostics : 1 $. Pas d'abonnement.
@@ -65,6 +77,22 @@ curl -X POST "https://api.apify.com/v2/acts/euroscrape~france-energy-ratings/run
 De la base des DPE de l'ADEME (logements existants, depuis juillet 2021, Licence Ouverte). Le diagnostic décrit un logement, jamais son occupant : le robot ne livre aucun nom.
 
 Pour aller plus loin : [les logements classés F ou G se vendent 16 % moins cher au m²](../articles/12-dvf-dpe-energy-discount.md).
+
+## Questions fréquentes
+
+**Où trouver les DPE en données ouvertes ?** Sur data.ademe.fr, qui publie la base des diagnostics des logements existants. Le robot la lit pour vous et la filtre par ville, classe et date.
+
+**Peut-on chercher les DPE par adresse ?** Oui : on donne une adresse et un rayon en mètres, et le robot rend les diagnostics des logements voisins. Les diagnostics décrivent un logement, jamais son occupant.
+
+**Comment lister les passoires thermiques d'une commune ?** En demandant les classes F et G pour la commune : le résumé donne le nombre et la part des passoires, comme dans l'exemple de Grenoble ci-dessus.
+
+**Les données sont-elles à jour ?** Elles sont lues à chaque lancement dans la base de l'ADEME, avec la date de chaque diagnostic dans chaque ligne.
+
+**Y a-t-il un abonnement ?** Non : on paie chaque diagnostic livré, plus quelques millièmes de dollar par lancement.
+
+À lire aussi : [les ventes immobilières réelles (DVF)](prix-immobilier.md) pour croiser classe énergie et prix, et [les permis de construire](permis-de-construire.md).
+
+**[Lancer le robot sur Apify](https://apify.com/euroscrape/france-energy-ratings)**
 
 ---
 

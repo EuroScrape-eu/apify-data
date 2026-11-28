@@ -1,6 +1,6 @@
 # App Store Reviews Scraper + Google Play Reviews (All Countries)
 
-Mobile app reviews: App Store reviews API and Google Play reviews API in 58 countries — iOS reviews and Android reviews (Play Store reviews) with rating, text, version, date, developer reply, app details and a free summary (rating by version and country). Alerts on new negative app reviews.
+Mobile app reviews: App Store reviews API and Google Play reviews API in 175 countries — iOS reviews API and Android reviews (Play Store reviews) with rating, text, version, date, developer reply, free summary, top charts and ASO keyword rankings. Alerts on new negative app reviews.
 
 **Run it on Apify:** [apify.com/euroscrape/app-reviews](https://apify.com/euroscrape/app-reviews) (full documentation, pay per result, no subscription).
 
@@ -76,7 +76,7 @@ One real result, shortened ([`output-sample.json`](output-sample.json) has the f
 | Event | Price |
 |---|---|
 | Run start | $0.003 |
-| Review delivered | $0.0002 |
+| Review delivered | $0.0001 |
 
 Apify subscribers get 10–30% off depending on their plan.
 
@@ -85,5 +85,5 @@ Apify subscribers get 10–30% off depending on their plan.
 - Ready-made example: [Track negative App Store and Google Play reviews](https://apify.com/euroscrape/app-reviews/examples/track-negative-app-reviews-spotify)
 - Ready-made example: [Export the Google Play reviews of any app](https://apify.com/euroscrape/app-reviews/examples/export-google-play-reviews-of-any-app)
 - Article: [Get every new 1-star review of your app in Slack (App Store and Google Play, 58 countries)](../../articles/07-app-reviews-alerts.md)
-- Article: [Duolingo is rated 4.7 in both app stores, and its newest reviews in Germany average 3.1 - what a store rating hides, country by country](../../articles/18-duolingo-reviews-by-country.md)
+- Guide: [App Store reviews export: Apple and Google Play to CSV or API](../../guides/app-store-reviews-export.md)
 - [All EuroScrape Actors](../../README.md)

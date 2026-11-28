@@ -1,0 +1,846 @@
+{
+ "date": "2026-11-28",
+ "source": "state open data portals (Socrata), read with the filters of apify.com/euroscrape/us-new-companies",
+ "cities": [
+  {
+   "state": "NY",
+   "city": "New York",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 734,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 666
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 593
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 542
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 607
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 632
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 617
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 602
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 734
+    }
+   ],
+   "page": "ny-new-york.md"
+  },
+  {
+   "state": "NY",
+   "city": "Brooklyn",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 645,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 539
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 666
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 684
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 717
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 756
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 695
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 664
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 645
+    }
+   ],
+   "page": "ny-brooklyn.md"
+  },
+  {
+   "state": "NY",
+   "city": "Buffalo",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 69,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 49
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 52
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 63
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 61
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 45
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 42
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 50
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 69
+    }
+   ],
+   "page": "ny-buffalo.md"
+  },
+  {
+   "state": "NY",
+   "city": "Rochester",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 56,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 54
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 63
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 73
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 51
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 57
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 84
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 71
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 56
+    }
+   ],
+   "page": "ny-rochester.md"
+  },
+  {
+   "state": "CO",
+   "city": "Denver",
+   "weekStart": "2026-11-09",
+   "weekEnd": "2026-11-15",
+   "newCompanies": 848,
+   "weeks": [
+    {
+     "weekStart": "2026-09-21",
+     "count": 892
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 787
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 930
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 904
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 911
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 980
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 875
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 848
+    }
+   ],
+   "page": "co-denver.md"
+  },
+  {
+   "state": "CO",
+   "city": "Colorado Springs",
+   "weekStart": "2026-11-09",
+   "weekEnd": "2026-11-15",
+   "newCompanies": 216,
+   "weeks": [
+    {
+     "weekStart": "2026-09-21",
+     "count": 206
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 240
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 221
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 331
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 389
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 290
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 230
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 216
+    }
+   ],
+   "page": "co-colorado-springs.md"
+  },
+  {
+   "state": "CO",
+   "city": "Aurora",
+   "weekStart": "2026-11-09",
+   "weekEnd": "2026-11-15",
+   "newCompanies": 180,
+   "weeks": [
+    {
+     "weekStart": "2026-09-21",
+     "count": 179
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 156
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 192
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 180
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 233
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 259
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 183
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 180
+    }
+   ],
+   "page": "co-aurora.md"
+  },
+  {
+   "state": "CO",
+   "city": "Boulder",
+   "weekStart": "2026-11-09",
+   "weekEnd": "2026-11-15",
+   "newCompanies": 65,
+   "weeks": [
+    {
+     "weekStart": "2026-09-21",
+     "count": 57
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 67
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 58
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 59
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 67
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 68
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 61
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 65
+    }
+   ],
+   "page": "co-boulder.md"
+  },
+  {
+   "state": "CT",
+   "city": "Hartford",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 39,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 41
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 34
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 24
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 42
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 36
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 31
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 31
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 39
+    }
+   ],
+   "page": "ct-hartford.md"
+  },
+  {
+   "state": "CT",
+   "city": "New Haven",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 36,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 34
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 32
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 34
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 27
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 31
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 25
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 36
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 36
+    }
+   ],
+   "page": "ct-new-haven.md"
+  },
+  {
+   "state": "CT",
+   "city": "Stamford",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 56,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 38
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 38
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 39
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 57
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 43
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 42
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 47
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 56
+    }
+   ],
+   "page": "ct-stamford.md"
+  },
+  {
+   "state": "CT",
+   "city": "Bridgeport",
+   "weekStart": "2026-11-16",
+   "weekEnd": "2026-11-22",
+   "newCompanies": 37,
+   "weeks": [
+    {
+     "weekStart": "2026-09-28",
+     "count": 41
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 39
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 37
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 52
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 45
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 54
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 40
+    },
+    {
+     "weekStart": "2026-11-16",
+     "count": 37
+    }
+   ],
+   "page": "ct-bridgeport.md"
+  },
+  {
+   "state": "TX",
+   "city": "Houston",
+   "weekStart": "2026-11-02",
+   "weekEnd": "2026-11-08",
+   "newCompanies": 982,
+   "weeks": [
+    {
+     "weekStart": "2026-09-14",
+     "count": 1081
+    },
+    {
+     "weekStart": "2026-09-21",
+     "count": 975
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 840
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 1142
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 982
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 1087
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 1020
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 982
+    }
+   ],
+   "page": "tx-houston.md"
+  },
+  {
+   "state": "TX",
+   "city": "Dallas",
+   "weekStart": "2026-11-02",
+   "weekEnd": "2026-11-08",
+   "newCompanies": 459,
+   "weeks": [
+    {
+     "weekStart": "2026-09-14",
+     "count": 505
+    },
+    {
+     "weekStart": "2026-09-21",
+     "count": 466
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 416
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 556
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 466
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 499
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 459
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 459
+    }
+   ],
+   "page": "tx-dallas.md"
+  },
+  {
+   "state": "TX",
+   "city": "Austin",
+   "weekStart": "2026-11-02",
+   "weekEnd": "2026-11-08",
+   "newCompanies": 1267,
+   "weeks": [
+    {
+     "weekStart": "2026-09-14",
+     "count": 1396
+    },
+    {
+     "weekStart": "2026-09-21",
+     "count": 1007
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 1061
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 1489
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 1145
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 1257
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 1258
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 1267
+    }
+   ],
+   "page": "tx-austin.md"
+  },
+  {
+   "state": "TX",
+   "city": "San Antonio",
+   "weekStart": "2026-11-02",
+   "weekEnd": "2026-11-08",
+   "newCompanies": 326,
+   "weeks": [
+    {
+     "weekStart": "2026-09-14",
+     "count": 340
+    },
+    {
+     "weekStart": "2026-09-21",
+     "count": 267
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 301
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 354
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 313
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 319
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 313
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 326
+    }
+   ],
+   "page": "tx-san-antonio.md"
+  },
+  {
+   "state": "OR",
+   "city": "Portland",
+   "weekStart": "2026-11-09",
+   "weekEnd": "2026-11-15",
+   "newCompanies": 277,
+   "weeks": [
+    {
+     "weekStart": "2026-09-21",
+     "count": 286
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 333
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 327
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 327
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 326
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 325
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 311
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 277
+    }
+   ],
+   "page": "or-portland.md"
+  },
+  {
+   "state": "OR",
+   "city": "Eugene",
+   "weekStart": "2026-11-09",
+   "weekEnd": "2026-11-15",
+   "newCompanies": 52,
+   "weeks": [
+    {
+     "weekStart": "2026-09-21",
+     "count": 52
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 42
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 44
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 50
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 27
+    },
+    {
+     "weekStart": "2026-10-26",
+     "count": 53
+    },
+    {
+     "weekStart": "2026-11-02",
+     "count": 42
+    },
+    {
+     "weekStart": "2026-11-09",
+     "count": 52
+    }
+   ],
+   "page": "or-eugene.md"
+  },
+  {
+   "state": "PA",
+   "city": "Philadelphia",
+   "weekStart": "2026-10-19",
+   "weekEnd": "2026-10-25",
+   "newCompanies": 374,
+   "weeks": [
+    {
+     "weekStart": "2026-08-31",
+     "count": 69
+    },
+    {
+     "weekStart": "2026-09-07",
+     "count": 355
+    },
+    {
+     "weekStart": "2026-09-14",
+     "count": 416
+    },
+    {
+     "weekStart": "2026-09-21",
+     "count": 454
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 403
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 426
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 358
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 374
+    }
+   ],
+   "page": "pa-philadelphia.md"
+  },
+  {
+   "state": "PA",
+   "city": "Pittsburgh",
+   "weekStart": "2026-10-19",
+   "weekEnd": "2026-10-25",
+   "newCompanies": 109,
+   "weeks": [
+    {
+     "weekStart": "2026-08-31",
+     "count": 8
+    },
+    {
+     "weekStart": "2026-09-07",
+     "count": 112
+    },
+    {
+     "weekStart": "2026-09-14",
+     "count": 118
+    },
+    {
+     "weekStart": "2026-09-21",
+     "count": 123
+    },
+    {
+     "weekStart": "2026-09-28",
+     "count": 103
+    },
+    {
+     "weekStart": "2026-10-05",
+     "count": 128
+    },
+    {
+     "weekStart": "2026-10-12",
+     "count": 112
+    },
+    {
+     "weekStart": "2026-10-19",
+     "count": 109
+    }
+   ],
+   "page": "pa-pittsburgh.md"
+  }
+ ]
+}

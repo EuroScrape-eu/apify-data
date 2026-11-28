@@ -1,6 +1,6 @@
 # French Companies Scraper: SIRENE Leads, Directors & Emails
 
-French companies API & SIRENE scraper: company data France, 26M+ companies (entreprises françaises) from the INSEE SIRENE register (SIREN, SIRET) by activity (NAF), area, size, revenue. Directors, finances, VAT, optional verified website, emails, phones: France B2B leads, no 10,000-result cap.
+French companies API & SIRENE scraper, a company scraper: French company data, 26M+ companies (entreprises françaises, France annuaire) from INSEE SIRENE (SIREN, SIRET) by activity (NAF), area, size, revenue. Directors, VAT; verified website, emails, phones: company data France, B2B leads, no cap.
 
 **Run it on Apify:** [apify.com/euroscrape/france-companies](https://apify.com/euroscrape/france-companies) (full documentation, pay per result, no subscription).
 
@@ -140,5 +140,11 @@ Apify subscribers get 10–30% off depending on their plan.
 
 - Ready-made example: [Build a list of French plumbing companies by area](https://apify.com/euroscrape/france-companies/examples/french-plumbing-companies-with-contacts)
 - Ready-made example: [Liste d'entreprises par code NAF et par département](https://apify.com/euroscrape/france-companies/examples/liste-entreprises-par-code-naf-et-departement)
+- Ready-made example: [Find newly created French companies by sector and area](https://apify.com/euroscrape/france-companies/examples/new-french-companies-by-sector-and-area)
+- Ready-made example: [KYB check of French companies from a list of SIREN numbers](https://apify.com/euroscrape/france-companies/examples/kyb-check-french-companies-siren-list)
+- Ready-made example: [French companies under insolvency proceedings (BODACC)](https://apify.com/euroscrape/france-companies/examples/french-companies-in-insolvency-proceedings-bodacc)
+- Ready-made example: [Get alerted when new companies open in your French area](https://apify.com/euroscrape/france-companies/examples/alert-new-french-companies-in-your-area)
+- Ready-made example: [Entreprises en redressement ou liquidation judiciaire (BODACC)](https://apify.com/euroscrape/france-companies/examples/entreprises-en-liquidation-ou-redressement-judiciaire)
+- Ready-made example: [Entreprises nouvellement créées par activité et département](https://apify.com/euroscrape/france-companies/examples/entreprises-nouvellement-creees-par-departement)
 - Article: [Build B2B lead lists from official company registers (France SIRENE and UK Companies House)](../../articles/05-company-registers-leads.md)
 - [All EuroScrape Actors](../../README.md)

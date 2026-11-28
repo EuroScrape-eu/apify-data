@@ -1,6 +1,6 @@
-# UK Companies House API & Scraper: UK Company Data & B2B Leads
+# UK Companies House API & Scraper: UK Leads, PSC, Charges
 
-Unofficial Companies House API & scraper: UK company data by SIC code, location, incorporation date and status. Company profiles, directors and officers, and optionally the website, emails and phones (UK B2B leads). No 10,000-result cap. Monitor new incorporations and changes.
+UK company data from Companies House: profiles, directors, officers and persons with significant control (PSC), charges, by company number, SIC code or location. Optionally the website, emails and phones (UK B2B leads). No 10,000-result cap. Monitor new incorporations.
 
 **Run it on Apify:** [apify.com/euroscrape/uk-companies](https://apify.com/euroscrape/uk-companies) (full documentation, pay per result, no subscription).
 

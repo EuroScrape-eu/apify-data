@@ -1,0 +1,194 @@
+{
+ "countedOn": "2026-11-28",
+ "period": {
+  "from": "2026-11-14",
+  "to": "2026-11-27"
+ },
+ "note": "New business entities registered per day, as published by each state portal on the day of counting. Recent days still rise while states publish late filings. null = not published yet.",
+ "states": [
+  {
+   "code": "NY",
+   "name": "New York",
+   "portal": "data.ny.gov",
+   "page": "https://data.ny.gov/d/n9v6-gdp6",
+   "what": "active corporations and LLCs, by initial filing date with the Department of State"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "portal": "data.colorado.gov",
+   "page": "https://data.colorado.gov/d/4ykn-tg5h",
+   "what": "business entities, by formation date with the Secretary of State"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "portal": "data.ct.gov",
+   "page": "https://data.ct.gov/d/n7gp-d28j",
+   "what": "business registrations, by registration date with the Secretary of the State"
+  }
+ ],
+ "actor": "https://apify.com/euroscrape/us-new-companies",
+ "perDay": {
+  "2026-10-27": {
+   "NY": 1046,
+   "CO": 823,
+   "CT": 210
+  },
+  "2026-10-28": {
+   "NY": 1051,
+   "CO": 772,
+   "CT": 210
+  },
+  "2026-10-29": {
+   "NY": 930,
+   "CO": 701,
+   "CT": 189
+  },
+  "2026-10-30": {
+   "NY": 839,
+   "CO": 549,
+   "CT": 180
+  },
+  "2026-10-31": {
+   "NY": 148,
+   "CO": 213,
+   "CT": 68
+  },
+  "2026-11-01": {
+   "NY": 169,
+   "CO": 260,
+   "CT": 66
+  },
+  "2026-11-02": {
+   "NY": 1043,
+   "CO": 638,
+   "CT": 232
+  },
+  "2026-11-03": {
+   "NY": 1003,
+   "CO": 677,
+   "CT": 212
+  },
+  "2026-11-04": {
+   "NY": 951,
+   "CO": 614,
+   "CT": 214
+  },
+  "2026-11-05": {
+   "NY": 919,
+   "CO": 569,
+   "CT": 212
+  },
+  "2026-11-06": {
+   "NY": 835,
+   "CO": 538,
+   "CT": 185
+  },
+  "2026-11-07": {
+   "NY": 153,
+   "CO": 222,
+   "CT": 81
+  },
+  "2026-11-08": {
+   "NY": 139,
+   "CO": 202,
+   "CT": 69
+  },
+  "2026-11-09": {
+   "NY": 1032,
+   "CO": 622,
+   "CT": 263
+  },
+  "2026-11-10": {
+   "NY": 996,
+   "CO": 593,
+   "CT": 255
+  },
+  "2026-11-11": {
+   "NY": 751,
+   "CO": 598,
+   "CT": 175
+  },
+  "2026-11-12": {
+   "NY": 916,
+   "CO": 581,
+   "CT": 210
+  },
+  "2026-11-13": {
+   "NY": 890,
+   "CO": 535,
+   "CT": 187
+  },
+  "2026-11-14": {
+   "NY": 166,
+   "CO": 211,
+   "CT": 77
+  },
+  "2026-11-15": {
+   "NY": 174,
+   "CO": 97,
+   "CT": 64
+  },
+  "2026-11-16": {
+   "NY": 1118,
+   "CO": 757,
+   "CT": 235
+  },
+  "2026-11-17": {
+   "NY": 959,
+   "CO": 703,
+   "CT": 242
+  },
+  "2026-11-18": {
+   "NY": 1042,
+   "CO": 614,
+   "CT": 206
+  },
+  "2026-11-19": {
+   "NY": 906,
+   "CO": 631,
+   "CT": 206
+  },
+  "2026-11-20": {
+   "NY": 773,
+   "CO": 498,
+   "CT": 192
+  },
+  "2026-11-21": {
+   "NY": 130,
+   "CO": 210,
+   "CT": 62
+  },
+  "2026-11-22": {
+   "NY": 153,
+   "CO": null,
+   "CT": 60
+  },
+  "2026-11-23": {
+   "NY": 1031,
+   "CO": null,
+   "CT": 242
+  },
+  "2026-11-24": {
+   "NY": 881,
+   "CO": null,
+   "CT": 188
+  },
+  "2026-11-25": {
+   "NY": 696,
+   "CO": null,
+   "CT": 133
+  },
+  "2026-11-26": {
+   "NY": 162,
+   "CO": null,
+   "CT": 30
+  },
+  "2026-11-27": {
+   "NY": null,
+   "CO": null,
+   "CT": 49
+  }
+ }
+}

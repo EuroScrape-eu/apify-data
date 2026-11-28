@@ -2,6 +2,8 @@
 
 ![cover](../assets/cover-vinted.png)
 
+> **Update, 16 November 2026:** Vinted no longer fills empty searches. The same nonsense search on vinted.fr now returns `total_entries: 0` and no listings, while a real search such as `gameboy` still reports 960. The check described below stays in the scraper as a safeguard: an empty search returns no items, so no item is charged.
+
 While building a [Vinted scraper](https://apify.com/euroscrape/vinted-scraper), my cloud test suite flagged something odd: a search for `zqxwcevrbtynumz introuvable` - deliberate nonsense - returned **50 items**. Dresses, sneakers, a phone case. All real listings, none related to the query.
 
 Vinted does this on purpose: when a search has no real matches, the page is filled with popular listings so the user never sees an empty screen. Fine for shoppers. Terrible for a scraper that charges per item: users would pay for junk.
@@ -44,7 +46,7 @@ The check runs per country, because a search can be empty in Germany and full in
 
 After the fix, the nonsense search returns 0 items and the gameboy search returns its 40 real games. The test suite is green, and nobody pays for a fallback feed.
 
-The result, if you want to see it live: [Vinted Scraper on Apify](https://apify.com/euroscrape/vinted-scraper) - 26 countries, prices converted with ECB rates, alerts on new listings. Input templates: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+The result, if you want to see it live: [Vinted Scraper on Apify](https://apify.com/euroscrape/vinted-scraper) - 26 countries, prices converted with ECB rates, alerts on new listings. Input templates: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

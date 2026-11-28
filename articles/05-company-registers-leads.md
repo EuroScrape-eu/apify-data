@@ -63,7 +63,7 @@ $0.004 per company, plus $0.025 per company when a website and contacts are foun
 
 Registry data is public, but emails and phones of people are personal data: use them under the GDPR (legitimate interest, easy opt-out) and the PECR in the UK.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

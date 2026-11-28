@@ -13,6 +13,7 @@ EuroScrape publie vingt robots de collecte de données sur [Apify](https://apify
 | [Prix immobilier (DVF)](prix-immobilier.md) | Les ventes réellement enregistrées d'une ville : prix, surface, prix au m², classe énergie, résumé par ville | 0,0005 $ par vente |
 | [DPE](dpe.md) | Les diagnostics énergie officiels d'une ville, et ses passoires thermiques | 0,001 $ par diagnostic |
 | [Permis de construire](permis-de-construire.md) | Les chantiers autorisés dans une commune ou un département, avec la société qui les dépose | 0,003 $ par permis |
+| [Entreprises RGE et organismes Qualiopi](entreprises-rge.md) | La liste officielle des entreprises RGE par département et domaine, avec téléphone et e-mail | 0,003 $ par entreprise |
 | [Prix des carburants](prix-carburants.md) | Les stations autour d'une ville, de la moins chère à la plus chère, avec la date de chaque prix | 0,001 $ par station |
 | [Entreprises (SIRENE)](entreprises.md) | Un fichier d'entreprises par activité, département et taille, avec contacts en option | 0,004 $ par entreprise |
 | [Marchés publics](marches-publics.md) | Les appels d'offres ouverts (TED, BOAMP) et les marchés attribués, avec alertes | 0,003 $ par avis |

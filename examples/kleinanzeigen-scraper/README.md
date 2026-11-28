@@ -1,6 +1,6 @@
-# Kleinanzeigen Scraper & Kleinanzeigen API: Deals & Alerts
+# Kleinanzeigen Scraper: German Classifieds, Prices & Deal Alerts
 
-Unofficial Kleinanzeigen API & scraper for German classifieds: Kleinanzeigen.de ads (ex eBay Kleinanzeigen), Kleinanzeigen prices with a 0–100 deal score vs. market price, monitor mode for new ads & price drops (Suchauftrag, Preisalarm), Kleinanzeigen alerts on Telegram/Discord, seller details.
+Kleinanzeigen scraper (ex eBay Kleinanzeigen): search German classifieds by keyword, category or URL (cars, flats, bikes, all ads). Returns price, location, seller and a 0-100 deal score; monitor mode alerts on new ads and price drops.
 
 **Run it on Apify:** [apify.com/euroscrape/kleinanzeigen-scraper](https://apify.com/euroscrape/kleinanzeigen-scraper) (full documentation, pay per result, no subscription).
 
@@ -84,8 +84,8 @@ One real result, shortened ([`output-sample.json`](output-sample.json) has the f
 | Event | Price |
 |---|---|
 | Run start | $0.003 |
-| Ad | $0.002 |
-| Ad with full details | $0.004 |
+| Ad | $0.001 |
+| Ad with full details | $0.002 |
 
 Apify subscribers get 10–30% off depending on their plan.
 
@@ -93,4 +93,6 @@ Apify subscribers get 10–30% off depending on their plan.
 
 - Ready-made example: [Get instant alerts for new Kleinanzeigen ads](https://apify.com/euroscrape/kleinanzeigen-scraper/examples/instant-alerts-new-kleinanzeigen-ads)
 - Ready-made example: [Kleinanzeigen-Suchagent: neue Anzeigen sofort per Telegram](https://apify.com/euroscrape/kleinanzeigen-scraper/examples/kleinanzeigen-suchagent-neue-anzeigen)
+- Ready-made example: [Kleinanzeigen Autos: Gebrauchtwagen in Berlin mit Deal-Score](https://apify.com/euroscrape/kleinanzeigen-scraper/examples/kleinanzeigen-autos-berlin-gebrauchtwagen)
+- Ready-made example: [Kleinanzeigen Immobilien: Mietwohnungen in München](https://apify.com/euroscrape/kleinanzeigen-scraper/examples/kleinanzeigen-immobilien-wohnung-mieten-muenchen)
 - [All EuroScrape Actors](../../README.md)
