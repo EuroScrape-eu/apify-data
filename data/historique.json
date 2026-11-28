@@ -535,5 +535,12 @@
    "titre": "RGE-certified energy-renovation contractors in France, by department (28 November 2026)",
    "resume": "Companies holding at least one current RGE qualification (\"Reconnu Garant de l'Environnement\", the French label a contractor needs for its customers to…"
   }
+ ],
+ "france-public-tenders-by-department": [
+  {
+   "date": "2026-11-28",
+   "titre": "Public tenders in France, by department: contract notices of the last 30 days (28 November 2026)",
+   "resume": "Contract notices (calls for tenders), contract award notices and corrections published in the BOAMP, the official French bulletin of public procurement,…"
+  }
  ]
 }
