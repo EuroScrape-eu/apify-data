@@ -1,6 +1,6 @@
-# Impressum & Legal Notice Scraper: VAT, Registry, Contacts
+# Impressum Scraper: Imprint, Legal Notice, VAT & Registry No.
 
-Impressum scraper and legal notice scraper (imprint, mentions légales): find the website owner of any company website in Europe — legal entity name, registry numbers (HRB, SIREN, KvK, BCE, UK no.), VAT IDs, directors, address, emails, phones. From URLs or Google searches. Checked for France & UK.
+Impressum scraper, imprint contact scraper and legal notice scraper (DACH/German imprint, mentions légales): the website owner of any company site in Europe — legal name, registry numbers (HRB, SIREN, KvK, BCE, UK no.), VAT IDs, directors, address, emails, phones. From URLs or Google search.
 
 **Run it on Apify:** [apify.com/euroscrape/company-identity](https://apify.com/euroscrape/company-identity) (full documentation, pay per result, no subscription).
 

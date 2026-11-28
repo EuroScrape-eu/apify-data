@@ -1,0 +1,7905 @@
+{
+ "countedOn": "2026-11-28",
+ "window": {
+  "from": "2026-10-30",
+  "to": "2026-11-28",
+  "days": 30
+ },
+ "note": "Notices published in the BODACC (open data, DILA), counted by the department field of the notice. liquidations / redressements: opening judgments; creations: familleavis=creation; radiations: familleavis=radiation.",
+ "source": "https://bodacc-datadila.opendatasoft.com/explore/dataset/annonces-commerciales/",
+ "departements": {
+  "01": {
+   "liquidations": 60,
+   "redressements": 19,
+   "creations": 391,
+   "radiations": 179
+  },
+  "02": {
+   "liquidations": 19,
+   "redressements": 5,
+   "creations": 273,
+   "radiations": 167
+  },
+  "03": {
+   "liquidations": 33,
+   "redressements": 11,
+   "creations": 218,
+   "radiations": 241
+  },
+  "04": {
+   "liquidations": 7,
+   "redressements": 4,
+   "creations": 123,
+   "radiations": 101
+  },
+  "05": {
+   "liquidations": 11,
+   "redressements": 3,
+   "creations": 106,
+   "radiations": 61
+  },
+  "06": {
+   "liquidations": 65,
+   "redressements": 49,
+   "creations": 1412,
+   "radiations": 969
+  },
+  "07": {
+   "liquidations": 22,
+   "redressements": 12,
+   "creations": 211,
+   "radiations": 192
+  },
+  "08": {
+   "liquidations": 12,
+   "redressements": 1,
+   "creations": 130,
+   "radiations": 47
+  },
+  "09": {
+   "liquidations": 26,
+   "redressements": 10,
+   "creations": 74,
+   "radiations": 40
+  },
+  "10": {
+   "liquidations": 9,
+   "redressements": 9,
+   "creations": 201,
+   "radiations": 154
+  },
+  "11": {
+   "liquidations": 21,
+   "redressements": 3,
+   "creations": 308,
+   "radiations": 273
+  },
+  "12": {
+   "liquidations": 11,
+   "redressements": 1,
+   "creations": 159,
+   "radiations": 186
+  },
+  "13": {
+   "liquidations": 146,
+   "redressements": 101,
+   "creations": 2080,
+   "radiations": 1414
+  },
+  "14": {
+   "liquidations": 45,
+   "redressements": 26,
+   "creations": 444,
+   "radiations": 265
+  },
+  "15": {
+   "liquidations": 18,
+   "redressements": 3,
+   "creations": 62,
+   "radiations": 26
+  },
+  "16": {
+   "liquidations": 22,
+   "redressements": 10,
+   "creations": 201,
+   "radiations": 144
+  },
+  "17": {
+   "liquidations": 51,
+   "redressements": 20,
+   "creations": 449,
+   "radiations": 373
+  },
+  "18": {
+   "liquidations": 24,
+   "redressements": 14,
+   "creations": 165,
+   "radiations": 72
+  },
+  "19": {
+   "liquidations": 12,
+   "redressements": 10,
+   "creations": 128,
+   "radiations": 98
+  },
+  "21": {
+   "liquidations": 29,
+   "redressements": 17,
+   "creations": 395,
+   "radiations": 748
+  },
+  "22": {
+   "liquidations": 25,
+   "redressements": 10,
+   "creations": 267,
+   "radiations": 180
+  },
+  "23": {
+   "liquidations": 8,
+   "redressements": 5,
+   "creations": 48,
+   "radiations": 22
+  },
+  "24": {
+   "liquidations": 27,
+   "redressements": 4,
+   "creations": 247,
+   "radiations": 263
+  },
+  "25": {
+   "liquidations": 32,
+   "redressements": 3,
+   "creations": 258,
+   "radiations": 127
+  },
+  "26": {
+   "liquidations": 60,
+   "redressements": 23,
+   "creations": 454,
+   "radiations": 275
+  },
+  "27": {
+   "liquidations": 36,
+   "redressements": 6,
+   "creations": 332,
+   "radiations": 420
+  },
+  "28": {
+   "liquidations": 25,
+   "redressements": 25,
+   "creations": 321,
+   "radiations": 144
+  },
+  "29": {
+   "liquidations": 57,
+   "redressements": 28,
+   "creations": 505,
+   "radiations": 277
+  },
+  "2A": {
+   "liquidations": 27,
+   "redressements": 7,
+   "creations": 139,
+   "radiations": 54
+  },
+  "2B": {
+   "liquidations": 12,
+   "redressements": 8,
+   "creations": 99,
+   "radiations": 51
+  },
+  "30": {
+   "liquidations": 48,
+   "redressements": 13,
+   "creations": 548,
+   "radiations": 296
+  },
+  "31": {
+   "liquidations": 66,
+   "redressements": 21,
+   "creations": 987,
+   "radiations": 464
+  },
+  "32": {
+   "liquidations": 9,
+   "redressements": 1,
+   "creations": 80,
+   "radiations": 71
+  },
+  "33": {
+   "liquidations": 207,
+   "redressements": 34,
+   "creations": 1235,
+   "radiations": 971
+  },
+  "34": {
+   "liquidations": 81,
+   "redressements": 69,
+   "creations": 1230,
+   "radiations": 761
+  },
+  "35": {
+   "liquidations": 64,
+   "redressements": 11,
+   "creations": 869,
+   "radiations": 569
+  },
+  "36": {
+   "liquidations": 12,
+   "redressements": 1,
+   "creations": 85,
+   "radiations": 89
+  },
+  "37": {
+   "liquidations": 41,
+   "redressements": 27,
+   "creations": 368,
+   "radiations": 160
+  },
+  "38": {
+   "liquidations": 148,
+   "redressements": 40,
+   "creations": 902,
+   "radiations": 391
+  },
+  "39": {
+   "liquidations": 28,
+   "redressements": 10,
+   "creations": 137,
+   "radiations": 87
+  },
+  "40": {
+   "liquidations": 30,
+   "redressements": 1,
+   "creations": 317,
+   "radiations": 222
+  },
+  "41": {
+   "liquidations": 17,
+   "redressements": 7,
+   "creations": 180,
+   "radiations": 126
+  },
+  "42": {
+   "liquidations": 59,
+   "redressements": 20,
+   "creations": 487,
+   "radiations": 251
+  },
+  "43": {
+   "liquidations": 25,
+   "redressements": 11,
+   "creations": 115,
+   "radiations": 55
+  },
+  "44": {
+   "liquidations": 77,
+   "redressements": 38,
+   "creations": 746,
+   "radiations": 411
+  },
+  "45": {
+   "liquidations": 43,
+   "redressements": 12,
+   "creations": 400,
+   "radiations": 218
+  },
+  "46": {
+   "liquidations": 10,
+   "redressements": 2,
+   "creations": 90,
+   "radiations": 73
+  },
+  "47": {
+   "liquidations": 11,
+   "redressements": 6,
+   "creations": 172,
+   "radiations": 250
+  },
+  "48": {
+   "liquidations": 0,
+   "redressements": 0,
+   "creations": 38,
+   "radiations": 50
+  },
+  "49": {
+   "liquidations": 30,
+   "redressements": 21,
+   "creations": 456,
+   "radiations": 346
+  },
+  "50": {
+   "liquidations": 25,
+   "redressements": 10,
+   "creations": 244,
+   "radiations": 195
+  },
+  "51": {
+   "liquidations": 28,
+   "redressements": 23,
+   "creations": 417,
+   "radiations": 173
+  },
+  "52": {
+   "liquidations": 6,
+   "redressements": 2,
+   "creations": 42,
+   "radiations": 51
+  },
+  "53": {
+   "liquidations": 24,
+   "redressements": 9,
+   "creations": 170,
+   "radiations": 371
+  },
+  "54": {
+   "liquidations": 39,
+   "redressements": 9,
+   "creations": 361,
+   "radiations": 143
+  },
+  "55": {
+   "liquidations": 5,
+   "redressements": 1,
+   "creations": 80,
+   "radiations": 31
+  },
+  "56": {
+   "liquidations": 51,
+   "redressements": 16,
+   "creations": 421,
+   "radiations": 281
+  },
+  "57": {
+   "liquidations": 0,
+   "redressements": 0,
+   "creations": 583,
+   "radiations": 264
+  },
+  "58": {
+   "liquidations": 6,
+   "redressements": 10,
+   "creations": 108,
+   "radiations": 67
+  },
+  "59": {
+   "liquidations": 208,
+   "redressements": 61,
+   "creations": 1897,
+   "radiations": 665
+  },
+  "60": {
+   "liquidations": 70,
+   "redressements": 28,
+   "creations": 602,
+   "radiations": 299
+  },
+  "61": {
+   "liquidations": 13,
+   "redressements": 6,
+   "creations": 148,
+   "radiations": 93
+  },
+  "62": {
+   "liquidations": 65,
+   "redressements": 36,
+   "creations": 835,
+   "radiations": 349
+  },
+  "63": {
+   "liquidations": 61,
+   "redressements": 33,
+   "creations": 448,
+   "radiations": 308
+  },
+  "64": {
+   "liquidations": 21,
+   "redressements": 13,
+   "creations": 519,
+   "radiations": 2157
+  },
+  "65": {
+   "liquidations": 4,
+   "redressements": 3,
+   "creations": 147,
+   "radiations": 110
+  },
+  "66": {
+   "liquidations": 54,
+   "redressements": 15,
+   "creations": 418,
+   "radiations": 183
+  },
+  "67": {
+   "liquidations": 18,
+   "redressements": 1,
+   "creations": 615,
+   "radiations": 417
+  },
+  "68": {
+   "liquidations": 12,
+   "redressements": 0,
+   "creations": 488,
+   "radiations": 291
+  },
+  "69": {
+   "liquidations": 224,
+   "redressements": 35,
+   "creations": 2165,
+   "radiations": 844
+  },
+  "70": {
+   "liquidations": 11,
+   "redressements": 5,
+   "creations": 116,
+   "radiations": 65
+  },
+  "71": {
+   "liquidations": 39,
+   "redressements": 15,
+   "creations": 291,
+   "radiations": 158
+  },
+  "72": {
+   "liquidations": 24,
+   "redressements": 11,
+   "creations": 280,
+   "radiations": 353
+  },
+  "73": {
+   "liquidations": 40,
+   "redressements": 12,
+   "creations": 417,
+   "radiations": 368
+  },
+  "74": {
+   "liquidations": 58,
+   "redressements": 41,
+   "creations": 451,
+   "radiations": 224
+  },
+  "75": {
+   "liquidations": 411,
+   "redressements": 90,
+   "creations": 4610,
+   "radiations": 2378
+  },
+  "76": {
+   "liquidations": 75,
+   "redressements": 24,
+   "creations": 826,
+   "radiations": 614
+  },
+  "77": {
+   "liquidations": 78,
+   "redressements": 34,
+   "creations": 1254,
+   "radiations": 658
+  },
+  "78": {
+   "liquidations": 72,
+   "redressements": 72,
+   "creations": 1411,
+   "radiations": 924
+  },
+  "79": {
+   "liquidations": 27,
+   "redressements": 8,
+   "creations": 169,
+   "radiations": 98
+  },
+  "80": {
+   "liquidations": 41,
+   "redressements": 69,
+   "creations": 292,
+   "radiations": 136
+  },
+  "81": {
+   "liquidations": 42,
+   "redressements": 9,
+   "creations": 248,
+   "radiations": 128
+  },
+  "82": {
+   "liquidations": 25,
+   "redressements": 3,
+   "creations": 171,
+   "radiations": 78
+  },
+  "83": {
+   "liquidations": 55,
+   "redressements": 46,
+   "creations": 1073,
+   "radiations": 610
+  },
+  "84": {
+   "liquidations": 42,
+   "redressements": 27,
+   "creations": 500,
+   "radiations": 539
+  },
+  "85": {
+   "liquidations": 36,
+   "redressements": 31,
+   "creations": 357,
+   "radiations": 256
+  },
+  "86": {
+   "liquidations": 23,
+   "redressements": 15,
+   "creations": 246,
+   "radiations": 121
+  },
+  "87": {
+   "liquidations": 25,
+   "redressements": 6,
+   "creations": 234,
+   "radiations": 106
+  },
+  "88": {
+   "liquidations": 36,
+   "redressements": 2,
+   "creations": 203,
+   "radiations": 130
+  },
+  "89": {
+   "liquidations": 23,
+   "redressements": 15,
+   "creations": 207,
+   "radiations": 96
+  },
+  "90": {
+   "liquidations": 10,
+   "redressements": 9,
+   "creations": 199,
+   "radiations": 122
+  },
+  "91": {
+   "liquidations": 178,
+   "redressements": 22,
+   "creations": 1295,
+   "radiations": 645
+  },
+  "92": {
+   "liquidations": 123,
+   "redressements": 30,
+   "creations": 1647,
+   "radiations": 1086
+  },
+  "93": {
+   "liquidations": 181,
+   "redressements": 51,
+   "creations": 1896,
+   "radiations": 991
+  },
+  "94": {
+   "liquidations": 164,
+   "redressements": 23,
+   "creations": 1571,
+   "radiations": 1387
+  },
+  "95": {
+   "liquidations": 75,
+   "redressements": 12,
+   "creations": 1397,
+   "radiations": 729
+  },
+  "971": {
+   "liquidations": 40,
+   "redressements": 9,
+   "creations": 405,
+   "radiations": 109
+  },
+  "972": {
+   "liquidations": 37,
+   "redressements": 25,
+   "creations": 537,
+   "radiations": 255
+  },
+  "973": {
+   "liquidations": 2,
+   "redressements": 26,
+   "creations": 184,
+   "radiations": 43
+  },
+  "974": {
+   "liquidations": 64,
+   "redressements": 30,
+   "creations": 772,
+   "radiations": 279
+  },
+  "975": {
+   "liquidations": 1,
+   "redressements": 0,
+   "creations": 0,
+   "radiations": 0
+  },
+  "976": {
+   "liquidations": 3,
+   "redressements": 1,
+   "creations": 173,
+   "radiations": 32
+  }
+ },
+ "mois": {
+  "01": {
+   "2025-10": {
+    "liquidations": 31,
+    "redressements": 17,
+    "creations": 416
+   },
+   "2025-11": {
+    "liquidations": 42,
+    "redressements": 13,
+    "creations": 423
+   },
+   "2025-12": {
+    "liquidations": 54,
+    "redressements": 27,
+    "creations": 375
+   },
+   "2026-01": {
+    "liquidations": 39,
+    "redressements": 5,
+    "creations": 355
+   },
+   "2026-10": {
+    "liquidations": 56,
+    "redressements": 6,
+    "creations": 456
+   },
+   "2026-11": {
+    "liquidations": 49,
+    "redressements": 19,
+    "creations": 391
+   },
+   "2026-02": {
+    "liquidations": 38,
+    "redressements": 8,
+    "creations": 412
+   },
+   "2026-03": {
+    "liquidations": 32,
+    "redressements": 20,
+    "creations": 501
+   },
+   "2026-04": {
+    "liquidations": 46,
+    "redressements": 25,
+    "creations": 406
+   },
+   "2026-05": {
+    "liquidations": 39,
+    "redressements": 12,
+    "creations": 362
+   },
+   "2026-06": {
+    "liquidations": 24,
+    "redressements": 10,
+    "creations": 489
+   },
+   "2026-07": {
+    "liquidations": 40,
+    "redressements": 13,
+    "creations": 357
+   },
+   "2026-08": {
+    "liquidations": 6,
+    "redressements": 8,
+    "creations": 416
+   },
+   "2026-09": {
+    "liquidations": 43,
+    "redressements": 10,
+    "creations": 441
+   }
+  },
+  "02": {
+   "2025-10": {
+    "liquidations": 29,
+    "redressements": 24,
+    "creations": 235
+   },
+   "2025-11": {
+    "liquidations": 26,
+    "redressements": 7,
+    "creations": 223
+   },
+   "2025-12": {
+    "liquidations": 49,
+    "redressements": 19,
+    "creations": 213
+   },
+   "2026-01": {
+    "liquidations": 24,
+    "redressements": 14,
+    "creations": 202
+   },
+   "2026-10": {
+    "liquidations": 29,
+    "redressements": 10,
+    "creations": 278
+   },
+   "2026-11": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 243
+   },
+   "2026-02": {
+    "liquidations": 21,
+    "redressements": 5,
+    "creations": 251
+   },
+   "2026-03": {
+    "liquidations": 25,
+    "redressements": 4,
+    "creations": 240
+   },
+   "2026-04": {
+    "liquidations": 17,
+    "redressements": 17,
+    "creations": 246
+   },
+   "2026-05": {
+    "liquidations": 34,
+    "redressements": 16,
+    "creations": 202
+   },
+   "2026-06": {
+    "liquidations": 27,
+    "redressements": 4,
+    "creations": 228
+   },
+   "2026-07": {
+    "liquidations": 26,
+    "redressements": 15,
+    "creations": 244
+   },
+   "2026-08": {
+    "liquidations": 12,
+    "redressements": 2,
+    "creations": 222
+   },
+   "2026-09": {
+    "liquidations": 29,
+    "redressements": 4,
+    "creations": 223
+   }
+  },
+  "03": {
+   "2025-10": {
+    "liquidations": 13,
+    "redressements": 7,
+    "creations": 160
+   },
+   "2025-11": {
+    "liquidations": 50,
+    "redressements": 8,
+    "creations": 156
+   },
+   "2025-12": {
+    "liquidations": 28,
+    "redressements": 18,
+    "creations": 146
+   },
+   "2026-01": {
+    "liquidations": 10,
+    "redressements": 4,
+    "creations": 157
+   },
+   "2026-10": {
+    "liquidations": 49,
+    "redressements": 14,
+    "creations": 214
+   },
+   "2026-11": {
+    "liquidations": 33,
+    "redressements": 11,
+    "creations": 176
+   },
+   "2026-02": {
+    "liquidations": 26,
+    "redressements": 8,
+    "creations": 204
+   },
+   "2026-03": {
+    "liquidations": 35,
+    "redressements": 6,
+    "creations": 198
+   },
+   "2026-04": {
+    "liquidations": 22,
+    "redressements": 7,
+    "creations": 209
+   },
+   "2026-05": {
+    "liquidations": 17,
+    "redressements": 5,
+    "creations": 161
+   },
+   "2026-06": {
+    "liquidations": 41,
+    "redressements": 7,
+    "creations": 165
+   },
+   "2026-07": {
+    "liquidations": 25,
+    "redressements": 8,
+    "creations": 147
+   },
+   "2026-08": {
+    "liquidations": 22,
+    "redressements": 11,
+    "creations": 140
+   },
+   "2026-09": {
+    "liquidations": 11,
+    "redressements": 8,
+    "creations": 237
+   }
+  },
+  "04": {
+   "2025-10": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 103
+   },
+   "2025-11": {
+    "liquidations": 14,
+    "redressements": 3,
+    "creations": 143
+   },
+   "2025-12": {
+    "liquidations": 8,
+    "redressements": 5,
+    "creations": 94
+   },
+   "2026-01": {
+    "liquidations": 11,
+    "redressements": 3,
+    "creations": 94
+   },
+   "2026-10": {
+    "liquidations": 11,
+    "redressements": 6,
+    "creations": 102
+   },
+   "2026-11": {
+    "liquidations": 5,
+    "redressements": 4,
+    "creations": 123
+   },
+   "2026-02": {
+    "liquidations": 13,
+    "redressements": 5,
+    "creations": 127
+   },
+   "2026-03": {
+    "liquidations": 10,
+    "redressements": 3,
+    "creations": 159
+   },
+   "2026-04": {
+    "liquidations": 3,
+    "redressements": 1,
+    "creations": 113
+   },
+   "2026-05": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 101
+   },
+   "2026-06": {
+    "liquidations": 8,
+    "redressements": 2,
+    "creations": 156
+   },
+   "2026-07": {
+    "liquidations": 6,
+    "redressements": 0,
+    "creations": 107
+   },
+   "2026-08": {
+    "liquidations": 12,
+    "redressements": 7,
+    "creations": 112
+   },
+   "2026-09": {
+    "liquidations": 3,
+    "redressements": 1,
+    "creations": 129
+   }
+  },
+  "05": {
+   "2025-10": {
+    "liquidations": 8,
+    "redressements": 7,
+    "creations": 96
+   },
+   "2025-11": {
+    "liquidations": 12,
+    "redressements": 3,
+    "creations": 150
+   },
+   "2025-12": {
+    "liquidations": 10,
+    "redressements": 6,
+    "creations": 114
+   },
+   "2026-01": {
+    "liquidations": 4,
+    "redressements": 4,
+    "creations": 58
+   },
+   "2026-10": {
+    "liquidations": 10,
+    "redressements": 4,
+    "creations": 107
+   },
+   "2026-11": {
+    "liquidations": 11,
+    "redressements": 3,
+    "creations": 94
+   },
+   "2026-02": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 120
+   },
+   "2026-03": {
+    "liquidations": 23,
+    "redressements": 2,
+    "creations": 131
+   },
+   "2026-04": {
+    "liquidations": 11,
+    "redressements": 5,
+    "creations": 103
+   },
+   "2026-05": {
+    "liquidations": 12,
+    "redressements": 3,
+    "creations": 75
+   },
+   "2026-06": {
+    "liquidations": 6,
+    "redressements": 6,
+    "creations": 107
+   },
+   "2026-07": {
+    "liquidations": 4,
+    "redressements": 8,
+    "creations": 112
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 3,
+    "creations": 98
+   },
+   "2026-09": {
+    "liquidations": 11,
+    "redressements": 7,
+    "creations": 94
+   }
+  },
+  "06": {
+   "2025-10": {
+    "liquidations": 87,
+    "redressements": 59,
+    "creations": 1166
+   },
+   "2025-11": {
+    "liquidations": 91,
+    "redressements": 55,
+    "creations": 1275
+   },
+   "2025-12": {
+    "liquidations": 62,
+    "redressements": 62,
+    "creations": 1053
+   },
+   "2026-01": {
+    "liquidations": 61,
+    "redressements": 64,
+    "creations": 1083
+   },
+   "2026-10": {
+    "liquidations": 77,
+    "redressements": 54,
+    "creations": 1530
+   },
+   "2026-11": {
+    "liquidations": 56,
+    "redressements": 43,
+    "creations": 1268
+   },
+   "2026-02": {
+    "liquidations": 92,
+    "redressements": 56,
+    "creations": 1237
+   },
+   "2026-03": {
+    "liquidations": 82,
+    "redressements": 55,
+    "creations": 1295
+   },
+   "2026-04": {
+    "liquidations": 75,
+    "redressements": 45,
+    "creations": 1276
+   },
+   "2026-05": {
+    "liquidations": 42,
+    "redressements": 47,
+    "creations": 1086
+   },
+   "2026-06": {
+    "liquidations": 61,
+    "redressements": 37,
+    "creations": 1270
+   },
+   "2026-07": {
+    "liquidations": 77,
+    "redressements": 75,
+    "creations": 1198
+   },
+   "2026-08": {
+    "liquidations": 44,
+    "redressements": 18,
+    "creations": 1367
+   },
+   "2026-09": {
+    "liquidations": 56,
+    "redressements": 49,
+    "creations": 1202
+   }
+  },
+  "07": {
+   "2025-10": {
+    "liquidations": 15,
+    "redressements": 3,
+    "creations": 214
+   },
+   "2025-11": {
+    "liquidations": 9,
+    "redressements": 2,
+    "creations": 192
+   },
+   "2025-12": {
+    "liquidations": 34,
+    "redressements": 12,
+    "creations": 150
+   },
+   "2026-01": {
+    "liquidations": 18,
+    "redressements": 6,
+    "creations": 212
+   },
+   "2026-10": {
+    "liquidations": 23,
+    "redressements": 0,
+    "creations": 213
+   },
+   "2026-11": {
+    "liquidations": 9,
+    "redressements": 12,
+    "creations": 183
+   },
+   "2026-02": {
+    "liquidations": 22,
+    "redressements": 12,
+    "creations": 229
+   },
+   "2026-03": {
+    "liquidations": 13,
+    "redressements": 13,
+    "creations": 240
+   },
+   "2026-05": {
+    "liquidations": 21,
+    "redressements": 19,
+    "creations": 178
+   },
+   "2026-06": {
+    "liquidations": 25,
+    "redressements": 7,
+    "creations": 192
+   },
+   "2026-07": {
+    "liquidations": 29,
+    "redressements": 6,
+    "creations": 190
+   },
+   "2026-09": {
+    "liquidations": 15,
+    "redressements": 22,
+    "creations": 199
+   },
+   "2026-04": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 220
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 163
+   }
+  },
+  "08": {
+   "2025-10": {
+    "liquidations": 6,
+    "redressements": 2,
+    "creations": 147
+   },
+   "2025-11": {
+    "liquidations": 16,
+    "redressements": 5,
+    "creations": 98
+   },
+   "2025-12": {
+    "liquidations": 25,
+    "redressements": 10,
+    "creations": 119
+   },
+   "2026-01": {
+    "liquidations": 9,
+    "redressements": 3,
+    "creations": 110
+   },
+   "2026-10": {
+    "liquidations": 15,
+    "redressements": 3,
+    "creations": 156
+   },
+   "2026-11": {
+    "liquidations": 10,
+    "redressements": 1,
+    "creations": 113
+   },
+   "2026-02": {
+    "liquidations": 14,
+    "redressements": 5,
+    "creations": 117
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 5,
+    "creations": 148
+   },
+   "2026-04": {
+    "liquidations": 8,
+    "redressements": 0,
+    "creations": 167
+   },
+   "2026-05": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 103
+   },
+   "2026-06": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 116
+   },
+   "2026-07": {
+    "liquidations": 12,
+    "redressements": 8,
+    "creations": 121
+   },
+   "2026-09": {
+    "liquidations": 8,
+    "redressements": 8,
+    "creations": 121
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 1,
+    "creations": 119
+   }
+  },
+  "09": {
+   "2025-10": {
+    "liquidations": 16,
+    "redressements": 6,
+    "creations": 84
+   },
+   "2025-11": {
+    "liquidations": 18,
+    "redressements": 4,
+    "creations": 132
+   },
+   "2025-12": {
+    "liquidations": 11,
+    "redressements": 0,
+    "creations": 0
+   },
+   "2026-01": {
+    "liquidations": 18,
+    "redressements": 4,
+    "creations": 75
+   },
+   "2026-10": {
+    "liquidations": 23,
+    "redressements": 12,
+    "creations": 71
+   },
+   "2026-11": {
+    "liquidations": 17,
+    "redressements": 2,
+    "creations": 74
+   },
+   "2026-02": {
+    "liquidations": 17,
+    "redressements": 9,
+    "creations": 74
+   },
+   "2026-03": {
+    "liquidations": 9,
+    "redressements": 4,
+    "creations": 75
+   },
+   "2026-04": {
+    "liquidations": 32,
+    "redressements": 8,
+    "creations": 79
+   },
+   "2026-05": {
+    "liquidations": 2,
+    "redressements": 1,
+    "creations": 79
+   },
+   "2026-06": {
+    "liquidations": 13,
+    "redressements": 9,
+    "creations": 111
+   },
+   "2026-07": {
+    "liquidations": 26,
+    "redressements": 11,
+    "creations": 121
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 1,
+    "creations": 82
+   },
+   "2026-09": {
+    "liquidations": 7,
+    "redressements": 2,
+    "creations": 89
+   }
+  },
+  "10": {
+   "2025-10": {
+    "liquidations": 20,
+    "redressements": 14,
+    "creations": 163
+   },
+   "2025-11": {
+    "liquidations": 19,
+    "redressements": 5,
+    "creations": 158
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 8,
+    "creations": 128
+   },
+   "2026-01": {
+    "liquidations": 8,
+    "redressements": 6,
+    "creations": 161
+   },
+   "2026-10": {
+    "liquidations": 7,
+    "redressements": 14,
+    "creations": 246
+   },
+   "2026-11": {
+    "liquidations": 9,
+    "redressements": 9,
+    "creations": 161
+   },
+   "2026-02": {
+    "liquidations": 14,
+    "redressements": 9,
+    "creations": 207
+   },
+   "2026-03": {
+    "liquidations": 18,
+    "redressements": 8,
+    "creations": 183
+   },
+   "2026-04": {
+    "liquidations": 13,
+    "redressements": 5,
+    "creations": 167
+   },
+   "2026-05": {
+    "liquidations": 8,
+    "redressements": 5,
+    "creations": 147
+   },
+   "2026-06": {
+    "liquidations": 10,
+    "redressements": 16,
+    "creations": 172
+   },
+   "2026-07": {
+    "liquidations": 29,
+    "redressements": 7,
+    "creations": 188
+   },
+   "2026-08": {
+    "liquidations": 10,
+    "redressements": 4,
+    "creations": 172
+   },
+   "2026-09": {
+    "liquidations": 29,
+    "redressements": 1,
+    "creations": 171
+   }
+  },
+  "11": {
+   "2025-10": {
+    "liquidations": 36,
+    "redressements": 7,
+    "creations": 280
+   },
+   "2025-11": {
+    "liquidations": 35,
+    "redressements": 12,
+    "creations": 207
+   },
+   "2025-12": {
+    "liquidations": 13,
+    "redressements": 16,
+    "creations": 253
+   },
+   "2026-01": {
+    "liquidations": 27,
+    "redressements": 9,
+    "creations": 218
+   },
+   "2026-10": {
+    "liquidations": 28,
+    "redressements": 9,
+    "creations": 340
+   },
+   "2026-11": {
+    "liquidations": 17,
+    "redressements": 3,
+    "creations": 230
+   },
+   "2026-02": {
+    "liquidations": 35,
+    "redressements": 18,
+    "creations": 259
+   },
+   "2026-03": {
+    "liquidations": 39,
+    "redressements": 15,
+    "creations": 307
+   },
+   "2026-04": {
+    "liquidations": 19,
+    "redressements": 6,
+    "creations": 248
+   },
+   "2026-05": {
+    "liquidations": 25,
+    "redressements": 2,
+    "creations": 216
+   },
+   "2026-06": {
+    "liquidations": 25,
+    "redressements": 11,
+    "creations": 253
+   },
+   "2026-07": {
+    "liquidations": 21,
+    "redressements": 20,
+    "creations": 256
+   },
+   "2026-08": {
+    "liquidations": 5,
+    "redressements": 0,
+    "creations": 273
+   },
+   "2026-09": {
+    "liquidations": 19,
+    "redressements": 9,
+    "creations": 253
+   }
+  },
+  "12": {
+   "2025-10": {
+    "liquidations": 11,
+    "redressements": 3,
+    "creations": 150
+   },
+   "2025-11": {
+    "liquidations": 6,
+    "redressements": 3,
+    "creations": 161
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 2,
+    "creations": 118
+   },
+   "2026-01": {
+    "liquidations": 8,
+    "redressements": 2,
+    "creations": 90
+   },
+   "2026-10": {
+    "liquidations": 14,
+    "redressements": 5,
+    "creations": 198
+   },
+   "2026-11": {
+    "liquidations": 11,
+    "redressements": 1,
+    "creations": 159
+   },
+   "2026-02": {
+    "liquidations": 14,
+    "redressements": 2,
+    "creations": 157
+   },
+   "2026-03": {
+    "liquidations": 14,
+    "redressements": 2,
+    "creations": 103
+   },
+   "2026-04": {
+    "liquidations": 12,
+    "redressements": 3,
+    "creations": 71
+   },
+   "2026-05": {
+    "liquidations": 5,
+    "redressements": 0,
+    "creations": 284
+   },
+   "2026-06": {
+    "liquidations": 18,
+    "redressements": 6,
+    "creations": 137
+   },
+   "2026-07": {
+    "liquidations": 5,
+    "redressements": 0,
+    "creations": 152
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 93
+   },
+   "2026-09": {
+    "liquidations": 18,
+    "redressements": 1,
+    "creations": 172
+   }
+  },
+  "13": {
+   "2025-10": {
+    "liquidations": 144,
+    "redressements": 172,
+    "creations": 1890
+   },
+   "2025-11": {
+    "liquidations": 107,
+    "redressements": 116,
+    "creations": 1869
+   },
+   "2025-12": {
+    "liquidations": 114,
+    "redressements": 99,
+    "creations": 1540
+   },
+   "2026-01": {
+    "liquidations": 118,
+    "redressements": 94,
+    "creations": 1685
+   },
+   "2026-10": {
+    "liquidations": 157,
+    "redressements": 156,
+    "creations": 2360
+   },
+   "2026-11": {
+    "liquidations": 124,
+    "redressements": 82,
+    "creations": 1804
+   },
+   "2026-02": {
+    "liquidations": 110,
+    "redressements": 95,
+    "creations": 1887
+   },
+   "2026-03": {
+    "liquidations": 120,
+    "redressements": 140,
+    "creations": 1944
+   },
+   "2026-04": {
+    "liquidations": 109,
+    "redressements": 86,
+    "creations": 1910
+   },
+   "2026-05": {
+    "liquidations": 98,
+    "redressements": 89,
+    "creations": 1450
+   },
+   "2026-06": {
+    "liquidations": 150,
+    "redressements": 163,
+    "creations": 1743
+   },
+   "2026-07": {
+    "liquidations": 117,
+    "redressements": 101,
+    "creations": 1820
+   },
+   "2026-08": {
+    "liquidations": 60,
+    "redressements": 50,
+    "creations": 1773
+   },
+   "2026-09": {
+    "liquidations": 106,
+    "redressements": 99,
+    "creations": 2065
+   }
+  },
+  "14": {
+   "2025-10": {
+    "liquidations": 40,
+    "redressements": 17,
+    "creations": 405
+   },
+   "2025-11": {
+    "liquidations": 59,
+    "redressements": 20,
+    "creations": 493
+   },
+   "2025-12": {
+    "liquidations": 42,
+    "redressements": 15,
+    "creations": 371
+   },
+   "2026-01": {
+    "liquidations": 40,
+    "redressements": 16,
+    "creations": 369
+   },
+   "2026-10": {
+    "liquidations": 51,
+    "redressements": 21,
+    "creations": 516
+   },
+   "2026-11": {
+    "liquidations": 45,
+    "redressements": 26,
+    "creations": 444
+   },
+   "2026-02": {
+    "liquidations": 57,
+    "redressements": 13,
+    "creations": 457
+   },
+   "2026-03": {
+    "liquidations": 53,
+    "redressements": 9,
+    "creations": 605
+   },
+   "2026-04": {
+    "liquidations": 50,
+    "redressements": 21,
+    "creations": 415
+   },
+   "2026-05": {
+    "liquidations": 58,
+    "redressements": 27,
+    "creations": 393
+   },
+   "2026-06": {
+    "liquidations": 40,
+    "redressements": 15,
+    "creations": 535
+   },
+   "2026-07": {
+    "liquidations": 44,
+    "redressements": 15,
+    "creations": 410
+   },
+   "2026-08": {
+    "liquidations": 31,
+    "redressements": 14,
+    "creations": 388
+   },
+   "2026-09": {
+    "liquidations": 43,
+    "redressements": 16,
+    "creations": 630
+   }
+  },
+  "15": {
+   "2025-10": {
+    "liquidations": 12,
+    "redressements": 3,
+    "creations": 51
+   },
+   "2025-11": {
+    "liquidations": 5,
+    "redressements": 1,
+    "creations": 56
+   },
+   "2025-12": {
+    "liquidations": 6,
+    "redressements": 0,
+    "creations": 75
+   },
+   "2026-01": {
+    "liquidations": 12,
+    "redressements": 5,
+    "creations": 64
+   },
+   "2026-10": {
+    "liquidations": 11,
+    "redressements": 1,
+    "creations": 78
+   },
+   "2026-11": {
+    "liquidations": 12,
+    "redressements": 2,
+    "creations": 62
+   },
+   "2026-02": {
+    "liquidations": 8,
+    "redressements": 3,
+    "creations": 63
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 5,
+    "creations": 73
+   },
+   "2026-04": {
+    "liquidations": 9,
+    "redressements": 1,
+    "creations": 78
+   },
+   "2026-05": {
+    "liquidations": 4,
+    "redressements": 3,
+    "creations": 41
+   },
+   "2026-06": {
+    "liquidations": 12,
+    "redressements": 4,
+    "creations": 82
+   },
+   "2026-07": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 84
+   },
+   "2026-08": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 57
+   },
+   "2026-09": {
+    "liquidations": 13,
+    "redressements": 4,
+    "creations": 40
+   }
+  },
+  "16": {
+   "2025-10": {
+    "liquidations": 12,
+    "redressements": 8,
+    "creations": 183
+   },
+   "2025-11": {
+    "liquidations": 22,
+    "redressements": 13,
+    "creations": 156
+   },
+   "2025-12": {
+    "liquidations": 61,
+    "redressements": 15,
+    "creations": 171
+   },
+   "2026-01": {
+    "liquidations": 25,
+    "redressements": 16,
+    "creations": 182
+   },
+   "2026-10": {
+    "liquidations": 28,
+    "redressements": 15,
+    "creations": 214
+   },
+   "2026-11": {
+    "liquidations": 21,
+    "redressements": 8,
+    "creations": 169
+   },
+   "2026-02": {
+    "liquidations": 13,
+    "redressements": 13,
+    "creations": 164
+   },
+   "2026-03": {
+    "liquidations": 34,
+    "redressements": 13,
+    "creations": 201
+   },
+   "2026-04": {
+    "liquidations": 30,
+    "redressements": 16,
+    "creations": 214
+   },
+   "2026-05": {
+    "liquidations": 19,
+    "redressements": 7,
+    "creations": 175
+   },
+   "2026-06": {
+    "liquidations": 23,
+    "redressements": 13,
+    "creations": 180
+   },
+   "2026-07": {
+    "liquidations": 15,
+    "redressements": 12,
+    "creations": 194
+   },
+   "2026-08": {
+    "liquidations": 17,
+    "redressements": 10,
+    "creations": 170
+   },
+   "2026-09": {
+    "liquidations": 33,
+    "redressements": 18,
+    "creations": 222
+   }
+  },
+  "17": {
+   "2025-10": {
+    "liquidations": 47,
+    "redressements": 21,
+    "creations": 420
+   },
+   "2025-11": {
+    "liquidations": 44,
+    "redressements": 22,
+    "creations": 433
+   },
+   "2025-12": {
+    "liquidations": 62,
+    "redressements": 34,
+    "creations": 379
+   },
+   "2026-01": {
+    "liquidations": 36,
+    "redressements": 25,
+    "creations": 443
+   },
+   "2026-10": {
+    "liquidations": 72,
+    "redressements": 39,
+    "creations": 510
+   },
+   "2026-11": {
+    "liquidations": 41,
+    "redressements": 19,
+    "creations": 378
+   },
+   "2026-02": {
+    "liquidations": 42,
+    "redressements": 18,
+    "creations": 374
+   },
+   "2026-03": {
+    "liquidations": 34,
+    "redressements": 17,
+    "creations": 544
+   },
+   "2026-04": {
+    "liquidations": 47,
+    "redressements": 20,
+    "creations": 437
+   },
+   "2026-05": {
+    "liquidations": 47,
+    "redressements": 16,
+    "creations": 346
+   },
+   "2026-06": {
+    "liquidations": 37,
+    "redressements": 28,
+    "creations": 442
+   },
+   "2026-07": {
+    "liquidations": 28,
+    "redressements": 21,
+    "creations": 422
+   },
+   "2026-08": {
+    "liquidations": 24,
+    "redressements": 11,
+    "creations": 421
+   },
+   "2026-09": {
+    "liquidations": 54,
+    "redressements": 5,
+    "creations": 442
+   }
+  },
+  "18": {
+   "2025-10": {
+    "liquidations": 15,
+    "redressements": 11,
+    "creations": 134
+   },
+   "2025-11": {
+    "liquidations": 12,
+    "redressements": 12,
+    "creations": 139
+   },
+   "2025-12": {
+    "liquidations": 22,
+    "redressements": 8,
+    "creations": 118
+   },
+   "2026-01": {
+    "liquidations": 13,
+    "redressements": 5,
+    "creations": 126
+   },
+   "2026-10": {
+    "liquidations": 21,
+    "redressements": 11,
+    "creations": 180
+   },
+   "2026-11": {
+    "liquidations": 24,
+    "redressements": 14,
+    "creations": 165
+   },
+   "2026-02": {
+    "liquidations": 18,
+    "redressements": 11,
+    "creations": 123
+   },
+   "2026-03": {
+    "liquidations": 19,
+    "redressements": 16,
+    "creations": 166
+   },
+   "2026-04": {
+    "liquidations": 13,
+    "redressements": 12,
+    "creations": 119
+   },
+   "2026-05": {
+    "liquidations": 7,
+    "redressements": 5,
+    "creations": 118
+   },
+   "2026-06": {
+    "liquidations": 13,
+    "redressements": 3,
+    "creations": 165
+   },
+   "2026-07": {
+    "liquidations": 11,
+    "redressements": 15,
+    "creations": 127
+   },
+   "2026-09": {
+    "liquidations": 23,
+    "redressements": 15,
+    "creations": 127
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 132
+   }
+  },
+  "19": {
+   "2025-10": {
+    "liquidations": 17,
+    "redressements": 12,
+    "creations": 148
+   },
+   "2025-11": {
+    "liquidations": 4,
+    "redressements": 4,
+    "creations": 122
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 17,
+    "creations": 124
+   },
+   "2026-10": {
+    "liquidations": 10,
+    "redressements": 4,
+    "creations": 149
+   },
+   "2026-11": {
+    "liquidations": 12,
+    "redressements": 10,
+    "creations": 111
+   },
+   "2026-02": {
+    "liquidations": 23,
+    "redressements": 12,
+    "creations": 110
+   },
+   "2026-03": {
+    "liquidations": 11,
+    "redressements": 9,
+    "creations": 157
+   },
+   "2026-04": {
+    "liquidations": 13,
+    "redressements": 13,
+    "creations": 137
+   },
+   "2026-05": {
+    "liquidations": 9,
+    "redressements": 8,
+    "creations": 134
+   },
+   "2026-06": {
+    "liquidations": 16,
+    "redressements": 9,
+    "creations": 112
+   },
+   "2026-07": {
+    "liquidations": 8,
+    "redressements": 2,
+    "creations": 124
+   },
+   "2026-09": {
+    "liquidations": 19,
+    "redressements": 8,
+    "creations": 128
+   },
+   "2026-01": {
+    "liquidations": 0,
+    "redressements": 2,
+    "creations": 119
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 8,
+    "creations": 95
+   }
+  },
+  "21": {
+   "2025-10": {
+    "liquidations": 24,
+    "redressements": 16,
+    "creations": 341
+   },
+   "2025-11": {
+    "liquidations": 31,
+    "redressements": 17,
+    "creations": 334
+   },
+   "2025-12": {
+    "liquidations": 27,
+    "redressements": 12,
+    "creations": 337
+   },
+   "2026-01": {
+    "liquidations": 24,
+    "redressements": 17,
+    "creations": 300
+   },
+   "2026-10": {
+    "liquidations": 28,
+    "redressements": 15,
+    "creations": 437
+   },
+   "2026-11": {
+    "liquidations": 29,
+    "redressements": 17,
+    "creations": 339
+   },
+   "2026-02": {
+    "liquidations": 19,
+    "redressements": 11,
+    "creations": 357
+   },
+   "2026-03": {
+    "liquidations": 52,
+    "redressements": 33,
+    "creations": 370
+   },
+   "2026-04": {
+    "liquidations": 21,
+    "redressements": 7,
+    "creations": 387
+   },
+   "2026-05": {
+    "liquidations": 26,
+    "redressements": 20,
+    "creations": 308
+   },
+   "2026-06": {
+    "liquidations": 21,
+    "redressements": 14,
+    "creations": 327
+   },
+   "2026-07": {
+    "liquidations": 19,
+    "redressements": 11,
+    "creations": 333
+   },
+   "2026-08": {
+    "liquidations": 13,
+    "redressements": 9,
+    "creations": 351
+   },
+   "2026-09": {
+    "liquidations": 22,
+    "redressements": 21,
+    "creations": 368
+   }
+  },
+  "22": {
+   "2025-10": {
+    "liquidations": 20,
+    "redressements": 7,
+    "creations": 255
+   },
+   "2025-11": {
+    "liquidations": 35,
+    "redressements": 10,
+    "creations": 261
+   },
+   "2025-12": {
+    "liquidations": 15,
+    "redressements": 5,
+    "creations": 257
+   },
+   "2026-01": {
+    "liquidations": 31,
+    "redressements": 9,
+    "creations": 235
+   },
+   "2026-10": {
+    "liquidations": 18,
+    "redressements": 15,
+    "creations": 265
+   },
+   "2026-11": {
+    "liquidations": 25,
+    "redressements": 10,
+    "creations": 237
+   },
+   "2026-02": {
+    "liquidations": 16,
+    "redressements": 4,
+    "creations": 282
+   },
+   "2026-03": {
+    "liquidations": 35,
+    "redressements": 18,
+    "creations": 254
+   },
+   "2026-04": {
+    "liquidations": 20,
+    "redressements": 8,
+    "creations": 270
+   },
+   "2026-05": {
+    "liquidations": 11,
+    "redressements": 6,
+    "creations": 213
+   },
+   "2026-06": {
+    "liquidations": 39,
+    "redressements": 10,
+    "creations": 243
+   },
+   "2026-07": {
+    "liquidations": 21,
+    "redressements": 13,
+    "creations": 270
+   },
+   "2026-09": {
+    "liquidations": 42,
+    "redressements": 14,
+    "creations": 255
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 195
+   }
+  },
+  "23": {
+   "2025-10": {
+    "liquidations": 17,
+    "redressements": 0,
+    "creations": 50
+   },
+   "2025-11": {
+    "liquidations": 4,
+    "redressements": 0,
+    "creations": 55
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 1,
+    "creations": 46
+   },
+   "2026-01": {
+    "liquidations": 6,
+    "redressements": 5,
+    "creations": 39
+   },
+   "2026-10": {
+    "liquidations": 8,
+    "redressements": 0,
+    "creations": 47
+   },
+   "2026-11": {
+    "liquidations": 8,
+    "redressements": 5,
+    "creations": 45
+   },
+   "2026-02": {
+    "liquidations": 4,
+    "redressements": 3,
+    "creations": 46
+   },
+   "2026-03": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 52
+   },
+   "2026-04": {
+    "liquidations": 16,
+    "redressements": 1,
+    "creations": 52
+   },
+   "2026-05": {
+    "liquidations": 7,
+    "redressements": 1,
+    "creations": 36
+   },
+   "2026-06": {
+    "liquidations": 5,
+    "redressements": 3,
+    "creations": 58
+   },
+   "2026-07": {
+    "liquidations": 6,
+    "redressements": 4,
+    "creations": 33
+   },
+   "2026-08": {
+    "liquidations": 8,
+    "redressements": 4,
+    "creations": 42
+   },
+   "2026-09": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 40
+   }
+  },
+  "24": {
+   "2025-10": {
+    "liquidations": 33,
+    "redressements": 23,
+    "creations": 230
+   },
+   "2025-11": {
+    "liquidations": 30,
+    "redressements": 23,
+    "creations": 260
+   },
+   "2025-12": {
+    "liquidations": 25,
+    "redressements": 9,
+    "creations": 221
+   },
+   "2026-01": {
+    "liquidations": 30,
+    "redressements": 14,
+    "creations": 201
+   },
+   "2026-10": {
+    "liquidations": 29,
+    "redressements": 6,
+    "creations": 267
+   },
+   "2026-11": {
+    "liquidations": 26,
+    "redressements": 4,
+    "creations": 210
+   },
+   "2026-02": {
+    "liquidations": 11,
+    "redressements": 7,
+    "creations": 261
+   },
+   "2026-03": {
+    "liquidations": 36,
+    "redressements": 15,
+    "creations": 362
+   },
+   "2026-04": {
+    "liquidations": 27,
+    "redressements": 11,
+    "creations": 224
+   },
+   "2026-05": {
+    "liquidations": 23,
+    "redressements": 5,
+    "creations": 198
+   },
+   "2026-06": {
+    "liquidations": 38,
+    "redressements": 4,
+    "creations": 273
+   },
+   "2026-07": {
+    "liquidations": 24,
+    "redressements": 12,
+    "creations": 244
+   },
+   "2026-08": {
+    "liquidations": 19,
+    "redressements": 2,
+    "creations": 204
+   },
+   "2026-09": {
+    "liquidations": 28,
+    "redressements": 2,
+    "creations": 217
+   }
+  },
+  "25": {
+   "2025-10": {
+    "liquidations": 25,
+    "redressements": 4,
+    "creations": 230
+   },
+   "2025-11": {
+    "liquidations": 23,
+    "redressements": 12,
+    "creations": 254
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 258
+   },
+   "2026-01": {
+    "liquidations": 8,
+    "redressements": 6,
+    "creations": 244
+   },
+   "2026-10": {
+    "liquidations": 45,
+    "redressements": 14,
+    "creations": 308
+   },
+   "2026-11": {
+    "liquidations": 32,
+    "redressements": 3,
+    "creations": 204
+   },
+   "2026-02": {
+    "liquidations": 25,
+    "redressements": 6,
+    "creations": 251
+   },
+   "2026-03": {
+    "liquidations": 16,
+    "redressements": 10,
+    "creations": 234
+   },
+   "2026-04": {
+    "liquidations": 25,
+    "redressements": 11,
+    "creations": 271
+   },
+   "2026-05": {
+    "liquidations": 12,
+    "redressements": 2,
+    "creations": 202
+   },
+   "2026-06": {
+    "liquidations": 10,
+    "redressements": 4,
+    "creations": 215
+   },
+   "2026-07": {
+    "liquidations": 4,
+    "redressements": 3,
+    "creations": 242
+   },
+   "2026-08": {
+    "liquidations": 11,
+    "redressements": 2,
+    "creations": 217
+   },
+   "2026-09": {
+    "liquidations": 23,
+    "redressements": 4,
+    "creations": 251
+   }
+  },
+  "26": {
+   "2025-10": {
+    "liquidations": 26,
+    "redressements": 12,
+    "creations": 337
+   },
+   "2025-11": {
+    "liquidations": 40,
+    "redressements": 24,
+    "creations": 295
+   },
+   "2025-12": {
+    "liquidations": 30,
+    "redressements": 8,
+    "creations": 289
+   },
+   "2026-01": {
+    "liquidations": 21,
+    "redressements": 3,
+    "creations": 431
+   },
+   "2026-10": {
+    "liquidations": 39,
+    "redressements": 23,
+    "creations": 442
+   },
+   "2026-11": {
+    "liquidations": 60,
+    "redressements": 23,
+    "creations": 312
+   },
+   "2026-02": {
+    "liquidations": 37,
+    "redressements": 20,
+    "creations": 355
+   },
+   "2026-03": {
+    "liquidations": 37,
+    "redressements": 18,
+    "creations": 317
+   },
+   "2026-04": {
+    "liquidations": 27,
+    "redressements": 5,
+    "creations": 284
+   },
+   "2026-05": {
+    "liquidations": 56,
+    "redressements": 13,
+    "creations": 293
+   },
+   "2026-06": {
+    "liquidations": 40,
+    "redressements": 20,
+    "creations": 131
+   },
+   "2026-07": {
+    "liquidations": 39,
+    "redressements": 19,
+    "creations": 599
+   },
+   "2026-08": {
+    "liquidations": 16,
+    "redressements": 3,
+    "creations": 284
+   },
+   "2026-09": {
+    "liquidations": 27,
+    "redressements": 6,
+    "creations": 434
+   }
+  },
+  "27": {
+   "2025-10": {
+    "liquidations": 56,
+    "redressements": 9,
+    "creations": 321
+   },
+   "2025-11": {
+    "liquidations": 31,
+    "redressements": 9,
+    "creations": 385
+   },
+   "2025-12": {
+    "liquidations": 40,
+    "redressements": 19,
+    "creations": 298
+   },
+   "2026-01": {
+    "liquidations": 29,
+    "redressements": 8,
+    "creations": 296
+   },
+   "2026-10": {
+    "liquidations": 47,
+    "redressements": 13,
+    "creations": 426
+   },
+   "2026-11": {
+    "liquidations": 22,
+    "redressements": 3,
+    "creations": 299
+   },
+   "2026-02": {
+    "liquidations": 38,
+    "redressements": 7,
+    "creations": 320
+   },
+   "2026-03": {
+    "liquidations": 34,
+    "redressements": 10,
+    "creations": 321
+   },
+   "2026-04": {
+    "liquidations": 29,
+    "redressements": 15,
+    "creations": 345
+   },
+   "2026-05": {
+    "liquidations": 31,
+    "redressements": 8,
+    "creations": 293
+   },
+   "2026-06": {
+    "liquidations": 29,
+    "redressements": 7,
+    "creations": 306
+   },
+   "2026-07": {
+    "liquidations": 36,
+    "redressements": 12,
+    "creations": 360
+   },
+   "2026-08": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 326
+   },
+   "2026-09": {
+    "liquidations": 45,
+    "redressements": 5,
+    "creations": 347
+   }
+  },
+  "28": {
+   "2025-10": {
+    "liquidations": 24,
+    "redressements": 6,
+    "creations": 315
+   },
+   "2025-11": {
+    "liquidations": 20,
+    "redressements": 11,
+    "creations": 178
+   },
+   "2025-12": {
+    "liquidations": 27,
+    "redressements": 22,
+    "creations": 202
+   },
+   "2026-01": {
+    "liquidations": 11,
+    "redressements": 10,
+    "creations": 208
+   },
+   "2026-10": {
+    "liquidations": 41,
+    "redressements": 31,
+    "creations": 303
+   },
+   "2026-11": {
+    "liquidations": 24,
+    "redressements": 16,
+    "creations": 252
+   },
+   "2026-02": {
+    "liquidations": 34,
+    "redressements": 26,
+    "creations": 233
+   },
+   "2026-03": {
+    "liquidations": 18,
+    "redressements": 16,
+    "creations": 224
+   },
+   "2026-04": {
+    "liquidations": 26,
+    "redressements": 12,
+    "creations": 242
+   },
+   "2026-05": {
+    "liquidations": 20,
+    "redressements": 7,
+    "creations": 172
+   },
+   "2026-06": {
+    "liquidations": 21,
+    "redressements": 23,
+    "creations": 190
+   },
+   "2026-07": {
+    "liquidations": 29,
+    "redressements": 8,
+    "creations": 187
+   },
+   "2026-08": {
+    "liquidations": 7,
+    "redressements": 2,
+    "creations": 218
+   },
+   "2026-09": {
+    "liquidations": 16,
+    "redressements": 13,
+    "creations": 213
+   }
+  },
+  "29": {
+   "2025-10": {
+    "liquidations": 50,
+    "redressements": 17,
+    "creations": 449
+   },
+   "2025-11": {
+    "liquidations": 30,
+    "redressements": 18,
+    "creations": 393
+   },
+   "2025-12": {
+    "liquidations": 36,
+    "redressements": 28,
+    "creations": 480
+   },
+   "2026-01": {
+    "liquidations": 33,
+    "redressements": 13,
+    "creations": 381
+   },
+   "2026-10": {
+    "liquidations": 65,
+    "redressements": 23,
+    "creations": 505
+   },
+   "2026-11": {
+    "liquidations": 26,
+    "redressements": 19,
+    "creations": 467
+   },
+   "2026-02": {
+    "liquidations": 43,
+    "redressements": 25,
+    "creations": 613
+   },
+   "2026-03": {
+    "liquidations": 42,
+    "redressements": 18,
+    "creations": 511
+   },
+   "2026-04": {
+    "liquidations": 35,
+    "redressements": 5,
+    "creations": 499
+   },
+   "2026-05": {
+    "liquidations": 34,
+    "redressements": 10,
+    "creations": 421
+   },
+   "2026-06": {
+    "liquidations": 28,
+    "redressements": 8,
+    "creations": 552
+   },
+   "2026-07": {
+    "liquidations": 61,
+    "redressements": 19,
+    "creations": 402
+   },
+   "2026-09": {
+    "liquidations": 34,
+    "redressements": 16,
+    "creations": 460
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 463
+   }
+  },
+  "2A": {
+   "2025-10": {
+    "liquidations": 29,
+    "redressements": 9,
+    "creations": 180
+   },
+   "2025-11": {
+    "liquidations": 35,
+    "redressements": 8,
+    "creations": 108
+   },
+   "2025-12": {
+    "liquidations": 35,
+    "redressements": 7,
+    "creations": 131
+   },
+   "2026-01": {
+    "liquidations": 22,
+    "redressements": 5,
+    "creations": 106
+   },
+   "2026-10": {
+    "liquidations": 26,
+    "redressements": 2,
+    "creations": 126
+   },
+   "2026-11": {
+    "liquidations": 26,
+    "redressements": 6,
+    "creations": 139
+   },
+   "2026-02": {
+    "liquidations": 27,
+    "redressements": 5,
+    "creations": 142
+   },
+   "2026-03": {
+    "liquidations": 19,
+    "redressements": 6,
+    "creations": 174
+   },
+   "2026-04": {
+    "liquidations": 21,
+    "redressements": 8,
+    "creations": 155
+   },
+   "2026-05": {
+    "liquidations": 15,
+    "redressements": 5,
+    "creations": 131
+   },
+   "2026-06": {
+    "liquidations": 19,
+    "redressements": 8,
+    "creations": 214
+   },
+   "2026-07": {
+    "liquidations": 26,
+    "redressements": 7,
+    "creations": 141
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 51
+   },
+   "2026-09": {
+    "liquidations": 17,
+    "redressements": 7,
+    "creations": 184
+   }
+  },
+  "2B": {
+   "2025-10": {
+    "liquidations": 16,
+    "redressements": 11,
+    "creations": 116
+   },
+   "2025-11": {
+    "liquidations": 5,
+    "redressements": 10,
+    "creations": 123
+   },
+   "2025-12": {
+    "liquidations": 14,
+    "redressements": 10,
+    "creations": 110
+   },
+   "2026-10": {
+    "liquidations": 24,
+    "redressements": 8,
+    "creations": 176
+   },
+   "2026-11": {
+    "liquidations": 12,
+    "redressements": 8,
+    "creations": 99
+   },
+   "2026-02": {
+    "liquidations": 17,
+    "redressements": 8,
+    "creations": 127
+   },
+   "2026-03": {
+    "liquidations": 13,
+    "redressements": 11,
+    "creations": 147
+   },
+   "2026-04": {
+    "liquidations": 6,
+    "redressements": 4,
+    "creations": 144
+   },
+   "2026-05": {
+    "liquidations": 6,
+    "redressements": 7,
+    "creations": 149
+   },
+   "2026-06": {
+    "liquidations": 7,
+    "redressements": 2,
+    "creations": 96
+   },
+   "2026-07": {
+    "liquidations": 8,
+    "redressements": 6,
+    "creations": 139
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 154
+   },
+   "2026-09": {
+    "liquidations": 12,
+    "redressements": 16,
+    "creations": 99
+   },
+   "2026-01": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 108
+   }
+  },
+  "30": {
+   "2025-10": {
+    "liquidations": 61,
+    "redressements": 18,
+    "creations": 823
+   },
+   "2025-11": {
+    "liquidations": 65,
+    "redressements": 6,
+    "creations": 531
+   },
+   "2025-12": {
+    "liquidations": 67,
+    "redressements": 24,
+    "creations": 608
+   },
+   "2026-01": {
+    "liquidations": 45,
+    "redressements": 11,
+    "creations": 461
+   },
+   "2026-10": {
+    "liquidations": 45,
+    "redressements": 21,
+    "creations": 792
+   },
+   "2026-11": {
+    "liquidations": 36,
+    "redressements": 10,
+    "creations": 548
+   },
+   "2026-02": {
+    "liquidations": 57,
+    "redressements": 30,
+    "creations": 578
+   },
+   "2026-03": {
+    "liquidations": 56,
+    "redressements": 10,
+    "creations": 559
+   },
+   "2026-04": {
+    "liquidations": 56,
+    "redressements": 16,
+    "creations": 682
+   },
+   "2026-05": {
+    "liquidations": 38,
+    "redressements": 12,
+    "creations": 499
+   },
+   "2026-06": {
+    "liquidations": 31,
+    "redressements": 8,
+    "creations": 615
+   },
+   "2026-07": {
+    "liquidations": 47,
+    "redressements": 20,
+    "creations": 444
+   },
+   "2026-08": {
+    "liquidations": 39,
+    "redressements": 9,
+    "creations": 655
+   },
+   "2026-09": {
+    "liquidations": 28,
+    "redressements": 6,
+    "creations": 585
+   }
+  },
+  "31": {
+   "2025-10": {
+    "liquidations": 117,
+    "redressements": 46,
+    "creations": 1073
+   },
+   "2025-11": {
+    "liquidations": 87,
+    "redressements": 35,
+    "creations": 937
+   },
+   "2025-12": {
+    "liquidations": 111,
+    "redressements": 30,
+    "creations": 950
+   },
+   "2026-01": {
+    "liquidations": 74,
+    "redressements": 42,
+    "creations": 721
+   },
+   "2026-10": {
+    "liquidations": 126,
+    "redressements": 34,
+    "creations": 1451
+   },
+   "2026-11": {
+    "liquidations": 58,
+    "redressements": 19,
+    "creations": 870
+   },
+   "2026-02": {
+    "liquidations": 96,
+    "redressements": 36,
+    "creations": 1005
+   },
+   "2026-03": {
+    "liquidations": 97,
+    "redressements": 36,
+    "creations": 928
+   },
+   "2026-04": {
+    "liquidations": 89,
+    "redressements": 32,
+    "creations": 1300
+   },
+   "2026-05": {
+    "liquidations": 58,
+    "redressements": 21,
+    "creations": 851
+   },
+   "2026-06": {
+    "liquidations": 89,
+    "redressements": 30,
+    "creations": 1022
+   },
+   "2026-07": {
+    "liquidations": 96,
+    "redressements": 21,
+    "creations": 1079
+   },
+   "2026-08": {
+    "liquidations": 61,
+    "redressements": 17,
+    "creations": 953
+   },
+   "2026-09": {
+    "liquidations": 73,
+    "redressements": 20,
+    "creations": 1236
+   }
+  },
+  "32": {
+   "2025-10": {
+    "liquidations": 4,
+    "redressements": 8,
+    "creations": 84
+   },
+   "2025-11": {
+    "liquidations": 14,
+    "redressements": 9,
+    "creations": 122
+   },
+   "2025-12": {
+    "liquidations": 11,
+    "redressements": 6,
+    "creations": 89
+   },
+   "2026-01": {
+    "liquidations": 8,
+    "redressements": 3,
+    "creations": 114
+   },
+   "2026-10": {
+    "liquidations": 10,
+    "redressements": 1,
+    "creations": 87
+   },
+   "2026-11": {
+    "liquidations": 9,
+    "redressements": 1,
+    "creations": 80
+   },
+   "2026-02": {
+    "liquidations": 9,
+    "redressements": 2,
+    "creations": 106
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 163
+   },
+   "2026-04": {
+    "liquidations": 8,
+    "redressements": 1,
+    "creations": 130
+   },
+   "2026-05": {
+    "liquidations": 6,
+    "redressements": 1,
+    "creations": 144
+   },
+   "2026-06": {
+    "liquidations": 5,
+    "redressements": 8,
+    "creations": 73
+   },
+   "2026-07": {
+    "liquidations": 5,
+    "redressements": 3,
+    "creations": 139
+   },
+   "2026-08": {
+    "liquidations": 10,
+    "redressements": 1,
+    "creations": 70
+   },
+   "2026-09": {
+    "liquidations": 11,
+    "redressements": 1,
+    "creations": 182
+   }
+  },
+  "33": {
+   "2025-10": {
+    "liquidations": 157,
+    "redressements": 50,
+    "creations": 1223
+   },
+   "2025-11": {
+    "liquidations": 162,
+    "redressements": 76,
+    "creations": 1170
+   },
+   "2025-12": {
+    "liquidations": 214,
+    "redressements": 75,
+    "creations": 1043
+   },
+   "2026-01": {
+    "liquidations": 138,
+    "redressements": 70,
+    "creations": 1112
+   },
+   "2026-10": {
+    "liquidations": 194,
+    "redressements": 55,
+    "creations": 1429
+   },
+   "2026-11": {
+    "liquidations": 178,
+    "redressements": 30,
+    "creations": 1026
+   },
+   "2026-02": {
+    "liquidations": 220,
+    "redressements": 67,
+    "creations": 1192
+   },
+   "2026-03": {
+    "liquidations": 150,
+    "redressements": 45,
+    "creations": 1169
+   },
+   "2026-04": {
+    "liquidations": 225,
+    "redressements": 70,
+    "creations": 1217
+   },
+   "2026-05": {
+    "liquidations": 209,
+    "redressements": 55,
+    "creations": 996
+   },
+   "2026-06": {
+    "liquidations": 146,
+    "redressements": 53,
+    "creations": 1104
+   },
+   "2026-07": {
+    "liquidations": 140,
+    "redressements": 47,
+    "creations": 1139
+   },
+   "2026-08": {
+    "liquidations": 150,
+    "redressements": 37,
+    "creations": 1089
+   },
+   "2026-09": {
+    "liquidations": 117,
+    "redressements": 49,
+    "creations": 1250
+   }
+  },
+  "34": {
+   "2025-10": {
+    "liquidations": 74,
+    "redressements": 109,
+    "creations": 1049
+   },
+   "2025-11": {
+    "liquidations": 82,
+    "redressements": 51,
+    "creations": 996
+   },
+   "2025-12": {
+    "liquidations": 54,
+    "redressements": 69,
+    "creations": 871
+   },
+   "2026-01": {
+    "liquidations": 75,
+    "redressements": 68,
+    "creations": 945
+   },
+   "2026-10": {
+    "liquidations": 59,
+    "redressements": 84,
+    "creations": 1416
+   },
+   "2026-11": {
+    "liquidations": 81,
+    "redressements": 69,
+    "creations": 1053
+   },
+   "2026-02": {
+    "liquidations": 128,
+    "redressements": 65,
+    "creations": 1082
+   },
+   "2026-03": {
+    "liquidations": 63,
+    "redressements": 86,
+    "creations": 1138
+   },
+   "2026-04": {
+    "liquidations": 53,
+    "redressements": 92,
+    "creations": 1061
+   },
+   "2026-05": {
+    "liquidations": 58,
+    "redressements": 41,
+    "creations": 981
+   },
+   "2026-06": {
+    "liquidations": 84,
+    "redressements": 90,
+    "creations": 986
+   },
+   "2026-07": {
+    "liquidations": 57,
+    "redressements": 54,
+    "creations": 1015
+   },
+   "2026-08": {
+    "liquidations": 36,
+    "redressements": 58,
+    "creations": 901
+   },
+   "2026-09": {
+    "liquidations": 76,
+    "redressements": 56,
+    "creations": 1054
+   }
+  },
+  "35": {
+   "2025-10": {
+    "liquidations": 78,
+    "redressements": 33,
+    "creations": 821
+   },
+   "2025-11": {
+    "liquidations": 67,
+    "redressements": 24,
+    "creations": 737
+   },
+   "2025-12": {
+    "liquidations": 66,
+    "redressements": 37,
+    "creations": 720
+   },
+   "2026-01": {
+    "liquidations": 51,
+    "redressements": 24,
+    "creations": 753
+   },
+   "2026-10": {
+    "liquidations": 55,
+    "redressements": 38,
+    "creations": 943
+   },
+   "2026-11": {
+    "liquidations": 57,
+    "redressements": 8,
+    "creations": 741
+   },
+   "2026-02": {
+    "liquidations": 62,
+    "redressements": 36,
+    "creations": 770
+   },
+   "2026-03": {
+    "liquidations": 60,
+    "redressements": 48,
+    "creations": 845
+   },
+   "2026-04": {
+    "liquidations": 57,
+    "redressements": 22,
+    "creations": 774
+   },
+   "2026-05": {
+    "liquidations": 56,
+    "redressements": 38,
+    "creations": 712
+   },
+   "2026-06": {
+    "liquidations": 50,
+    "redressements": 20,
+    "creations": 769
+   },
+   "2026-07": {
+    "liquidations": 67,
+    "redressements": 36,
+    "creations": 874
+   },
+   "2026-08": {
+    "liquidations": 9,
+    "redressements": 0,
+    "creations": 644
+   },
+   "2026-09": {
+    "liquidations": 69,
+    "redressements": 29,
+    "creations": 909
+   }
+  },
+  "36": {
+   "2025-10": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 83
+   },
+   "2025-11": {
+    "liquidations": 7,
+    "redressements": 5,
+    "creations": 95
+   },
+   "2025-12": {
+    "liquidations": 11,
+    "redressements": 10,
+    "creations": 56
+   },
+   "2026-01": {
+    "liquidations": 7,
+    "redressements": 1,
+    "creations": 94
+   },
+   "2026-10": {
+    "liquidations": 14,
+    "redressements": 3,
+    "creations": 71
+   },
+   "2026-11": {
+    "liquidations": 12,
+    "redressements": 1,
+    "creations": 85
+   },
+   "2026-02": {
+    "liquidations": 6,
+    "redressements": 3,
+    "creations": 66
+   },
+   "2026-03": {
+    "liquidations": 19,
+    "redressements": 4,
+    "creations": 145
+   },
+   "2026-04": {
+    "liquidations": 12,
+    "redressements": 8,
+    "creations": 118
+   },
+   "2026-05": {
+    "liquidations": 15,
+    "redressements": 7,
+    "creations": 68
+   },
+   "2026-06": {
+    "liquidations": 6,
+    "redressements": 5,
+    "creations": 112
+   },
+   "2026-07": {
+    "liquidations": 6,
+    "redressements": 8,
+    "creations": 68
+   },
+   "2026-08": {
+    "liquidations": 9,
+    "redressements": 4,
+    "creations": 96
+   },
+   "2026-09": {
+    "liquidations": 22,
+    "redressements": 6,
+    "creations": 112
+   }
+  },
+  "37": {
+   "2025-10": {
+    "liquidations": 54,
+    "redressements": 19,
+    "creations": 358
+   },
+   "2025-11": {
+    "liquidations": 34,
+    "redressements": 27,
+    "creations": 303
+   },
+   "2025-12": {
+    "liquidations": 43,
+    "redressements": 17,
+    "creations": 357
+   },
+   "2026-01": {
+    "liquidations": 40,
+    "redressements": 12,
+    "creations": 304
+   },
+   "2026-10": {
+    "liquidations": 60,
+    "redressements": 21,
+    "creations": 458
+   },
+   "2026-11": {
+    "liquidations": 41,
+    "redressements": 27,
+    "creations": 338
+   },
+   "2026-02": {
+    "liquidations": 37,
+    "redressements": 13,
+    "creations": 367
+   },
+   "2026-03": {
+    "liquidations": 42,
+    "redressements": 17,
+    "creations": 430
+   },
+   "2026-04": {
+    "liquidations": 50,
+    "redressements": 16,
+    "creations": 409
+   },
+   "2026-05": {
+    "liquidations": 30,
+    "redressements": 13,
+    "creations": 268
+   },
+   "2026-06": {
+    "liquidations": 32,
+    "redressements": 10,
+    "creations": 321
+   },
+   "2026-07": {
+    "liquidations": 71,
+    "redressements": 14,
+    "creations": 306
+   },
+   "2026-08": {
+    "liquidations": 23,
+    "redressements": 8,
+    "creations": 300
+   },
+   "2026-09": {
+    "liquidations": 32,
+    "redressements": 12,
+    "creations": 352
+   }
+  },
+  "38": {
+   "2025-10": {
+    "liquidations": 119,
+    "redressements": 42,
+    "creations": 837
+   },
+   "2025-11": {
+    "liquidations": 55,
+    "redressements": 21,
+    "creations": 844
+   },
+   "2025-12": {
+    "liquidations": 109,
+    "redressements": 49,
+    "creations": 806
+   },
+   "2026-01": {
+    "liquidations": 109,
+    "redressements": 40,
+    "creations": 760
+   },
+   "2026-10": {
+    "liquidations": 109,
+    "redressements": 54,
+    "creations": 1100
+   },
+   "2026-11": {
+    "liquidations": 113,
+    "redressements": 27,
+    "creations": 902
+   },
+   "2026-02": {
+    "liquidations": 100,
+    "redressements": 33,
+    "creations": 916
+   },
+   "2026-03": {
+    "liquidations": 98,
+    "redressements": 40,
+    "creations": 1007
+   },
+   "2026-04": {
+    "liquidations": 94,
+    "redressements": 39,
+    "creations": 872
+   },
+   "2026-05": {
+    "liquidations": 88,
+    "redressements": 38,
+    "creations": 750
+   },
+   "2026-06": {
+    "liquidations": 85,
+    "redressements": 45,
+    "creations": 944
+   },
+   "2026-07": {
+    "liquidations": 80,
+    "redressements": 58,
+    "creations": 794
+   },
+   "2026-08": {
+    "liquidations": 45,
+    "redressements": 11,
+    "creations": 835
+   },
+   "2026-09": {
+    "liquidations": 76,
+    "redressements": 34,
+    "creations": 924
+   }
+  },
+  "39": {
+   "2025-10": {
+    "liquidations": 19,
+    "redressements": 9,
+    "creations": 140
+   },
+   "2025-11": {
+    "liquidations": 11,
+    "redressements": 10,
+    "creations": 155
+   },
+   "2025-12": {
+    "liquidations": 15,
+    "redressements": 5,
+    "creations": 85
+   },
+   "2026-01": {
+    "liquidations": 12,
+    "redressements": 12,
+    "creations": 164
+   },
+   "2026-10": {
+    "liquidations": 17,
+    "redressements": 6,
+    "creations": 211
+   },
+   "2026-11": {
+    "liquidations": 25,
+    "redressements": 7,
+    "creations": 137
+   },
+   "2026-02": {
+    "liquidations": 16,
+    "redressements": 6,
+    "creations": 173
+   },
+   "2026-03": {
+    "liquidations": 15,
+    "redressements": 7,
+    "creations": 102
+   },
+   "2026-04": {
+    "liquidations": 17,
+    "redressements": 5,
+    "creations": 206
+   },
+   "2026-05": {
+    "liquidations": 9,
+    "redressements": 4,
+    "creations": 110
+   },
+   "2026-06": {
+    "liquidations": 12,
+    "redressements": 0,
+    "creations": 134
+   },
+   "2026-07": {
+    "liquidations": 13,
+    "redressements": 5,
+    "creations": 164
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 136
+   },
+   "2026-09": {
+    "liquidations": 15,
+    "redressements": 3,
+    "creations": 103
+   }
+  },
+  "40": {
+   "2025-10": {
+    "liquidations": 27,
+    "redressements": 7,
+    "creations": 306
+   },
+   "2025-11": {
+    "liquidations": 45,
+    "redressements": 13,
+    "creations": 257
+   },
+   "2025-12": {
+    "liquidations": 27,
+    "redressements": 15,
+    "creations": 327
+   },
+   "2026-01": {
+    "liquidations": 30,
+    "redressements": 7,
+    "creations": 314
+   },
+   "2026-10": {
+    "liquidations": 37,
+    "redressements": 8,
+    "creations": 329
+   },
+   "2026-11": {
+    "liquidations": 25,
+    "redressements": 1,
+    "creations": 275
+   },
+   "2026-02": {
+    "liquidations": 25,
+    "redressements": 17,
+    "creations": 315
+   },
+   "2026-03": {
+    "liquidations": 30,
+    "redressements": 9,
+    "creations": 302
+   },
+   "2026-04": {
+    "liquidations": 27,
+    "redressements": 10,
+    "creations": 402
+   },
+   "2026-05": {
+    "liquidations": 21,
+    "redressements": 6,
+    "creations": 289
+   },
+   "2026-06": {
+    "liquidations": 12,
+    "redressements": 8,
+    "creations": 333
+   },
+   "2026-07": {
+    "liquidations": 16,
+    "redressements": 6,
+    "creations": 284
+   },
+   "2026-08": {
+    "liquidations": 17,
+    "redressements": 3,
+    "creations": 247
+   },
+   "2026-09": {
+    "liquidations": 40,
+    "redressements": 9,
+    "creations": 302
+   }
+  },
+  "41": {
+   "2025-10": {
+    "liquidations": 16,
+    "redressements": 21,
+    "creations": 190
+   },
+   "2025-11": {
+    "liquidations": 18,
+    "redressements": 26,
+    "creations": 168
+   },
+   "2025-12": {
+    "liquidations": 12,
+    "redressements": 12,
+    "creations": 166
+   },
+   "2026-01": {
+    "liquidations": 9,
+    "redressements": 7,
+    "creations": 138
+   },
+   "2026-10": {
+    "liquidations": 22,
+    "redressements": 16,
+    "creations": 198
+   },
+   "2026-11": {
+    "liquidations": 8,
+    "redressements": 1,
+    "creations": 156
+   },
+   "2026-02": {
+    "liquidations": 26,
+    "redressements": 13,
+    "creations": 177
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 13,
+    "creations": 218
+   },
+   "2026-04": {
+    "liquidations": 9,
+    "redressements": 14,
+    "creations": 178
+   },
+   "2026-05": {
+    "liquidations": 10,
+    "redressements": 11,
+    "creations": 138
+   },
+   "2026-06": {
+    "liquidations": 15,
+    "redressements": 8,
+    "creations": 159
+   },
+   "2026-07": {
+    "liquidations": 11,
+    "redressements": 22,
+    "creations": 154
+   },
+   "2026-08": {
+    "liquidations": 2,
+    "redressements": 1,
+    "creations": 152
+   },
+   "2026-09": {
+    "liquidations": 13,
+    "redressements": 20,
+    "creations": 221
+   }
+  },
+  "42": {
+   "2025-10": {
+    "liquidations": 67,
+    "redressements": 18,
+    "creations": 476
+   },
+   "2025-11": {
+    "liquidations": 42,
+    "redressements": 25,
+    "creations": 464
+   },
+   "2025-12": {
+    "liquidations": 51,
+    "redressements": 18,
+    "creations": 574
+   },
+   "2026-01": {
+    "liquidations": 48,
+    "redressements": 13,
+    "creations": 527
+   },
+   "2026-10": {
+    "liquidations": 63,
+    "redressements": 33,
+    "creations": 700
+   },
+   "2026-11": {
+    "liquidations": 53,
+    "redressements": 11,
+    "creations": 353
+   },
+   "2026-02": {
+    "liquidations": 61,
+    "redressements": 20,
+    "creations": 478
+   },
+   "2026-03": {
+    "liquidations": 51,
+    "redressements": 25,
+    "creations": 489
+   },
+   "2026-04": {
+    "liquidations": 108,
+    "redressements": 18,
+    "creations": 492
+   },
+   "2026-05": {
+    "liquidations": 37,
+    "redressements": 9,
+    "creations": 453
+   },
+   "2026-06": {
+    "liquidations": 38,
+    "redressements": 39,
+    "creations": 446
+   },
+   "2026-07": {
+    "liquidations": 80,
+    "redressements": 23,
+    "creations": 426
+   },
+   "2026-08": {
+    "liquidations": 15,
+    "redressements": 7,
+    "creations": 516
+   },
+   "2026-09": {
+    "liquidations": 54,
+    "redressements": 12,
+    "creations": 466
+   }
+  },
+  "43": {
+   "2025-10": {
+    "liquidations": 28,
+    "redressements": 7,
+    "creations": 105
+   },
+   "2025-11": {
+    "liquidations": 21,
+    "redressements": 4,
+    "creations": 136
+   },
+   "2025-12": {
+    "liquidations": 15,
+    "redressements": 4,
+    "creations": 100
+   },
+   "2026-01": {
+    "liquidations": 20,
+    "redressements": 5,
+    "creations": 96
+   },
+   "2026-10": {
+    "liquidations": 29,
+    "redressements": 7,
+    "creations": 130
+   },
+   "2026-11": {
+    "liquidations": 18,
+    "redressements": 7,
+    "creations": 115
+   },
+   "2026-02": {
+    "liquidations": 20,
+    "redressements": 9,
+    "creations": 135
+   },
+   "2026-03": {
+    "liquidations": 18,
+    "redressements": 2,
+    "creations": 164
+   },
+   "2026-04": {
+    "liquidations": 34,
+    "redressements": 9,
+    "creations": 128
+   },
+   "2026-05": {
+    "liquidations": 10,
+    "redressements": 1,
+    "creations": 117
+   },
+   "2026-06": {
+    "liquidations": 25,
+    "redressements": 3,
+    "creations": 150
+   },
+   "2026-07": {
+    "liquidations": 27,
+    "redressements": 12,
+    "creations": 84
+   },
+   "2026-08": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 136
+   },
+   "2026-09": {
+    "liquidations": 22,
+    "redressements": 5,
+    "creations": 122
+   }
+  },
+  "44": {
+   "2025-10": {
+    "liquidations": 103,
+    "redressements": 34,
+    "creations": 758
+   },
+   "2025-11": {
+    "liquidations": 85,
+    "redressements": 40,
+    "creations": 700
+   },
+   "2025-12": {
+    "liquidations": 110,
+    "redressements": 28,
+    "creations": 747
+   },
+   "2026-01": {
+    "liquidations": 89,
+    "redressements": 23,
+    "creations": 565
+   },
+   "2026-10": {
+    "liquidations": 107,
+    "redressements": 42,
+    "creations": 958
+   },
+   "2026-11": {
+    "liquidations": 55,
+    "redressements": 28,
+    "creations": 651
+   },
+   "2026-02": {
+    "liquidations": 102,
+    "redressements": 23,
+    "creations": 638
+   },
+   "2026-03": {
+    "liquidations": 130,
+    "redressements": 22,
+    "creations": 706
+   },
+   "2026-04": {
+    "liquidations": 122,
+    "redressements": 23,
+    "creations": 748
+   },
+   "2026-05": {
+    "liquidations": 69,
+    "redressements": 33,
+    "creations": 618
+   },
+   "2026-06": {
+    "liquidations": 113,
+    "redressements": 20,
+    "creations": 712
+   },
+   "2026-07": {
+    "liquidations": 113,
+    "redressements": 31,
+    "creations": 696
+   },
+   "2026-08": {
+    "liquidations": 41,
+    "redressements": 42,
+    "creations": 668
+   },
+   "2026-09": {
+    "liquidations": 80,
+    "redressements": 30,
+    "creations": 715
+   }
+  },
+  "45": {
+   "2025-10": {
+    "liquidations": 41,
+    "redressements": 31,
+    "creations": 476
+   },
+   "2025-11": {
+    "liquidations": 30,
+    "redressements": 21,
+    "creations": 374
+   },
+   "2025-12": {
+    "liquidations": 27,
+    "redressements": 48,
+    "creations": 380
+   },
+   "2026-01": {
+    "liquidations": 31,
+    "redressements": 17,
+    "creations": 323
+   },
+   "2026-10": {
+    "liquidations": 60,
+    "redressements": 32,
+    "creations": 648
+   },
+   "2026-11": {
+    "liquidations": 31,
+    "redressements": 9,
+    "creations": 366
+   },
+   "2026-02": {
+    "liquidations": 25,
+    "redressements": 21,
+    "creations": 415
+   },
+   "2026-03": {
+    "liquidations": 27,
+    "redressements": 35,
+    "creations": 378
+   },
+   "2026-04": {
+    "liquidations": 44,
+    "redressements": 29,
+    "creations": 476
+   },
+   "2026-05": {
+    "liquidations": 26,
+    "redressements": 12,
+    "creations": 404
+   },
+   "2026-06": {
+    "liquidations": 30,
+    "redressements": 20,
+    "creations": 422
+   },
+   "2026-07": {
+    "liquidations": 62,
+    "redressements": 43,
+    "creations": 361
+   },
+   "2026-08": {
+    "liquidations": 15,
+    "redressements": 6,
+    "creations": 369
+   },
+   "2026-09": {
+    "liquidations": 39,
+    "redressements": 23,
+    "creations": 376
+   }
+  },
+  "46": {
+   "2025-10": {
+    "liquidations": 2,
+    "redressements": 3,
+    "creations": 85
+   },
+   "2025-11": {
+    "liquidations": 15,
+    "redressements": 6,
+    "creations": 88
+   },
+   "2025-12": {
+    "liquidations": 8,
+    "redressements": 4,
+    "creations": 78
+   },
+   "2026-01": {
+    "liquidations": 7,
+    "redressements": 5,
+    "creations": 71
+   },
+   "2026-10": {
+    "liquidations": 12,
+    "redressements": 2,
+    "creations": 105
+   },
+   "2026-11": {
+    "liquidations": 10,
+    "redressements": 2,
+    "creations": 73
+   },
+   "2026-02": {
+    "liquidations": 9,
+    "redressements": 4,
+    "creations": 91
+   },
+   "2026-03": {
+    "liquidations": 5,
+    "redressements": 2,
+    "creations": 155
+   },
+   "2026-04": {
+    "liquidations": 13,
+    "redressements": 1,
+    "creations": 95
+   },
+   "2026-05": {
+    "liquidations": 6,
+    "redressements": 4,
+    "creations": 115
+   },
+   "2026-06": {
+    "liquidations": 7,
+    "redressements": 0,
+    "creations": 112
+   },
+   "2026-07": {
+    "liquidations": 3,
+    "redressements": 5,
+    "creations": 106
+   },
+   "2026-09": {
+    "liquidations": 15,
+    "redressements": 8,
+    "creations": 92
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 103
+   }
+  },
+  "47": {
+   "2025-10": {
+    "liquidations": 18,
+    "redressements": 11,
+    "creations": 202
+   },
+   "2025-11": {
+    "liquidations": 22,
+    "redressements": 16,
+    "creations": 188
+   },
+   "2025-12": {
+    "liquidations": 16,
+    "redressements": 2,
+    "creations": 194
+   },
+   "2026-01": {
+    "liquidations": 17,
+    "redressements": 11,
+    "creations": 152
+   },
+   "2026-10": {
+    "liquidations": 26,
+    "redressements": 4,
+    "creations": 246
+   },
+   "2026-11": {
+    "liquidations": 8,
+    "redressements": 3,
+    "creations": 172
+   },
+   "2026-02": {
+    "liquidations": 26,
+    "redressements": 11,
+    "creations": 167
+   },
+   "2026-03": {
+    "liquidations": 23,
+    "redressements": 15,
+    "creations": 201
+   },
+   "2026-04": {
+    "liquidations": 12,
+    "redressements": 5,
+    "creations": 222
+   },
+   "2026-05": {
+    "liquidations": 18,
+    "redressements": 12,
+    "creations": 214
+   },
+   "2026-06": {
+    "liquidations": 5,
+    "redressements": 3,
+    "creations": 206
+   },
+   "2026-07": {
+    "liquidations": 9,
+    "redressements": 1,
+    "creations": 202
+   },
+   "2026-08": {
+    "liquidations": 13,
+    "redressements": 6,
+    "creations": 162
+   },
+   "2026-09": {
+    "liquidations": 23,
+    "redressements": 4,
+    "creations": 190
+   }
+  },
+  "48": {
+   "2025-11": {
+    "liquidations": 6,
+    "redressements": 0,
+    "creations": 43
+   },
+   "2025-12": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 43
+   },
+   "2026-02": {
+    "liquidations": 2,
+    "redressements": 2,
+    "creations": 33
+   },
+   "2026-03": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 51
+   },
+   "2026-04": {
+    "liquidations": 1,
+    "redressements": 1,
+    "creations": 61
+   },
+   "2026-05": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 42
+   },
+   "2026-07": {
+    "liquidations": 5,
+    "redressements": 1,
+    "creations": 33
+   },
+   "2026-08": {
+    "liquidations": 3,
+    "redressements": 2,
+    "creations": 50
+   },
+   "2026-09": {
+    "liquidations": 5,
+    "redressements": 0,
+    "creations": 18
+   },
+   "2026-10": {
+    "liquidations": 0,
+    "redressements": 1,
+    "creations": 43
+   },
+   "2025-10": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 29
+   },
+   "2026-01": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 41
+   },
+   "2026-11": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 28
+   },
+   "2026-06": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 38
+   }
+  },
+  "49": {
+   "2025-10": {
+    "liquidations": 50,
+    "redressements": 28,
+    "creations": 410
+   },
+   "2025-11": {
+    "liquidations": 40,
+    "redressements": 24,
+    "creations": 501
+   },
+   "2025-12": {
+    "liquidations": 56,
+    "redressements": 14,
+    "creations": 429
+   },
+   "2026-01": {
+    "liquidations": 35,
+    "redressements": 12,
+    "creations": 345
+   },
+   "2026-10": {
+    "liquidations": 23,
+    "redressements": 21,
+    "creations": 507
+   },
+   "2026-11": {
+    "liquidations": 30,
+    "redressements": 21,
+    "creations": 456
+   },
+   "2026-02": {
+    "liquidations": 48,
+    "redressements": 13,
+    "creations": 450
+   },
+   "2026-03": {
+    "liquidations": 65,
+    "redressements": 18,
+    "creations": 594
+   },
+   "2026-04": {
+    "liquidations": 26,
+    "redressements": 10,
+    "creations": 402
+   },
+   "2026-05": {
+    "liquidations": 47,
+    "redressements": 26,
+    "creations": 369
+   },
+   "2026-06": {
+    "liquidations": 49,
+    "redressements": 24,
+    "creations": 392
+   },
+   "2026-07": {
+    "liquidations": 89,
+    "redressements": 54,
+    "creations": 426
+   },
+   "2026-08": {
+    "liquidations": 18,
+    "redressements": 4,
+    "creations": 430
+   },
+   "2026-09": {
+    "liquidations": 51,
+    "redressements": 15,
+    "creations": 386
+   }
+  },
+  "50": {
+   "2025-10": {
+    "liquidations": 35,
+    "redressements": 13,
+    "creations": 256
+   },
+   "2025-11": {
+    "liquidations": 21,
+    "redressements": 29,
+    "creations": 282
+   },
+   "2025-12": {
+    "liquidations": 25,
+    "redressements": 3,
+    "creations": 195
+   },
+   "2026-01": {
+    "liquidations": 39,
+    "redressements": 13,
+    "creations": 232
+   },
+   "2026-10": {
+    "liquidations": 47,
+    "redressements": 15,
+    "creations": 274
+   },
+   "2026-11": {
+    "liquidations": 21,
+    "redressements": 10,
+    "creations": 220
+   },
+   "2026-02": {
+    "liquidations": 46,
+    "redressements": 8,
+    "creations": 300
+   },
+   "2026-03": {
+    "liquidations": 26,
+    "redressements": 9,
+    "creations": 257
+   },
+   "2026-04": {
+    "liquidations": 27,
+    "redressements": 9,
+    "creations": 282
+   },
+   "2026-05": {
+    "liquidations": 16,
+    "redressements": 7,
+    "creations": 208
+   },
+   "2026-06": {
+    "liquidations": 31,
+    "redressements": 13,
+    "creations": 225
+   },
+   "2026-07": {
+    "liquidations": 44,
+    "redressements": 4,
+    "creations": 222
+   },
+   "2026-08": {
+    "liquidations": 6,
+    "redressements": 1,
+    "creations": 202
+   },
+   "2026-09": {
+    "liquidations": 60,
+    "redressements": 22,
+    "creations": 239
+   }
+  },
+  "51": {
+   "2025-10": {
+    "liquidations": 40,
+    "redressements": 17,
+    "creations": 385
+   },
+   "2025-11": {
+    "liquidations": 11,
+    "redressements": 10,
+    "creations": 303
+   },
+   "2025-12": {
+    "liquidations": 42,
+    "redressements": 19,
+    "creations": 319
+   },
+   "2026-01": {
+    "liquidations": 21,
+    "redressements": 10,
+    "creations": 393
+   },
+   "2026-10": {
+    "liquidations": 20,
+    "redressements": 14,
+    "creations": 387
+   },
+   "2026-11": {
+    "liquidations": 28,
+    "redressements": 23,
+    "creations": 388
+   },
+   "2026-02": {
+    "liquidations": 33,
+    "redressements": 26,
+    "creations": 387
+   },
+   "2026-03": {
+    "liquidations": 27,
+    "redressements": 24,
+    "creations": 380
+   },
+   "2026-04": {
+    "liquidations": 22,
+    "redressements": 18,
+    "creations": 365
+   },
+   "2026-05": {
+    "liquidations": 19,
+    "redressements": 25,
+    "creations": 293
+   },
+   "2026-06": {
+    "liquidations": 27,
+    "redressements": 10,
+    "creations": 272
+   },
+   "2026-07": {
+    "liquidations": 26,
+    "redressements": 31,
+    "creations": 379
+   },
+   "2026-08": {
+    "liquidations": 8,
+    "redressements": 0,
+    "creations": 370
+   },
+   "2026-09": {
+    "liquidations": 24,
+    "redressements": 14,
+    "creations": 363
+   }
+  },
+  "52": {
+   "2025-10": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 76
+   },
+   "2025-11": {
+    "liquidations": 6,
+    "redressements": 2,
+    "creations": 59
+   },
+   "2025-12": {
+    "liquidations": 18,
+    "redressements": 2,
+    "creations": 72
+   },
+   "2026-01": {
+    "liquidations": 14,
+    "redressements": 2,
+    "creations": 68
+   },
+   "2026-10": {
+    "liquidations": 7,
+    "redressements": 5,
+    "creations": 75
+   },
+   "2026-11": {
+    "liquidations": 6,
+    "redressements": 2,
+    "creations": 42
+   },
+   "2026-02": {
+    "liquidations": 5,
+    "redressements": 3,
+    "creations": 69
+   },
+   "2026-03": {
+    "liquidations": 4,
+    "redressements": 3,
+    "creations": 82
+   },
+   "2026-04": {
+    "liquidations": 10,
+    "redressements": 4,
+    "creations": 76
+   },
+   "2026-05": {
+    "liquidations": 4,
+    "redressements": 1,
+    "creations": 74
+   },
+   "2026-06": {
+    "liquidations": 10,
+    "redressements": 12,
+    "creations": 62
+   },
+   "2026-07": {
+    "liquidations": 3,
+    "redressements": 3,
+    "creations": 50
+   },
+   "2026-08": {
+    "liquidations": 9,
+    "redressements": 3,
+    "creations": 65
+   },
+   "2026-09": {
+    "liquidations": 5,
+    "redressements": 3,
+    "creations": 61
+   }
+  },
+  "53": {
+   "2025-10": {
+    "liquidations": 7,
+    "redressements": 8,
+    "creations": 134
+   },
+   "2025-11": {
+    "liquidations": 8,
+    "redressements": 2,
+    "creations": 178
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 194
+   },
+   "2026-01": {
+    "liquidations": 8,
+    "redressements": 3,
+    "creations": 146
+   },
+   "2026-10": {
+    "liquidations": 24,
+    "redressements": 6,
+    "creations": 157
+   },
+   "2026-11": {
+    "liquidations": 14,
+    "redressements": 7,
+    "creations": 170
+   },
+   "2026-02": {
+    "liquidations": 9,
+    "redressements": 11,
+    "creations": 169
+   },
+   "2026-03": {
+    "liquidations": 15,
+    "redressements": 5,
+    "creations": 192
+   },
+   "2026-04": {
+    "liquidations": 11,
+    "redressements": 5,
+    "creations": 123
+   },
+   "2026-05": {
+    "liquidations": 13,
+    "redressements": 5,
+    "creations": 134
+   },
+   "2026-06": {
+    "liquidations": 11,
+    "redressements": 13,
+    "creations": 204
+   },
+   "2026-07": {
+    "liquidations": 14,
+    "redressements": 4,
+    "creations": 145
+   },
+   "2026-08": {
+    "liquidations": 4,
+    "redressements": 3,
+    "creations": 164
+   },
+   "2026-09": {
+    "liquidations": 21,
+    "redressements": 2,
+    "creations": 146
+   }
+  },
+  "54": {
+   "2025-10": {
+    "liquidations": 44,
+    "redressements": 23,
+    "creations": 290
+   },
+   "2025-11": {
+    "liquidations": 24,
+    "redressements": 22,
+    "creations": 368
+   },
+   "2025-12": {
+    "liquidations": 35,
+    "redressements": 27,
+    "creations": 341
+   },
+   "2026-01": {
+    "liquidations": 39,
+    "redressements": 21,
+    "creations": 325
+   },
+   "2026-10": {
+    "liquidations": 31,
+    "redressements": 21,
+    "creations": 534
+   },
+   "2026-11": {
+    "liquidations": 36,
+    "redressements": 9,
+    "creations": 340
+   },
+   "2026-02": {
+    "liquidations": 32,
+    "redressements": 26,
+    "creations": 315
+   },
+   "2026-03": {
+    "liquidations": 30,
+    "redressements": 22,
+    "creations": 321
+   },
+   "2026-04": {
+    "liquidations": 41,
+    "redressements": 22,
+    "creations": 377
+   },
+   "2026-05": {
+    "liquidations": 40,
+    "redressements": 17,
+    "creations": 333
+   },
+   "2026-06": {
+    "liquidations": 35,
+    "redressements": 20,
+    "creations": 349
+   },
+   "2026-07": {
+    "liquidations": 25,
+    "redressements": 5,
+    "creations": 346
+   },
+   "2026-08": {
+    "liquidations": 12,
+    "redressements": 8,
+    "creations": 363
+   },
+   "2026-09": {
+    "liquidations": 46,
+    "redressements": 13,
+    "creations": 305
+   }
+  },
+  "55": {
+   "2025-10": {
+    "liquidations": 11,
+    "redressements": 4,
+    "creations": 74
+   },
+   "2025-11": {
+    "liquidations": 18,
+    "redressements": 8,
+    "creations": 69
+   },
+   "2025-12": {
+    "liquidations": 15,
+    "redressements": 10,
+    "creations": 75
+   },
+   "2026-10": {
+    "liquidations": 11,
+    "redressements": 3,
+    "creations": 83
+   },
+   "2026-11": {
+    "liquidations": 4,
+    "redressements": 1,
+    "creations": 80
+   },
+   "2026-02": {
+    "liquidations": 6,
+    "redressements": 16,
+    "creations": 72
+   },
+   "2026-03": {
+    "liquidations": 5,
+    "redressements": 5,
+    "creations": 100
+   },
+   "2026-04": {
+    "liquidations": 20,
+    "redressements": 0,
+    "creations": 75
+   },
+   "2026-05": {
+    "liquidations": 18,
+    "redressements": 8,
+    "creations": 74
+   },
+   "2026-06": {
+    "liquidations": 5,
+    "redressements": 2,
+    "creations": 104
+   },
+   "2026-07": {
+    "liquidations": 7,
+    "redressements": 2,
+    "creations": 72
+   },
+   "2026-09": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 77
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 2,
+    "creations": 91
+   },
+   "2026-01": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 70
+   }
+  },
+  "56": {
+   "2025-10": {
+    "liquidations": 66,
+    "redressements": 27,
+    "creations": 507
+   },
+   "2025-11": {
+    "liquidations": 42,
+    "redressements": 13,
+    "creations": 407
+   },
+   "2025-12": {
+    "liquidations": 31,
+    "redressements": 13,
+    "creations": 415
+   },
+   "2026-01": {
+    "liquidations": 32,
+    "redressements": 11,
+    "creations": 454
+   },
+   "2026-10": {
+    "liquidations": 71,
+    "redressements": 28,
+    "creations": 425
+   },
+   "2026-11": {
+    "liquidations": 34,
+    "redressements": 11,
+    "creations": 396
+   },
+   "2026-02": {
+    "liquidations": 50,
+    "redressements": 11,
+    "creations": 445
+   },
+   "2026-03": {
+    "liquidations": 42,
+    "redressements": 15,
+    "creations": 493
+   },
+   "2026-04": {
+    "liquidations": 51,
+    "redressements": 24,
+    "creations": 467
+   },
+   "2026-05": {
+    "liquidations": 28,
+    "redressements": 6,
+    "creations": 372
+   },
+   "2026-06": {
+    "liquidations": 31,
+    "redressements": 11,
+    "creations": 476
+   },
+   "2026-07": {
+    "liquidations": 36,
+    "redressements": 21,
+    "creations": 399
+   },
+   "2026-08": {
+    "liquidations": 4,
+    "redressements": 0,
+    "creations": 416
+   },
+   "2026-09": {
+    "liquidations": 51,
+    "redressements": 19,
+    "creations": 390
+   }
+  },
+  "57": {
+   "2025-10": {
+    "liquidations": 26,
+    "redressements": 14,
+    "creations": 603
+   },
+   "2025-11": {
+    "liquidations": 15,
+    "redressements": 14,
+    "creations": 575
+   },
+   "2025-12": {
+    "liquidations": 16,
+    "redressements": 8,
+    "creations": 570
+   },
+   "2026-01": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 499
+   },
+   "2026-10": {
+    "liquidations": 1,
+    "redressements": 2,
+    "creations": 722
+   },
+   "2026-02": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 596
+   },
+   "2026-03": {
+    "liquidations": 1,
+    "redressements": 2,
+    "creations": 601
+   },
+   "2026-04": {
+    "liquidations": 14,
+    "redressements": 4,
+    "creations": 654
+   },
+   "2026-05": {
+    "liquidations": 3,
+    "redressements": 0,
+    "creations": 595
+   },
+   "2026-06": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 567
+   },
+   "2026-07": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 552
+   },
+   "2026-09": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 651
+   },
+   "2026-11": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 562
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 582
+   }
+  },
+  "58": {
+   "2025-10": {
+    "liquidations": 4,
+    "redressements": 6,
+    "creations": 67
+   },
+   "2025-11": {
+    "liquidations": 7,
+    "redressements": 8,
+    "creations": 80
+   },
+   "2025-12": {
+    "liquidations": 12,
+    "redressements": 4,
+    "creations": 89
+   },
+   "2026-01": {
+    "liquidations": 9,
+    "redressements": 1,
+    "creations": 69
+   },
+   "2026-10": {
+    "liquidations": 6,
+    "redressements": 6,
+    "creations": 107
+   },
+   "2026-11": {
+    "liquidations": 6,
+    "redressements": 10,
+    "creations": 108
+   },
+   "2026-02": {
+    "liquidations": 9,
+    "redressements": 6,
+    "creations": 82
+   },
+   "2026-03": {
+    "liquidations": 11,
+    "redressements": 8,
+    "creations": 103
+   },
+   "2026-04": {
+    "liquidations": 6,
+    "redressements": 1,
+    "creations": 47
+   },
+   "2026-05": {
+    "liquidations": 5,
+    "redressements": 5,
+    "creations": 80
+   },
+   "2026-06": {
+    "liquidations": 5,
+    "redressements": 1,
+    "creations": 120
+   },
+   "2026-07": {
+    "liquidations": 12,
+    "redressements": 7,
+    "creations": 88
+   },
+   "2026-09": {
+    "liquidations": 11,
+    "redressements": 10,
+    "creations": 100
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 55
+   }
+  },
+  "59": {
+   "2025-10": {
+    "liquidations": 261,
+    "redressements": 73,
+    "creations": 1568
+   },
+   "2025-11": {
+    "liquidations": 177,
+    "redressements": 56,
+    "creations": 1304
+   },
+   "2025-12": {
+    "liquidations": 187,
+    "redressements": 64,
+    "creations": 1298
+   },
+   "2026-01": {
+    "liquidations": 166,
+    "redressements": 36,
+    "creations": 1155
+   },
+   "2026-10": {
+    "liquidations": 198,
+    "redressements": 55,
+    "creations": 1896
+   },
+   "2026-11": {
+    "liquidations": 206,
+    "redressements": 61,
+    "creations": 1672
+   },
+   "2026-02": {
+    "liquidations": 215,
+    "redressements": 50,
+    "creations": 1481
+   },
+   "2026-03": {
+    "liquidations": 188,
+    "redressements": 55,
+    "creations": 1360
+   },
+   "2026-04": {
+    "liquidations": 193,
+    "redressements": 58,
+    "creations": 1412
+   },
+   "2026-05": {
+    "liquidations": 208,
+    "redressements": 45,
+    "creations": 1395
+   },
+   "2026-06": {
+    "liquidations": 160,
+    "redressements": 47,
+    "creations": 1292
+   },
+   "2026-07": {
+    "liquidations": 213,
+    "redressements": 55,
+    "creations": 1492
+   },
+   "2026-08": {
+    "liquidations": 94,
+    "redressements": 26,
+    "creations": 1553
+   },
+   "2026-09": {
+    "liquidations": 231,
+    "redressements": 45,
+    "creations": 1532
+   }
+  },
+  "60": {
+   "2025-10": {
+    "liquidations": 36,
+    "redressements": 21,
+    "creations": 477
+   },
+   "2025-11": {
+    "liquidations": 54,
+    "redressements": 17,
+    "creations": 458
+   },
+   "2025-12": {
+    "liquidations": 32,
+    "redressements": 15,
+    "creations": 413
+   },
+   "2026-01": {
+    "liquidations": 44,
+    "redressements": 20,
+    "creations": 458
+   },
+   "2026-10": {
+    "liquidations": 68,
+    "redressements": 23,
+    "creations": 623
+   },
+   "2026-11": {
+    "liquidations": 61,
+    "redressements": 21,
+    "creations": 528
+   },
+   "2026-02": {
+    "liquidations": 42,
+    "redressements": 10,
+    "creations": 489
+   },
+   "2026-03": {
+    "liquidations": 45,
+    "redressements": 8,
+    "creations": 490
+   },
+   "2026-04": {
+    "liquidations": 45,
+    "redressements": 16,
+    "creations": 434
+   },
+   "2026-05": {
+    "liquidations": 50,
+    "redressements": 14,
+    "creations": 448
+   },
+   "2026-06": {
+    "liquidations": 40,
+    "redressements": 11,
+    "creations": 502
+   },
+   "2026-07": {
+    "liquidations": 55,
+    "redressements": 10,
+    "creations": 428
+   },
+   "2026-08": {
+    "liquidations": 15,
+    "redressements": 4,
+    "creations": 465
+   },
+   "2026-09": {
+    "liquidations": 39,
+    "redressements": 8,
+    "creations": 469
+   }
+  },
+  "61": {
+   "2025-10": {
+    "liquidations": 20,
+    "redressements": 14,
+    "creations": 128
+   },
+   "2025-11": {
+    "liquidations": 8,
+    "redressements": 3,
+    "creations": 117
+   },
+   "2025-12": {
+    "liquidations": 15,
+    "redressements": 6,
+    "creations": 131
+   },
+   "2026-01": {
+    "liquidations": 5,
+    "redressements": 1,
+    "creations": 113
+   },
+   "2026-10": {
+    "liquidations": 33,
+    "redressements": 14,
+    "creations": 164
+   },
+   "2026-11": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 88
+   },
+   "2026-02": {
+    "liquidations": 14,
+    "redressements": 7,
+    "creations": 138
+   },
+   "2026-03": {
+    "liquidations": 12,
+    "redressements": 9,
+    "creations": 145
+   },
+   "2026-05": {
+    "liquidations": 19,
+    "redressements": 16,
+    "creations": 124
+   },
+   "2026-06": {
+    "liquidations": 9,
+    "redressements": 6,
+    "creations": 118
+   },
+   "2026-07": {
+    "liquidations": 11,
+    "redressements": 6,
+    "creations": 146
+   },
+   "2026-08": {
+    "liquidations": 2,
+    "redressements": 1,
+    "creations": 119
+   },
+   "2026-04": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 134
+   },
+   "2026-09": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 147
+   }
+  },
+  "62": {
+   "2025-10": {
+    "liquidations": 66,
+    "redressements": 54,
+    "creations": 844
+   },
+   "2025-11": {
+    "liquidations": 67,
+    "redressements": 32,
+    "creations": 631
+   },
+   "2025-12": {
+    "liquidations": 58,
+    "redressements": 29,
+    "creations": 662
+   },
+   "2026-01": {
+    "liquidations": 75,
+    "redressements": 22,
+    "creations": 541
+   },
+   "2026-10": {
+    "liquidations": 73,
+    "redressements": 50,
+    "creations": 931
+   },
+   "2026-11": {
+    "liquidations": 63,
+    "redressements": 36,
+    "creations": 731
+   },
+   "2026-02": {
+    "liquidations": 47,
+    "redressements": 42,
+    "creations": 764
+   },
+   "2026-03": {
+    "liquidations": 62,
+    "redressements": 53,
+    "creations": 857
+   },
+   "2026-04": {
+    "liquidations": 44,
+    "redressements": 32,
+    "creations": 795
+   },
+   "2026-05": {
+    "liquidations": 61,
+    "redressements": 39,
+    "creations": 645
+   },
+   "2026-06": {
+    "liquidations": 90,
+    "redressements": 33,
+    "creations": 654
+   },
+   "2026-07": {
+    "liquidations": 77,
+    "redressements": 33,
+    "creations": 732
+   },
+   "2026-08": {
+    "liquidations": 17,
+    "redressements": 3,
+    "creations": 679
+   },
+   "2026-09": {
+    "liquidations": 89,
+    "redressements": 32,
+    "creations": 782
+   }
+  },
+  "63": {
+   "2025-10": {
+    "liquidations": 68,
+    "redressements": 25,
+    "creations": 308
+   },
+   "2025-11": {
+    "liquidations": 36,
+    "redressements": 16,
+    "creations": 371
+   },
+   "2025-12": {
+    "liquidations": 55,
+    "redressements": 23,
+    "creations": 302
+   },
+   "2026-01": {
+    "liquidations": 72,
+    "redressements": 28,
+    "creations": 307
+   },
+   "2026-10": {
+    "liquidations": 110,
+    "redressements": 30,
+    "creations": 434
+   },
+   "2026-11": {
+    "liquidations": 61,
+    "redressements": 33,
+    "creations": 448
+   },
+   "2026-02": {
+    "liquidations": 47,
+    "redressements": 16,
+    "creations": 309
+   },
+   "2026-03": {
+    "liquidations": 68,
+    "redressements": 23,
+    "creations": 421
+   },
+   "2026-04": {
+    "liquidations": 75,
+    "redressements": 25,
+    "creations": 345
+   },
+   "2026-05": {
+    "liquidations": 60,
+    "redressements": 32,
+    "creations": 314
+   },
+   "2026-06": {
+    "liquidations": 61,
+    "redressements": 24,
+    "creations": 401
+   },
+   "2026-07": {
+    "liquidations": 61,
+    "redressements": 22,
+    "creations": 365
+   },
+   "2026-08": {
+    "liquidations": 18,
+    "redressements": 2,
+    "creations": 347
+   },
+   "2026-09": {
+    "liquidations": 32,
+    "redressements": 28,
+    "creations": 377
+   }
+  },
+  "64": {
+   "2025-10": {
+    "liquidations": 37,
+    "redressements": 22,
+    "creations": 472
+   },
+   "2025-11": {
+    "liquidations": 26,
+    "redressements": 18,
+    "creations": 420
+   },
+   "2025-12": {
+    "liquidations": 45,
+    "redressements": 14,
+    "creations": 484
+   },
+   "2026-01": {
+    "liquidations": 42,
+    "redressements": 12,
+    "creations": 461
+   },
+   "2026-10": {
+    "liquidations": 33,
+    "redressements": 16,
+    "creations": 566
+   },
+   "2026-11": {
+    "liquidations": 18,
+    "redressements": 13,
+    "creations": 473
+   },
+   "2026-02": {
+    "liquidations": 48,
+    "redressements": 23,
+    "creations": 481
+   },
+   "2026-03": {
+    "liquidations": 53,
+    "redressements": 16,
+    "creations": 588
+   },
+   "2026-04": {
+    "liquidations": 39,
+    "redressements": 15,
+    "creations": 539
+   },
+   "2026-05": {
+    "liquidations": 42,
+    "redressements": 15,
+    "creations": 442
+   },
+   "2026-06": {
+    "liquidations": 50,
+    "redressements": 14,
+    "creations": 471
+   },
+   "2026-07": {
+    "liquidations": 41,
+    "redressements": 20,
+    "creations": 479
+   },
+   "2026-08": {
+    "liquidations": 22,
+    "redressements": 5,
+    "creations": 489
+   },
+   "2026-09": {
+    "liquidations": 44,
+    "redressements": 12,
+    "creations": 407
+   }
+  },
+  "65": {
+   "2025-10": {
+    "liquidations": 23,
+    "redressements": 17,
+    "creations": 157
+   },
+   "2025-11": {
+    "liquidations": 8,
+    "redressements": 1,
+    "creations": 108
+   },
+   "2025-12": {
+    "liquidations": 17,
+    "redressements": 11,
+    "creations": 134
+   },
+   "2026-01": {
+    "liquidations": 12,
+    "redressements": 1,
+    "creations": 116
+   },
+   "2026-10": {
+    "liquidations": 12,
+    "redressements": 7,
+    "creations": 151
+   },
+   "2026-11": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 147
+   },
+   "2026-02": {
+    "liquidations": 12,
+    "redressements": 0,
+    "creations": 150
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 150
+   },
+   "2026-04": {
+    "liquidations": 13,
+    "redressements": 7,
+    "creations": 164
+   },
+   "2026-05": {
+    "liquidations": 8,
+    "redressements": 17,
+    "creations": 88
+   },
+   "2026-06": {
+    "liquidations": 13,
+    "redressements": 6,
+    "creations": 124
+   },
+   "2026-07": {
+    "liquidations": 6,
+    "redressements": 4,
+    "creations": 132
+   },
+   "2026-08": {
+    "liquidations": 11,
+    "redressements": 10,
+    "creations": 133
+   },
+   "2026-09": {
+    "liquidations": 18,
+    "redressements": 5,
+    "creations": 163
+   }
+  },
+  "66": {
+   "2025-10": {
+    "liquidations": 79,
+    "redressements": 12,
+    "creations": 326
+   },
+   "2025-11": {
+    "liquidations": 39,
+    "redressements": 13,
+    "creations": 417
+   },
+   "2025-12": {
+    "liquidations": 53,
+    "redressements": 11,
+    "creations": 342
+   },
+   "2026-01": {
+    "liquidations": 39,
+    "redressements": 14,
+    "creations": 284
+   },
+   "2026-10": {
+    "liquidations": 51,
+    "redressements": 20,
+    "creations": 429
+   },
+   "2026-11": {
+    "liquidations": 41,
+    "redressements": 15,
+    "creations": 418
+   },
+   "2026-02": {
+    "liquidations": 48,
+    "redressements": 7,
+    "creations": 376
+   },
+   "2026-03": {
+    "liquidations": 49,
+    "redressements": 14,
+    "creations": 447
+   },
+   "2026-04": {
+    "liquidations": 54,
+    "redressements": 15,
+    "creations": 402
+   },
+   "2026-05": {
+    "liquidations": 37,
+    "redressements": 11,
+    "creations": 342
+   },
+   "2026-06": {
+    "liquidations": 50,
+    "redressements": 8,
+    "creations": 453
+   },
+   "2026-07": {
+    "liquidations": 33,
+    "redressements": 12,
+    "creations": 330
+   },
+   "2026-08": {
+    "liquidations": 20,
+    "redressements": 7,
+    "creations": 388
+   },
+   "2026-09": {
+    "liquidations": 35,
+    "redressements": 9,
+    "creations": 347
+   }
+  },
+  "67": {
+   "2025-10": {
+    "liquidations": 2,
+    "redressements": 2,
+    "creations": 465
+   },
+   "2025-11": {
+    "liquidations": 15,
+    "redressements": 0,
+    "creations": 569
+   },
+   "2025-12": {
+    "liquidations": 1,
+    "redressements": 2,
+    "creations": 440
+   },
+   "2026-10": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 652
+   },
+   "2026-11": {
+    "liquidations": 18,
+    "redressements": 1,
+    "creations": 499
+   },
+   "2026-02": {
+    "liquidations": 12,
+    "redressements": 2,
+    "creations": 398
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 0,
+    "creations": 366
+   },
+   "2026-04": {
+    "liquidations": 4,
+    "redressements": 0,
+    "creations": 703
+   },
+   "2026-05": {
+    "liquidations": 8,
+    "redressements": 0,
+    "creations": 812
+   },
+   "2026-06": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 841
+   },
+   "2026-07": {
+    "liquidations": 19,
+    "redressements": 0,
+    "creations": 711
+   },
+   "2026-09": {
+    "liquidations": 9,
+    "redressements": 0,
+    "creations": 915
+   },
+   "2026-01": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 413
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 762
+   }
+  },
+  "68": {
+   "2025-10": {
+    "liquidations": 84,
+    "redressements": 20,
+    "creations": 595
+   },
+   "2025-11": {
+    "liquidations": 34,
+    "redressements": 6,
+    "creations": 453
+   },
+   "2025-12": {
+    "liquidations": 57,
+    "redressements": 15,
+    "creations": 443
+   },
+   "2026-01": {
+    "liquidations": 70,
+    "redressements": 51,
+    "creations": 317
+   },
+   "2026-10": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 581
+   },
+   "2026-11": {
+    "liquidations": 12,
+    "redressements": 0,
+    "creations": 488
+   },
+   "2026-02": {
+    "liquidations": 134,
+    "redressements": 36,
+    "creations": 566
+   },
+   "2026-03": {
+    "liquidations": 49,
+    "redressements": 14,
+    "creations": 480
+   },
+   "2026-04": {
+    "liquidations": 53,
+    "redressements": 1,
+    "creations": 507
+   },
+   "2026-05": {
+    "liquidations": 22,
+    "redressements": 2,
+    "creations": 508
+   },
+   "2026-06": {
+    "liquidations": 4,
+    "redressements": 2,
+    "creations": 497
+   },
+   "2026-07": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 628
+   },
+   "2026-08": {
+    "liquidations": 3,
+    "redressements": 0,
+    "creations": 472
+   },
+   "2026-09": {
+    "liquidations": 10,
+    "redressements": 1,
+    "creations": 435
+   }
+  },
+  "69": {
+   "2025-10": {
+    "liquidations": 235,
+    "redressements": 35,
+    "creations": 1855
+   },
+   "2025-11": {
+    "liquidations": 175,
+    "redressements": 31,
+    "creations": 1568
+   },
+   "2025-12": {
+    "liquidations": 202,
+    "redressements": 65,
+    "creations": 1516
+   },
+   "2026-01": {
+    "liquidations": 141,
+    "redressements": 24,
+    "creations": 1649
+   },
+   "2026-10": {
+    "liquidations": 237,
+    "redressements": 35,
+    "creations": 2415
+   },
+   "2026-11": {
+    "liquidations": 173,
+    "redressements": 29,
+    "creations": 1797
+   },
+   "2026-02": {
+    "liquidations": 165,
+    "redressements": 36,
+    "creations": 1497
+   },
+   "2026-03": {
+    "liquidations": 183,
+    "redressements": 42,
+    "creations": 1747
+   },
+   "2026-04": {
+    "liquidations": 350,
+    "redressements": 75,
+    "creations": 1760
+   },
+   "2026-05": {
+    "liquidations": 127,
+    "redressements": 22,
+    "creations": 1387
+   },
+   "2026-06": {
+    "liquidations": 139,
+    "redressements": 32,
+    "creations": 1580
+   },
+   "2026-07": {
+    "liquidations": 230,
+    "redressements": 45,
+    "creations": 1972
+   },
+   "2026-08": {
+    "liquidations": 70,
+    "redressements": 50,
+    "creations": 1640
+   },
+   "2026-09": {
+    "liquidations": 155,
+    "redressements": 24,
+    "creations": 1778
+   }
+  },
+  "70": {
+   "2025-10": {
+    "liquidations": 9,
+    "redressements": 3,
+    "creations": 148
+   },
+   "2025-11": {
+    "liquidations": 11,
+    "redressements": 8,
+    "creations": 103
+   },
+   "2025-12": {
+    "liquidations": 7,
+    "redressements": 4,
+    "creations": 120
+   },
+   "2026-01": {
+    "liquidations": 12,
+    "redressements": 3,
+    "creations": 93
+   },
+   "2026-10": {
+    "liquidations": 5,
+    "redressements": 2,
+    "creations": 108
+   },
+   "2026-11": {
+    "liquidations": 11,
+    "redressements": 5,
+    "creations": 116
+   },
+   "2026-02": {
+    "liquidations": 7,
+    "redressements": 11,
+    "creations": 98
+   },
+   "2026-03": {
+    "liquidations": 5,
+    "redressements": 16,
+    "creations": 84
+   },
+   "2026-04": {
+    "liquidations": 3,
+    "redressements": 1,
+    "creations": 137
+   },
+   "2026-05": {
+    "liquidations": 6,
+    "redressements": 8,
+    "creations": 72
+   },
+   "2026-06": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 97
+   },
+   "2026-07": {
+    "liquidations": 14,
+    "redressements": 5,
+    "creations": 112
+   },
+   "2026-08": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 119
+   },
+   "2026-09": {
+    "liquidations": 18,
+    "redressements": 2,
+    "creations": 119
+   }
+  },
+  "71": {
+   "2025-10": {
+    "liquidations": 46,
+    "redressements": 12,
+    "creations": 288
+   },
+   "2025-11": {
+    "liquidations": 30,
+    "redressements": 11,
+    "creations": 262
+   },
+   "2025-12": {
+    "liquidations": 37,
+    "redressements": 11,
+    "creations": 280
+   },
+   "2026-01": {
+    "liquidations": 40,
+    "redressements": 7,
+    "creations": 242
+   },
+   "2026-10": {
+    "liquidations": 47,
+    "redressements": 14,
+    "creations": 330
+   },
+   "2026-11": {
+    "liquidations": 36,
+    "redressements": 13,
+    "creations": 291
+   },
+   "2026-02": {
+    "liquidations": 47,
+    "redressements": 14,
+    "creations": 302
+   },
+   "2026-03": {
+    "liquidations": 31,
+    "redressements": 9,
+    "creations": 323
+   },
+   "2026-04": {
+    "liquidations": 46,
+    "redressements": 14,
+    "creations": 293
+   },
+   "2026-05": {
+    "liquidations": 25,
+    "redressements": 7,
+    "creations": 249
+   },
+   "2026-06": {
+    "liquidations": 39,
+    "redressements": 10,
+    "creations": 309
+   },
+   "2026-07": {
+    "liquidations": 53,
+    "redressements": 21,
+    "creations": 275
+   },
+   "2026-08": {
+    "liquidations": 14,
+    "redressements": 3,
+    "creations": 314
+   },
+   "2026-09": {
+    "liquidations": 34,
+    "redressements": 17,
+    "creations": 277
+   }
+  },
+  "72": {
+   "2025-10": {
+    "liquidations": 44,
+    "redressements": 16,
+    "creations": 235
+   },
+   "2025-11": {
+    "liquidations": 33,
+    "redressements": 15,
+    "creations": 274
+   },
+   "2025-12": {
+    "liquidations": 32,
+    "redressements": 15,
+    "creations": 206
+   },
+   "2026-01": {
+    "liquidations": 24,
+    "redressements": 8,
+    "creations": 210
+   },
+   "2026-10": {
+    "liquidations": 29,
+    "redressements": 22,
+    "creations": 239
+   },
+   "2026-11": {
+    "liquidations": 24,
+    "redressements": 11,
+    "creations": 280
+   },
+   "2026-02": {
+    "liquidations": 19,
+    "redressements": 10,
+    "creations": 265
+   },
+   "2026-03": {
+    "liquidations": 45,
+    "redressements": 16,
+    "creations": 290
+   },
+   "2026-04": {
+    "liquidations": 20,
+    "redressements": 14,
+    "creations": 218
+   },
+   "2026-05": {
+    "liquidations": 29,
+    "redressements": 5,
+    "creations": 236
+   },
+   "2026-06": {
+    "liquidations": 36,
+    "redressements": 11,
+    "creations": 227
+   },
+   "2026-07": {
+    "liquidations": 22,
+    "redressements": 15,
+    "creations": 276
+   },
+   "2026-08": {
+    "liquidations": 18,
+    "redressements": 9,
+    "creations": 208
+   },
+   "2026-09": {
+    "liquidations": 38,
+    "redressements": 21,
+    "creations": 328
+   }
+  },
+  "73": {
+   "2025-10": {
+    "liquidations": 41,
+    "redressements": 28,
+    "creations": 412
+   },
+   "2025-11": {
+    "liquidations": 36,
+    "redressements": 14,
+    "creations": 392
+   },
+   "2025-12": {
+    "liquidations": 45,
+    "redressements": 31,
+    "creations": 361
+   },
+   "2026-01": {
+    "liquidations": 77,
+    "redressements": 27,
+    "creations": 337
+   },
+   "2026-10": {
+    "liquidations": 51,
+    "redressements": 22,
+    "creations": 468
+   },
+   "2026-11": {
+    "liquidations": 23,
+    "redressements": 6,
+    "creations": 339
+   },
+   "2026-02": {
+    "liquidations": 43,
+    "redressements": 11,
+    "creations": 342
+   },
+   "2026-03": {
+    "liquidations": 41,
+    "redressements": 19,
+    "creations": 367
+   },
+   "2026-04": {
+    "liquidations": 58,
+    "redressements": 25,
+    "creations": 333
+   },
+   "2026-05": {
+    "liquidations": 37,
+    "redressements": 15,
+    "creations": 327
+   },
+   "2026-06": {
+    "liquidations": 33,
+    "redressements": 33,
+    "creations": 361
+   },
+   "2026-07": {
+    "liquidations": 47,
+    "redressements": 57,
+    "creations": 353
+   },
+   "2026-08": {
+    "liquidations": 21,
+    "redressements": 12,
+    "creations": 337
+   },
+   "2026-09": {
+    "liquidations": 32,
+    "redressements": 10,
+    "creations": 385
+   }
+  },
+  "74": {
+   "2025-10": {
+    "liquidations": 70,
+    "redressements": 35,
+    "creations": 645
+   },
+   "2025-11": {
+    "liquidations": 24,
+    "redressements": 18,
+    "creations": 481
+   },
+   "2025-12": {
+    "liquidations": 63,
+    "redressements": 36,
+    "creations": 795
+   },
+   "2026-01": {
+    "liquidations": 55,
+    "redressements": 25,
+    "creations": 334
+   },
+   "2026-10": {
+    "liquidations": 61,
+    "redressements": 40,
+    "creations": 789
+   },
+   "2026-11": {
+    "liquidations": 49,
+    "redressements": 29,
+    "creations": 451
+   },
+   "2026-02": {
+    "liquidations": 45,
+    "redressements": 33,
+    "creations": 487
+   },
+   "2026-03": {
+    "liquidations": 43,
+    "redressements": 27,
+    "creations": 640
+   },
+   "2026-04": {
+    "liquidations": 71,
+    "redressements": 28,
+    "creations": 715
+   },
+   "2026-05": {
+    "liquidations": 70,
+    "redressements": 55,
+    "creations": 611
+   },
+   "2026-06": {
+    "liquidations": 31,
+    "redressements": 14,
+    "creations": 403
+   },
+   "2026-07": {
+    "liquidations": 51,
+    "redressements": 25,
+    "creations": 848
+   },
+   "2026-08": {
+    "liquidations": 21,
+    "redressements": 10,
+    "creations": 656
+   },
+   "2026-09": {
+    "liquidations": 44,
+    "redressements": 19,
+    "creations": 647
+   }
+  },
+  "75": {
+   "2025-10": {
+    "liquidations": 582,
+    "redressements": 80,
+    "creations": 4586
+   },
+   "2025-11": {
+    "liquidations": 619,
+    "redressements": 83,
+    "creations": 4792
+   },
+   "2025-12": {
+    "liquidations": 536,
+    "redressements": 64,
+    "creations": 4535
+   },
+   "2026-01": {
+    "liquidations": 302,
+    "redressements": 48,
+    "creations": 3899
+   },
+   "2026-10": {
+    "liquidations": 519,
+    "redressements": 66,
+    "creations": 6519
+   },
+   "2026-11": {
+    "liquidations": 364,
+    "redressements": 83,
+    "creations": 4300
+   },
+   "2026-02": {
+    "liquidations": 464,
+    "redressements": 54,
+    "creations": 3705
+   },
+   "2026-03": {
+    "liquidations": 484,
+    "redressements": 63,
+    "creations": 5942
+   },
+   "2026-04": {
+    "liquidations": 469,
+    "redressements": 83,
+    "creations": 4492
+   },
+   "2026-05": {
+    "liquidations": 290,
+    "redressements": 88,
+    "creations": 3960
+   },
+   "2026-06": {
+    "liquidations": 451,
+    "redressements": 58,
+    "creations": 4854
+   },
+   "2026-07": {
+    "liquidations": 382,
+    "redressements": 62,
+    "creations": 4543
+   },
+   "2026-08": {
+    "liquidations": 130,
+    "redressements": 24,
+    "creations": 4077
+   },
+   "2026-09": {
+    "liquidations": 279,
+    "redressements": 44,
+    "creations": 3962
+   }
+  },
+  "76": {
+   "2025-10": {
+    "liquidations": 95,
+    "redressements": 41,
+    "creations": 683
+   },
+   "2025-11": {
+    "liquidations": 88,
+    "redressements": 26,
+    "creations": 603
+   },
+   "2025-12": {
+    "liquidations": 71,
+    "redressements": 33,
+    "creations": 597
+   },
+   "2026-01": {
+    "liquidations": 70,
+    "redressements": 17,
+    "creations": 588
+   },
+   "2026-10": {
+    "liquidations": 117,
+    "redressements": 30,
+    "creations": 900
+   },
+   "2026-11": {
+    "liquidations": 56,
+    "redressements": 21,
+    "creations": 712
+   },
+   "2026-02": {
+    "liquidations": 74,
+    "redressements": 17,
+    "creations": 611
+   },
+   "2026-03": {
+    "liquidations": 71,
+    "redressements": 17,
+    "creations": 626
+   },
+   "2026-04": {
+    "liquidations": 57,
+    "redressements": 21,
+    "creations": 664
+   },
+   "2026-05": {
+    "liquidations": 58,
+    "redressements": 16,
+    "creations": 583
+   },
+   "2026-06": {
+    "liquidations": 82,
+    "redressements": 21,
+    "creations": 618
+   },
+   "2026-07": {
+    "liquidations": 69,
+    "redressements": 15,
+    "creations": 693
+   },
+   "2026-08": {
+    "liquidations": 50,
+    "redressements": 13,
+    "creations": 648
+   },
+   "2026-09": {
+    "liquidations": 65,
+    "redressements": 23,
+    "creations": 705
+   }
+  },
+  "77": {
+   "2025-10": {
+    "liquidations": 146,
+    "redressements": 76,
+    "creations": 940
+   },
+   "2025-11": {
+    "liquidations": 125,
+    "redressements": 37,
+    "creations": 909
+   },
+   "2025-12": {
+    "liquidations": 199,
+    "redressements": 66,
+    "creations": 944
+   },
+   "2026-01": {
+    "liquidations": 128,
+    "redressements": 39,
+    "creations": 838
+   },
+   "2026-10": {
+    "liquidations": 137,
+    "redressements": 62,
+    "creations": 1334
+   },
+   "2026-11": {
+    "liquidations": 77,
+    "redressements": 34,
+    "creations": 1063
+   },
+   "2026-02": {
+    "liquidations": 168,
+    "redressements": 43,
+    "creations": 1081
+   },
+   "2026-03": {
+    "liquidations": 105,
+    "redressements": 44,
+    "creations": 1016
+   },
+   "2026-04": {
+    "liquidations": 172,
+    "redressements": 91,
+    "creations": 1063
+   },
+   "2026-05": {
+    "liquidations": 134,
+    "redressements": 56,
+    "creations": 847
+   },
+   "2026-06": {
+    "liquidations": 145,
+    "redressements": 47,
+    "creations": 912
+   },
+   "2026-07": {
+    "liquidations": 140,
+    "redressements": 57,
+    "creations": 1045
+   },
+   "2026-08": {
+    "liquidations": 92,
+    "redressements": 38,
+    "creations": 1106
+   },
+   "2026-09": {
+    "liquidations": 91,
+    "redressements": 53,
+    "creations": 1169
+   }
+  },
+  "78": {
+   "2025-10": {
+    "liquidations": 78,
+    "redressements": 52,
+    "creations": 945
+   },
+   "2025-11": {
+    "liquidations": 74,
+    "redressements": 52,
+    "creations": 1056
+   },
+   "2025-12": {
+    "liquidations": 101,
+    "redressements": 62,
+    "creations": 983
+   },
+   "2026-01": {
+    "liquidations": 60,
+    "redressements": 44,
+    "creations": 984
+   },
+   "2026-10": {
+    "liquidations": 82,
+    "redressements": 76,
+    "creations": 1502
+   },
+   "2026-11": {
+    "liquidations": 51,
+    "redressements": 56,
+    "creations": 1221
+   },
+   "2026-02": {
+    "liquidations": 87,
+    "redressements": 44,
+    "creations": 1083
+   },
+   "2026-03": {
+    "liquidations": 55,
+    "redressements": 39,
+    "creations": 1038
+   },
+   "2026-04": {
+    "liquidations": 94,
+    "redressements": 34,
+    "creations": 1174
+   },
+   "2026-05": {
+    "liquidations": 98,
+    "redressements": 38,
+    "creations": 1135
+   },
+   "2026-06": {
+    "liquidations": 63,
+    "redressements": 35,
+    "creations": 1093
+   },
+   "2026-07": {
+    "liquidations": 45,
+    "redressements": 31,
+    "creations": 1149
+   },
+   "2026-08": {
+    "liquidations": 44,
+    "redressements": 34,
+    "creations": 1122
+   },
+   "2026-09": {
+    "liquidations": 68,
+    "redressements": 58,
+    "creations": 1300
+   }
+  },
+  "79": {
+   "2025-10": {
+    "liquidations": 27,
+    "redressements": 9,
+    "creations": 165
+   },
+   "2025-11": {
+    "liquidations": 26,
+    "redressements": 7,
+    "creations": 149
+   },
+   "2025-12": {
+    "liquidations": 9,
+    "redressements": 9,
+    "creations": 194
+   },
+   "2026-01": {
+    "liquidations": 16,
+    "redressements": 5,
+    "creations": 126
+   },
+   "2026-10": {
+    "liquidations": 11,
+    "redressements": 4,
+    "creations": 145
+   },
+   "2026-11": {
+    "liquidations": 27,
+    "redressements": 8,
+    "creations": 169
+   },
+   "2026-02": {
+    "liquidations": 26,
+    "redressements": 10,
+    "creations": 177
+   },
+   "2026-03": {
+    "liquidations": 9,
+    "redressements": 5,
+    "creations": 134
+   },
+   "2026-04": {
+    "liquidations": 22,
+    "redressements": 3,
+    "creations": 186
+   },
+   "2026-05": {
+    "liquidations": 38,
+    "redressements": 10,
+    "creations": 134
+   },
+   "2026-06": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 129
+   },
+   "2026-07": {
+    "liquidations": 11,
+    "redressements": 7,
+    "creations": 173
+   },
+   "2026-08": {
+    "liquidations": 3,
+    "redressements": 0,
+    "creations": 113
+   },
+   "2026-09": {
+    "liquidations": 14,
+    "redressements": 8,
+    "creations": 145
+   }
+  },
+  "80": {
+   "2025-10": {
+    "liquidations": 18,
+    "redressements": 12,
+    "creations": 245
+   },
+   "2025-11": {
+    "liquidations": 13,
+    "redressements": 4,
+    "creations": 274
+   },
+   "2025-12": {
+    "liquidations": 25,
+    "redressements": 37,
+    "creations": 243
+   },
+   "2026-01": {
+    "liquidations": 23,
+    "redressements": 15,
+    "creations": 289
+   },
+   "2026-10": {
+    "liquidations": 42,
+    "redressements": 121,
+    "creations": 368
+   },
+   "2026-11": {
+    "liquidations": 25,
+    "redressements": 20,
+    "creations": 259
+   },
+   "2026-02": {
+    "liquidations": 22,
+    "redressements": 23,
+    "creations": 233
+   },
+   "2026-03": {
+    "liquidations": 16,
+    "redressements": 17,
+    "creations": 336
+   },
+   "2026-04": {
+    "liquidations": 39,
+    "redressements": 21,
+    "creations": 314
+   },
+   "2026-05": {
+    "liquidations": 4,
+    "redressements": 4,
+    "creations": 212
+   },
+   "2026-06": {
+    "liquidations": 37,
+    "redressements": 7,
+    "creations": 227
+   },
+   "2026-07": {
+    "liquidations": 16,
+    "redressements": 22,
+    "creations": 309
+   },
+   "2026-08": {
+    "liquidations": 25,
+    "redressements": 5,
+    "creations": 145
+   },
+   "2026-09": {
+    "liquidations": 26,
+    "redressements": 7,
+    "creations": 357
+   }
+  },
+  "81": {
+   "2025-10": {
+    "liquidations": 10,
+    "redressements": 5,
+    "creations": 266
+   },
+   "2025-11": {
+    "liquidations": 19,
+    "redressements": 8,
+    "creations": 224
+   },
+   "2025-12": {
+    "liquidations": 40,
+    "redressements": 12,
+    "creations": 180
+   },
+   "2026-01": {
+    "liquidations": 48,
+    "redressements": 5,
+    "creations": 225
+   },
+   "2026-10": {
+    "liquidations": 32,
+    "redressements": 5,
+    "creations": 232
+   },
+   "2026-11": {
+    "liquidations": 35,
+    "redressements": 8,
+    "creations": 225
+   },
+   "2026-02": {
+    "liquidations": 34,
+    "redressements": 8,
+    "creations": 238
+   },
+   "2026-03": {
+    "liquidations": 50,
+    "redressements": 13,
+    "creations": 255
+   },
+   "2026-04": {
+    "liquidations": 29,
+    "redressements": 4,
+    "creations": 242
+   },
+   "2026-05": {
+    "liquidations": 44,
+    "redressements": 3,
+    "creations": 200
+   },
+   "2026-06": {
+    "liquidations": 69,
+    "redressements": 5,
+    "creations": 203
+   },
+   "2026-07": {
+    "liquidations": 34,
+    "redressements": 6,
+    "creations": 232
+   },
+   "2026-08": {
+    "liquidations": 11,
+    "redressements": 1,
+    "creations": 234
+   },
+   "2026-09": {
+    "liquidations": 37,
+    "redressements": 7,
+    "creations": 262
+   }
+  },
+  "82": {
+   "2025-10": {
+    "liquidations": 23,
+    "redressements": 5,
+    "creations": 125
+   },
+   "2025-11": {
+    "liquidations": 17,
+    "redressements": 5,
+    "creations": 192
+   },
+   "2025-12": {
+    "liquidations": 10,
+    "redressements": 9,
+    "creations": 133
+   },
+   "2026-01": {
+    "liquidations": 15,
+    "redressements": 7,
+    "creations": 130
+   },
+   "2026-10": {
+    "liquidations": 18,
+    "redressements": 9,
+    "creations": 196
+   },
+   "2026-11": {
+    "liquidations": 21,
+    "redressements": 2,
+    "creations": 157
+   },
+   "2026-02": {
+    "liquidations": 16,
+    "redressements": 6,
+    "creations": 162
+   },
+   "2026-03": {
+    "liquidations": 14,
+    "redressements": 4,
+    "creations": 195
+   },
+   "2026-04": {
+    "liquidations": 9,
+    "redressements": 7,
+    "creations": 184
+   },
+   "2026-05": {
+    "liquidations": 14,
+    "redressements": 11,
+    "creations": 133
+   },
+   "2026-06": {
+    "liquidations": 17,
+    "redressements": 4,
+    "creations": 207
+   },
+   "2026-07": {
+    "liquidations": 17,
+    "redressements": 5,
+    "creations": 156
+   },
+   "2026-09": {
+    "liquidations": 18,
+    "redressements": 6,
+    "creations": 157
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 183
+   }
+  },
+  "83": {
+   "2025-10": {
+    "liquidations": 70,
+    "redressements": 67,
+    "creations": 993
+   },
+   "2025-11": {
+    "liquidations": 78,
+    "redressements": 48,
+    "creations": 995
+   },
+   "2025-12": {
+    "liquidations": 80,
+    "redressements": 65,
+    "creations": 904
+   },
+   "2026-01": {
+    "liquidations": 67,
+    "redressements": 60,
+    "creations": 807
+   },
+   "2026-10": {
+    "liquidations": 80,
+    "redressements": 58,
+    "creations": 1037
+   },
+   "2026-11": {
+    "liquidations": 50,
+    "redressements": 44,
+    "creations": 1045
+   },
+   "2026-02": {
+    "liquidations": 80,
+    "redressements": 55,
+    "creations": 994
+   },
+   "2026-03": {
+    "liquidations": 75,
+    "redressements": 50,
+    "creations": 1210
+   },
+   "2026-04": {
+    "liquidations": 70,
+    "redressements": 19,
+    "creations": 1112
+   },
+   "2026-05": {
+    "liquidations": 69,
+    "redressements": 53,
+    "creations": 861
+   },
+   "2026-06": {
+    "liquidations": 66,
+    "redressements": 43,
+    "creations": 1114
+   },
+   "2026-07": {
+    "liquidations": 63,
+    "redressements": 45,
+    "creations": 852
+   },
+   "2026-08": {
+    "liquidations": 35,
+    "redressements": 15,
+    "creations": 852
+   },
+   "2026-09": {
+    "liquidations": 76,
+    "redressements": 39,
+    "creations": 1170
+   }
+  },
+  "84": {
+   "2025-10": {
+    "liquidations": 47,
+    "redressements": 43,
+    "creations": 475
+   },
+   "2025-11": {
+    "liquidations": 34,
+    "redressements": 12,
+    "creations": 427
+   },
+   "2025-12": {
+    "liquidations": 27,
+    "redressements": 30,
+    "creations": 434
+   },
+   "2026-01": {
+    "liquidations": 27,
+    "redressements": 25,
+    "creations": 403
+   },
+   "2026-10": {
+    "liquidations": 36,
+    "redressements": 60,
+    "creations": 563
+   },
+   "2026-11": {
+    "liquidations": 42,
+    "redressements": 26,
+    "creations": 460
+   },
+   "2026-02": {
+    "liquidations": 43,
+    "redressements": 45,
+    "creations": 550
+   },
+   "2026-03": {
+    "liquidations": 41,
+    "redressements": 27,
+    "creations": 512
+   },
+   "2026-04": {
+    "liquidations": 24,
+    "redressements": 38,
+    "creations": 514
+   },
+   "2026-05": {
+    "liquidations": 24,
+    "redressements": 18,
+    "creations": 415
+   },
+   "2026-06": {
+    "liquidations": 41,
+    "redressements": 72,
+    "creations": 464
+   },
+   "2026-07": {
+    "liquidations": 36,
+    "redressements": 30,
+    "creations": 434
+   },
+   "2026-08": {
+    "liquidations": 19,
+    "redressements": 16,
+    "creations": 455
+   },
+   "2026-09": {
+    "liquidations": 21,
+    "redressements": 22,
+    "creations": 411
+   }
+  },
+  "85": {
+   "2025-10": {
+    "liquidations": 40,
+    "redressements": 17,
+    "creations": 438
+   },
+   "2025-11": {
+    "liquidations": 37,
+    "redressements": 25,
+    "creations": 321
+   },
+   "2025-12": {
+    "liquidations": 35,
+    "redressements": 21,
+    "creations": 375
+   },
+   "2026-01": {
+    "liquidations": 46,
+    "redressements": 12,
+    "creations": 328
+   },
+   "2026-10": {
+    "liquidations": 39,
+    "redressements": 18,
+    "creations": 429
+   },
+   "2026-11": {
+    "liquidations": 23,
+    "redressements": 27,
+    "creations": 318
+   },
+   "2026-02": {
+    "liquidations": 48,
+    "redressements": 11,
+    "creations": 363
+   },
+   "2026-03": {
+    "liquidations": 37,
+    "redressements": 9,
+    "creations": 393
+   },
+   "2026-04": {
+    "liquidations": 41,
+    "redressements": 22,
+    "creations": 422
+   },
+   "2026-05": {
+    "liquidations": 21,
+    "redressements": 20,
+    "creations": 340
+   },
+   "2026-06": {
+    "liquidations": 33,
+    "redressements": 14,
+    "creations": 345
+   },
+   "2026-07": {
+    "liquidations": 45,
+    "redressements": 10,
+    "creations": 359
+   },
+   "2026-08": {
+    "liquidations": 16,
+    "redressements": 6,
+    "creations": 321
+   },
+   "2026-09": {
+    "liquidations": 36,
+    "redressements": 10,
+    "creations": 362
+   }
+  },
+  "86": {
+   "2025-10": {
+    "liquidations": 35,
+    "redressements": 13,
+    "creations": 244
+   },
+   "2025-11": {
+    "liquidations": 23,
+    "redressements": 20,
+    "creations": 223
+   },
+   "2025-12": {
+    "liquidations": 27,
+    "redressements": 8,
+    "creations": 223
+   },
+   "2026-01": {
+    "liquidations": 19,
+    "redressements": 9,
+    "creations": 194
+   },
+   "2026-10": {
+    "liquidations": 24,
+    "redressements": 17,
+    "creations": 276
+   },
+   "2026-11": {
+    "liquidations": 23,
+    "redressements": 15,
+    "creations": 228
+   },
+   "2026-02": {
+    "liquidations": 17,
+    "redressements": 9,
+    "creations": 224
+   },
+   "2026-03": {
+    "liquidations": 22,
+    "redressements": 10,
+    "creations": 216
+   },
+   "2026-04": {
+    "liquidations": 22,
+    "redressements": 13,
+    "creations": 254
+   },
+   "2026-05": {
+    "liquidations": 22,
+    "redressements": 14,
+    "creations": 197
+   },
+   "2026-06": {
+    "liquidations": 14,
+    "redressements": 17,
+    "creations": 205
+   },
+   "2026-07": {
+    "liquidations": 19,
+    "redressements": 27,
+    "creations": 240
+   },
+   "2026-08": {
+    "liquidations": 26,
+    "redressements": 15,
+    "creations": 195
+   },
+   "2026-09": {
+    "liquidations": 11,
+    "redressements": 13,
+    "creations": 203
+   }
+  },
+  "87": {
+   "2025-10": {
+    "liquidations": 33,
+    "redressements": 12,
+    "creations": 205
+   },
+   "2025-11": {
+    "liquidations": 20,
+    "redressements": 24,
+    "creations": 208
+   },
+   "2025-12": {
+    "liquidations": 23,
+    "redressements": 10,
+    "creations": 186
+   },
+   "2026-01": {
+    "liquidations": 20,
+    "redressements": 10,
+    "creations": 192
+   },
+   "2026-10": {
+    "liquidations": 32,
+    "redressements": 19,
+    "creations": 277
+   },
+   "2026-11": {
+    "liquidations": 24,
+    "redressements": 4,
+    "creations": 213
+   },
+   "2026-02": {
+    "liquidations": 29,
+    "redressements": 18,
+    "creations": 205
+   },
+   "2026-03": {
+    "liquidations": 22,
+    "redressements": 15,
+    "creations": 203
+   },
+   "2026-04": {
+    "liquidations": 32,
+    "redressements": 12,
+    "creations": 207
+   },
+   "2026-05": {
+    "liquidations": 33,
+    "redressements": 16,
+    "creations": 192
+   },
+   "2026-06": {
+    "liquidations": 30,
+    "redressements": 12,
+    "creations": 179
+   },
+   "2026-07": {
+    "liquidations": 26,
+    "redressements": 29,
+    "creations": 192
+   },
+   "2026-08": {
+    "liquidations": 10,
+    "redressements": 9,
+    "creations": 172
+   },
+   "2026-09": {
+    "liquidations": 16,
+    "redressements": 11,
+    "creations": 181
+   }
+  },
+  "88": {
+   "2025-10": {
+    "liquidations": 49,
+    "redressements": 5,
+    "creations": 208
+   },
+   "2025-11": {
+    "liquidations": 41,
+    "redressements": 3,
+    "creations": 188
+   },
+   "2025-12": {
+    "liquidations": 24,
+    "redressements": 9,
+    "creations": 182
+   },
+   "2026-01": {
+    "liquidations": 34,
+    "redressements": 7,
+    "creations": 200
+   },
+   "2026-10": {
+    "liquidations": 24,
+    "redressements": 9,
+    "creations": 236
+   },
+   "2026-11": {
+    "liquidations": 36,
+    "redressements": 2,
+    "creations": 168
+   },
+   "2026-02": {
+    "liquidations": 36,
+    "redressements": 7,
+    "creations": 206
+   },
+   "2026-03": {
+    "liquidations": 48,
+    "redressements": 9,
+    "creations": 174
+   },
+   "2026-04": {
+    "liquidations": 41,
+    "redressements": 3,
+    "creations": 216
+   },
+   "2026-05": {
+    "liquidations": 25,
+    "redressements": 7,
+    "creations": 163
+   },
+   "2026-06": {
+    "liquidations": 37,
+    "redressements": 5,
+    "creations": 179
+   },
+   "2026-07": {
+    "liquidations": 22,
+    "redressements": 9,
+    "creations": 194
+   },
+   "2026-08": {
+    "liquidations": 3,
+    "redressements": 1,
+    "creations": 163
+   },
+   "2026-09": {
+    "liquidations": 46,
+    "redressements": 3,
+    "creations": 192
+   }
+  },
+  "89": {
+   "2025-10": {
+    "liquidations": 41,
+    "redressements": 13,
+    "creations": 193
+   },
+   "2025-11": {
+    "liquidations": 17,
+    "redressements": 11,
+    "creations": 195
+   },
+   "2025-12": {
+    "liquidations": 31,
+    "redressements": 10,
+    "creations": 198
+   },
+   "2026-01": {
+    "liquidations": 20,
+    "redressements": 8,
+    "creations": 188
+   },
+   "2026-10": {
+    "liquidations": 14,
+    "redressements": 12,
+    "creations": 208
+   },
+   "2026-11": {
+    "liquidations": 16,
+    "redressements": 10,
+    "creations": 188
+   },
+   "2026-02": {
+    "liquidations": 23,
+    "redressements": 3,
+    "creations": 218
+   },
+   "2026-03": {
+    "liquidations": 24,
+    "redressements": 11,
+    "creations": 213
+   },
+   "2026-04": {
+    "liquidations": 31,
+    "redressements": 14,
+    "creations": 223
+   },
+   "2026-05": {
+    "liquidations": 15,
+    "redressements": 6,
+    "creations": 175
+   },
+   "2026-06": {
+    "liquidations": 15,
+    "redressements": 7,
+    "creations": 174
+   },
+   "2026-07": {
+    "liquidations": 23,
+    "redressements": 7,
+    "creations": 195
+   },
+   "2026-08": {
+    "liquidations": 4,
+    "redressements": 1,
+    "creations": 149
+   },
+   "2026-09": {
+    "liquidations": 23,
+    "redressements": 9,
+    "creations": 197
+   }
+  },
+  "90": {
+   "2025-10": {
+    "liquidations": 18,
+    "redressements": 4,
+    "creations": 165
+   },
+   "2025-11": {
+    "liquidations": 19,
+    "redressements": 9,
+    "creations": 158
+   },
+   "2025-12": {
+    "liquidations": 13,
+    "redressements": 8,
+    "creations": 142
+   },
+   "2026-01": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 157
+   },
+   "2026-10": {
+    "liquidations": 11,
+    "redressements": 7,
+    "creations": 215
+   },
+   "2026-11": {
+    "liquidations": 10,
+    "redressements": 9,
+    "creations": 155
+   },
+   "2026-02": {
+    "liquidations": 20,
+    "redressements": 4,
+    "creations": 171
+   },
+   "2026-03": {
+    "liquidations": 10,
+    "redressements": 3,
+    "creations": 140
+   },
+   "2026-04": {
+    "liquidations": 9,
+    "redressements": 3,
+    "creations": 149
+   },
+   "2026-05": {
+    "liquidations": 7,
+    "redressements": 4,
+    "creations": 147
+   },
+   "2026-06": {
+    "liquidations": 15,
+    "redressements": 4,
+    "creations": 159
+   },
+   "2026-07": {
+    "liquidations": 9,
+    "redressements": 3,
+    "creations": 166
+   },
+   "2026-08": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 152
+   },
+   "2026-09": {
+    "liquidations": 19,
+    "redressements": 8,
+    "creations": 201
+   }
+  },
+  "91": {
+   "2025-10": {
+    "liquidations": 122,
+    "redressements": 21,
+    "creations": 1026
+   },
+   "2025-11": {
+    "liquidations": 66,
+    "redressements": 11,
+    "creations": 855
+   },
+   "2025-12": {
+    "liquidations": 130,
+    "redressements": 28,
+    "creations": 780
+   },
+   "2026-01": {
+    "liquidations": 78,
+    "redressements": 27,
+    "creations": 929
+   },
+   "2026-10": {
+    "liquidations": 74,
+    "redressements": 28,
+    "creations": 1265
+   },
+   "2026-11": {
+    "liquidations": 178,
+    "redressements": 22,
+    "creations": 1069
+   },
+   "2026-02": {
+    "liquidations": 57,
+    "redressements": 14,
+    "creations": 890
+   },
+   "2026-03": {
+    "liquidations": 68,
+    "redressements": 24,
+    "creations": 1027
+   },
+   "2026-04": {
+    "liquidations": 146,
+    "redressements": 21,
+    "creations": 779
+   },
+   "2026-05": {
+    "liquidations": 96,
+    "redressements": 29,
+    "creations": 750
+   },
+   "2026-06": {
+    "liquidations": 73,
+    "redressements": 19,
+    "creations": 1034
+   },
+   "2026-07": {
+    "liquidations": 92,
+    "redressements": 18,
+    "creations": 949
+   },
+   "2026-08": {
+    "liquidations": 13,
+    "redressements": 2,
+    "creations": 1110
+   },
+   "2026-09": {
+    "liquidations": 134,
+    "redressements": 19,
+    "creations": 927
+   }
+  },
+  "92": {
+   "2025-10": {
+    "liquidations": 147,
+    "redressements": 32,
+    "creations": 1281
+   },
+   "2025-11": {
+    "liquidations": 113,
+    "redressements": 13,
+    "creations": 1258
+   },
+   "2025-12": {
+    "liquidations": 127,
+    "redressements": 17,
+    "creations": 1232
+   },
+   "2026-01": {
+    "liquidations": 150,
+    "redressements": 18,
+    "creations": 1138
+   },
+   "2026-10": {
+    "liquidations": 140,
+    "redressements": 23,
+    "creations": 1680
+   },
+   "2026-11": {
+    "liquidations": 103,
+    "redressements": 25,
+    "creations": 1396
+   },
+   "2026-02": {
+    "liquidations": 119,
+    "redressements": 14,
+    "creations": 1148
+   },
+   "2026-03": {
+    "liquidations": 108,
+    "redressements": 26,
+    "creations": 1235
+   },
+   "2026-04": {
+    "liquidations": 169,
+    "redressements": 35,
+    "creations": 1201
+   },
+   "2026-05": {
+    "liquidations": 129,
+    "redressements": 43,
+    "creations": 996
+   },
+   "2026-06": {
+    "liquidations": 130,
+    "redressements": 26,
+    "creations": 1124
+   },
+   "2026-07": {
+    "liquidations": 184,
+    "redressements": 29,
+    "creations": 1255
+   },
+   "2026-08": {
+    "liquidations": 37,
+    "redressements": 10,
+    "creations": 1232
+   },
+   "2026-09": {
+    "liquidations": 132,
+    "redressements": 23,
+    "creations": 1187
+   }
+  },
+  "93": {
+   "2025-10": {
+    "liquidations": 183,
+    "redressements": 79,
+    "creations": 1477
+   },
+   "2025-11": {
+    "liquidations": 140,
+    "redressements": 19,
+    "creations": 1560
+   },
+   "2025-12": {
+    "liquidations": 292,
+    "redressements": 67,
+    "creations": 1355
+   },
+   "2026-01": {
+    "liquidations": 220,
+    "redressements": 25,
+    "creations": 1101
+   },
+   "2026-10": {
+    "liquidations": 253,
+    "redressements": 101,
+    "creations": 2082
+   },
+   "2026-11": {
+    "liquidations": 129,
+    "redressements": 36,
+    "creations": 1454
+   },
+   "2026-02": {
+    "liquidations": 215,
+    "redressements": 58,
+    "creations": 1281
+   },
+   "2026-03": {
+    "liquidations": 77,
+    "redressements": 26,
+    "creations": 1462
+   },
+   "2026-04": {
+    "liquidations": 269,
+    "redressements": 106,
+    "creations": 1627
+   },
+   "2026-05": {
+    "liquidations": 158,
+    "redressements": 49,
+    "creations": 1352
+   },
+   "2026-06": {
+    "liquidations": 188,
+    "redressements": 75,
+    "creations": 1375
+   },
+   "2026-07": {
+    "liquidations": 162,
+    "redressements": 76,
+    "creations": 1630
+   },
+   "2026-08": {
+    "liquidations": 131,
+    "redressements": 15,
+    "creations": 1523
+   },
+   "2026-09": {
+    "liquidations": 171,
+    "redressements": 37,
+    "creations": 1660
+   }
+  },
+  "94": {
+   "2025-10": {
+    "liquidations": 133,
+    "redressements": 20,
+    "creations": 1099
+   },
+   "2025-11": {
+    "liquidations": 75,
+    "redressements": 13,
+    "creations": 1096
+   },
+   "2025-12": {
+    "liquidations": 92,
+    "redressements": 26,
+    "creations": 1045
+   },
+   "2026-01": {
+    "liquidations": 112,
+    "redressements": 34,
+    "creations": 1007
+   },
+   "2026-10": {
+    "liquidations": 153,
+    "redressements": 23,
+    "creations": 1642
+   },
+   "2026-11": {
+    "liquidations": 96,
+    "redressements": 16,
+    "creations": 1306
+   },
+   "2026-02": {
+    "liquidations": 99,
+    "redressements": 38,
+    "creations": 1114
+   },
+   "2026-03": {
+    "liquidations": 61,
+    "redressements": 8,
+    "creations": 1168
+   },
+   "2026-04": {
+    "liquidations": 142,
+    "redressements": 24,
+    "creations": 1168
+   },
+   "2026-05": {
+    "liquidations": 69,
+    "redressements": 19,
+    "creations": 976
+   },
+   "2026-06": {
+    "liquidations": 84,
+    "redressements": 23,
+    "creations": 1115
+   },
+   "2026-07": {
+    "liquidations": 90,
+    "redressements": 34,
+    "creations": 1099
+   },
+   "2026-08": {
+    "liquidations": 10,
+    "redressements": 1,
+    "creations": 1210
+   },
+   "2026-09": {
+    "liquidations": 136,
+    "redressements": 21,
+    "creations": 1200
+   }
+  },
+  "95": {
+   "2025-10": {
+    "liquidations": 82,
+    "redressements": 23,
+    "creations": 1067
+   },
+   "2025-11": {
+    "liquidations": 94,
+    "redressements": 16,
+    "creations": 901
+   },
+   "2025-12": {
+    "liquidations": 95,
+    "redressements": 25,
+    "creations": 883
+   },
+   "2026-01": {
+    "liquidations": 76,
+    "redressements": 11,
+    "creations": 1037
+   },
+   "2026-10": {
+    "liquidations": 108,
+    "redressements": 34,
+    "creations": 1400
+   },
+   "2026-11": {
+    "liquidations": 75,
+    "redressements": 12,
+    "creations": 1210
+   },
+   "2026-02": {
+    "liquidations": 85,
+    "redressements": 8,
+    "creations": 990
+   },
+   "2026-03": {
+    "liquidations": 71,
+    "redressements": 16,
+    "creations": 1048
+   },
+   "2026-04": {
+    "liquidations": 127,
+    "redressements": 7,
+    "creations": 1046
+   },
+   "2026-05": {
+    "liquidations": 65,
+    "redressements": 11,
+    "creations": 898
+   },
+   "2026-06": {
+    "liquidations": 70,
+    "redressements": 10,
+    "creations": 971
+   },
+   "2026-07": {
+    "liquidations": 69,
+    "redressements": 5,
+    "creations": 982
+   },
+   "2026-08": {
+    "liquidations": 2,
+    "redressements": 1,
+    "creations": 1053
+   },
+   "2026-09": {
+    "liquidations": 116,
+    "redressements": 19,
+    "creations": 1145
+   }
+  },
+  "971": {
+   "2025-10": {
+    "liquidations": 77,
+    "redressements": 13,
+    "creations": 630
+   },
+   "2025-11": {
+    "liquidations": 26,
+    "redressements": 9,
+    "creations": 469
+   },
+   "2025-12": {
+    "liquidations": 48,
+    "redressements": 22,
+    "creations": 627
+   },
+   "2026-01": {
+    "liquidations": 26,
+    "redressements": 7,
+    "creations": 592
+   },
+   "2026-10": {
+    "liquidations": 52,
+    "redressements": 19,
+    "creations": 705
+   },
+   "2026-11": {
+    "liquidations": 40,
+    "redressements": 9,
+    "creations": 405
+   },
+   "2026-02": {
+    "liquidations": 19,
+    "redressements": 8,
+    "creations": 397
+   },
+   "2026-03": {
+    "liquidations": 18,
+    "redressements": 16,
+    "creations": 433
+   },
+   "2026-04": {
+    "liquidations": 29,
+    "redressements": 12,
+    "creations": 528
+   },
+   "2026-05": {
+    "liquidations": 30,
+    "redressements": 5,
+    "creations": 443
+   },
+   "2026-06": {
+    "liquidations": 55,
+    "redressements": 14,
+    "creations": 553
+   },
+   "2026-07": {
+    "liquidations": 20,
+    "redressements": 13,
+    "creations": 494
+   },
+   "2026-08": {
+    "liquidations": 27,
+    "redressements": 7,
+    "creations": 417
+   },
+   "2026-09": {
+    "liquidations": 0,
+    "redressements": 1,
+    "creations": 386
+   }
+  },
+  "972": {
+   "2025-10": {
+    "liquidations": 42,
+    "redressements": 14,
+    "creations": 792
+   },
+   "2025-11": {
+    "liquidations": 50,
+    "redressements": 16,
+    "creations": 360
+   },
+   "2025-12": {
+    "liquidations": 44,
+    "redressements": 20,
+    "creations": 215
+   },
+   "2026-01": {
+    "liquidations": 35,
+    "redressements": 10,
+    "creations": 787
+   },
+   "2026-10": {
+    "liquidations": 52,
+    "redressements": 23,
+    "creations": 421
+   },
+   "2026-11": {
+    "liquidations": 30,
+    "redressements": 18,
+    "creations": 499
+   },
+   "2026-02": {
+    "liquidations": 39,
+    "redressements": 12,
+    "creations": 387
+   },
+   "2026-03": {
+    "liquidations": 35,
+    "redressements": 11,
+    "creations": 513
+   },
+   "2026-04": {
+    "liquidations": 27,
+    "redressements": 12,
+    "creations": 551
+   },
+   "2026-05": {
+    "liquidations": 27,
+    "redressements": 5,
+    "creations": 331
+   },
+   "2026-06": {
+    "liquidations": 41,
+    "redressements": 17,
+    "creations": 435
+   },
+   "2026-07": {
+    "liquidations": 19,
+    "redressements": 8,
+    "creations": 358
+   },
+   "2026-08": {
+    "liquidations": 12,
+    "redressements": 3,
+    "creations": 435
+   },
+   "2026-09": {
+    "liquidations": 20,
+    "redressements": 8,
+    "creations": 337
+   }
+  },
+  "973": {
+   "2025-10": {
+    "liquidations": 9,
+    "redressements": 8,
+    "creations": 285
+   },
+   "2025-11": {
+    "liquidations": 8,
+    "redressements": 4,
+    "creations": 274
+   },
+   "2025-12": {
+    "liquidations": 3,
+    "redressements": 13,
+    "creations": 202
+   },
+   "2026-01": {
+    "liquidations": 15,
+    "redressements": 15,
+    "creations": 174
+   },
+   "2026-10": {
+    "liquidations": 6,
+    "redressements": 9,
+    "creations": 214
+   },
+   "2026-11": {
+    "liquidations": 2,
+    "redressements": 26,
+    "creations": 149
+   },
+   "2026-02": {
+    "liquidations": 8,
+    "redressements": 2,
+    "creations": 167
+   },
+   "2026-03": {
+    "liquidations": 7,
+    "redressements": 3,
+    "creations": 257
+   },
+   "2026-04": {
+    "liquidations": 7,
+    "redressements": 2,
+    "creations": 262
+   },
+   "2026-05": {
+    "liquidations": 15,
+    "redressements": 13,
+    "creations": 200
+   },
+   "2026-06": {
+    "liquidations": 6,
+    "redressements": 13,
+    "creations": 217
+   },
+   "2026-07": {
+    "liquidations": 8,
+    "redressements": 10,
+    "creations": 168
+   },
+   "2026-08": {
+    "liquidations": 4,
+    "redressements": 10,
+    "creations": 367
+   },
+   "2026-09": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 156
+   }
+  },
+  "974": {
+   "2025-10": {
+    "liquidations": 52,
+    "redressements": 75,
+    "creations": 647
+   },
+   "2025-11": {
+    "liquidations": 37,
+    "redressements": 16,
+    "creations": 596
+   },
+   "2025-12": {
+    "liquidations": 91,
+    "redressements": 79,
+    "creations": 1308
+   },
+   "2026-01": {
+    "liquidations": 35,
+    "redressements": 18,
+    "creations": 1790
+   },
+   "2026-10": {
+    "liquidations": 84,
+    "redressements": 38,
+    "creations": 1963
+   },
+   "2026-11": {
+    "liquidations": 63,
+    "redressements": 29,
+    "creations": 742
+   },
+   "2026-02": {
+    "liquidations": 45,
+    "redressements": 35,
+    "creations": 705
+   },
+   "2026-03": {
+    "liquidations": 74,
+    "redressements": 41,
+    "creations": 717
+   },
+   "2026-04": {
+    "liquidations": 99,
+    "redressements": 41,
+    "creations": 519
+   },
+   "2026-05": {
+    "liquidations": 102,
+    "redressements": 13,
+    "creations": 694
+   },
+   "2026-06": {
+    "liquidations": 220,
+    "redressements": 52,
+    "creations": 644
+   },
+   "2026-07": {
+    "liquidations": 68,
+    "redressements": 31,
+    "creations": 447
+   },
+   "2026-08": {
+    "liquidations": 23,
+    "redressements": 8,
+    "creations": 762
+   },
+   "2026-09": {
+    "liquidations": 62,
+    "redressements": 28,
+    "creations": 1809
+   }
+  },
+  "975": {
+   "2026-11": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 0
+   },
+   "2025-11": {
+    "liquidations": 0,
+    "redressements": 1,
+    "creations": 0
+   }
+  },
+  "976": {
+   "2025-10": {
+    "liquidations": 2,
+    "redressements": 0,
+    "creations": 334
+   },
+   "2025-11": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 98
+   },
+   "2025-12": {
+    "liquidations": 6,
+    "redressements": 0,
+    "creations": 50
+   },
+   "2026-11": {
+    "liquidations": 3,
+    "redressements": 1,
+    "creations": 173
+   },
+   "2026-05": {
+    "liquidations": 3,
+    "redressements": 2,
+    "creations": 388
+   },
+   "2026-06": {
+    "liquidations": 1,
+    "redressements": 0,
+    "creations": 0
+   },
+   "2026-01": {
+    "liquidations": 0,
+    "redressements": 1,
+    "creations": 229
+   },
+   "2026-07": {
+    "liquidations": 0,
+    "redressements": 1,
+    "creations": 656
+   },
+   "2026-10": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 113
+   },
+   "2026-02": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 65
+   },
+   "2026-04": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 206
+   },
+   "2026-08": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 94
+   },
+   "2026-09": {
+    "liquidations": 0,
+    "redressements": 0,
+    "creations": 224
+   }
+  }
+ }
+}

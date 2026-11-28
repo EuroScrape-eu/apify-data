@@ -1,0 +1,8222 @@
+{
+ "countedOn": "2026-11-25",
+ "depuis": "2026-05-01",
+ "derniereAutorisation": "2026-10-13",
+ "note": "Permis de construire de logements accordés à des personnes morales (Sitadel, SDES), par département, depuis la date indiquée.",
+ "departements": {
+  "01": {
+   "permis": 113,
+   "logements": 1042,
+   "surface": 60755,
+   "societes": 102,
+   "demandeurs": [
+    {
+     "nom": "LINKCITY SUD-EST",
+     "siren": "343156154",
+     "permis": 1,
+     "logements": 245
+    },
+    {
+     "nom": "LE BOIS URBAIN",
+     "siren": "911250702",
+     "permis": 1,
+     "logements": 76
+    },
+    {
+     "nom": "NOVA",
+     "siren": "993511104",
+     "permis": 1,
+     "logements": 42
+    },
+    {
+     "nom": "EDMP-ARA",
+     "siren": "879768224",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "B.M.B. IMTERVAL",
+     "siren": "515060606",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "FONCIERE D'HABITAT ET HUMANISME",
+     "siren": "339804858",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "CONFIANCE PROMOTION",
+     "siren": "381559293",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "LOGIDIA  SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "756200275",
+     "permis": 5,
+     "logements": 32
+    }
+   ],
+   "communes": [
+    [
+     "Ferney-Voltaire",
+     321
+    ],
+    [
+     "Gex",
+     82
+    ],
+    [
+     "Bourg En Bresse",
+     50
+    ],
+    [
+     "Amberieu-En-Bugey",
+     45
+    ],
+    [
+     "ValserhaãÂNe",
+     42
+    ],
+    [
+     "Saint-Maurice-De-Beynost",
+     42
+    ]
+   ]
+  },
+  "02": {
+   "permis": 29,
+   "logements": 252,
+   "surface": 11780,
+   "societes": 27,
+   "demandeurs": [
+    {
+     "nom": "OFFICE PUBLIC HABITAT AISNE",
+     "siren": "423119395",
+     "permis": 3,
+     "logements": 131
+    },
+    {
+     "nom": "SCCV MARGNY LA PRAIRIE",
+     "siren": "949351829",
+     "permis": 1,
+     "logements": 31
+    },
+    {
+     "nom": "SOISSONNAISE D'HABITAT - SAIEM",
+     "siren": "716080338",
+     "permis": 1,
+     "logements": 27
+    },
+    {
+     "nom": "CLESENCE",
+     "siren": "585980022",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "SAFA INVEST.",
+     "siren": "827503525",
+     "permis": 1,
+     "logements": 15
+    },
+    {
+     "nom": "PIERIC",
+     "siren": "480611433",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "SCI LUNGU",
+     "siren": "851990671",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "F&T IMMO LAON",
+     "siren": "935349803",
+     "permis": 1,
+     "logements": 3
+    }
+   ],
+   "communes": [
+    [
+     "Cuffies",
+     97
+    ],
+    [
+     "Soissons",
+     58
+    ],
+    [
+     "Saint-Quentin",
+     37
+    ],
+    [
+     "Villers-Cotterets",
+     23
+    ],
+    [
+     "Sissonne",
+     14
+    ],
+    [
+     "L'Epine Aux Bois",
+     3
+    ]
+   ]
+  },
+  "03": {
+   "permis": 29,
+   "logements": 186,
+   "surface": 7267,
+   "societes": 25,
+   "demandeurs": [
+    {
+     "nom": "EVOLEA",
+     "siren": "598201325",
+     "permis": 3,
+     "logements": 67
+    },
+    {
+     "nom": "VICHY HABITAT",
+     "siren": "632011292",
+     "permis": 2,
+     "logements": 45
+    },
+    {
+     "nom": "GROUPE RIVIERE IMMOBILIER AURA",
+     "siren": "450658760",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "ABITAPRO",
+     "siren": "951110931",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "SAS REAL",
+     "siren": "887914026",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "BP EXPANSION",
+     "siren": "501455562",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "HESTIALIS",
+     "siren": "529174997",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "PO-IMMO",
+     "siren": "824145957",
+     "permis": 2,
+     "logements": 5
+    }
+   ],
+   "communes": [
+    [
+     "Vichy",
+     90
+    ],
+    [
+     "Yzeure",
+     43
+    ],
+    [
+     "Gannat",
+     17
+    ],
+    [
+     "Chatel-Montagne",
+     10
+    ],
+    [
+     "Avermes",
+     6
+    ],
+    [
+     "Saint-Pourcain-Sur-Sioule",
+     4
+    ]
+   ]
+  },
+  "04": {
+   "permis": 31,
+   "logements": 253,
+   "surface": 15612,
+   "societes": 30,
+   "demandeurs": [
+    {
+     "nom": "SCCV 200 POMPIDOU",
+     "siren": "994041887",
+     "permis": 1,
+     "logements": 48
+    },
+    {
+     "nom": "C 3 I C",
+     "siren": "428668081",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "A.G.I.R PROMOTION",
+     "siren": "398688085",
+     "permis": 1,
+     "logements": 32
+    },
+    {
+     "nom": "STENA PROMOTION",
+     "siren": "904881497",
+     "permis": 1,
+     "logements": 31
+    },
+    {
+     "nom": "JLB GROUPE",
+     "siren": "881843254",
+     "permis": 1,
+     "logements": 24
+    },
+    {
+     "nom": "SCI LES MURS",
+     "siren": "441551413",
+     "permis": 1,
+     "logements": 14
+    },
+    {
+     "nom": "COSTE ARCHITECTURES PARIS",
+     "siren": "447507021",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "SCI JANA",
+     "siren": "508639325",
+     "permis": 1,
+     "logements": 7
+    }
+   ],
+   "communes": [
+    [
+     "Manosque",
+     86
+    ],
+    [
+     "Oraison",
+     47
+    ],
+    [
+     "Corbieres-En-Provence",
+     35
+    ],
+    [
+     "La Brillanne",
+     24
+    ],
+    [
+     "Valensole",
+     14
+    ],
+    [
+     "Sisteron",
+     12
+    ]
+   ]
+  },
+  "05": {
+   "permis": 42,
+   "logements": 194,
+   "surface": 11173,
+   "societes": 42,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "LES MAISONS CLAUDE ABELLI",
+     "siren": "317856367",
+     "permis": 1,
+     "logements": 28
+    },
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 1,
+     "logements": 26
+    },
+    {
+     "nom": "SCI LES CHALETS DU BOIS DE SUFFIN",
+     "siren": "488589102",
+     "permis": 1,
+     "logements": 23
+    },
+    {
+     "nom": "HARMO'NID",
+     "siren": "910870286",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "HIMEDYA",
+     "siren": "943742882",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "RA55",
+     "siren": "100496728",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "PORTE",
+     "siren": "852274166",
+     "permis": 1,
+     "logements": 5
+    }
+   ],
+   "communes": [
+    [
+     "Gap",
+     66
+    ],
+    [
+     "Briancon",
+     26
+    ],
+    [
+     "MontgenaãÂVre",
+     23
+    ],
+    [
+     "Ancelle",
+     14
+    ],
+    [
+     "Vallouise-Pelvoux",
+     10
+    ],
+    [
+     "Saint-Jean-Saint-Nicolas",
+     6
+    ]
+   ]
+  },
+  "06": {
+   "permis": 100,
+   "logements": 2401,
+   "surface": 108799,
+   "societes": 87,
+   "demandeurs": [
+    {
+     "nom": "NICE ARENA",
+     "siren": "989141593",
+     "permis": 1,
+     "logements": 668
+    },
+    {
+     "nom": "KAUFMAN ET BROAD COTE D'AZUR",
+     "siren": "341001709",
+     "permis": 3,
+     "logements": 260
+    },
+    {
+     "nom": "SAGEC MEDITERRANEE",
+     "siren": "340747146",
+     "permis": 5,
+     "logements": 212
+    },
+    {
+     "nom": "EIFFAGE AMENAGEMENT",
+     "siren": "732004411",
+     "permis": 1,
+     "logements": 147
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 134
+    },
+    {
+     "nom": "SCI MEDITERRANEE",
+     "siren": "442964391",
+     "permis": 2,
+     "logements": 122
+    },
+    {
+     "nom": "MARIGNAN COTE D'AZUR",
+     "siren": "887490233",
+     "permis": 3,
+     "logements": 109
+    },
+    {
+     "nom": "VINCI IMMOBILIER PROMOTION",
+     "siren": "339788309",
+     "permis": 1,
+     "logements": 80
+    }
+   ],
+   "communes": [
+    [
+     "Nice",
+     1060
+    ],
+    [
+     "Antibes",
+     478
+    ],
+    [
+     "Le Cannet",
+     166
+    ],
+    [
+     "Mouans-Sartoux",
+     134
+    ],
+    [
+     "Cannes",
+     95
+    ],
+    [
+     "Saint-Laurent-Du-Var",
+     69
+    ]
+   ]
+  },
+  "07": {
+   "permis": 55,
+   "logements": 210,
+   "surface": 12232,
+   "societes": 50,
+   "demandeurs": [
+    {
+     "nom": "SOCIETE COOPERATIVE DE PRODUCTION D'H.L.M. DU VIVARAIS",
+     "siren": "385720016",
+     "permis": 3,
+     "logements": 40
+    },
+    {
+     "nom": "SCI F.L.A.M.",
+     "siren": "410658157",
+     "permis": 1,
+     "logements": 40
+    },
+    {
+     "nom": "ASSOCIATION SAINTE MONIQUE",
+     "siren": "776233785",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "ARDECHE HABITAT",
+     "siren": "270700016",
+     "permis": 2,
+     "logements": 15
+    },
+    {
+     "nom": "ADIS SA D'HABITATIONS A LOYER MODERE",
+     "siren": "386220032",
+     "permis": 2,
+     "logements": 10
+    },
+    {
+     "nom": "SCI 4GNT",
+     "siren": "927807602",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "COMMUNE DE COLOMBIER-LE-VIEUX",
+     "siren": "210700696",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "DEPARTEMENT DE L ARDECHE",
+     "siren": "220700017",
+     "permis": 1,
+     "logements": 5
+    }
+   ],
+   "communes": [
+    [
+     "Guilherand-Granges",
+     40
+    ],
+    [
+     "Veyras",
+     34
+    ],
+    [
+     "Aubenas",
+     30
+    ],
+    [
+     "Le Pouzin",
+     14
+    ],
+    [
+     "Lemps - Les Garennes",
+     13
+    ],
+    [
+     "Colombier-Le-Vieux",
+     10
+    ]
+   ]
+  },
+  "08": {
+   "permis": 11,
+   "logements": 145,
+   "surface": 8352,
+   "societes": 10,
+   "demandeurs": [
+    {
+     "nom": "SA DES HABITATIONS A LOYER MODERE",
+     "siren": "785420407",
+     "permis": 2,
+     "logements": 82
+    },
+    {
+     "nom": "SCCV CHARLEVILLE BORDS DE MEUSE",
+     "siren": "102397668",
+     "permis": 1,
+     "logements": 48
+    },
+    {
+     "nom": "2TM CONSTRUCTIONS",
+     "siren": "907546329",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "SCI DES MARLIS",
+     "siren": "397950080",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "SCI LA MOTTE",
+     "siren": "440289023",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "SCI AL IMMEUBLES",
+     "siren": "928085844",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "KBCS",
+     "siren": "992939603",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "SCI B2B",
+     "siren": "942518366",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "Charleville-MaãÂZiaãÂRes",
+     126
+    ],
+    [
+     "Prix-LaãÂS-MaãÂZiaãÂRes",
+     4
+    ],
+    [
+     "Sedan",
+     4
+    ],
+    [
+     "La Francheville",
+     3
+    ],
+    [
+     "Rethel",
+     3
+    ],
+    [
+     "Renwez",
+     2
+    ]
+   ]
+  },
+  "09": {
+   "permis": 18,
+   "logements": 58,
+   "surface": 3634,
+   "societes": 18,
+   "demandeurs": [
+    {
+     "nom": "COMMUNAUTE DE COMMUNES COUSERANS-PYRENEES",
+     "siren": "200067940",
+     "permis": 1,
+     "logements": 11
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT",
+     "siren": "415359975",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "PROMOUVOIR CONSEIL",
+     "siren": "813622982",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "DONOSTIAREN ELAIA",
+     "siren": "993436765",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "BOSQUET CLAS",
+     "siren": "948428289",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "JALUTHELY",
+     "siren": "907698252",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "COMMUNE DE DURFORT",
+     "siren": "210901096",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "COMMUNE DE MAUVEZIN DE SAINTE CROIX",
+     "siren": "210901849",
+     "permis": 1,
+     "logements": 2
+    }
+   ],
+   "communes": [
+    [
+     "La Bastide-De-Serou",
+     11
+    ],
+    [
+     "Foix",
+     10
+    ],
+    [
+     "Pamiers",
+     10
+    ],
+    [
+     "Saverdun",
+     5
+    ],
+    [
+     "Ax-Les-Thermes",
+     3
+    ],
+    [
+     "Mirepoix",
+     3
+    ]
+   ]
+  },
+  "10": {
+   "permis": 24,
+   "logements": 154,
+   "surface": 9123,
+   "societes": 20,
+   "demandeurs": [
+    {
+     "nom": "LINKCITY NORD-EST",
+     "siren": "378686950",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "LES DEMEURES DU TERTRE",
+     "siren": "433591724",
+     "permis": 3,
+     "logements": 24
+    },
+    {
+     "nom": "IDEAL CARACTERE",
+     "siren": "841458185",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "OPH TROYES AUBE HABITAT",
+     "siren": "341498061",
+     "permis": 2,
+     "logements": 19
+    },
+    {
+     "nom": "VEOLIA EAU - COMPAGNIE GENERALE DES EAUX",
+     "siren": "572025526",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "NOUVEL EDIFICE",
+     "siren": "988851937",
+     "permis": 1,
+     "logements": 11
+    },
+    {
+     "nom": "SOC ANONYME D HLM MON LOGIS",
+     "siren": "562881292",
+     "permis": 2,
+     "logements": 7
+    },
+    {
+     "nom": "ALD IMMO",
+     "siren": "889182143",
+     "permis": 1,
+     "logements": 7
+    }
+   ],
+   "communes": [
+    [
+     "Troyes",
+     77
+    ],
+    [
+     "Sainte Savine",
+     30
+    ],
+    [
+     "La RiviaãÂRe De Corps",
+     24
+    ],
+    [
+     "Nogent-Sur-Seine",
+     7
+    ],
+    [
+     "Aix-Villemaur-Palis",
+     3
+    ],
+    [
+     "Barberey-Saint-Sulpice",
+     2
+    ]
+   ]
+  },
+  "11": {
+   "permis": 59,
+   "logements": 344,
+   "surface": 19663,
+   "societes": 48,
+   "demandeurs": [
+    {
+     "nom": "NEXITY IR PROGRAMMES ESPRIT VILLAGE SUD",
+     "siren": "880136684",
+     "permis": 2,
+     "logements": 79
+    },
+    {
+     "nom": "SMS PROMOTION",
+     "siren": "819785361",
+     "permis": 1,
+     "logements": 68
+    },
+    {
+     "nom": "URBANCOOP",
+     "siren": "482817145",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "XF IMMO",
+     "siren": "950814772",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "DOMITIA HABITAT OPH",
+     "siren": "498003128",
+     "permis": 2,
+     "logements": 25
+    },
+    {
+     "nom": "MARCOU HABITAT, SOCIETE ANONYME COOPERATIVE D'INTERET COLLECTIF D'HABITATIONS A LOYER MODERE, SOCIETE A CAPITAL VARIABLE",
+     "siren": "551850159",
+     "permis": 5,
+     "logements": 21
+    },
+    {
+     "nom": "SA CHATEAU VILLARLONG",
+     "siren": "444547756",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "FP CONSULTANT",
+     "siren": "813622982",
+     "permis": 1,
+     "logements": 7
+    }
+   ],
+   "communes": [
+    [
+     "Narbonne",
+     111
+    ],
+    [
+     "Villegailhenc",
+     47
+    ],
+    [
+     "Conques Sur Orbiel",
+     32
+    ],
+    [
+     "Laredorte",
+     30
+    ],
+    [
+     "Argeliers",
+     20
+    ],
+    [
+     "Villarzel Cabardes",
+     16
+    ]
+   ]
+  },
+  "12": {
+   "permis": 48,
+   "logements": 395,
+   "surface": 17727,
+   "societes": 38,
+   "demandeurs": [
+    {
+     "nom": "HISTOIRE & PATRIMOINE PROMOTION",
+     "siren": "792751992",
+     "permis": 1,
+     "logements": 122
+    },
+    {
+     "nom": "JFR",
+     "siren": "523555860",
+     "permis": 4,
+     "logements": 99
+    },
+    {
+     "nom": "L'EAU VIVE",
+     "siren": "101794725",
+     "permis": 1,
+     "logements": 33
+    },
+    {
+     "nom": "INTERREGIONALE POLYGONE SOCIETE ANONYME D'HLM",
+     "siren": "405420159",
+     "permis": 4,
+     "logements": 27
+    },
+    {
+     "nom": "AJM IMMOBILIER",
+     "siren": "482339835",
+     "permis": 1,
+     "logements": 21
+    },
+    {
+     "nom": "FINEDIS",
+     "siren": "338548654",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "SUD MASSIF CENTRAL HABITAT ENTREPRISE",
+     "siren": "426580114",
+     "permis": 1,
+     "logements": 15
+    },
+    {
+     "nom": "ECLISSE PROMOTION",
+     "siren": "391584877",
+     "permis": 2,
+     "logements": 8
+    }
+   ],
+   "communes": [
+    [
+     "Rodez",
+     153
+    ],
+    [
+     "Onet Le Chateau",
+     73
+    ],
+    [
+     "Espalion",
+     68
+    ],
+    [
+     "Luc-La-Primaube",
+     24
+    ],
+    [
+     "Sebazac-Concoures",
+     21
+    ],
+    [
+     "Druelle Balsac",
+     8
+    ]
+   ]
+  },
+  "13": {
+   "permis": 187,
+   "logements": 2109,
+   "surface": 124888,
+   "societes": 160,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 167
+    },
+    {
+     "nom": "SCI MEDITERRANEE",
+     "siren": "442964391",
+     "permis": 2,
+     "logements": 133
+    },
+    {
+     "nom": "SOCIETE DE GESTION IMMOBILIERE DE LA VILLE DE MARSEILLE",
+     "siren": "054803770",
+     "permis": 2,
+     "logements": 131
+    },
+    {
+     "nom": "SAGEC MEDITERRANEE",
+     "siren": "340747146",
+     "permis": 2,
+     "logements": 126
+    },
+    {
+     "nom": "ERILIA",
+     "siren": "058811670",
+     "permis": 1,
+     "logements": 119
+    },
+    {
+     "nom": "CDC HABITAT SOCIAL SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "552046484",
+     "permis": 1,
+     "logements": 101
+    },
+    {
+     "nom": "SAM IMMOBILIER",
+     "siren": "514953850",
+     "permis": 2,
+     "logements": 85
+    },
+    {
+     "nom": "SCCV MARSEILLE GRANDE BASTIDE",
+     "siren": "938028792",
+     "permis": 1,
+     "logements": 80
+    }
+   ],
+   "communes": [
+    [
+     "Marseille",
+     964
+    ],
+    [
+     "Martigues",
+     117
+    ],
+    [
+     "Salon-De-Provence",
+     111
+    ],
+    [
+     "Arles",
+     105
+    ],
+    [
+     "Pelissanne",
+     83
+    ],
+    [
+     "Meyreuil",
+     69
+    ]
+   ]
+  },
+  "14": {
+   "permis": 121,
+   "logements": 1163,
+   "surface": 66796,
+   "societes": 98,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 117
+    },
+    {
+     "nom": "KAUFMAN & BROAD REGION NORMANDIE",
+     "siren": "315229575",
+     "permis": 2,
+     "logements": 109
+    },
+    {
+     "nom": "SCCV FSO A4-A8",
+     "siren": "937927986",
+     "permis": 2,
+     "logements": 87
+    },
+    {
+     "nom": "SITES ET HABITAT",
+     "siren": "418885927",
+     "permis": 1,
+     "logements": 85
+    },
+    {
+     "nom": "FONCIM PROMOTION",
+     "siren": "813003555",
+     "permis": 2,
+     "logements": 66
+    },
+    {
+     "nom": "INOLYA",
+     "siren": "780705703",
+     "permis": 2,
+     "logements": 63
+    },
+    {
+     "nom": "CREADIMM DEVELOPPEMENT 5",
+     "siren": "829824358",
+     "permis": 1,
+     "logements": 59
+    },
+    {
+     "nom": "FRENOUVILLE BOSQUET",
+     "siren": "102647831",
+     "permis": 1,
+     "logements": 58
+    }
+   ],
+   "communes": [
+    [
+     "Caen",
+     137
+    ],
+    [
+     "Saint Vigor Le Grand",
+     116
+    ],
+    [
+     "Herouville Saint Clair",
+     90
+    ],
+    [
+     "Fleury-Sur-Orne",
+     88
+    ],
+    [
+     "Lisieux",
+     87
+    ],
+    [
+     "Courseulles Sur Mer",
+     80
+    ]
+   ]
+  },
+  "15": {
+   "permis": 24,
+   "logements": 70,
+   "surface": 5066,
+   "societes": 18,
+   "demandeurs": [
+    {
+     "nom": "MAISONS PARTOUT",
+     "siren": "348512310",
+     "permis": 4,
+     "logements": 22
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L HABITAT CANTAL",
+     "siren": "271500019",
+     "permis": 2,
+     "logements": 13
+    },
+    {
+     "nom": "LEGI",
+     "siren": "102827748",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "COMMUNE DE CAYROLS",
+     "siren": "211500301",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "ENTREPRISE GENERALE RAYMOND RAYNAL",
+     "siren": "319558102",
+     "permis": 2,
+     "logements": 4
+    },
+    {
+     "nom": "INTERREGIONALE POLYGONE SOCIETE ANONYME D'HLM",
+     "siren": "405420159",
+     "permis": 2,
+     "logements": 3
+    },
+    {
+     "nom": "FONCIERE SOLIDAIRE MONSENIOR",
+     "siren": "920394798",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "PAS IMMO",
+     "siren": "908070907",
+     "permis": 1,
+     "logements": 2
+    }
+   ],
+   "communes": [
+    [
+     "Aurillac",
+     10
+    ],
+    [
+     "Jussac",
+     10
+    ],
+    [
+     "Naucelles",
+     9
+    ],
+    [
+     "Le Rouget-Pers",
+     8
+    ],
+    [
+     "Cayrols",
+     6
+    ],
+    [
+     "Arpajon-Sur-CaãÂRe",
+     5
+    ]
+   ]
+  },
+  "16": {
+   "permis": 60,
+   "logements": 476,
+   "surface": 27242,
+   "societes": 50,
+   "demandeurs": [
+    {
+     "nom": "AMETIS",
+     "siren": "442131322",
+     "permis": 2,
+     "logements": 65
+    },
+    {
+     "nom": "CHAMPNIERS AGRIS",
+     "siren": "104192539",
+     "permis": 1,
+     "logements": 58
+    },
+    {
+     "nom": "ALTIUS",
+     "siren": "993821578",
+     "permis": 1,
+     "logements": 43
+    },
+    {
+     "nom": "LP PROMOTION 1084",
+     "siren": "994870020",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "KALILOG",
+     "siren": "891135428",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "L'ISLE D'ESPAGNAC MONTBRON",
+     "siren": "993941293",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "REHABILIS",
+     "siren": "937608628",
+     "permis": 1,
+     "logements": 27
+    },
+    {
+     "nom": "CDC HABITAT SOCIAL SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "552046484",
+     "permis": 1,
+     "logements": 24
+    }
+   ],
+   "communes": [
+    [
+     "AngoulaãÂMe",
+     60
+    ],
+    [
+     "Champniers",
+     59
+    ],
+    [
+     "Gond-Pontouvre",
+     58
+    ],
+    [
+     "Cognac",
+     55
+    ],
+    [
+     "Jarnac",
+     43
+    ],
+    [
+     "FlaãÂAc",
+     38
+    ]
+   ]
+  },
+  "17": {
+   "permis": 171,
+   "logements": 980,
+   "surface": 56848,
+   "societes": 152,
+   "demandeurs": [
+    {
+     "nom": "SNC LNC CENTAURE",
+     "siren": "893232462",
+     "permis": 1,
+     "logements": 94
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 82
+    },
+    {
+     "nom": "DB IMMO GRAND OUEST",
+     "siren": "992818716",
+     "permis": 1,
+     "logements": 76
+    },
+    {
+     "nom": "ECOLE D'OSTEOPATHIE SPECIALISEE ANIMAL",
+     "siren": "914389846",
+     "permis": 1,
+     "logements": 62
+    },
+    {
+     "nom": "PROMOTION PICHET",
+     "siren": "415235514",
+     "permis": 1,
+     "logements": 58
+    },
+    {
+     "nom": "LAMOTTE AMENAGEUR LOTISSEUR",
+     "siren": "519069710",
+     "permis": 5,
+     "logements": 56
+    },
+    {
+     "nom": "SCCV LE CLOS DU MOULIN",
+     "siren": "914988506",
+     "permis": 1,
+     "logements": 43
+    },
+    {
+     "nom": "EDMP- PAYS DE LOIRE",
+     "siren": "879768760",
+     "permis": 1,
+     "logements": 40
+    }
+   ],
+   "communes": [
+    [
+     "Saint-Palais-Sur-Mer",
+     184
+    ],
+    [
+     "La Rochelle",
+     153
+    ],
+    [
+     "Saint-Georges-De-Didonne",
+     67
+    ],
+    [
+     "Barzan",
+     62
+    ],
+    [
+     "La Jarne",
+     61
+    ],
+    [
+     "Arvert",
+     49
+    ]
+   ]
+  },
+  "18": {
+   "permis": 41,
+   "logements": 226,
+   "surface": 12329,
+   "societes": 34,
+   "demandeurs": [
+    {
+     "nom": "SA D'H.L.M. FRANCE LOIRE",
+     "siren": "673720744",
+     "permis": 5,
+     "logements": 46
+    },
+    {
+     "nom": "D4 PROMOTION",
+     "siren": "439101171",
+     "permis": 1,
+     "logements": 46
+    },
+    {
+     "nom": "AMORI CONSEIL",
+     "siren": "790329460",
+     "permis": 1,
+     "logements": 38
+    },
+    {
+     "nom": "LP PROMOTION 1124",
+     "siren": "103826624",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "OFFICE PUBLIC HABITAT DU CHER",
+     "siren": "271800013",
+     "permis": 2,
+     "logements": 19
+    },
+    {
+     "nom": "CHAMWY",
+     "siren": "953385242",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "CENTRE HOSPITALIER GEORGE SAND",
+     "siren": "261803654",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "SCI LES BEAUX FRERES",
+     "siren": "897661799",
+     "permis": 1,
+     "logements": 4
+    }
+   ],
+   "communes": [
+    [
+     "Bourges",
+     106
+    ],
+    [
+     "La Chapelle Saint Ursin",
+     39
+    ],
+    [
+     "Rians",
+     33
+    ],
+    [
+     "Genouilly",
+     13
+    ],
+    [
+     "Vierzon",
+     11
+    ],
+    [
+     "Henrichemont",
+     10
+    ]
+   ]
+  },
+  "19": {
+   "permis": 26,
+   "logements": 149,
+   "surface": 7659,
+   "societes": 25,
+   "demandeurs": [
+    {
+     "nom": "NEXITY IR PROGRAMMES ESPRIT VILLAGE AQUITAINE",
+     "siren": "834116261",
+     "permis": 1,
+     "logements": 31
+    },
+    {
+     "nom": "S.C.C.V MALEMORT - LA POMMERAIE",
+     "siren": "103079646",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "NOALIS",
+     "siren": "561820481",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "INTERREGIONALE POLYGONE SOCIETE ANONYME D'HLM",
+     "siren": "405420159",
+     "permis": 2,
+     "logements": 14
+    },
+    {
+     "nom": "LA VIE LA",
+     "siren": "994945475",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "SOCIETE COOPERATIVE D'INTERET COLLECTIF D'H L M  DE LA CORREZE",
+     "siren": "309598159",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "COMMUNAUTE D'AGGLOMERATION DU BASSIN DE BRIVE",
+     "siren": "200043172",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "SCI DE COUDERT",
+     "siren": "795259043",
+     "permis": 1,
+     "logements": 5
+    }
+   ],
+   "communes": [
+    [
+     "Brive-La-Gaillarde",
+     49
+    ],
+    [
+     "Malemort",
+     30
+    ],
+    [
+     "Tulle",
+     20
+    ],
+    [
+     "Larche",
+     14
+    ],
+    [
+     "Argentat",
+     12
+    ],
+    [
+     "Donzenac",
+     7
+    ]
+   ]
+  },
+  "21": {
+   "permis": 51,
+   "logements": 567,
+   "surface": 26324,
+   "societes": 44,
+   "demandeurs": [
+    {
+     "nom": "LINKCITY NORD-EST",
+     "siren": "378686950",
+     "permis": 1,
+     "logements": 226
+    },
+    {
+     "nom": "KAUFMAN & BROAD BOURGOGNE FRANCHE COMTE",
+     "siren": "828064667",
+     "permis": 1,
+     "logements": 65
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES RHONE BOURGOGNE AUVERGNE",
+     "siren": "824350813",
+     "permis": 1,
+     "logements": 48
+    },
+    {
+     "nom": "CLEMENT 18",
+     "siren": "978691061",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "HEPA",
+     "siren": "992625327",
+     "permis": 1,
+     "logements": 42
+    },
+    {
+     "nom": "POILLOT",
+     "siren": "502377435",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "SARIMMO",
+     "siren": "851918961",
+     "permis": 2,
+     "logements": 10
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L HABITAT DE LA COTE D OR",
+     "siren": "272100017",
+     "permis": 1,
+     "logements": 9
+    }
+   ],
+   "communes": [
+    [
+     "Dijon",
+     292
+    ],
+    [
+     "Longvic",
+     65
+    ],
+    [
+     "Chenove",
+     48
+    ],
+    [
+     "Saint-Apollinaire",
+     46
+    ],
+    [
+     "Chevigny-Saint-Sauveur",
+     30
+    ],
+    [
+     "Til-Chatel",
+     11
+    ]
+   ]
+  },
+  "22": {
+   "permis": 132,
+   "logements": 866,
+   "surface": 51724,
+   "societes": 105,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 3,
+     "logements": 170
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT TERRES D'ARMOR HABITAT",
+     "siren": "272200015",
+     "permis": 10,
+     "logements": 128
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES BRETAGNE",
+     "siren": "824381354",
+     "permis": 1,
+     "logements": 73
+    },
+    {
+     "nom": "MARIGNAN BRETAGNE",
+     "siren": "887489938",
+     "permis": 1,
+     "logements": 62
+    },
+    {
+     "nom": "TREBEURDEN",
+     "siren": "995028008",
+     "permis": 1,
+     "logements": 57
+    },
+    {
+     "nom": "COOPALIS SA COOPERATIVE DE PRODUCTION D' H.L.M. A CAPITAL VARIABLE",
+     "siren": "496880337",
+     "permis": 9,
+     "logements": 39
+    },
+    {
+     "nom": "PRIMAXES",
+     "siren": "933586190",
+     "permis": 2,
+     "logements": 28
+    },
+    {
+     "nom": "SOC HABITATION LOYER MODERE LA RANCE",
+     "siren": "896580131",
+     "permis": 3,
+     "logements": 21
+    }
+   ],
+   "communes": [
+    [
+     "Plerin",
+     127
+    ],
+    [
+     "Lannion",
+     109
+    ],
+    [
+     "PlaãÂNeuf-Val-AndraãÂ",
+     63
+    ],
+    [
+     "Trebeurden",
+     61
+    ],
+    [
+     "PlaãÂRin",
+     41
+    ]
+   ]
+  },
+  "23": {
+   "permis": 6,
+   "logements": 17,
+   "surface": 864,
+   "societes": 6,
+   "demandeurs": [
+    {
+     "nom": "JUMASAWY",
+     "siren": "481734085",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "COMMUNE DE SAINT FIEL",
+     "siren": "212319503",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "COMMUNE DE FLEURAT",
+     "siren": "212308209",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI DE LA BORNE",
+     "siren": "500035472",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "EDF SOLUTIONS SOLAIRES",
+     "siren": "433160900",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "COMMUNE DE SAINT SULPICE LE GUERETOIS",
+     "siren": "212324503",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "Aubusson",
+     10
+    ],
+    [
+     "Saint Fiel",
+     3
+    ],
+    [
+     "Fleurat",
+     1
+    ],
+    [
+     "Gueret",
+     1
+    ],
+    [
+     "Mourioux-Vieilleville",
+     1
+    ],
+    [
+     "Saint Sulpice Le Gueretois",
+     1
+    ]
+   ]
+  },
+  "24": {
+   "permis": 70,
+   "logements": 471,
+   "surface": 20802,
+   "societes": 63,
+   "demandeurs": [
+    {
+     "nom": "LINKCITY CENTRE SUD-OUEST",
+     "siren": "378117659",
+     "permis": 1,
+     "logements": 53
+    },
+    {
+     "nom": "DOMOFRANCE",
+     "siren": "458204963",
+     "permis": 1,
+     "logements": 44
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES ESPRIT VILLAGE SUD",
+     "siren": "880136684",
+     "permis": 1,
+     "logements": 44
+    },
+    {
+     "nom": "TERRARENA",
+     "siren": "993334341",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "LOFT WOOD",
+     "siren": "790214563",
+     "permis": 1,
+     "logements": 36
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES ESPRIT VILLAGE AQUITAINE",
+     "siren": "834116261",
+     "permis": 2,
+     "logements": 32
+    },
+    {
+     "nom": "SCI MOUSSIDIERE",
+     "siren": "378220339",
+     "permis": 1,
+     "logements": 18
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT PERIGORD HABITAT",
+     "siren": "272400011",
+     "permis": 3,
+     "logements": 16
+    }
+   ],
+   "communes": [
+    [
+     "Perigueux",
+     98
+    ],
+    [
+     "Sarlat-La-Caneda",
+     73
+    ],
+    [
+     "Boulazac-Isle-Manoire",
+     46
+    ],
+    [
+     "Bergerac",
+     39
+    ],
+    [
+     "Razac-Sur-L'Isle",
+     36
+    ],
+    [
+     "Creysse",
+     34
+    ]
+   ]
+  },
+  "25": {
+   "permis": 87,
+   "logements": 701,
+   "surface": 38473,
+   "societes": 79,
+   "demandeurs": [
+    {
+     "nom": "VINCI IMMOBILIER RHONE ALPES AUVERGNE",
+     "siren": "830853628",
+     "permis": 1,
+     "logements": 216
+    },
+    {
+     "nom": "VIVIALYS HABITAT INTERMEDIAIRE",
+     "siren": "825176233",
+     "permis": 5,
+     "logements": 56
+    },
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 1,
+     "logements": 36
+    },
+    {
+     "nom": "ALTIVRINE",
+     "siren": "994402246",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "SCCV DOUBS LYCEE",
+     "siren": "833612310",
+     "permis": 1,
+     "logements": 24
+    },
+    {
+     "nom": "VALDAHON CONSTRUCTIONS",
+     "siren": "479248973",
+     "permis": 1,
+     "logements": 23
+    },
+    {
+     "nom": "HOLDING JSF",
+     "siren": "894451046",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "FSP HORIZON",
+     "siren": "825336290",
+     "permis": 1,
+     "logements": 19
+    }
+   ],
+   "communes": [
+    [
+     "Besancon",
+     304
+    ],
+    [
+     "Les Auxons",
+     28
+    ],
+    [
+     "Morteau",
+     28
+    ],
+    [
+     "Pontarlier",
+     28
+    ],
+    [
+     "Avanne-Aveney",
+     25
+    ],
+    [
+     "Vuillecin",
+     25
+    ]
+   ]
+  },
+  "26": {
+   "permis": 89,
+   "logements": 747,
+   "surface": 49569,
+   "societes": 73,
+   "demandeurs": [
+    {
+     "nom": "L'IMMOBILIERE VALRIM",
+     "siren": "394086706",
+     "permis": 4,
+     "logements": 161
+    },
+    {
+     "nom": "DROME AMENAGEMENT HABITAT",
+     "siren": "492977566",
+     "permis": 3,
+     "logements": 69
+    },
+    {
+     "nom": "SOCIETE POUR LE DEVELOPPEMENT DE L'HABITAT - SDH CONSTRUCTEUR SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "436880520",
+     "permis": 5,
+     "logements": 57
+    },
+    {
+     "nom": "EUROPEAN HOMES 419",
+     "siren": "995078680",
+     "permis": 3,
+     "logements": 52
+    },
+    {
+     "nom": "B.P",
+     "siren": "523705788",
+     "permis": 1,
+     "logements": 48
+    },
+    {
+     "nom": "AX'HOME",
+     "siren": "844905992",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "EDENWOOD",
+     "siren": "949523773",
+     "permis": 1,
+     "logements": 34
+    },
+    {
+     "nom": "HABITAT DAUPHINOIS",
+     "siren": "435881222",
+     "permis": 2,
+     "logements": 33
+    }
+   ],
+   "communes": [
+    [
+     "Valence",
+     119
+    ],
+    [
+     "MontaãÂLimar",
+     111
+    ],
+    [
+     "Bourg De Peage",
+     104
+    ],
+    [
+     "Saint Rambert D Albon",
+     52
+    ],
+    [
+     "Saint-Donat-Sur-L\"\"Herbasse",
+     48
+    ],
+    [
+     "Saint-Paul-Trois-ChaãÂTeaux",
+     43
+    ]
+   ]
+  },
+  "27": {
+   "permis": 62,
+   "logements": 446,
+   "surface": 27121,
+   "societes": 53,
+   "demandeurs": [
+    {
+     "nom": "3F NORMANVIE",
+     "siren": "552141541",
+     "permis": 1,
+     "logements": 145
+    },
+    {
+     "nom": "SOC IMMOB LOGEMENT DE L'EURE SA HLM",
+     "siren": "643650393",
+     "permis": 2,
+     "logements": 72
+    },
+    {
+     "nom": "GROUPE FL",
+     "siren": "947493029",
+     "permis": 1,
+     "logements": 53
+    },
+    {
+     "nom": "PRIMAXES",
+     "siren": "933586190",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "BEAUREGARD",
+     "siren": "889219952",
+     "permis": 1,
+     "logements": 26
+    },
+    {
+     "nom": "MON LOGEMENT 27",
+     "siren": "301898037",
+     "permis": 2,
+     "logements": 13
+    },
+    {
+     "nom": "AMEX",
+     "siren": "422966465",
+     "permis": 2,
+     "logements": 12
+    },
+    {
+     "nom": "2H INVEST",
+     "siren": "901062810",
+     "permis": 1,
+     "logements": 12
+    }
+   ],
+   "communes": [
+    [
+     "Val-De-Reuil",
+     146
+    ],
+    [
+     "Evreux",
+     67
+    ],
+    [
+     "Saint-Andre-De-L Eure",
+     53
+    ],
+    [
+     "Conches En Ouche",
+     30
+    ],
+    [
+     "Bernay",
+     26
+    ]
+   ]
+  },
+  "28": {
+   "permis": 45,
+   "logements": 351,
+   "surface": 21423,
+   "societes": 28,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 74
+    },
+    {
+     "nom": "AIRIS",
+     "siren": "828351619",
+     "permis": 1,
+     "logements": 55
+    },
+    {
+     "nom": "KALAN PROMOTION",
+     "siren": "848619441",
+     "permis": 4,
+     "logements": 48
+    },
+    {
+     "nom": "OPH HABITAT DROUAIS",
+     "siren": "393448881",
+     "permis": 1,
+     "logements": 41
+    },
+    {
+     "nom": "SCI DREUX CELESTE",
+     "siren": "815340633",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "SOLOGNE ET LOIRE HABITAT",
+     "siren": "390446862",
+     "permis": 14,
+     "logements": 20
+    },
+    {
+     "nom": "SCI BEAUVOIR",
+     "siren": "940457377",
+     "permis": 1,
+     "logements": 17
+    },
+    {
+     "nom": "GROUPE COUTANT FINANCES",
+     "siren": "447575705",
+     "permis": 1,
+     "logements": 11
+    }
+   ],
+   "communes": [
+    [
+     "Dreux",
+     160
+    ],
+    [
+     "Chartres",
+     67
+    ],
+    [
+     "Vald'Yerre",
+     21
+    ],
+    [
+     "Le Coudray",
+     19
+    ],
+    [
+     "Luisant",
+     19
+    ],
+    [
+     "Senonches",
+     13
+    ]
+   ]
+  },
+  "29": {
+   "permis": 173,
+   "logements": 1306,
+   "surface": 77683,
+   "societes": 140,
+   "demandeurs": [
+    {
+     "nom": "BREST METROPOLE HABITAT",
+     "siren": "350090619",
+     "permis": 6,
+     "logements": 253
+    },
+    {
+     "nom": "SA D'HLM D'ARMORIQUE",
+     "siren": "635721400",
+     "permis": 5,
+     "logements": 91
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES BRETAGNE",
+     "siren": "824381354",
+     "permis": 2,
+     "logements": 82
+    },
+    {
+     "nom": "LES VILLAGES D'OR",
+     "siren": "413123878",
+     "permis": 5,
+     "logements": 66
+    },
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 2,
+     "logements": 66
+    },
+    {
+     "nom": "KAUFMAN & BROAD BRETAGNE",
+     "siren": "377959168",
+     "permis": 1,
+     "logements": 52
+    },
+    {
+     "nom": "BRETAGNE OUEST ACCESSION",
+     "siren": "519013171",
+     "permis": 5,
+     "logements": 50
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT OPAC DE QUIMPER CORNOUAILLE",
+     "siren": "389244492",
+     "permis": 6,
+     "logements": 44
+    }
+   ],
+   "communes": [
+    [
+     "Brest",
+     274
+    ],
+    [
+     "Concarneau",
+     139
+    ],
+    [
+     "Guipavas",
+     99
+    ],
+    [
+     "Quimper",
+     95
+    ],
+    [
+     "Lesneven",
+     59
+    ],
+    [
+     "Douarnenez",
+     47
+    ]
+   ]
+  },
+  "2A": {
+   "permis": 43,
+   "logements": 193,
+   "surface": 13274,
+   "societes": 38,
+   "demandeurs": [
+    {
+     "nom": "SCI DOMAINE DE L'OLYMPE",
+     "siren": "502922222",
+     "permis": 1,
+     "logements": 41
+    },
+    {
+     "nom": "SEYIANA",
+     "siren": "935249730",
+     "permis": 1,
+     "logements": 23
+    },
+    {
+     "nom": "NOTTI",
+     "siren": "805203486",
+     "permis": 1,
+     "logements": 23
+    },
+    {
+     "nom": "F.R.H.",
+     "siren": "890493737",
+     "permis": 2,
+     "logements": 16
+    },
+    {
+     "nom": "SAGONE RESORT",
+     "siren": "325940856",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "IMMOBILIERE STE CATHERINE",
+     "siren": "528073414",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "SCI NAP 9",
+     "siren": "948597141",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "PISOLA",
+     "siren": "993277896",
+     "permis": 1,
+     "logements": 8
+    }
+   ],
+   "communes": [
+    [
+     "Ajaccio",
+     67
+    ],
+    [
+     "Grosseto Prugna",
+     41
+    ],
+    [
+     "Porto Vecchio",
+     20
+    ],
+    [
+     "CargaãÂSe",
+     15
+    ],
+    [
+     "Vico",
+     13
+    ],
+    [
+     "Bonifacio",
+     10
+    ]
+   ]
+  },
+  "2B": {
+   "permis": 36,
+   "logements": 250,
+   "surface": 17993,
+   "societes": 34,
+   "demandeurs": [
+    {
+     "nom": "ERILIA",
+     "siren": "058811670",
+     "permis": 1,
+     "logements": 60
+    },
+    {
+     "nom": "S3C PROMOTION",
+     "siren": "894234046",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "CBPAR1",
+     "siren": "821178282",
+     "permis": 1,
+     "logements": 19
+    },
+    {
+     "nom": "SAINT ANTOINE IMMOBILIER",
+     "siren": "383579653",
+     "permis": 1,
+     "logements": 18
+    },
+    {
+     "nom": "LUMA",
+     "siren": "912639234",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "ALANTO",
+     "siren": "988458204",
+     "permis": 1,
+     "logements": 14
+    },
+    {
+     "nom": "A.C.N",
+     "siren": "831212048",
+     "permis": 1,
+     "logements": 14
+    },
+    {
+     "nom": "SCCV ORSU",
+     "siren": "819356502",
+     "permis": 1,
+     "logements": 10
+    }
+   ],
+   "communes": [
+    [
+     "Corte",
+     60
+    ],
+    [
+     "Vescovato",
+     54
+    ],
+    [
+     "L'Ile-Rousse",
+     21
+    ],
+    [
+     "Belgodere",
+     18
+    ],
+    [
+     "San Nicolao",
+     18
+    ],
+    [
+     "Borgo",
+     15
+    ]
+   ]
+  },
+  "30": {
+   "permis": 100,
+   "logements": 422,
+   "surface": 28886,
+   "societes": 91,
+   "demandeurs": [
+    {
+     "nom": "COGEDIM PROMOTION",
+     "siren": "810928135",
+     "permis": 1,
+     "logements": 43
+    },
+    {
+     "nom": "SN",
+     "siren": "994113470",
+     "permis": 1,
+     "logements": 42
+    },
+    {
+     "nom": "PROMOLOGIS-SA D HABITATION LOYER MODERE",
+     "siren": "690802053",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "BAMA",
+     "siren": "790288146",
+     "permis": 3,
+     "logements": 28
+    },
+    {
+     "nom": "GRAND DELTA HABITAT",
+     "siren": "662620079",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "M&A HABITAT",
+     "siren": "100765577",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "PREMALIS",
+     "siren": "530992866",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "TERRA LOTI",
+     "siren": "431930080",
+     "permis": 1,
+     "logements": 13
+    }
+   ],
+   "communes": [
+    [
+     "NaãÂMes",
+     110
+    ],
+    [
+     "Saint-Nazaire",
+     42
+    ],
+    [
+     "Garons",
+     25
+    ],
+    [
+     "Poulx",
+     25
+    ],
+    [
+     "Uchaud",
+     20
+    ],
+    [
+     "Moussac",
+     15
+    ]
+   ]
+  },
+  "31": {
+   "permis": 153,
+   "logements": 3098,
+   "surface": 170849,
+   "societes": 129,
+   "demandeurs": [
+    {
+     "nom": "GA PROMOTION",
+     "siren": "451738868",
+     "permis": 1,
+     "logements": 496
+    },
+    {
+     "nom": "GREEN CITY IMMOBILIER",
+     "siren": "531272920",
+     "permis": 5,
+     "logements": 277
+    },
+    {
+     "nom": "SOCIETE ANONYME D'HABITATIONS A LOYER MODERE ALTEAL",
+     "siren": "630802262",
+     "permis": 3,
+     "logements": 269
+    },
+    {
+     "nom": "SPORTING PROMOTION",
+     "siren": "834024333",
+     "permis": 4,
+     "logements": 190
+    },
+    {
+     "nom": "SCCV SERGE MAS IMMO",
+     "siren": "890142292",
+     "permis": 1,
+     "logements": 167
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 131
+    },
+    {
+     "nom": "SAINT-AGNE IMMOBILIER",
+     "siren": "439112012",
+     "permis": 1,
+     "logements": 127
+    },
+    {
+     "nom": "PROMOLOGIS-SA D HABITATION LOYER MODERE",
+     "siren": "690802053",
+     "permis": 1,
+     "logements": 109
+    }
+   ],
+   "communes": [
+    [
+     "Toulouse",
+     1802
+    ],
+    [
+     "Blagnac",
+     209
+    ],
+    [
+     "Colomiers",
+     202
+    ],
+    [
+     "St Orens De Gameville",
+     168
+    ],
+    [
+     "Balma",
+     80
+    ],
+    [
+     "Tournefeuille",
+     60
+    ]
+   ]
+  },
+  "32": {
+   "permis": 27,
+   "logements": 229,
+   "surface": 14221,
+   "societes": 17,
+   "demandeurs": [
+    {
+     "nom": "RESIDENCE LA COLLINE DE LAS PEYRERES",
+     "siren": "832063432",
+     "permis": 1,
+     "logements": 65
+    },
+    {
+     "nom": "SA GASCONNE D'H L M",
+     "siren": "396920084",
+     "permis": 6,
+     "logements": 60
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L HABITAT DU GERS",
+     "siren": "273200014",
+     "permis": 5,
+     "logements": 53
+    },
+    {
+     "nom": "COMMUNE DE LAGRAULET DU GERS",
+     "siren": "213201809",
+     "permis": 2,
+     "logements": 11
+    },
+    {
+     "nom": "CDP",
+     "siren": "107125643",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "PROMIDI",
+     "siren": "832949648",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "SK RENO 32",
+     "siren": "893860528",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "D'ASPE IMMOBILIER",
+     "siren": "995218179",
+     "permis": 1,
+     "logements": 4
+    }
+   ],
+   "communes": [
+    [
+     "Simorre",
+     65
+    ],
+    [
+     "Auch",
+     29
+    ],
+    [
+     "Fleurance",
+     29
+    ],
+    [
+     "Lombez",
+     27
+    ],
+    [
+     "Montesquiou",
+     16
+    ],
+    [
+     "Seissan",
+     13
+    ]
+   ]
+  },
+  "33": {
+   "permis": 188,
+   "logements": 2500,
+   "surface": 145042,
+   "societes": 167,
+   "demandeurs": [
+    {
+     "nom": "CEETRUS PROMOTION FRANCE",
+     "siren": "879602621",
+     "permis": 1,
+     "logements": 294
+    },
+    {
+     "nom": "LORMONT QUAI DUPEYRON",
+     "siren": "879096956",
+     "permis": 1,
+     "logements": 210
+    },
+    {
+     "nom": "GIRONDE HABITAT OFFICE PUBLIC DE L'HABITAT (OPH)",
+     "siren": "404877086",
+     "permis": 3,
+     "logements": 164
+    },
+    {
+     "nom": "BELIN PROMOTION",
+     "siren": "321078354",
+     "permis": 2,
+     "logements": 140
+    },
+    {
+     "nom": "VILOGIA SOCIETE ANONYME D'HLM",
+     "siren": "475680815",
+     "permis": 2,
+     "logements": 132
+    },
+    {
+     "nom": "LP PROMOTION  890",
+     "siren": "985383348",
+     "permis": 1,
+     "logements": 111
+    },
+    {
+     "nom": "BLANQUEFORT LA FORTERESSE",
+     "siren": "835008343",
+     "permis": 1,
+     "logements": 97
+    },
+    {
+     "nom": "LP PROMOTION",
+     "siren": "433137890",
+     "permis": 1,
+     "logements": 78
+    }
+   ],
+   "communes": [
+    [
+     "Bordeaux",
+     371
+    ],
+    [
+     "Merignac",
+     337
+    ],
+    [
+     "Lormont",
+     270
+    ],
+    [
+     "Blanquefort",
+     229
+    ],
+    [
+     "Villenave D Ornon",
+     150
+    ],
+    [
+     "Salles",
+     89
+    ]
+   ]
+  },
+  "34": {
+   "permis": 190,
+   "logements": 2348,
+   "surface": 135719,
+   "societes": 157,
+   "demandeurs": [
+    {
+     "nom": "CORIM ASSOCIES",
+     "siren": "808264410",
+     "permis": 2,
+     "logements": 194
+    },
+    {
+     "nom": "CHARLES DE FOUCAULD",
+     "siren": "882156680",
+     "permis": 1,
+     "logements": 192
+    },
+    {
+     "nom": "SPAIA",
+     "siren": "833858038",
+     "permis": 1,
+     "logements": 139
+    },
+    {
+     "nom": "ICADE PROMOTION",
+     "siren": "784606576",
+     "permis": 1,
+     "logements": 126
+    },
+    {
+     "nom": "AJ PROMOTION IMMOBILIERE",
+     "siren": "829881218",
+     "permis": 1,
+     "logements": 120
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 3,
+     "logements": 110
+    },
+    {
+     "nom": "IN MEDIO OCCITANIE",
+     "siren": "939954947",
+     "permis": 1,
+     "logements": 110
+    },
+    {
+     "nom": "AEKO",
+     "siren": "487694861",
+     "permis": 1,
+     "logements": 100
+    }
+   ],
+   "communes": [
+    [
+     "Montpellier",
+     625
+    ],
+    [
+     "Lattes",
+     265
+    ],
+    [
+     "Vias",
+     184
+    ],
+    [
+     "Beziers",
+     159
+    ],
+    [
+     "Baillargues",
+     124
+    ],
+    [
+     "Clapiers",
+     100
+    ]
+   ]
+  },
+  "35": {
+   "permis": 198,
+   "logements": 4379,
+   "surface": 211227,
+   "societes": 160,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 3,
+     "logements": 451
+    },
+    {
+     "nom": "LEGENDRE IMMOBILIER",
+     "siren": "421061680",
+     "permis": 1,
+     "logements": 378
+    },
+    {
+     "nom": "CLEUNAY",
+     "siren": "953562808",
+     "permis": 1,
+     "logements": 357
+    },
+    {
+     "nom": "GAITE SUD",
+     "siren": "992077586",
+     "permis": 2,
+     "logements": 346
+    },
+    {
+     "nom": "OMNIUM CONSTRUCTIONS DEVELOP LOCATIONS",
+     "siren": "739202166",
+     "permis": 3,
+     "logements": 286
+    },
+    {
+     "nom": "ESPACIL HABITAT SA D'HABITATIONS A LOYER MODERE",
+     "siren": "302494398",
+     "permis": 6,
+     "logements": 274
+    },
+    {
+     "nom": "OPH RENNES METROPOLE ARCHIPEL HABITAT",
+     "siren": "452200751",
+     "permis": 5,
+     "logements": 202
+    },
+    {
+     "nom": "NEOTOA",
+     "siren": "347498370",
+     "permis": 6,
+     "logements": 190
+    }
+   ],
+   "communes": [
+    [
+     "Rennes",
+     2153
+    ],
+    [
+     "Noyal-Sur-Vilaine",
+     378
+    ],
+    [
+     "Saint Jacques De La Lande",
+     355
+    ],
+    [
+     "Betton",
+     122
+    ],
+    [
+     "Saint-Malo",
+     111
+    ],
+    [
+     "Pont Pean",
+     100
+    ]
+   ]
+  },
+  "36": {
+   "permis": 10,
+   "logements": 14,
+   "surface": 1247,
+   "societes": 8,
+   "demandeurs": [
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DE L'INDRE",
+     "siren": "344397070",
+     "permis": 3,
+     "logements": 6
+    },
+    {
+     "nom": "SCI LES GENTIANES",
+     "siren": "788774131",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "SCI LES FIELOS",
+     "siren": "527977409",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "NOVERA DEVELOPPEMENT IMMOBILIER",
+     "siren": "107255085",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI CAROMAX",
+     "siren": "479606311",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "COMMUNAUTE DE COMMUNES DE CHAMPAGNE BERRICHONNE",
+     "siren": "243600368",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "JISAUBELO TRUMEAU",
+     "siren": "911741742",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI AVELT",
+     "siren": "992314492",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "ChaãÂTeauroux",
+     5
+    ],
+    [
+     "Issoudun",
+     2
+    ],
+    [
+     "Le PoinaãÂOnnet",
+     2
+    ],
+    [
+     "Argenton-Sur-Creuse",
+     1
+    ],
+    [
+     "Deols",
+     1
+    ],
+    [
+     "Le Poinconnet",
+     1
+    ]
+   ]
+  },
+  "37": {
+   "permis": 55,
+   "logements": 780,
+   "surface": 37850,
+   "societes": 47,
+   "demandeurs": [
+    {
+     "nom": "MARIGNAN CENTRE",
+     "siren": "887490159",
+     "permis": 2,
+     "logements": 312
+    },
+    {
+     "nom": "JOUE LES TOURS BEGUINE",
+     "siren": "102489077",
+     "permis": 1,
+     "logements": 140
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES LOIRE",
+     "siren": "824485353",
+     "permis": 1,
+     "logements": 77
+    },
+    {
+     "nom": "ATARAXIA PROMOTION",
+     "siren": "493130173",
+     "permis": 2,
+     "logements": 74
+    },
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 1,
+     "logements": 38
+    },
+    {
+     "nom": "TOURAINE LOGEMENT E.S.H.",
+     "siren": "684801293",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "LOUISE MICHELLE",
+     "siren": "913420675",
+     "permis": 1,
+     "logements": 18
+    },
+    {
+     "nom": "VOLNEY 74",
+     "siren": "824464424",
+     "permis": 1,
+     "logements": 15
+    }
+   ],
+   "communes": [
+    [
+     "Tours",
+     345
+    ],
+    [
+     "JouaãÂ-LaãÂS-Tours",
+     274
+    ],
+    [
+     "Luynes",
+     41
+    ],
+    [
+     "Montlouis-Sur-Loire",
+     39
+    ],
+    [
+     "Artannes-Sur-Indre",
+     25
+    ],
+    [
+     "Pernay",
+     18
+    ]
+   ]
+  },
+  "38": {
+   "permis": 206,
+   "logements": 1616,
+   "surface": 112808,
+   "societes": 167,
+   "demandeurs": [
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 1,
+     "logements": 138
+    },
+    {
+     "nom": "EDIFIM DAUPHINE",
+     "siren": "485015242",
+     "permis": 2,
+     "logements": 81
+    },
+    {
+     "nom": "AKTIS ARCHITECTURE",
+     "siren": "377537097",
+     "permis": 2,
+     "logements": 78
+    },
+    {
+     "nom": "COGEDIM GRENOBLE",
+     "siren": "418868584",
+     "permis": 1,
+     "logements": 71
+    },
+    {
+     "nom": "SCCV CHAMROUSSE ALTITUDE 1",
+     "siren": "842267148",
+     "permis": 1,
+     "logements": 68
+    },
+    {
+     "nom": "GILLES TRIGNAT RESIDENCES",
+     "siren": "397947433",
+     "permis": 1,
+     "logements": 62
+    },
+    {
+     "nom": "PLURIMMO",
+     "siren": "437887235",
+     "permis": 2,
+     "logements": 61
+    },
+    {
+     "nom": "GROUPE ARCHE 5",
+     "siren": "881025886",
+     "permis": 1,
+     "logements": 61
+    }
+   ],
+   "communes": [
+    [
+     "Chamrousse",
+     148
+    ],
+    [
+     "Saint-Martin-D'Heres",
+     138
+    ],
+    [
+     "Bourgoin-Jallieu",
+     112
+    ],
+    [
+     "Pontcharra",
+     93
+    ],
+    [
+     "Sassenage",
+     84
+    ],
+    [
+     "Saint-Egreve",
+     72
+    ]
+   ]
+  },
+  "39": {
+   "permis": 57,
+   "logements": 265,
+   "surface": 11219,
+   "societes": 54,
+   "demandeurs": [
+    {
+     "nom": "FONCIERE CHANTIN",
+     "siren": "490068897",
+     "permis": 1,
+     "logements": 64
+    },
+    {
+     "nom": "JURIS PARC",
+     "siren": "351524905",
+     "permis": 1,
+     "logements": 27
+    },
+    {
+     "nom": "LA MAISON POUR TOUS, SOCIETE ANONYME COOPERATIVE D'INTERET COLLECTIF D'HLM A CAPITAL VARIABLE.",
+     "siren": "625480199",
+     "permis": 1,
+     "logements": 17
+    },
+    {
+     "nom": "IDEAL CARACTERE",
+     "siren": "841458185",
+     "permis": 1,
+     "logements": 15
+    },
+    {
+     "nom": "SCI F & J",
+     "siren": "440542652",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "LES ROCHERS DU PELLAS",
+     "siren": "795313022",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "HPI",
+     "siren": "900611146",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "APEX IMMOBILIER",
+     "siren": "999801392",
+     "permis": 1,
+     "logements": 10
+    }
+   ],
+   "communes": [
+    [
+     "Les Rousses",
+     68
+    ],
+    [
+     "Morbier",
+     27
+    ],
+    [
+     "PraãÂManon",
+     24
+    ],
+    [
+     "Dole",
+     23
+    ],
+    [
+     "Lamoura",
+     20
+    ],
+    [
+     "Tavaux",
+     19
+    ]
+   ]
+  },
+  "40": {
+   "permis": 101,
+   "logements": 1298,
+   "surface": 70188,
+   "societes": 89,
+   "demandeurs": [
+    {
+     "nom": "AEDIFIM",
+     "siren": "814504072",
+     "permis": 2,
+     "logements": 177
+    },
+    {
+     "nom": "LINKCITY CENTRE SUD-OUEST",
+     "siren": "378117659",
+     "permis": 1,
+     "logements": 152
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L HABITAT DU DEPARTEMENT DES LANDES",
+     "siren": "274000017",
+     "permis": 7,
+     "logements": 116
+    },
+    {
+     "nom": "COGEDIM AQUITAINE - PAYS BASQUE",
+     "siren": "388620015",
+     "permis": 1,
+     "logements": 108
+    },
+    {
+     "nom": "COGEDIM PROMOTION",
+     "siren": "810928135",
+     "permis": 2,
+     "logements": 97
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 84
+    },
+    {
+     "nom": "SCI MESTADE",
+     "siren": "492175351",
+     "permis": 1,
+     "logements": 75
+    },
+    {
+     "nom": "SOCIETE D AMENAGEMENT DES TERRITOIRES ET D EQUIPEMENT DES LANDES",
+     "siren": "896350022",
+     "permis": 1,
+     "logements": 67
+    }
+   ],
+   "communes": [
+    [
+     "Dax",
+     363
+    ],
+    [
+     "Capbreton",
+     128
+    ],
+    [
+     "Castets",
+     102
+    ],
+    [
+     "Labenne",
+     85
+    ],
+    [
+     "Mimizan",
+     79
+    ],
+    [
+     "Aire-Sur-L'Adour",
+     76
+    ]
+   ]
+  },
+  "41": {
+   "permis": 41,
+   "logements": 174,
+   "surface": 13418,
+   "societes": 36,
+   "demandeurs": [
+    {
+     "nom": "COHERENCES",
+     "siren": "821434008",
+     "permis": 2,
+     "logements": 48
+    },
+    {
+     "nom": "LIVAMO",
+     "siren": "891349565",
+     "permis": 1,
+     "logements": 26
+    },
+    {
+     "nom": "GROUPE VALOR",
+     "siren": "891683732",
+     "permis": 1,
+     "logements": 24
+    },
+    {
+     "nom": "SARL LCD PROMOTION",
+     "siren": "501174296",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DE LOIR ET CHER",
+     "siren": "349338111",
+     "permis": 2,
+     "logements": 8
+    },
+    {
+     "nom": "SCI MCR",
+     "siren": "902177716",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "SINAPHORA PATRIMONIAL",
+     "siren": "952638526",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "SAS CJDS",
+     "siren": "989605605",
+     "permis": 1,
+     "logements": 5
+    }
+   ],
+   "communes": [
+    [
+     "Romorantin-Lanthenay",
+     48
+    ],
+    [
+     "Vineuil",
+     34
+    ],
+    [
+     "Le Controis En Sologne",
+     25
+    ],
+    [
+     "Blois",
+     9
+    ],
+    [
+     "Bracieux",
+     9
+    ],
+    [
+     "Chailles",
+     6
+    ]
+   ]
+  },
+  "42": {
+   "permis": 98,
+   "logements": 640,
+   "surface": 35045,
+   "societes": 90,
+   "demandeurs": [
+    {
+     "nom": "LINKCITY SUD-EST",
+     "siren": "343156154",
+     "permis": 1,
+     "logements": 114
+    },
+    {
+     "nom": "FOREZIENNE DE PROMOTION",
+     "siren": "434253282",
+     "permis": 3,
+     "logements": 33
+    },
+    {
+     "nom": "NEOPROM",
+     "siren": "520022971",
+     "permis": 1,
+     "logements": 32
+    },
+    {
+     "nom": "INDEFI",
+     "siren": "432962173",
+     "permis": 2,
+     "logements": 30
+    },
+    {
+     "nom": "ANANSI",
+     "siren": "934631748",
+     "permis": 1,
+     "logements": 27
+    },
+    {
+     "nom": "VICTOR",
+     "siren": "851094086",
+     "permis": 1,
+     "logements": 27
+    },
+    {
+     "nom": "RESIDENCE BIEN VIVRE EXPLOITATION",
+     "siren": "533642484",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "MONTMEAS PROMOTION IMMOBILIERE",
+     "siren": "388306540",
+     "permis": 1,
+     "logements": 21
+    }
+   ],
+   "communes": [
+    [
+     "Saint-AãÂTienne",
+     193
+    ],
+    [
+     "Montbrison",
+     91
+    ],
+    [
+     "Roanne",
+     64
+    ],
+    [
+     "Andrezieu Boutheon",
+     41
+    ],
+    [
+     "Rivas",
+     32
+    ],
+    [
+     "Cuzieu",
+     30
+    ]
+   ]
+  },
+  "43": {
+   "permis": 26,
+   "logements": 101,
+   "surface": 7218,
+   "societes": 25,
+   "demandeurs": [
+    {
+     "nom": "XHEM'INNOVATION",
+     "siren": "524103462",
+     "permis": 1,
+     "logements": 22
+    },
+    {
+     "nom": "NBR",
+     "siren": "882166093",
+     "permis": 1,
+     "logements": 19
+    },
+    {
+     "nom": "AUVERGNE HABITAT",
+     "siren": "856200746",
+     "permis": 1,
+     "logements": 17
+    },
+    {
+     "nom": "CARRE FONCIER CHAPAL",
+     "siren": "950930669",
+     "permis": 1,
+     "logements": 14
+    },
+    {
+     "nom": "COMMUNE DE LISSAC",
+     "siren": "214301228",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "PBRG",
+     "siren": "829421270",
+     "permis": 2,
+     "logements": 2
+    },
+    {
+     "nom": "BVT PRO",
+     "siren": "844494815",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "LER",
+     "siren": "944404185",
+     "permis": 1,
+     "logements": 2
+    }
+   ],
+   "communes": [
+    [
+     "Sainte-Sigolene",
+     22
+    ],
+    [
+     "Aurec-Sur-Loire",
+     19
+    ],
+    [
+     "Brioude",
+     17
+    ],
+    [
+     "Le Puy-En-Velay",
+     15
+    ],
+    [
+     "Lissac",
+     3
+    ],
+    [
+     "Beauzac",
+     2
+    ]
+   ]
+  },
+  "44": {
+   "permis": 164,
+   "logements": 1753,
+   "surface": 105879,
+   "societes": 145,
+   "demandeurs": [
+    {
+     "nom": "SCCV BRS CARQUEFOU BOISSEAU",
+     "siren": "994843027",
+     "permis": 1,
+     "logements": 96
+    },
+    {
+     "nom": "L'OFFICE PUBLIC DE L'HABITAT DE LOIRE ATLANTIQUE",
+     "siren": "342119724",
+     "permis": 3,
+     "logements": 91
+    },
+    {
+     "nom": "SNC LNC BOREALE",
+     "siren": "893232645",
+     "permis": 1,
+     "logements": 89
+    },
+    {
+     "nom": "COGEDIM PROMOTION",
+     "siren": "810928135",
+     "permis": 1,
+     "logements": 88
+    },
+    {
+     "nom": "CREDIT AGRICOLE IMMOBILIER PROMOTION",
+     "siren": "397942004",
+     "permis": 2,
+     "logements": 82
+    },
+    {
+     "nom": "ATARAXIA PROMOTION",
+     "siren": "493130173",
+     "permis": 1,
+     "logements": 78
+    },
+    {
+     "nom": "STRADIM-ESPACE FINANCES",
+     "siren": "353683469",
+     "permis": 1,
+     "logements": 76
+    },
+    {
+     "nom": "CISN COOPERATIVE",
+     "siren": "005580113",
+     "permis": 1,
+     "logements": 65
+    }
+   ],
+   "communes": [
+    [
+     "Nantes",
+     286
+    ],
+    [
+     "Carquefou",
+     123
+    ],
+    [
+     "Saint-Nazaire",
+     119
+    ],
+    [
+     "Pontchateau",
+     93
+    ],
+    [
+     "Guerande",
+     80
+    ],
+    [
+     "St Herblain",
+     79
+    ]
+   ]
+  },
+  "45": {
+   "permis": 64,
+   "logements": 405,
+   "surface": 24901,
+   "societes": 50,
+   "demandeurs": [
+    {
+     "nom": "SCCV LA FOSSE LE ROI",
+     "siren": "994443513",
+     "permis": 1,
+     "logements": 63
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES CENTRE",
+     "siren": "824381453",
+     "permis": 1,
+     "logements": 50
+    },
+    {
+     "nom": "TUILERIE",
+     "siren": "987926516",
+     "permis": 1,
+     "logements": 33
+    },
+    {
+     "nom": "ADOMA",
+     "siren": "788058030",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "MARTROI DEVELOPPEMENT",
+     "siren": "878310135",
+     "permis": 1,
+     "logements": 26
+    },
+    {
+     "nom": "LES RESIDENCES DE L'ORLEANAIS",
+     "siren": "892452731",
+     "permis": 3,
+     "logements": 15
+    },
+    {
+     "nom": "VALLOIRE HABITAT",
+     "siren": "086180387",
+     "permis": 2,
+     "logements": 15
+    },
+    {
+     "nom": "LA PETITE CERISE",
+     "siren": "920448479",
+     "permis": 6,
+     "logements": 14
+    }
+   ],
+   "communes": [
+    [
+     "Olivet",
+     100
+    ],
+    [
+     "Saint-Jean-Le-Blanc",
+     89
+    ],
+    [
+     "Orleans",
+     81
+    ],
+    [
+     "Saint-Hilaire-Saint-Mesmin",
+     15
+    ],
+    [
+     "Ouzouer-Sur-Loire",
+     14
+    ],
+    [
+     "Semoy",
+     14
+    ]
+   ]
+  },
+  "46": {
+   "permis": 15,
+   "logements": 37,
+   "surface": 2099,
+   "societes": 14,
+   "demandeurs": [
+    {
+     "nom": "OFFICE PUBLIC HABITAT LOT",
+     "siren": "274600014",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "SOCIETE CIVILE IMMOBILIERE VOE",
+     "siren": "101094779",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "SCI L.S. CANCEL",
+     "siren": "104077714",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "KALLISTO",
+     "siren": "911721561",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "INTERREGIONALE POLYGONE SOCIETE ANONYME D'HLM",
+     "siren": "405420159",
+     "permis": 2,
+     "logements": 2
+    },
+    {
+     "nom": "COMMUNE DE CALES",
+     "siren": "214600470",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "COMMUNE DE CRESSENSAC-SARRAZAC",
+     "siren": "200082279",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "B.M.",
+     "siren": "985316710",
+     "permis": 1,
+     "logements": 2
+    }
+   ],
+   "communes": [
+    [
+     "Castelnau-Montratier",
+     10
+    ],
+    [
+     "Prayssac",
+     5
+    ],
+    [
+     "Sonac",
+     4
+    ],
+    [
+     "Cahors",
+     3
+    ],
+    [
+     "BaãÂDuer",
+     2
+    ],
+    [
+     "Cales",
+     2
+    ]
+   ]
+  },
+  "47": {
+   "permis": 44,
+   "logements": 312,
+   "surface": 13602,
+   "societes": 37,
+   "demandeurs": [
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DE LOT ET GARONNE HABITALYS",
+     "siren": "443070933",
+     "permis": 4,
+     "logements": 89
+    },
+    {
+     "nom": "DOMOFRANCE",
+     "siren": "458204963",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "SCCV BYRON LAKE",
+     "siren": "878179795",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "ACCES AUX LOGEMENTS",
+     "siren": "935145250",
+     "permis": 1,
+     "logements": 24
+    },
+    {
+     "nom": "ARCHI STUDIO",
+     "siren": "440415412",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "VILLENEUVE LES MARAICHERS",
+     "siren": "983380221",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "ARCHI CONSEIL",
+     "siren": "450615026",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "AGENCE CONSEIL CONSTRUCTION SERVICE",
+     "siren": "348639097",
+     "permis": 1,
+     "logements": 12
+    }
+   ],
+   "communes": [
+    [
+     "Le Passage",
+     72
+    ],
+    [
+     "Marmande",
+     42
+    ],
+    [
+     "Castelculier",
+     30
+    ],
+    [
+     "Casteljaloux",
+     30
+    ],
+    [
+     "Boe",
+     24
+    ],
+    [
+     "Tonneins",
+     21
+    ]
+   ]
+  },
+  "48": {
+   "permis": 10,
+   "logements": 24,
+   "surface": 724,
+   "societes": 10,
+   "demandeurs": [
+    {
+     "nom": "CREDIT AGRICOLE LANGUEDOC PATRIMOINE",
+     "siren": "852459056",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "POLYGONE MASSIF CENTRAL",
+     "siren": "406920025",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "CAMPING VILLAGE GEVAUDAN AUBRAC",
+     "siren": "914188636",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "SCI ALUMINE",
+     "siren": "790618508",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "LE LANGOUYROU",
+     "siren": "818844136",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI  JCT",
+     "siren": "953258894",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI MAJUAN",
+     "siren": "822818274",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "VELAY FAMILY",
+     "siren": "979241791",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "Mende",
+     15
+    ],
+    [
+     "Marvejols",
+     2
+    ],
+    [
+     "Banassac-Canilhac",
+     1
+    ],
+    [
+     "Langogne",
+     1
+    ],
+    [
+     "LanuaãÂJols",
+     1
+    ],
+    [
+     "La Panouse",
+     1
+    ]
+   ]
+  },
+  "49": {
+   "permis": 154,
+   "logements": 1145,
+   "surface": 70455,
+   "societes": 122,
+   "demandeurs": [
+    {
+     "nom": "TRELAZE GRANDMAISON",
+     "siren": "941818726",
+     "permis": 8,
+     "logements": 212
+    },
+    {
+     "nom": "SNC LNC ARIES",
+     "siren": "893232710",
+     "permis": 1,
+     "logements": 165
+    },
+    {
+     "nom": "SAS STANDING PROMOTION",
+     "siren": "908592603",
+     "permis": 1,
+     "logements": 101
+    },
+    {
+     "nom": "ANGERS LOIRE HABITAT",
+     "siren": "389106865",
+     "permis": 4,
+     "logements": 60
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES LOIRE",
+     "siren": "824485353",
+     "permis": 2,
+     "logements": 52
+    },
+    {
+     "nom": "MELDOMYS",
+     "siren": "274900034",
+     "permis": 2,
+     "logements": 50
+    },
+    {
+     "nom": "JAXED",
+     "siren": "788674638",
+     "permis": 6,
+     "logements": 46
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES ATLANTIQUE",
+     "siren": "824381305",
+     "permis": 2,
+     "logements": 46
+    }
+   ],
+   "communes": [
+    [
+     "TraãÂLazaãÂ",
+     228
+    ],
+    [
+     "AvrillaãÂ",
+     216
+    ],
+    [
+     "Saumur",
+     158
+    ],
+    [
+     "Angers",
+     114
+    ],
+    [
+     "Saint-BarthaãÂLemy-D'Anjou",
+     72
+    ],
+    [
+     "SaãÂVremoine",
+     60
+    ]
+   ]
+  },
+  "50": {
+   "permis": 103,
+   "logements": 327,
+   "surface": 26642,
+   "societes": 81,
+   "demandeurs": [
+    {
+     "nom": "MANCHE HABITAT",
+     "siren": "275000024",
+     "permis": 5,
+     "logements": 67
+    },
+    {
+     "nom": "ADIM NORMANDIE-CENTRE",
+     "siren": "493013072",
+     "permis": 1,
+     "logements": 51
+    },
+    {
+     "nom": "SA HLM COUTANCES-GRANVILLE",
+     "siren": "946620119",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "SCI GFP",
+     "siren": "987453784",
+     "permis": 1,
+     "logements": 14
+    },
+    {
+     "nom": "ENTREPRISE DELACOUR",
+     "siren": "328412275",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "LES THEOPOLITAINS",
+     "siren": "980810543",
+     "permis": 1,
+     "logements": 11
+    },
+    {
+     "nom": "SOC COOP DE PRODUCTION D'HLM LOGIMANCHE",
+     "siren": "905780078",
+     "permis": 3,
+     "logements": 8
+    },
+    {
+     "nom": "LE GRAND CHEMIN",
+     "siren": "899453658",
+     "permis": 1,
+     "logements": 8
+    }
+   ],
+   "communes": [
+    [
+     "Cherbourg-En-Cotentin",
+     78
+    ],
+    [
+     "Coutances",
+     27
+    ],
+    [
+     "Agneaux",
+     25
+    ],
+    [
+     "Avranches",
+     19
+    ],
+    [
+     "Saint-Pierre-Eglise",
+     14
+    ],
+    [
+     "Carentan Les Marais",
+     13
+    ]
+   ]
+  },
+  "51": {
+   "permis": 59,
+   "logements": 892,
+   "surface": 49243,
+   "societes": 50,
+   "demandeurs": [
+    {
+     "nom": "KAUFMAN & BROAD FLANDRES",
+     "siren": "434510624",
+     "permis": 1,
+     "logements": 209
+    },
+    {
+     "nom": "FINANCIERE IMMOBILIERE DE CHAMPAGNE",
+     "siren": "414315028",
+     "permis": 1,
+     "logements": 185
+    },
+    {
+     "nom": "SNC STUDYZ REIMS",
+     "siren": "103392890",
+     "permis": 1,
+     "logements": 140
+    },
+    {
+     "nom": "AIRIS",
+     "siren": "828351619",
+     "permis": 1,
+     "logements": 98
+    },
+    {
+     "nom": "PLURIAL NOVILIA",
+     "siren": "335480679",
+     "permis": 4,
+     "logements": 71
+    },
+    {
+     "nom": "LE FOYER REMOIS",
+     "siren": "335581211",
+     "permis": 5,
+     "logements": 31
+    },
+    {
+     "nom": "PROMONOR",
+     "siren": "792049777",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "I-MMOCOOP",
+     "siren": "498393776",
+     "permis": 3,
+     "logements": 18
+    }
+   ],
+   "communes": [
+    [
+     "Reims",
+     703
+    ],
+    [
+     "Betheny",
+     65
+    ],
+    [
+     "ChaãÂLons-En-Champagne",
+     56
+    ],
+    [
+     "Tinqueux",
+     19
+    ],
+    [
+     "Beine-Nauroy",
+     9
+    ],
+    [
+     "Cormontreuil",
+     7
+    ]
+   ]
+  },
+  "52": {
+   "permis": 8,
+   "logements": 16,
+   "surface": 1002,
+   "societes": 7,
+   "demandeurs": [
+    {
+     "nom": "CC DU PAYS DE REVIGNY SUR ORNAIN",
+     "siren": "245501184",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "LERCO",
+     "siren": "943933358",
+     "permis": 2,
+     "logements": 2
+    },
+    {
+     "nom": "FTN IMMO",
+     "siren": "938816949",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "2A",
+     "siren": "904633278",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCEA COTEAUX COMBELLES",
+     "siren": "903513968",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "MDH PATRIMOINE",
+     "siren": "993237361",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI SYCOMORE",
+     "siren": "979630274",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "La Porte Du Der",
+     8
+    ],
+    [
+     "Saint-Dizier",
+     3
+    ],
+    [
+     "Langres",
+     2
+    ],
+    [
+     "Breuvannes-En-Bassigny",
+     1
+    ],
+    [
+     "Cirey-LaãÂS-Mareilles",
+     1
+    ],
+    [
+     "Clefmont",
+     1
+    ]
+   ]
+  },
+  "53": {
+   "permis": 61,
+   "logements": 358,
+   "surface": 12429,
+   "societes": 39,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 82
+    },
+    {
+     "nom": "COOP LOGIS",
+     "siren": "556450161",
+     "permis": 20,
+     "logements": 45
+    },
+    {
+     "nom": "LAVAL TEITGEN",
+     "siren": "100191246",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "O PLUS P ARCHITECTES",
+     "siren": "519853428",
+     "permis": 1,
+     "logements": 40
+    },
+    {
+     "nom": "CARDINAL",
+     "siren": "944480359",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L HABITAT DU DEPARTEMENT DE LA MAYENNE",
+     "siren": "275300010",
+     "permis": 3,
+     "logements": 31
+    },
+    {
+     "nom": "KARLYES",
+     "siren": "487872996",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "BIMP",
+     "siren": "820954790",
+     "permis": 1,
+     "logements": 6
+    }
+   ],
+   "communes": [
+    [
+     "Laval",
+     180
+    ],
+    [
+     "ErnaãÂE",
+     43
+    ],
+    [
+     "Mayenne",
+     36
+    ],
+    [
+     "Bonchamp-LaãÂS-Laval",
+     26
+    ],
+    [
+     "Chateau-Gontier-Sur-Mayenne",
+     18
+    ],
+    [
+     "Saint Berthevin",
+     6
+    ]
+   ]
+  },
+  "54": {
+   "permis": 72,
+   "logements": 1267,
+   "surface": 54066,
+   "societes": 66,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 297
+    },
+    {
+     "nom": "VINCI IMMOBILIER NORD EST",
+     "siren": "830854071",
+     "permis": 1,
+     "logements": 199
+    },
+    {
+     "nom": "BRABOIS",
+     "siren": "992522995",
+     "permis": 1,
+     "logements": 139
+    },
+    {
+     "nom": "BATIGERE HABITAT",
+     "siren": "645520164",
+     "permis": 3,
+     "logements": 105
+    },
+    {
+     "nom": "MEURTHE ET MOSELLE HABITAT",
+     "siren": "783329774",
+     "permis": 2,
+     "logements": 80
+    },
+    {
+     "nom": "NOVA HOMES",
+     "siren": "908918261",
+     "permis": 1,
+     "logements": 74
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES EST",
+     "siren": "824485304",
+     "permis": 1,
+     "logements": 67
+    },
+    {
+     "nom": "AMLI",
+     "siren": "893190678",
+     "permis": 1,
+     "logements": 45
+    }
+   ],
+   "communes": [
+    [
+     "Nancy",
+     381
+    ],
+    [
+     "Laxou",
+     304
+    ],
+    [
+     "Vandoeuvre-Les-Nancy",
+     228
+    ],
+    [
+     "Longwy",
+     69
+    ],
+    [
+     "Mont-Saint-Martin",
+     68
+    ],
+    [
+     "Saint-Max",
+     44
+    ]
+   ]
+  },
+  "55": {
+   "permis": 12,
+   "logements": 28,
+   "surface": 930,
+   "societes": 11,
+   "demandeurs": [
+    {
+     "nom": "PC IMMO",
+     "siren": "911717288",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "SCI DES TROIS PENSEES",
+     "siren": "109545756",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "OREE",
+     "siren": "994401313",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "PLACES GJ",
+     "siren": "101757698",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "SOC FONC INVESTISS RENOVATION",
+     "siren": "334935707",
+     "permis": 2,
+     "logements": 2
+    },
+    {
+     "nom": "SCI BAIA GROUPE",
+     "siren": "944375609",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "SCI L'ATELIER 73",
+     "siren": "102810181",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI MARI",
+     "siren": "942173675",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "Bar-Le-Duc",
+     9
+    ],
+    [
+     "Vigneulles-LaãÂS-HattonchaãÂTel",
+     8
+    ],
+    [
+     "Ligny-En-Barrois",
+     3
+    ],
+    [
+     "Baudonvilliers",
+     2
+    ],
+    [
+     "Revigny-Sur-Ornain",
+     2
+    ],
+    [
+     "Ancerville",
+     1
+    ]
+   ]
+  },
+  "56": {
+   "permis": 188,
+   "logements": 1965,
+   "surface": 111254,
+   "societes": 151,
+   "demandeurs": [
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DU MORBIHAN",
+     "siren": "275600047",
+     "permis": 16,
+     "logements": 315
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 218
+    },
+    {
+     "nom": "SNC LNC BOREALE",
+     "siren": "893232645",
+     "permis": 1,
+     "logements": 130
+    },
+    {
+     "nom": "CHEMIN DE SAINT-LAURENT",
+     "siren": "933457368",
+     "permis": 1,
+     "logements": 106
+    },
+    {
+     "nom": "OMNIUM CONSTRUCTIONS DEVELOP LOCATIONS",
+     "siren": "739202166",
+     "permis": 2,
+     "logements": 103
+    },
+    {
+     "nom": "SA H L M LES AJONCS",
+     "siren": "867500027",
+     "permis": 4,
+     "logements": 90
+    },
+    {
+     "nom": "KORENN IMMOBILIER",
+     "siren": "928685403",
+     "permis": 2,
+     "logements": 74
+    },
+    {
+     "nom": "SPIRIT BRETAGNE PAYS DE LOIRE",
+     "siren": "910459593",
+     "permis": 1,
+     "logements": 67
+    }
+   ],
+   "communes": [
+    [
+     "Pontivy",
+     350
+    ],
+    [
+     "Lorient",
+     257
+    ],
+    [
+     "Vannes",
+     155
+    ],
+    [
+     "Sene",
+     106
+    ],
+    [
+     "Ploemeur",
+     96
+    ],
+    [
+     "Guidel",
+     94
+    ]
+   ]
+  },
+  "57": {
+   "permis": 118,
+   "logements": 1592,
+   "surface": 96618,
+   "societes": 104,
+   "demandeurs": [
+    {
+     "nom": "ADOMA",
+     "siren": "788058030",
+     "permis": 2,
+     "logements": 143
+    },
+    {
+     "nom": "BLUE EMERAUDE ROMBAS",
+     "siren": "101618320",
+     "permis": 2,
+     "logements": 126
+    },
+    {
+     "nom": "VIVEST SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "362801011",
+     "permis": 3,
+     "logements": 124
+    },
+    {
+     "nom": "CAROUBIER",
+     "siren": "909813966",
+     "permis": 1,
+     "logements": 124
+    },
+    {
+     "nom": "SARL CENGIZ",
+     "siren": "431605732",
+     "permis": 1,
+     "logements": 116
+    },
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 2,
+     "logements": 62
+    },
+    {
+     "nom": "METZ AMPHITHEATRE LOT 7",
+     "siren": "102478872",
+     "permis": 1,
+     "logements": 61
+    },
+    {
+     "nom": "AMLI",
+     "siren": "893190678",
+     "permis": 1,
+     "logements": 53
+    }
+   ],
+   "communes": [
+    [
+     "Metz",
+     344
+    ],
+    [
+     "Thionville",
+     303
+    ],
+    [
+     "Woippy",
+     135
+    ],
+    [
+     "Rombas",
+     129
+    ],
+    [
+     "Vitry Sur Orne",
+     53
+    ],
+    [
+     "Kuntzig",
+     52
+    ]
+   ]
+  },
+  "58": {
+   "permis": 16,
+   "logements": 38,
+   "surface": 2598,
+   "societes": 13,
+   "demandeurs": [
+    {
+     "nom": "SA D'H.L.M. FRANCE LOIRE",
+     "siren": "673720744",
+     "permis": 1,
+     "logements": 23
+    },
+    {
+     "nom": "SCI DES SEYSSES",
+     "siren": "881437842",
+     "permis": 3,
+     "logements": 4
+    },
+    {
+     "nom": "SCI LEA CONSTRUCTION",
+     "siren": "434356283",
+     "permis": 2,
+     "logements": 2
+    },
+    {
+     "nom": "SCI AZEL",
+     "siren": "810938647",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "ASS APPRENTIS INDUSTRIEL COMMERCIAL",
+     "siren": "784073306",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SCI CMB",
+     "siren": "888520855",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "ORIOLE SEBANA",
+     "siren": "981485584",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "SKALI DU BERRY",
+     "siren": "988313607",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "La Charite Sur Loire",
+     23
+    ],
+    [
+     "Coulanges-Les-Nevers",
+     5
+    ],
+    [
+     "Nevers",
+     3
+    ],
+    [
+     "Challuy",
+     2
+    ],
+    [
+     "Fourchambault",
+     1
+    ],
+    [
+     "La Marche",
+     1
+    ]
+   ]
+  },
+  "59": {
+   "permis": 207,
+   "logements": 3360,
+   "surface": 207199,
+   "societes": 169,
+   "demandeurs": [
+    {
+     "nom": "TISSERIN PROMOTION",
+     "siren": "306854779",
+     "permis": 5,
+     "logements": 282
+    },
+    {
+     "nom": "VILOGIA SOCIETE ANONYME D'HLM",
+     "siren": "475680815",
+     "permis": 8,
+     "logements": 215
+    },
+    {
+     "nom": "DB IMMO NORD",
+     "siren": "992817536",
+     "permis": 1,
+     "logements": 188
+    },
+    {
+     "nom": "NACARAT",
+     "siren": "311087175",
+     "permis": 1,
+     "logements": 150
+    },
+    {
+     "nom": "SOGEPROM REALISATIONS",
+     "siren": "444562029",
+     "permis": 1,
+     "logements": 130
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DU NORD",
+     "siren": "378072144",
+     "permis": 9,
+     "logements": 124
+    },
+    {
+     "nom": "SIA HABITAT",
+     "siren": "045550258",
+     "permis": 2,
+     "logements": 124
+    },
+    {
+     "nom": "SOFIDE",
+     "siren": "523549186",
+     "permis": 1,
+     "logements": 118
+    }
+   ],
+   "communes": [
+    [
+     "Lille",
+     556
+    ],
+    [
+     "La Madeleine",
+     309
+    ],
+    [
+     "Lambersart",
+     248
+    ],
+    [
+     "Bondues",
+     130
+    ],
+    [
+     "Marcq-En-Baroeul",
+     128
+    ]
+   ]
+  },
+  "60": {
+   "permis": 68,
+   "logements": 215,
+   "surface": 15264,
+   "societes": 50,
+   "demandeurs": [
+    {
+     "nom": "FONCIERE SV2B",
+     "siren": "980319669",
+     "permis": 1,
+     "logements": 32
+    },
+    {
+     "nom": "BK IMMO",
+     "siren": "890820004",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "MAERO",
+     "siren": "803591932",
+     "permis": 16,
+     "logements": 16
+    },
+    {
+     "nom": "A.M.B",
+     "siren": "843437575",
+     "permis": 1,
+     "logements": 15
+    },
+    {
+     "nom": "TMD FRANCE",
+     "siren": "943811653",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "SOCIETE ANONYME D HABITATION A LOYER MODERE DU DEPARTEMENT DE L OISE",
+     "siren": "525920310",
+     "permis": 4,
+     "logements": 9
+    },
+    {
+     "nom": "JARDIN DE TRUMILLY",
+     "siren": "818638397",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "LES OLIVIERS",
+     "siren": "929877686",
+     "permis": 1,
+     "logements": 7
+    }
+   ],
+   "communes": [
+    [
+     "La Drenne",
+     32
+    ],
+    [
+     "Esches",
+     20
+    ],
+    [
+     "St Germain La Poterie",
+     15
+    ],
+    [
+     "Crouy-En-Thelle",
+     14
+    ],
+    [
+     "Longueil-Sainte-Marie",
+     12
+    ],
+    [
+     "Le Crocq",
+     10
+    ]
+   ]
+  },
+  "61": {
+   "permis": 32,
+   "logements": 218,
+   "surface": 13845,
+   "societes": 28,
+   "demandeurs": [
+    {
+     "nom": "KAUFMAN & BROAD REGION NORMANDIE",
+     "siren": "315229575",
+     "permis": 1,
+     "logements": 82
+    },
+    {
+     "nom": "AXIOM PROMOTEUR",
+     "siren": "843347105",
+     "permis": 2,
+     "logements": 30
+    },
+    {
+     "nom": "SCI LA PLAINE OS",
+     "siren": "520760299",
+     "permis": 1,
+     "logements": 21
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES GFI",
+     "siren": "824381586",
+     "permis": 1,
+     "logements": 21
+    },
+    {
+     "nom": "SOCIETE CIVILE IMMOBILIERE DEGIRMENCI",
+     "siren": "823748702",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "SOLIHA TERRITOIRES EN NORMANDIE",
+     "siren": "315549741",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "MND RENO",
+     "siren": "994206621",
+     "permis": 3,
+     "logements": 8
+    },
+    {
+     "nom": "LOGISSIA",
+     "siren": "096220033",
+     "permis": 1,
+     "logements": 5
+    }
+   ],
+   "communes": [
+    [
+     "Alencon",
+     118
+    ],
+    [
+     "Saint Germain Du Corbeis",
+     30
+    ],
+    [
+     "Flers",
+     21
+    ],
+    [
+     "Mortagne-Au-Perche",
+     21
+    ],
+    [
+     "Gace",
+     9
+    ],
+    [
+     "Argentan",
+     6
+    ]
+   ]
+  },
+  "62": {
+   "permis": 128,
+   "logements": 1553,
+   "surface": 90266,
+   "societes": 111,
+   "demandeurs": [
+    {
+     "nom": "MARIGNAN NORD",
+     "siren": "887490712",
+     "permis": 5,
+     "logements": 231
+    },
+    {
+     "nom": "VINCI IMMOBILIER NORD EST",
+     "siren": "830854071",
+     "permis": 1,
+     "logements": 110
+    },
+    {
+     "nom": "TISSERIN PROMOTION",
+     "siren": "306854779",
+     "permis": 1,
+     "logements": 107
+    },
+    {
+     "nom": "SCCV ETAPLES-SUR-MER",
+     "siren": "994532703",
+     "permis": 1,
+     "logements": 101
+    },
+    {
+     "nom": "ARAUCARIA",
+     "siren": "909814386",
+     "permis": 1,
+     "logements": 70
+    },
+    {
+     "nom": "ARRAS BAPAUME",
+     "siren": "988995387",
+     "permis": 1,
+     "logements": 66
+    },
+    {
+     "nom": "SCCV BAPAUME RUE DE LA GARE",
+     "siren": "103485488",
+     "permis": 1,
+     "logements": 62
+    },
+    {
+     "nom": "COPRONORD-HABITAT SA COOP PROD HLM",
+     "siren": "302236930",
+     "permis": 2,
+     "logements": 60
+    }
+   ],
+   "communes": [
+    [
+     "Arras",
+     175
+    ],
+    [
+     "Calais",
+     158
+    ],
+    [
+     "Berck-Sur-Mer",
+     122
+    ],
+    [
+     "Etaples",
+     103
+    ],
+    [
+     "LiaãÂVin",
+     71
+    ],
+    [
+     "Bapaume",
+     62
+    ]
+   ]
+  },
+  "63": {
+   "permis": 77,
+   "logements": 626,
+   "surface": 41956,
+   "societes": 62,
+   "demandeurs": [
+    {
+     "nom": "NEXITY IR PROGRAMMES RHONE BOURGOGNE AUVERGNE",
+     "siren": "824350813",
+     "permis": 2,
+     "logements": 127
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT ET DE L'IMMOBILIER SOCIAL",
+     "siren": "779186394",
+     "permis": 5,
+     "logements": 82
+    },
+    {
+     "nom": "XXL 42",
+     "siren": "418169785",
+     "permis": 1,
+     "logements": 60
+    },
+    {
+     "nom": "ASSEMBLIA",
+     "siren": "860200310",
+     "permis": 2,
+     "logements": 56
+    },
+    {
+     "nom": "SNC LNC BOREALE",
+     "siren": "893232645",
+     "permis": 1,
+     "logements": 50
+    },
+    {
+     "nom": "LEZOUX BARONNE",
+     "siren": "944522523",
+     "permis": 1,
+     "logements": 46
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 44
+    },
+    {
+     "nom": "GESPROM",
+     "siren": "422387118",
+     "permis": 1,
+     "logements": 17
+    }
+   ],
+   "communes": [
+    [
+     "Clermont Ferrand",
+     211
+    ],
+    [
+     "AubiaãÂRe",
+     127
+    ],
+    [
+     "Lezoux",
+     64
+    ],
+    [
+     "Riom",
+     49
+    ],
+    [
+     "Aulnat",
+     33
+    ],
+    [
+     "Saint-Georges-De-Mons",
+     21
+    ]
+   ]
+  },
+  "64": {
+   "permis": 96,
+   "logements": 748,
+   "surface": 43347,
+   "societes": 84,
+   "demandeurs": [
+    {
+     "nom": "HABITAT SUD ATLANTIC - OFFICE PUBLIC DE L'HABITAT",
+     "siren": "276400017",
+     "permis": 7,
+     "logements": 229
+    },
+    {
+     "nom": "SORBIER",
+     "siren": "909808735",
+     "permis": 1,
+     "logements": 66
+    },
+    {
+     "nom": "SAGEC SUD ATLANTIQUE",
+     "siren": "384009973",
+     "permis": 1,
+     "logements": 64
+    },
+    {
+     "nom": "GREEN CITY IMMOBILIER",
+     "siren": "531272920",
+     "permis": 1,
+     "logements": 42
+    },
+    {
+     "nom": "PATRIMOINE LANGUEDOCIENNE SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "550802771",
+     "permis": 1,
+     "logements": 32
+    },
+    {
+     "nom": "AEDIFIM",
+     "siren": "814504072",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES PAYS BASQUE",
+     "siren": "824381768",
+     "permis": 1,
+     "logements": 28
+    },
+    {
+     "nom": "COMITE OUVRIER DU LOGEMENT",
+     "siren": "552721565",
+     "permis": 1,
+     "logements": 24
+    }
+   ],
+   "communes": [
+    [
+     "Bayonne",
+     109
+    ],
+    [
+     "Mouguerre",
+     89
+    ],
+    [
+     "BillaãÂRe",
+     86
+    ],
+    [
+     "Bidache",
+     68
+    ],
+    [
+     "Saint-Jean-De-Luz",
+     46
+    ],
+    [
+     "Hendaye",
+     43
+    ]
+   ]
+  },
+  "65": {
+   "permis": 41,
+   "logements": 219,
+   "surface": 10312,
+   "societes": 41,
+   "demandeurs": [
+    {
+     "nom": "KAUFMAN &BROAD MIDI-PYRENEES",
+     "siren": "320955362",
+     "permis": 1,
+     "logements": 54
+    },
+    {
+     "nom": "LOFT WOOD",
+     "siren": "790214563",
+     "permis": 1,
+     "logements": 32
+    },
+    {
+     "nom": "MARIGNAN OCCITANIE",
+     "siren": "885392480",
+     "permis": 1,
+     "logements": 23
+    },
+    {
+     "nom": "FORMIGA",
+     "siren": "911296408",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "EURL FLORENT BEGUE",
+     "siren": "980026918",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "SCI BASTAMPE",
+     "siren": "102095320",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "LA SCEP",
+     "siren": "101792711",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "DUPUY CONSTRUCTIONS",
+     "siren": "453462780",
+     "permis": 1,
+     "logements": 6
+    }
+   ],
+   "communes": [
+    [
+     "Aureilhan",
+     54
+    ],
+    [
+     "Lourdes",
+     35
+    ],
+    [
+     "Germ",
+     32
+    ],
+    [
+     "Tarbes",
+     32
+    ],
+    [
+     "Loudenvielle",
+     23
+    ],
+    [
+     "Bagneres-De-Bigorre",
+     9
+    ]
+   ]
+  },
+  "66": {
+   "permis": 77,
+   "logements": 489,
+   "surface": 24515,
+   "societes": 68,
+   "demandeurs": [
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 2,
+     "logements": 108
+    },
+    {
+     "nom": "POLE AMENAGEMENT",
+     "siren": "824308670",
+     "permis": 1,
+     "logements": 63
+    },
+    {
+     "nom": "PROMUS",
+     "siren": "910220243",
+     "permis": 1,
+     "logements": 43
+    },
+    {
+     "nom": "OPTIMUM",
+     "siren": "909288474",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "EHPAD LES AVENS PIERRE CANTIER",
+     "siren": "266600568",
+     "permis": 1,
+     "logements": 33
+    },
+    {
+     "nom": "AMK PROMOTION",
+     "siren": "811768787",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "GREEN CITY IMMOBILIER",
+     "siren": "531272920",
+     "permis": 1,
+     "logements": 29
+    },
+    {
+     "nom": "INVEST 66",
+     "siren": "943479493",
+     "permis": 1,
+     "logements": 16
+    }
+   ],
+   "communes": [
+    [
+     "Perpignan",
+     83
+    ],
+    [
+     "ArgelaãÂS-Sur-Mer",
+     72
+    ],
+    [
+     "Thuir",
+     63
+    ],
+    [
+     "Espira-De-L-Agly",
+     58
+    ],
+    [
+     "Alenya",
+     39
+    ],
+    [
+     "Peyrestortes",
+     33
+    ]
+   ]
+  },
+  "67": {
+   "permis": 184,
+   "logements": 2181,
+   "surface": 117562,
+   "societes": 160,
+   "demandeurs": [
+    {
+     "nom": "STRADIM-ESPACE FINANCES",
+     "siren": "353683469",
+     "permis": 3,
+     "logements": 345
+    },
+    {
+     "nom": "PIERRES & TERRITOIRES DE FRANCE",
+     "siren": "510475437",
+     "permis": 7,
+     "logements": 123
+    },
+    {
+     "nom": "MARIGNAN GRAND EST",
+     "siren": "887490274",
+     "permis": 1,
+     "logements": 102
+    },
+    {
+     "nom": "CDC HABITAT SOCIAL SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "552046484",
+     "permis": 1,
+     "logements": 94
+    },
+    {
+     "nom": "BOULLE",
+     "siren": "478521768",
+     "permis": 2,
+     "logements": 91
+    },
+    {
+     "nom": "IMMOBILIERE MARNE",
+     "siren": "302454954",
+     "permis": 1,
+     "logements": 88
+    },
+    {
+     "nom": "SCCV 3BOP",
+     "siren": "940932619",
+     "permis": 1,
+     "logements": 82
+    },
+    {
+     "nom": "ALSACE HABITAT",
+     "siren": "548501360",
+     "permis": 3,
+     "logements": 77
+    }
+   ],
+   "communes": [
+    [
+     "Schiltigheim",
+     332
+    ],
+    [
+     "Strasbourg",
+     202
+    ],
+    [
+     "Eckwersheim",
+     127
+    ],
+    [
+     "Haguenau",
+     113
+    ],
+    [
+     "Rosheim",
+     106
+    ],
+    [
+     "Bischheim",
+     104
+    ]
+   ]
+  },
+  "68": {
+   "permis": 116,
+   "logements": 1458,
+   "surface": 79731,
+   "societes": 102,
+   "demandeurs": [
+    {
+     "nom": "MARIGNAN",
+     "siren": "438357295",
+     "permis": 2,
+     "logements": 244
+    },
+    {
+     "nom": "LES LUMIERES",
+     "siren": "953043007",
+     "permis": 3,
+     "logements": 243
+    },
+    {
+     "nom": "ALEOS",
+     "siren": "300502093",
+     "permis": 1,
+     "logements": 89
+    },
+    {
+     "nom": "LES RIVES DU CANAL",
+     "siren": "984523225",
+     "permis": 1,
+     "logements": 68
+    },
+    {
+     "nom": "OSLO ARCHITECTES",
+     "siren": "453994444",
+     "permis": 1,
+     "logements": 60
+    },
+    {
+     "nom": "MARIGNAN GRAND EST",
+     "siren": "887490274",
+     "permis": 1,
+     "logements": 53
+    },
+    {
+     "nom": "3 V",
+     "siren": "911089878",
+     "permis": 2,
+     "logements": 51
+    },
+    {
+     "nom": "ARLAB & CO",
+     "siren": "492482138",
+     "permis": 1,
+     "logements": 47
+    }
+   ],
+   "communes": [
+    [
+     "Saint-Louis",
+     421
+    ],
+    [
+     "Village-Neuf",
+     135
+    ],
+    [
+     "Mulhouse",
+     117
+    ],
+    [
+     "Dannemarie",
+     68
+    ],
+    [
+     "Hirsingue",
+     46
+    ]
+   ]
+  },
+  "69": {
+   "permis": 190,
+   "logements": 3385,
+   "surface": 189115,
+   "societes": 163,
+   "demandeurs": [
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 5,
+     "logements": 253
+    },
+    {
+     "nom": "EIFFAGE IMMOBILIER CENTRE EST",
+     "siren": "317959989",
+     "permis": 1,
+     "logements": 216
+    },
+    {
+     "nom": "VALLON DES HOPITAUX AMENAGEMENT",
+     "siren": "989782636",
+     "permis": 1,
+     "logements": 209
+    },
+    {
+     "nom": "RHONE SAONE HABITAT",
+     "siren": "997625801",
+     "permis": 2,
+     "logements": 208
+    },
+    {
+     "nom": "LP PROMOTION 854",
+     "siren": "952461150",
+     "permis": 1,
+     "logements": 176
+    },
+    {
+     "nom": "VINCI IMMOBILIER RHONE ALPES AUVERGNE",
+     "siren": "830853628",
+     "permis": 1,
+     "logements": 151
+    },
+    {
+     "nom": "SNC LNC ARIES",
+     "siren": "893232710",
+     "permis": 1,
+     "logements": 135
+    },
+    {
+     "nom": "DB IMMO SUD EST",
+     "siren": "992818393",
+     "permis": 2,
+     "logements": 109
+    }
+   ],
+   "communes": [
+    [
+     "Lyon 7AãÂMe",
+     303
+    ],
+    [
+     "Caluire-Et-Cuire",
+     259
+    ],
+    [
+     "Oullins-Pierre-BaãÂNite",
+     236
+    ],
+    [
+     "Saint-Genis-Laval",
+     217
+    ],
+    [
+     "Villeurbanne",
+     206
+    ],
+    [
+     "VaãÂNissieux",
+     177
+    ]
+   ]
+  },
+  "70": {
+   "permis": 20,
+   "logements": 70,
+   "surface": 3851,
+   "societes": 18,
+   "demandeurs": [
+    {
+     "nom": "HABITAT 70",
+     "siren": "399606185",
+     "permis": 2,
+     "logements": 34
+    },
+    {
+     "nom": "HOME XIII",
+     "siren": "101453983",
+     "permis": 2,
+     "logements": 12
+    },
+    {
+     "nom": "SGPB",
+     "siren": "449903079",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "CLBC",
+     "siren": "935366393",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "SCI JT",
+     "siren": "993212067",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "KABLANSKY",
+     "siren": "884742479",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "EARL DOMAINE DE LA COMTE",
+     "siren": "939045407",
+     "permis": 1,
+     "logements": 1
+    },
+    {
+     "nom": "PRAETER ATELIER",
+     "siren": "900207176",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "Port-Sur-SaaãÂNe",
+     30
+    ],
+    [
+     "Vesoul",
+     13
+    ],
+    [
+     "Etuz",
+     6
+    ],
+    [
+     "Gray",
+     4
+    ],
+    [
+     "La Chapelle-LaãÂS-Luxeuil",
+     3
+    ],
+    [
+     "Champagney",
+     2
+    ]
+   ]
+  },
+  "71": {
+   "permis": 66,
+   "logements": 404,
+   "surface": 24178,
+   "societes": 57,
+   "demandeurs": [
+    {
+     "nom": "TOURNUS FONTAINES",
+     "siren": "938700481",
+     "permis": 1,
+     "logements": 59
+    },
+    {
+     "nom": "COOP HABITAT BOURGOGNE",
+     "siren": "015750748",
+     "permis": 4,
+     "logements": 55
+    },
+    {
+     "nom": "CHALON LIEUTENANT ANDRE",
+     "siren": "944164300",
+     "permis": 1,
+     "logements": 44
+    },
+    {
+     "nom": "CRECHES SUR SAONE NATIONALE",
+     "siren": "103112835",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "URBAT RHONE ALPES",
+     "siren": "879697522",
+     "permis": 1,
+     "logements": 38
+    },
+    {
+     "nom": "SCCV DE SAINT GERMAIN",
+     "siren": "990669418",
+     "permis": 1,
+     "logements": 26
+    },
+    {
+     "nom": "ARVE LOTISSEMENTS",
+     "siren": "433696127",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "BL PROMOTION",
+     "siren": "444779284",
+     "permis": 1,
+     "logements": 18
+    }
+   ],
+   "communes": [
+    [
+     "Macon",
+     86
+    ],
+    [
+     "Tournus",
+     65
+    ],
+    [
+     "Chalon-Sur-Saone",
+     55
+    ],
+    [
+     "Creches-Sur-Saone",
+     39
+    ],
+    [
+     "Le Creusot",
+     28
+    ],
+    [
+     "Gueugnon",
+     27
+    ]
+   ]
+  },
+  "72": {
+   "permis": 80,
+   "logements": 754,
+   "surface": 46400,
+   "societes": 47,
+   "demandeurs": [
+    {
+     "nom": "COGEDIM PROMOTION",
+     "siren": "810928135",
+     "permis": 2,
+     "logements": 151
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 129
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES GFI",
+     "siren": "824381586",
+     "permis": 7,
+     "logements": 84
+    },
+    {
+     "nom": "GREEN CITY IMMOBILIER",
+     "siren": "531272920",
+     "permis": 1,
+     "logements": 84
+    },
+    {
+     "nom": "OPH DE LA COMMUNAUTE URBAINE DU MANS",
+     "siren": "277200036",
+     "permis": 2,
+     "logements": 73
+    },
+    {
+     "nom": "HABIZEO",
+     "siren": "931314850",
+     "permis": 2,
+     "logements": 34
+    },
+    {
+     "nom": "SARTHE HABITAT",
+     "siren": "403040850",
+     "permis": 6,
+     "logements": 28
+    },
+    {
+     "nom": "SAS LES PETITS SERVICES",
+     "siren": "931848899",
+     "permis": 3,
+     "logements": 18
+    }
+   ],
+   "communes": [
+    [
+     "Le Mans",
+     514
+    ],
+    [
+     "Sable Sur Sarthe",
+     62
+    ],
+    [
+     "SavignaãÂ-L'AãÂVaãÂQue",
+     34
+    ],
+    [
+     "Beaumont Sur Sarthe",
+     27
+    ],
+    [
+     "Sille Le Guillaume",
+     15
+    ],
+    [
+     "Avoise",
+     14
+    ]
+   ]
+  },
+  "73": {
+   "permis": 115,
+   "logements": 1447,
+   "surface": 98396,
+   "societes": 107,
+   "demandeurs": [
+    {
+     "nom": "SOTARBAT PROMOTION",
+     "siren": "403749716",
+     "permis": 1,
+     "logements": 158
+    },
+    {
+     "nom": "SAS DEVELOPPEMENT",
+     "siren": "351485362",
+     "permis": 2,
+     "logements": 150
+    },
+    {
+     "nom": "URBANOX",
+     "siren": "911718781",
+     "permis": 1,
+     "logements": 133
+    },
+    {
+     "nom": "MARTHOT",
+     "siren": "917548018",
+     "permis": 2,
+     "logements": 85
+    },
+    {
+     "nom": "GREEN CITY IMMOBILIER",
+     "siren": "531272920",
+     "permis": 2,
+     "logements": 75
+    },
+    {
+     "nom": "OPAC SAVOIE - OFFICE PUBLIC DE L'HABITAT (OPH)",
+     "siren": "776459547",
+     "permis": 2,
+     "logements": 70
+    },
+    {
+     "nom": "SCCV PETIT BOIS",
+     "siren": "950737734",
+     "permis": 1,
+     "logements": 70
+    },
+    {
+     "nom": "AIRIS",
+     "siren": "828351619",
+     "permis": 1,
+     "logements": 58
+    }
+   ],
+   "communes": [
+    [
+     "La Ravoire",
+     158
+    ],
+    [
+     "Chambery",
+     133
+    ],
+    [
+     "Aix-Les-Bains",
+     124
+    ],
+    [
+     "Bozel",
+     97
+    ],
+    [
+     "Bourg-Saint-Maurice",
+     94
+    ],
+    [
+     "Montmelian",
+     85
+    ]
+   ]
+  },
+  "74": {
+   "permis": 178,
+   "logements": 2345,
+   "surface": 160506,
+   "societes": 152,
+   "demandeurs": [
+    {
+     "nom": "COGEDIM SAVOIES-LEMAN",
+     "siren": "348145541",
+     "permis": 2,
+     "logements": 195
+    },
+    {
+     "nom": "KALILOG",
+     "siren": "891135428",
+     "permis": 1,
+     "logements": 182
+    },
+    {
+     "nom": "SCI RHONE II",
+     "siren": "314066523",
+     "permis": 3,
+     "logements": 172
+    },
+    {
+     "nom": "SNC LNC HYDRA",
+     "siren": "893232421",
+     "permis": 2,
+     "logements": 111
+    },
+    {
+     "nom": "VALMONT PROMOTION",
+     "siren": "491269619",
+     "permis": 1,
+     "logements": 100
+    },
+    {
+     "nom": "EDMP-ARA",
+     "siren": "879768224",
+     "permis": 1,
+     "logements": 90
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 3,
+     "logements": 76
+    },
+    {
+     "nom": "SNC LNC GEMINI",
+     "siren": "893232579",
+     "permis": 1,
+     "logements": 72
+    }
+   ],
+   "communes": [
+    [
+     "Annecy",
+     460
+    ],
+    [
+     "La Roche Sur Foron",
+     196
+    ],
+    [
+     "Annemasse",
+     164
+    ],
+    [
+     "Thonon-Les-Bains",
+     144
+    ],
+    [
+     "Ville-La-Grand",
+     102
+    ],
+    [
+     "Eteaux",
+     100
+    ]
+   ]
+  },
+  "75": {
+   "permis": 57,
+   "logements": 775,
+   "surface": 35461,
+   "societes": 49,
+   "demandeurs": [
+    {
+     "nom": "PARIS HABITAT-OPH",
+     "siren": "344810825",
+     "permis": 4,
+     "logements": 194
+    },
+    {
+     "nom": "FONDATION DE L ARMEE DU SALUT",
+     "siren": "431968601",
+     "permis": 2,
+     "logements": 174
+    },
+    {
+     "nom": "SAS PARIS FACADE DENFERT",
+     "siren": "928040500",
+     "permis": 2,
+     "logements": 113
+    },
+    {
+     "nom": "QUADRAL PROMOTION",
+     "siren": "435150024",
+     "permis": 1,
+     "logements": 46
+    },
+    {
+     "nom": "SCI 43-47 BOULEVARD MALESHERBES",
+     "siren": "800559213",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "SEQENS SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "582142816",
+     "permis": 1,
+     "logements": 42
+    },
+    {
+     "nom": "PIERRE PROMOTION",
+     "siren": "453884256",
+     "permis": 3,
+     "logements": 39
+    },
+    {
+     "nom": "CDC HABITAT SOCIAL SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "552046484",
+     "permis": 1,
+     "logements": 20
+    }
+   ],
+   "communes": [
+    [
+     "Paris 13",
+     304
+    ],
+    [
+     "Paris 14",
+     121
+    ],
+    [
+     "Paris 15",
+     92
+    ],
+    [
+     "Paris 20",
+     90
+    ],
+    [
+     "Paris 08",
+     84
+    ],
+    [
+     "Paris 05",
+     14
+    ]
+   ]
+  },
+  "76": {
+   "permis": 131,
+   "logements": 1576,
+   "surface": 71506,
+   "societes": 110,
+   "demandeurs": [
+    {
+     "nom": "LINKCITY GRAND OUEST",
+     "siren": "328703624",
+     "permis": 1,
+     "logements": 243
+    },
+    {
+     "nom": "SE.DEL.KA NORMANDIE",
+     "siren": "301100756",
+     "permis": 1,
+     "logements": 136
+    },
+    {
+     "nom": "LOGEO SEINE",
+     "siren": "367500899",
+     "permis": 4,
+     "logements": 130
+    },
+    {
+     "nom": "SAS SAINTE ADRESSE LA ROUTE DU CAP",
+     "siren": "938182961",
+     "permis": 1,
+     "logements": 119
+    },
+    {
+     "nom": "MP8",
+     "siren": "987931011",
+     "permis": 5,
+     "logements": 76
+    },
+    {
+     "nom": "PRONIER PROMOTION",
+     "siren": "847673811",
+     "permis": 1,
+     "logements": 75
+    },
+    {
+     "nom": "RS IMMO",
+     "siren": "899423693",
+     "permis": 1,
+     "logements": 66
+    },
+    {
+     "nom": "FRANCE EUROPE IMMOBILIER",
+     "siren": "347509739",
+     "permis": 2,
+     "logements": 61
+    }
+   ],
+   "communes": [
+    [
+     "Le Havre",
+     274
+    ],
+    [
+     "Rouen",
+     269
+    ],
+    [
+     "Sainte-Adresse",
+     239
+    ],
+    [
+     "Dieppe",
+     88
+    ],
+    [
+     "Fecamp",
+     84
+    ],
+    [
+     "Octeville-Sur-Mer",
+     71
+    ]
+   ]
+  },
+  "77": {
+   "permis": 109,
+   "logements": 2628,
+   "surface": 154775,
+   "societes": 89,
+   "demandeurs": [
+    {
+     "nom": "CAMPUS F",
+     "siren": "903294197",
+     "permis": 1,
+     "logements": 418
+    },
+    {
+     "nom": "OPH DU PAYS DE MONTEREAU",
+     "siren": "277700035",
+     "permis": 3,
+     "logements": 251
+    },
+    {
+     "nom": "SCCV DOME LES ARCHERS",
+     "siren": "824418909",
+     "permis": 2,
+     "logements": 171
+    },
+    {
+     "nom": "EUROPEAN HOMES 323",
+     "siren": "948035456",
+     "permis": 15,
+     "logements": 142
+    },
+    {
+     "nom": "LP PROMOTION HESTIA",
+     "siren": "878980663",
+     "permis": 1,
+     "logements": 125
+    },
+    {
+     "nom": "EXPANSIEL PROMOTION",
+     "siren": "582056339",
+     "permis": 1,
+     "logements": 120
+    },
+    {
+     "nom": "PLURIAL NOVILIA",
+     "siren": "335480679",
+     "permis": 1,
+     "logements": 115
+    },
+    {
+     "nom": "LES BOTANISTES",
+     "siren": "100775030",
+     "permis": 1,
+     "logements": 112
+    }
+   ],
+   "communes": [
+    [
+     "Ferrieres-En-Brie",
+     477
+    ],
+    [
+     "Chanteloup En Brie",
+     198
+    ],
+    [
+     "Montereau-Fault-Yonne",
+     193
+    ],
+    [
+     "Longperrier",
+     171
+    ],
+    [
+     "Lizy-Sur-Ourcq",
+     146
+    ],
+    [
+     "Boissise-Le-Roi",
+     145
+    ]
+   ]
+  },
+  "78": {
+   "permis": 100,
+   "logements": 2710,
+   "surface": 141179,
+   "societes": 89,
+   "demandeurs": [
+    {
+     "nom": "SAS TRIOLET",
+     "siren": "891412918",
+     "permis": 1,
+     "logements": 485
+    },
+    {
+     "nom": "SCCV RUE DES ARTS",
+     "siren": "913681730",
+     "permis": 1,
+     "logements": 214
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES GRAND PARIS",
+     "siren": "824350763",
+     "permis": 2,
+     "logements": 154
+    },
+    {
+     "nom": "ORY. ARCHITECTURE",
+     "siren": "789986023",
+     "permis": 1,
+     "logements": 154
+    },
+    {
+     "nom": "OGIC",
+     "siren": "382621134",
+     "permis": 2,
+     "logements": 131
+    },
+    {
+     "nom": "FAIR' PROMOTION",
+     "siren": "327645115",
+     "permis": 1,
+     "logements": 123
+    },
+    {
+     "nom": "NEXITY GRAND PARIS",
+     "siren": "334850690",
+     "permis": 1,
+     "logements": 121
+    },
+    {
+     "nom": "SCCV NOISY LE ROI AVENUE DE L'EUROPE",
+     "siren": "988194304",
+     "permis": 1,
+     "logements": 115
+    }
+   ],
+   "communes": [
+    [
+     "Versailles",
+     673
+    ],
+    [
+     "Sartrouville",
+     452
+    ],
+    [
+     "Guyancourt",
+     166
+    ],
+    [
+     "Noisy-Le-Roi",
+     160
+    ],
+    [
+     "La Celle-Saint-Cloud",
+     131
+    ],
+    [
+     "Trappes",
+     130
+    ]
+   ]
+  },
+  "79": {
+   "permis": 77,
+   "logements": 334,
+   "surface": 20985,
+   "societes": 59,
+   "demandeurs": [
+    {
+     "nom": "COGEDIM PROMOTION",
+     "siren": "810928135",
+     "permis": 1,
+     "logements": 57
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES LOIRE",
+     "siren": "824485353",
+     "permis": 1,
+     "logements": 36
+    },
+    {
+     "nom": "AGENCE CENTRALE",
+     "siren": "309824951",
+     "permis": 1,
+     "logements": 28
+    },
+    {
+     "nom": "VIVAPROM",
+     "siren": "790301444",
+     "permis": 1,
+     "logements": 28
+    },
+    {
+     "nom": "HABIZEO",
+     "siren": "931314850",
+     "permis": 4,
+     "logements": 22
+    },
+    {
+     "nom": "CLEOUEST PROMOTION",
+     "siren": "890306814",
+     "permis": 3,
+     "logements": 18
+    },
+    {
+     "nom": "BEAUREGARD",
+     "siren": "889219952",
+     "permis": 1,
+     "logements": 17
+    },
+    {
+     "nom": "SODAIM",
+     "siren": "883503609",
+     "permis": 2,
+     "logements": 16
+    }
+   ],
+   "communes": [
+    [
+     "Niort",
+     137
+    ],
+    [
+     "Parthenay",
+     34
+    ],
+    [
+     "Les-Forges",
+     30
+    ],
+    [
+     "Chef-Boutonne",
+     16
+    ],
+    [
+     "Aiffres",
+     14
+    ],
+    [
+     "AãÂChiraãÂ",
+     14
+    ]
+   ]
+  },
+  "80": {
+   "permis": 25,
+   "logements": 205,
+   "surface": 11537,
+   "societes": 23,
+   "demandeurs": [
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DE LA SOMME",
+     "siren": "315667410",
+     "permis": 3,
+     "logements": 104
+    },
+    {
+     "nom": "MONTDIDIER AMAND DE VIENNE",
+     "siren": "100400555",
+     "permis": 1,
+     "logements": 43
+    },
+    {
+     "nom": "CABINET LEFEVRE IMMOBILIER",
+     "siren": "482287711",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "VDDT ARCHITECTES",
+     "siren": "434453817",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "SCI DELAPORTE INVESTISSEMENT",
+     "siren": "898358825",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "ETINCELLE & PATRIMOINE",
+     "siren": "939283677",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "SIMJO",
+     "siren": "878056506",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "SCI LES JU",
+     "siren": "830305223",
+     "permis": 1,
+     "logements": 3
+    }
+   ],
+   "communes": [
+    [
+     "Amiens",
+     104
+    ],
+    [
+     "Montdidier",
+     43
+    ],
+    [
+     "Beauval",
+     14
+    ],
+    [
+     "Conty",
+     11
+    ],
+    [
+     "Peronne",
+     7
+    ],
+    [
+     "Abbeville",
+     6
+    ]
+   ]
+  },
+  "81": {
+   "permis": 80,
+   "logements": 266,
+   "surface": 13795,
+   "societes": 68,
+   "demandeurs": [
+    {
+     "nom": "NEXITY IR PROGRAMMES ESPRIT VILLAGE SUD",
+     "siren": "880136684",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "SCCV ALBI AUBEPINES",
+     "siren": "104027479",
+     "permis": 1,
+     "logements": 29
+    },
+    {
+     "nom": "ANGELOTTI PROMOTION",
+     "siren": "492396148",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "DG PATRIMONIA",
+     "siren": "940683287",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "MPY",
+     "siren": "821720687",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "IMOPLAZA",
+     "siren": "505390294",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "POINT D'ORGUE",
+     "siren": "837969609",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "SCI NP FAM",
+     "siren": "994370146",
+     "permis": 1,
+     "logements": 9
+    }
+   ],
+   "communes": [
+    [
+     "Albi",
+     81
+    ],
+    [
+     "Lagrave",
+     32
+    ],
+    [
+     "Lavaur",
+     31
+    ],
+    [
+     "Castres",
+     27
+    ],
+    [
+     "Lescure D_Albigeois",
+     14
+    ],
+    [
+     "Saint-Sulpice-La-Pointe",
+     12
+    ]
+   ]
+  },
+  "82": {
+   "permis": 31,
+   "logements": 318,
+   "surface": 15111,
+   "societes": 31,
+   "demandeurs": [
+    {
+     "nom": "KALILOG",
+     "siren": "891135428",
+     "permis": 1,
+     "logements": 120
+    },
+    {
+     "nom": "ADIM OCCITANIE",
+     "siren": "539750356",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "ALTI FONCIER",
+     "siren": "989451703",
+     "permis": 1,
+     "logements": 35
+    },
+    {
+     "nom": "SARL SAINT EDWARD",
+     "siren": "798696456",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "ASSOCIATION MUSEE DE FINHAN, METIERS D'AUTREFOIS, NORBERT GARGUY",
+     "siren": "923105548",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "PIERRE 1ER",
+     "siren": "821746872",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "IMMO 3",
+     "siren": "834539645",
+     "permis": 1,
+     "logements": 8
+    },
+    {
+     "nom": "SCI LA MOUTONADE",
+     "siren": "350597944",
+     "permis": 1,
+     "logements": 7
+    }
+   ],
+   "communes": [
+    [
+     "Montauban",
+     196
+    ],
+    [
+     "Bourret",
+     35
+    ],
+    [
+     "Finhan",
+     16
+    ],
+    [
+     "Beaumont De Lomagne",
+     12
+    ],
+    [
+     "SavenaãÂS",
+     12
+    ],
+    [
+     "Bressols",
+     7
+    ]
+   ]
+  },
+  "83": {
+   "permis": 161,
+   "logements": 1911,
+   "surface": 138341,
+   "societes": 143,
+   "demandeurs": [
+    {
+     "nom": "EIFFAGE IMMOBILIER SUD EST",
+     "siren": "314939034",
+     "permis": 1,
+     "logements": 214
+    },
+    {
+     "nom": "SNC LE CERCLE NAVAL",
+     "siren": "882301070",
+     "permis": 1,
+     "logements": 127
+    },
+    {
+     "nom": "LA GARDE ST ELOI",
+     "siren": "931827901",
+     "permis": 1,
+     "logements": 99
+    },
+    {
+     "nom": "SCI MEDITERRANEE",
+     "siren": "442964391",
+     "permis": 2,
+     "logements": 90
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 80
+    },
+    {
+     "nom": "VICTORIA INVEST",
+     "siren": "794019885",
+     "permis": 1,
+     "logements": 70
+    },
+    {
+     "nom": "SORBIER",
+     "siren": "909808735",
+     "permis": 1,
+     "logements": 70
+    },
+    {
+     "nom": "KAUFMAN & BROAD MEDITERRANEE",
+     "siren": "485227656",
+     "permis": 1,
+     "logements": 67
+    }
+   ],
+   "communes": [
+    [
+     "La Seyne Sur Mer",
+     365
+    ],
+    [
+     "Frejus",
+     178
+    ],
+    [
+     "Toulon",
+     156
+    ],
+    [
+     "Saint-Tropez",
+     132
+    ],
+    [
+     "Six Fours Les Plages",
+     126
+    ],
+    [
+     "La Garde Freinet",
+     99
+    ]
+   ]
+  },
+  "84": {
+   "permis": 77,
+   "logements": 597,
+   "surface": 37269,
+   "societes": 66,
+   "demandeurs": [
+    {
+     "nom": "VINCI IMMOBILIER MEDITERRANEE",
+     "siren": "830854626",
+     "permis": 3,
+     "logements": 157
+    },
+    {
+     "nom": "CARYER ALP",
+     "siren": "917845828",
+     "permis": 2,
+     "logements": 89
+    },
+    {
+     "nom": "ERILIA",
+     "siren": "058811670",
+     "permis": 1,
+     "logements": 55
+    },
+    {
+     "nom": "SOGEPROM REALISATIONS",
+     "siren": "444562029",
+     "permis": 1,
+     "logements": 31
+    },
+    {
+     "nom": "GRAND DELTA HABITAT",
+     "siren": "662620079",
+     "permis": 2,
+     "logements": 30
+    },
+    {
+     "nom": "SUD LUBERON IMMOBILIER",
+     "siren": "490485687",
+     "permis": 2,
+     "logements": 24
+    },
+    {
+     "nom": "A2D IMMOBILIER",
+     "siren": "802995233",
+     "permis": 1,
+     "logements": 24
+    },
+    {
+     "nom": "HORS CHAMP",
+     "siren": "498698802",
+     "permis": 1,
+     "logements": 21
+    }
+   ],
+   "communes": [
+    [
+     "Avignon",
+     255
+    ],
+    [
+     "Pertuis",
+     67
+    ],
+    [
+     "ChaãÂTeauneuf-De-Gadagne",
+     26
+    ],
+    [
+     "Sorgues",
+     25
+    ],
+    [
+     "Entraigues-Sur-La-Sorgue",
+     21
+    ]
+   ]
+  },
+  "85": {
+   "permis": 241,
+   "logements": 1754,
+   "surface": 83516,
+   "societes": 191,
+   "demandeurs": [
+    {
+     "nom": "SCCV HUBERT",
+     "siren": "999689987",
+     "permis": 1,
+     "logements": 255
+    },
+    {
+     "nom": "VIVAPROM",
+     "siren": "790301444",
+     "permis": 1,
+     "logements": 155
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 2,
+     "logements": 138
+    },
+    {
+     "nom": "AIRIS PAYS DE LOIRE",
+     "siren": "440716645",
+     "permis": 3,
+     "logements": 130
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L HABITAT DE VENDEE",
+     "siren": "278500012",
+     "permis": 11,
+     "logements": 80
+    },
+    {
+     "nom": "SNC LNC GAMMA PROMOTION",
+     "siren": "813197019",
+     "permis": 1,
+     "logements": 76
+    },
+    {
+     "nom": "AETHICA",
+     "siren": "434768370",
+     "permis": 1,
+     "logements": 74
+    },
+    {
+     "nom": "GREEN CITY IMMOBILIER",
+     "siren": "531272920",
+     "permis": 1,
+     "logements": 74
+    }
+   ],
+   "communes": [
+    [
+     "La Roche Sur Yon",
+     414
+    ],
+    [
+     "Saint-Laurent-Sur-Sevre",
+     166
+    ],
+    [
+     "Talmont St Hilaire",
+     127
+    ],
+    [
+     "Saint Gilles Croix De Vie",
+     103
+    ],
+    [
+     "Mortagne-Sur-Sevre",
+     102
+    ],
+    [
+     "Aizenay",
+     86
+    ]
+   ]
+  },
+  "86": {
+   "permis": 40,
+   "logements": 502,
+   "surface": 20959,
+   "societes": 36,
+   "demandeurs": [
+    {
+     "nom": "CENTRE REGIONAL OEUVRES UNIV SCOLAIRES",
+     "siren": "188600050",
+     "permis": 1,
+     "logements": 237
+    },
+    {
+     "nom": "VIVAPROM",
+     "siren": "790301444",
+     "permis": 2,
+     "logements": 67
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES LOIRE",
+     "siren": "824485353",
+     "permis": 2,
+     "logements": 42
+    },
+    {
+     "nom": "LAAGE",
+     "siren": "101437259",
+     "permis": 1,
+     "logements": 34
+    },
+    {
+     "nom": "NERIS GROUPE",
+     "siren": "443703319",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "SOCIETE D'EQUIPEMENT DU POITOU",
+     "siren": "326080439",
+     "permis": 1,
+     "logements": 15
+    },
+    {
+     "nom": "LA TOUR DES HERBEAUX",
+     "siren": "100781129",
+     "permis": 1,
+     "logements": 13
+    },
+    {
+     "nom": "GUESIMMO",
+     "siren": "503768830",
+     "permis": 1,
+     "logements": 12
+    }
+   ],
+   "communes": [
+    [
+     "Poitiers",
+     283
+    ],
+    [
+     "Buxerolles",
+     70
+    ],
+    [
+     "Mignaloux Beauvoir",
+     42
+    ],
+    [
+     "ChaãÂTellerault",
+     35
+    ],
+    [
+     "Biard",
+     12
+    ]
+   ]
+  },
+  "87": {
+   "permis": 42,
+   "logements": 436,
+   "surface": 21610,
+   "societes": 33,
+   "demandeurs": [
+    {
+     "nom": "NOALIS",
+     "siren": "561820481",
+     "permis": 5,
+     "logements": 140
+    },
+    {
+     "nom": "SIGNATURE REALISATION",
+     "siren": "982068645",
+     "permis": 1,
+     "logements": 101
+    },
+    {
+     "nom": "ELICA IMMOBILIER",
+     "siren": "902351410",
+     "permis": 1,
+     "logements": 49
+    },
+    {
+     "nom": "JMP EXPANSION",
+     "siren": "410133433",
+     "permis": 1,
+     "logements": 42
+    },
+    {
+     "nom": "PLUVIAN INVESTISSEMENTS",
+     "siren": "818115412",
+     "permis": 1,
+     "logements": 36
+    },
+    {
+     "nom": "INVESTICITE",
+     "siren": "802691840",
+     "permis": 1,
+     "logements": 12
+    },
+    {
+     "nom": "FONDS DE DOTATION -APSAH",
+     "siren": "914781273",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "OFFICE PUBLIC DE L'HABITAT DE LIMOGES METROPOLE",
+     "siren": "278708516",
+     "permis": 1,
+     "logements": 6
+    }
+   ],
+   "communes": [
+    [
+     "Limoges",
+     237
+    ],
+    [
+     "Couzeix",
+     103
+    ],
+    [
+     "Condat Sur Vienne",
+     68
+    ],
+    [
+     "Cussac",
+     4
+    ],
+    [
+     "Panazol",
+     4
+    ],
+    [
+     "Saint Junien",
+     3
+    ]
+   ]
+  },
+  "88": {
+   "permis": 45,
+   "logements": 235,
+   "surface": 13273,
+   "societes": 41,
+   "demandeurs": [
+    {
+     "nom": "THAON ST BRICE",
+     "siren": "103543609",
+     "permis": 1,
+     "logements": 41
+    },
+    {
+     "nom": "GOLBEY CHARLET",
+     "siren": "106126063",
+     "permis": 1,
+     "logements": 38
+    },
+    {
+     "nom": "LE RENOUVEAU",
+     "siren": "331252502",
+     "permis": 1,
+     "logements": 31
+    },
+    {
+     "nom": "OFFICE PUBLIC HABITAT AGGLOMERATION D EPINAL",
+     "siren": "278801246",
+     "permis": 1,
+     "logements": 25
+    },
+    {
+     "nom": "LES AULNES",
+     "siren": "901249987",
+     "permis": 1,
+     "logements": 18
+    },
+    {
+     "nom": "SCI DE LA RUE DU FORT",
+     "siren": "449799584",
+     "permis": 1,
+     "logements": 17
+    },
+    {
+     "nom": "2C2L",
+     "siren": "944875020",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "SCI DU HAUT VINOT",
+     "siren": "408448686",
+     "permis": 1,
+     "logements": 6
+    }
+   ],
+   "communes": [
+    [
+     "Epinal",
+     74
+    ],
+    [
+     "Thaon Les Vosges",
+     61
+    ],
+    [
+     "Golbey",
+     38
+    ],
+    [
+     "Longchamp",
+     9
+    ],
+    [
+     "Granges-Aumontzey",
+     7
+    ],
+    [
+     "Anould",
+     6
+    ]
+   ]
+  },
+  "89": {
+   "permis": 33,
+   "logements": 310,
+   "surface": 4410,
+   "societes": 32,
+   "demandeurs": [
+    {
+     "nom": "BEAUREGARD",
+     "siren": "889219952",
+     "permis": 1,
+     "logements": 112
+    },
+    {
+     "nom": "REHABILIS",
+     "siren": "937608628",
+     "permis": 2,
+     "logements": 83
+    },
+    {
+     "nom": "SOCIETE ANONYME D'HABITATIONS A LOYER MODERE HABELLIS",
+     "siren": "015450638",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "BRANCHU BEHR ARCHITECTE",
+     "siren": "994666022",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "AUXR LOGIS SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "938551793",
+     "permis": 1,
+     "logements": 11
+    },
+    {
+     "nom": "JBF",
+     "siren": "572218873",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "SCI SENS RENOVATION HABITAT",
+     "siren": "999618283",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "H.B. TUNA",
+     "siren": "883794075",
+     "permis": 1,
+     "logements": 6
+    }
+   ],
+   "communes": [
+    [
+     "Sens",
+     157
+    ],
+    [
+     "Auxerre",
+     102
+    ],
+    [
+     "Augy",
+     11
+    ],
+    [
+     "Villeneuve-La-Guyard",
+     6
+    ],
+    [
+     "Villeneuve Sur Yonne",
+     5
+    ],
+    [
+     "Villeneuve-Sur-Yonne",
+     5
+    ]
+   ]
+  },
+  "90": {
+   "permis": 14,
+   "logements": 94,
+   "surface": 7287,
+   "societes": 13,
+   "demandeurs": [
+    {
+     "nom": "VIVIALYS HABITAT INTERMEDIAIRE",
+     "siren": "825176233",
+     "permis": 2,
+     "logements": 31
+    },
+    {
+     "nom": "TERRITOIRE HABITAT - OPH DU TERRITOIRE DE BELFORT",
+     "siren": "279000038",
+     "permis": 1,
+     "logements": 30
+    },
+    {
+     "nom": "WELCOME PROMOTION",
+     "siren": "829164185",
+     "permis": 1,
+     "logements": 16
+    },
+    {
+     "nom": "SCI L.A",
+     "siren": "824334478",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "STRUCTURA",
+     "siren": "938710480",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "PENTAGONE INVEST",
+     "siren": "994424802",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "AB HOLDING",
+     "siren": "803375260",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "SCI ERASM",
+     "siren": "921292165",
+     "permis": 1,
+     "logements": 1
+    }
+   ],
+   "communes": [
+    [
+     "Belfort",
+     35
+    ],
+    [
+     "Bavilliers",
+     16
+    ],
+    [
+     "Grandvillars",
+     16
+    ],
+    [
+     "Joncherey",
+     15
+    ],
+    [
+     "Danjoutin",
+     6
+    ],
+    [
+     "Chevremont",
+     3
+    ]
+   ]
+  },
+  "91": {
+   "permis": 57,
+   "logements": 1591,
+   "surface": 83823,
+   "societes": 56,
+   "demandeurs": [
+    {
+     "nom": "VINCI IMMOBILIER ILE DE FRANCE",
+     "siren": "830855797",
+     "permis": 1,
+     "logements": 197
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 133
+    },
+    {
+     "nom": "TECHNICAL SAS",
+     "siren": "451322937",
+     "permis": 1,
+     "logements": 133
+    },
+    {
+     "nom": "CDC HABITAT",
+     "siren": "470801168",
+     "permis": 1,
+     "logements": 115
+    },
+    {
+     "nom": "ADOMA",
+     "siren": "788058030",
+     "permis": 1,
+     "logements": 110
+    },
+    {
+     "nom": "SCCV URBAN ORSAY",
+     "siren": "939989141",
+     "permis": 1,
+     "logements": 106
+    },
+    {
+     "nom": "FAIR' PROMOTION",
+     "siren": "327645115",
+     "permis": 1,
+     "logements": 91
+    },
+    {
+     "nom": "SNC LNC PEGASE",
+     "siren": "893196899",
+     "permis": 1,
+     "logements": 88
+    }
+   ],
+   "communes": [
+    [
+     "Orsay",
+     303
+    ],
+    [
+     "Massy",
+     135
+    ],
+    [
+     "Corbeil-Essonnes",
+     133
+    ],
+    [
+     "Viry Chatillon",
+     115
+    ],
+    [
+     "Quincy-Sous-Senart",
+     110
+    ],
+    [
+     "Evry-Courcouronnes",
+     93
+    ]
+   ]
+  },
+  "92": {
+   "permis": 85,
+   "logements": 4796,
+   "surface": 226285,
+   "societes": 74,
+   "demandeurs": [
+    {
+     "nom": "SCCV EMERIGE SEGUIN LOT M3",
+     "siren": "989572334",
+     "permis": 1,
+     "logements": 890
+    },
+    {
+     "nom": "ACCUEIL IMMOBILIER",
+     "siren": "804551067",
+     "permis": 2,
+     "logements": 576
+    },
+    {
+     "nom": "BF3 CLICHY RUE PIERRE",
+     "siren": "879731511",
+     "permis": 1,
+     "logements": 466
+    },
+    {
+     "nom": "COGEDIM PARIS METROPOLE",
+     "siren": "319293916",
+     "permis": 4,
+     "logements": 437
+    },
+    {
+     "nom": "SAS PUTEAUX 11 QUAI DE DION BOUTON",
+     "siren": "991758343",
+     "permis": 2,
+     "logements": 346
+    },
+    {
+     "nom": "SNC LES MATHURINS A BAGNEUX",
+     "siren": "843735267",
+     "permis": 2,
+     "logements": 322
+    },
+    {
+     "nom": "BOUYGUES IMMOBILIER",
+     "siren": "562091546",
+     "permis": 1,
+     "logements": 291
+    },
+    {
+     "nom": "NANTERRE HOTEL DE VILLE",
+     "siren": "908506298",
+     "permis": 1,
+     "logements": 254
+    }
+   ],
+   "communes": [
+    [
+     "Boulogne-Billancourt",
+     928
+    ],
+    [
+     "Clichy-La-Garenne",
+     660
+    ],
+    [
+     "Bagneux",
+     615
+    ],
+    [
+     "Colombes",
+     580
+    ],
+    [
+     "Nanterre",
+     468
+    ]
+   ]
+  },
+  "93": {
+   "permis": 85,
+   "logements": 4486,
+   "surface": 225703,
+   "societes": 75,
+   "demandeurs": [
+    {
+     "nom": "SCCV LES DOCKS 2",
+     "siren": "883026882",
+     "permis": 1,
+     "logements": 926
+    },
+    {
+     "nom": "NEXITY IR PROGRAMMES GRAND PARIS",
+     "siren": "824350763",
+     "permis": 2,
+     "logements": 254
+    },
+    {
+     "nom": "CDC HABITAT",
+     "siren": "470801168",
+     "permis": 1,
+     "logements": 220
+    },
+    {
+     "nom": "LINKCITY ILE-DE-FRANCE",
+     "siren": "343183331",
+     "permis": 1,
+     "logements": 200
+    },
+    {
+     "nom": "SCI DU 153 AVENUE JEAN JAURES",
+     "siren": "419127287",
+     "permis": 1,
+     "logements": 175
+    },
+    {
+     "nom": "PIERREVAL INGENIERIE",
+     "siren": "879987170",
+     "permis": 2,
+     "logements": 163
+    },
+    {
+     "nom": "22 BATELIERS",
+     "siren": "988945267",
+     "permis": 1,
+     "logements": 163
+    },
+    {
+     "nom": "SCCV LIVRY LAGRANGE JAURES",
+     "siren": "930228705",
+     "permis": 1,
+     "logements": 160
+    }
+   ],
+   "communes": [
+    [
+     "Saint-Ouen-Sur-Seine",
+     1293
+    ],
+    [
+     "Aubervilliers",
+     964
+    ],
+    [
+     "Drancy",
+     303
+    ],
+    [
+     "Bobigny",
+     213
+    ],
+    [
+     "Pantin",
+     169
+    ]
+   ]
+  },
+  "94": {
+   "permis": 91,
+   "logements": 2975,
+   "surface": 169821,
+   "societes": 86,
+   "demandeurs": [
+    {
+     "nom": "ALFORTVILLE BABEUF",
+     "siren": "902119502",
+     "permis": 1,
+     "logements": 358
+    },
+    {
+     "nom": "EMERIGE RESIDENTIEL",
+     "siren": "452061526",
+     "permis": 2,
+     "logements": 292
+    },
+    {
+     "nom": "LINKCITY ILE-DE-FRANCE",
+     "siren": "343183331",
+     "permis": 2,
+     "logements": 173
+    },
+    {
+     "nom": "SCCV JOINVILLE VEL-DURAND",
+     "siren": "939216040",
+     "permis": 1,
+     "logements": 164
+    },
+    {
+     "nom": "IMMOBILIERE 3F",
+     "siren": "552141533",
+     "permis": 2,
+     "logements": 152
+    },
+    {
+     "nom": "SNC LNC GEMINI",
+     "siren": "893232579",
+     "permis": 1,
+     "logements": 147
+    },
+    {
+     "nom": "SCCV VILLEJUIF - LOT D3B",
+     "siren": "102159431",
+     "permis": 1,
+     "logements": 138
+    },
+    {
+     "nom": "SCCV VITRY BAS2",
+     "siren": "995292232",
+     "permis": 1,
+     "logements": 130
+    }
+   ],
+   "communes": [
+    [
+     "Villejuif",
+     586
+    ],
+    [
+     "Alfortville",
+     568
+    ],
+    [
+     "Thiais",
+     279
+    ],
+    [
+     "Vitry-Sur-Seine",
+     230
+    ],
+    [
+     "L'Hay-Les-Roses",
+     195
+    ],
+    [
+     "Joinville-Le-Pont",
+     165
+    ]
+   ]
+  },
+  "95": {
+   "permis": 62,
+   "logements": 979,
+   "surface": 48050,
+   "societes": 61,
+   "demandeurs": [
+    {
+     "nom": "E-CARE",
+     "siren": "941315525",
+     "permis": 1,
+     "logements": 201
+    },
+    {
+     "nom": "BEAUMONT RESIDENCE DES OLIVIERS",
+     "siren": "999690597",
+     "permis": 1,
+     "logements": 157
+    },
+    {
+     "nom": "NEUVILLE GAY LUSSAC",
+     "siren": "902570308",
+     "permis": 1,
+     "logements": 155
+    },
+    {
+     "nom": "SEQENS SOCIETE ANONYME D'HABITATIONS A LOYER MODERE",
+     "siren": "582142816",
+     "permis": 1,
+     "logements": 81
+    },
+    {
+     "nom": "SCCV BEZONS 3 VILLENEUVE",
+     "siren": "942106378",
+     "permis": 1,
+     "logements": 61
+    },
+    {
+     "nom": "AB HABITAT",
+     "siren": "807567136",
+     "permis": 1,
+     "logements": 53
+    },
+    {
+     "nom": "FONCIERE SIBA ILE DE FRANCE",
+     "siren": "390250553",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "3J-WDG",
+     "siren": "908322738",
+     "permis": 1,
+     "logements": 42
+    }
+   ],
+   "communes": [
+    [
+     "Pontoise",
+     246
+    ],
+    [
+     "Beaumont-Sur-Oise",
+     160
+    ],
+    [
+     "Neuville-Sur-Oise",
+     155
+    ],
+    [
+     "Eaubonne",
+     106
+    ],
+    [
+     "Bezons",
+     62
+    ]
+   ]
+  },
+  "971": {
+   "permis": 59,
+   "logements": 485,
+   "surface": 28932,
+   "societes": 55,
+   "demandeurs": [
+    {
+     "nom": "SA HLM DE LA GUADELOUPE",
+     "siren": "303121255",
+     "permis": 2,
+     "logements": 203
+    },
+    {
+     "nom": "IMMOBILIERE DE PROMOTION ET D'AMENAGEMENTS",
+     "siren": "850837121",
+     "permis": 1,
+     "logements": 56
+    },
+    {
+     "nom": "SOC IMMOBILIERE DE LA GUADELOUPE",
+     "siren": "303091086",
+     "permis": 1,
+     "logements": 45
+    },
+    {
+     "nom": "GIE DES HOTELS LE VALLON",
+     "siren": "389598905",
+     "permis": 1,
+     "logements": 34
+    },
+    {
+     "nom": "ACCUEIL LE BEL AGE",
+     "siren": "440443307",
+     "permis": 1,
+     "logements": 20
+    },
+    {
+     "nom": "VALLEE DE GOURDELIANE",
+     "siren": "983649435",
+     "permis": 1,
+     "logements": 10
+    },
+    {
+     "nom": "SCULPTOR",
+     "siren": "984908947",
+     "permis": 1,
+     "logements": 9
+    },
+    {
+     "nom": "SCI DE L'OCEAN",
+     "siren": "814417168",
+     "permis": 1,
+     "logements": 9
+    }
+   ],
+   "communes": [
+    [
+     "Pointe-AãÂ-Pitre",
+     253
+    ],
+    [
+     "Le Gosier",
+     77
+    ],
+    [
+     "Saint-Francois",
+     50
+    ],
+    [
+     "Baie-Mahault",
+     29
+    ],
+    [
+     "Lamentin",
+     27
+    ],
+    [
+     "Sainte-Anne",
+     15
+    ]
+   ]
+  },
+  "972": {
+   "permis": 42,
+   "logements": 322,
+   "surface": 19057,
+   "societes": 40,
+   "demandeurs": [
+    {
+     "nom": "LA MARTINIQ HLM SA HABIT LOYER MODERE",
+     "siren": "305306375",
+     "permis": 3,
+     "logements": 70
+    },
+    {
+     "nom": "MARTINIQUE GESTION HABITAT",
+     "siren": "444717789",
+     "permis": 1,
+     "logements": 39
+    },
+    {
+     "nom": "ALTER-IMMO",
+     "siren": "441089828",
+     "permis": 1,
+     "logements": 36
+    },
+    {
+     "nom": "HOLDING JV",
+     "siren": "539968602",
+     "permis": 1,
+     "logements": 34
+    },
+    {
+     "nom": "DOMAINE DE JEANNE D'ARC",
+     "siren": "918124991",
+     "permis": 1,
+     "logements": 22
+    },
+    {
+     "nom": "JPR GROUPE",
+     "siren": "981601149",
+     "permis": 1,
+     "logements": 17
+    },
+    {
+     "nom": "KP1",
+     "siren": "976320309",
+     "permis": 1,
+     "logements": 15
+    },
+    {
+     "nom": "CARRE BLEU IMMOBILIER",
+     "siren": "823775333",
+     "permis": 1,
+     "logements": 11
+    }
+   ],
+   "communes": [
+    [
+     "Le Lamentin",
+     66
+    ],
+    [
+     "Fort-De-France",
+     65
+    ],
+    [
+     "Vauclin",
+     54
+    ],
+    [
+     "Marin",
+     34
+    ],
+    [
+     "Le Vauclin",
+     22
+    ],
+    [
+     "Sainte-Anne",
+     15
+    ]
+   ]
+  },
+  "973": {
+   "permis": 13,
+   "logements": 175,
+   "surface": 12700,
+   "societes": 11,
+   "demandeurs": [
+    {
+     "nom": "S.I.F.A.G.",
+     "siren": "919927962",
+     "permis": 2,
+     "logements": 88
+    },
+    {
+     "nom": "2TERHABITAT",
+     "siren": "304992993",
+     "permis": 2,
+     "logements": 46
+    },
+    {
+     "nom": "RPW2",
+     "siren": "895372118",
+     "permis": 1,
+     "logements": 11
+    },
+    {
+     "nom": "DAOHANA",
+     "siren": "989829981",
+     "permis": 1,
+     "logements": 7
+    },
+    {
+     "nom": "DOME",
+     "siren": "878151067",
+     "permis": 1,
+     "logements": 6
+    },
+    {
+     "nom": "CENTRE HOSPITALIER DE CAYENNE",
+     "siren": "269733028",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "SMART INDIV",
+     "siren": "928137033",
+     "permis": 1,
+     "logements": 4
+    },
+    {
+     "nom": "SAPOTILLE",
+     "siren": "491459558",
+     "permis": 1,
+     "logements": 3
+    }
+   ],
+   "communes": [
+    [
+     "Cayenne",
+     122
+    ],
+    [
+     "Matoury",
+     14
+    ],
+    [
+     "Remire-Montjoly",
+     14
+    ],
+    [
+     "Macouria",
+     13
+    ],
+    [
+     "Kourou",
+     7
+    ],
+    [
+     "Apatou",
+     5
+    ]
+   ]
+  },
+  "974": {
+   "permis": 158,
+   "logements": 1853,
+   "surface": 122509,
+   "societes": 141,
+   "demandeurs": [
+    {
+     "nom": "JWH",
+     "siren": "509283636",
+     "permis": 9,
+     "logements": 330
+    },
+    {
+     "nom": "SOCIETE D'ECONOMIE MIXTE D'AMENAGEMENT DE DEVELOPPEMENT ET D'EQUIPEMENT DE LA REUNION",
+     "siren": "332824242",
+     "permis": 2,
+     "logements": 151
+    },
+    {
+     "nom": "SOCIETE ANONYME D'HABITATIONS A LOYER MODERE DE LA REUNION",
+     "siren": "310895172",
+     "permis": 2,
+     "logements": 103
+    },
+    {
+     "nom": "OPALE",
+     "siren": "520658691",
+     "permis": 2,
+     "logements": 90
+    },
+    {
+     "nom": "TERRES CREOLES",
+     "siren": "535374615",
+     "permis": 1,
+     "logements": 77
+    },
+    {
+     "nom": "SOCIETE D'EQUIPEMENT DU DEPARTEMENT DE LA REUNION",
+     "siren": "310863378",
+     "permis": 2,
+     "logements": 73
+    },
+    {
+     "nom": "SNC IP1R",
+     "siren": "844198960",
+     "permis": 1,
+     "logements": 70
+    },
+    {
+     "nom": "SOCIETE IMMOBILIERE DEPARTEMENT REUNION",
+     "siren": "310863592",
+     "permis": 1,
+     "logements": 66
+    }
+   ],
+   "communes": [
+    [
+     "Saint-Pierre",
+     300
+    ],
+    [
+     "Saint-Louis",
+     229
+    ],
+    [
+     "Le Tampon",
+     194
+    ],
+    [
+     "Saint-Andre",
+     172
+    ],
+    [
+     "Saint-Denis",
+     159
+    ]
+   ]
+  },
+  "976": {
+   "permis": 7,
+   "logements": 52,
+   "surface": 4545,
+   "societes": 7,
+   "demandeurs": [
+    {
+     "nom": "MIRAIL",
+     "siren": "845266881",
+     "permis": 1,
+     "logements": 24
+    },
+    {
+     "nom": "MAYNYORA",
+     "siren": "934386988",
+     "permis": 1,
+     "logements": 14
+    },
+    {
+     "nom": "GROUPE NDA",
+     "siren": "488858275",
+     "permis": 1,
+     "logements": 5
+    },
+    {
+     "nom": "SCI FATIMA B",
+     "siren": "507850592",
+     "permis": 1,
+     "logements": 3
+    },
+    {
+     "nom": "SCI DZOUMOGNE 1",
+     "siren": "800591604",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "CANANGA",
+     "siren": "094128006",
+     "permis": 1,
+     "logements": 2
+    },
+    {
+     "nom": "ZAINA DAHILOU",
+     "siren": "944348325",
+     "permis": 1,
+     "logements": 2
+    }
+   ],
+   "communes": [
+    [
+     "Dzaoudzi",
+     24
+    ],
+    [
+     "Dembeni",
+     14
+    ],
+    [
+     "Mamoudzou",
+     9
+    ],
+    [
+     "Sada",
+     3
+    ],
+    [
+     "Tsingoni",
+     2
+    ]
+   ]
+  }
+ }
+}

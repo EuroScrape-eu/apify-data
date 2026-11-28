@@ -1,4 +1,4 @@
-# France Real Estate Sold Prices (DVF): €/m², Sales & Trends
+# DVF France Scraper: Sold Property Prices, €/m² & Trends
 
 Real estate France: sold house prices from the State's record of property sales in France (DVF, valeurs foncières, prix immobilier) — price, €/m², address, 2021-2025, with the energy rating (DPE) of the home sold and indicative rental yield (rendement locatif). Medians per city, alerts on new sales.
 

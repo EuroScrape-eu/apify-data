@@ -40,7 +40,7 @@ Schedule it every hour. The first run saves the current reviews as a baseline; a
 - Reviewer names are not collected unless you ask for them.
 - Price: $0.0002 per review ($0.20 per 1,000), app details and summaries free.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

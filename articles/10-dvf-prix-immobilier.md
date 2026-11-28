@@ -42,7 +42,7 @@ City names, postal codes or INSEE codes all work; Paris, Lyon and Marseille expa
 - **New builds**: off-plan sales (VEFA) are flagged; in Grenoble they were 1.6% of 2024-2025 apartment sales.
 - **Monitoring**: since releases are periodic, a monthly scheduled run with a monitor name flags the new sales of your area when they land, with Telegram/Slack/webhook alerts.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

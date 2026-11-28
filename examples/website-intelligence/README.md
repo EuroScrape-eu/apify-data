@@ -1,6 +1,6 @@
-# Website Technology Stack Detector: Tech Stack API, CMS & Leads
+# Tech Stack Detector: Website Technology Lookup, CMS & Leads
 
-Website technology detector & tech stack API: technology detection and CMS detection for any website (280+ technologies: e-commerce, analytics, consent, booking…), plus company identity (legal name, VAT, directors, emails, phones) and sales signals for technology leads (old WordPress, no HTTPS).
+Website technology detector & tech stack API: technology detection and CMS detection for any website (280+ technologies: e-commerce, analytics, consent, booking), find websites by technology, audit tech stack, plus company identity (legal name, VAT, emails, phones), technology leads (old WordPress).
 
 **Run it on Apify:** [apify.com/euroscrape/website-intelligence](https://apify.com/euroscrape/website-intelligence) (full documentation, pay per result, no subscription).
 
@@ -161,7 +161,7 @@ One real result, shortened ([`output-sample.json`](output-sample.json) has the f
 | Event | Price |
 |---|---|
 | Run start | $0.003 |
-| Website analyzed | $0.02 |
+| Website analyzed | $0.004 |
 | Google search page | $0.004 |
 
 Apify subscribers get 10–30% off depending on their plan.

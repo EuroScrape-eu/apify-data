@@ -1,10 +1,10 @@
 ---
 lang: fr
+title: Alerte prix gasoil et API prix carburants par ville
 description: >-
-  Les stations-service autour d'une ville, de la moins chère à la plus chère, avec les prix officiels du jour
-  (prix-carburants.gouv.fr) et la date de chaque relevé. Un robot Apify, payé au résultat, utilisable comme API.
+  Alerte prix gasoil et API prix carburants : stations classées par prix autour d'une ville, avec la date de chaque relevé. Payé au résultat.
 ---
-# Prix des carburants : la station la moins chère autour d'une ville, et depuis quand son prix date
+# Alerte prix gasoil : être prévenu quand une station passe sous votre prix
 
 Les stations-service déclarent leurs prix à l'État, qui les publie en continu. Ce robot lit ce flux pour un rayon autour d'une ville, d'un code postal ou d'un point GPS, classe les stations de la moins chère à la plus chère, et dit pour chaque prix quand il a été relevé, ce qui compte : une station qui n'a pas mis son prix à jour depuis des semaines est souvent « la moins chère » à tort.
 
@@ -40,6 +40,18 @@ Une ligne de résultat ressemble à ceci :
 }
 ```
 
+## Les solutions gratuites, et ce que le robot ajoute
+
+Les prix viennent d'un flux public : prix-carburants.gouv.fr publie en continu les prix déclarés par les stations, et le même jeu de données est disponible en API sur data.economie.gouv.fr. Des applications grand public (comparateurs de stations) l'affichent gratuitement et font très bien l'affaire pour un plein.
+
+Le robot sert quand vous voulez **automatiser** : une alerte quand le gazole passe sous un seuil (`alertBelow`) ou baisse d'un nombre de centimes (`alertOnPriceDropCts`) autour de votre ville, envoyée sur Telegram, Discord ou Slack ; un export des stations classées par prix pour une flotte ; ou un appel API depuis votre propre application. Chaque prix porte la date de son relevé, et `maxPriceAgeDays` écarte les stations qui n'ont pas mis leur prix à jour : ce sont elles qui faussent les classements « moins cher ».
+
+## Comment créer une alerte prix du gazole en 3 étapes
+
+1. **Choisir le lieu et le carburant** : une ville ou un code postal, un rayon en kilomètres, et le carburant (Gazole, E10…).
+2. **Fixer le seuil** : un prix en dessous duquel vous voulez être prévenu (`alertBelow`), ou une baisse en centimes, et donnez un `monitorName`.
+3. **Programmer** un lancement par jour sur Apify et branchez Telegram, Discord ou Slack : le message n'arrive que si une station franchit le seuil.
+
 ## Ce que ça coûte
 
 0,001 $ par station livrée, plus 0,003 $ par lancement. Les 30 stations ci-dessus : 0,03 $. Pas d'abonnement.
@@ -63,6 +75,22 @@ curl -X POST "https://api.apify.com/v2/acts/euroscrape~france-fuel-prices/run-sy
 Du flux instantané de prix-carburants.gouv.fr (Licence Ouverte). Ce sont des commerces, pas des particuliers.
 
 Pour aller plus loin : [la station la moins chère est souvent un fantôme](../articles/11-energy-two-assumptions.md), mesuré sur le même flux.
+
+## Questions fréquentes
+
+**Comment être alerté quand le prix du gasoil baisse ?** Avec le robot, un nom de veille, un seuil de prix ou une baisse en centimes, et un lancement quotidien : l'alerte part sur Telegram, Discord ou Slack.
+
+**Existe-t-il une API des prix des carburants ?** Oui : l'État publie le flux sur prix-carburants.gouv.fr et en API sur data.economie.gouv.fr. Le robot l'enveloppe avec un classement par distance et par prix, et la date de chaque relevé.
+
+**Pourquoi la station « la moins chère » est-elle parfois fausse ?** Parce qu'un prix peut dater de plusieurs semaines. Chaque ligne porte sa date de relevé, et on peut exclure les prix trop anciens.
+
+**Peut-on exclure les stations d'autoroute ?** Oui, avec l'option `excludeMotorway`.
+
+**Y a-t-il un abonnement ?** Non : on paie chaque station livrée, plus quelques millièmes de dollar par lancement.
+
+À lire aussi : [les entreprises françaises par code NAF](entreprises.md) pour une flotte, et [les ventes immobilières réelles](prix-immobilier.md).
+
+**[Lancer le robot sur Apify](https://apify.com/euroscrape/france-fuel-prices)**
 
 ---
 

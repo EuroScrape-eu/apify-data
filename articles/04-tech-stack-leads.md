@@ -64,7 +64,7 @@ Or bring your own list:
 
 $0.02 per website analysed (technologies, identity, contacts and signals together), $0.004 per search page and $0.003 per run.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

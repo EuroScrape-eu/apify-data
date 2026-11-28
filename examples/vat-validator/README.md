@@ -1,6 +1,6 @@
-# EU VAT Number Validator (VIES): Bulk Check, Proof & Alerts
+# VAT Validation (VIES): Bulk EU VAT Number Checker & Alerts
 
-VAT validation API & VAT number scraper: validate EU VAT numbers (numéro de TVA intracommunautaire, USt-IdNr) in bulk against VIES, the European Commission's official registry — company name and address, official consultation proof for tax audits, alerts when a customer's number becomes invalid.
+VAT number validator: bulk-check EU VAT numbers against VIES. Returns valid/invalid, registered company name and address, and the official consultation number for audits. Alerts when a number turns invalid; also checks EORI.
 
 **Run it on Apify:** [apify.com/euroscrape/vat-validator](https://apify.com/euroscrape/vat-validator) (full documentation, pay per result, no subscription).
 
@@ -67,6 +67,7 @@ One real result, shortened ([`output-sample.json`](output-sample.json) has the f
 |---|---|
 | Run start | $0.003 |
 | VAT number checked | $0.002 |
+| EORI number checked | $0.002 |
 
 Apify subscribers get 10–30% off depending on their plan.
 

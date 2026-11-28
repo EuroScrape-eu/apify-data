@@ -1,4 +1,4 @@
-# Google Hotels Scraper (Google Travel): Prices on Booking Sites
+# Google Hotels Scraper 💰$2/1K (Google Travel): Hotel Prices
 
 Unofficial Google Hotels API and hotel price tracker: hotel prices from Google Hotels for any destination and dates — per night and total, rating, stars, plus the price on every booking site (Booking.com, Expedia, Agoda…). Hotel price comparison, price calendars, rate parity, price-drop alerts.
 

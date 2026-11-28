@@ -39,7 +39,7 @@ That `requestIdentifier` only appears when you pass your own VAT number as reque
 
 A VAT number isn't valid forever - companies deregister, merge, go bankrupt. The validator has a monitor mode: schedule it monthly on your customer list, and it flags `became_invalid` numbers and pushes a Telegram/Slack/webhook alert, before the next invoice goes out wrong.
 
-1,000 checks cost about $2, consultation proof included. Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+1,000 checks cost about $2, consultation proof included. Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

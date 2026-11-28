@@ -1,6 +1,6 @@
 # Ryanair Low Fare Finder: Cheapest Days, Anywhere & Alerts
 
-Unofficial Ryanair API: Ryanair prices and Ryanair flights — the fare calendar of any route (cheapest price per day, months ahead), every destination under your price cap from any airport (cheap flights Europe, low cost flights, low cost airline), round trips, alerts on price drops and new deals.
+Ryanair scraper and fare finder: cheapest days for any route as a day-by-day fare calendar, or every destination from your airport under a price cap. One-way or round trip, with price-drop alerts. Input: routes like BER-ALC or home airports. Pay per fare.
 
 **Run it on Apify:** [apify.com/euroscrape/ryanair-low-fares](https://apify.com/euroscrape/ryanair-low-fares) (full documentation, pay per result, no subscription).
 
@@ -81,5 +81,4 @@ Apify subscribers get 10–30% off depending on their plan.
 - Ready-made example: [See everywhere you can fly under 20 € from Brussels Charleroi](https://apify.com/euroscrape/ryanair-low-fares/examples/fly-under-20-euros-from-brussels-charleroi)
 - Ready-made example: [See everywhere you can fly under £20 from London Stansted](https://apify.com/euroscrape/ryanair-low-fares/examples/fly-under-20-pounds-from-london-stansted)
 - Ready-made example: [Get the Ryanair fare calendar of a route, day by day](https://apify.com/euroscrape/ryanair-low-fares/examples/ryanair-fare-calendar-cheapest-day-for-a-route)
-- Article: [Fridays cost 25% more than Mondays on Ryanair - what the November fare calendars of three routes look like as data](../../articles/17-ryanair-fridays.md)
 - [All EuroScrape Actors](../../README.md)

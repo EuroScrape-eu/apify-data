@@ -63,7 +63,7 @@ Each sale comes back with `energyRating`, `energyRatingMatch` (`high` or `medium
 
 One legal note if you publish results: DVF is open data, but French law forbids making its individual sale records indexable by search engines. Aggregates like the table above are fine; a public page per sale is not.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

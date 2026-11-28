@@ -1,6 +1,6 @@
-# Vinted Scraper & Vinted API: 26 Countries, Deals & Alerts
+# Vinted Scraper: Search 26 Countries, Prices, Deals & Alerts
 
-Unofficial Vinted API & scraper: Vinted search in 26 countries at once — prices with buyer fees, brand, size, condition, seller rating. Price comparison across countries for Vinted arbitrage, cheapest-country summary, and a Vinted monitor with instant Vinted alerts on new listings and price drops.
+Vinted scraper: search Vinted listings in 26 countries with price (buyer fee included), brand, size, condition and seller rating. Adds the market median per country, a deal gap vs market, and new-listing alerts. No browser, pay per result.
 
 **Run it on Apify:** [apify.com/euroscrape/vinted-scraper](https://apify.com/euroscrape/vinted-scraper) (full documentation, pay per result, no subscription).
 

@@ -50,7 +50,7 @@ Around Grenoble that gave 27 stations and a Diesel spread of **29.9 cents per li
 
 Both feeds are official, free and accurate. Both still mislead if you read them with the obvious assumption. With open data, the timestamp is part of the value: look at *when* before you look at *how much*.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

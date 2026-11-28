@@ -46,7 +46,7 @@ A city, a postal code or a department number; filters on type, status, date and 
 
 One design choice worth stating: the open data still contains the address of the works for every permit, including those of private individuals. The Actor returns companies and public bodies by default, and when you ask for individuals' projects it gives them at commune level only - no street address, no parcel, no permit number. Statistics, yes; knocking on doors, no.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

@@ -71,7 +71,7 @@ Each flight comes with flight numbers, times, duration, stops and layover durati
 
 Add a `monitorName`, schedule the Actor every morning, add a Telegram, Slack, Discord or webhook target, and you get an alert when a fare drops by more than `alertOnPriceDropPct` (10% by default).
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

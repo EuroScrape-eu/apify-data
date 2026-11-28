@@ -1,0 +1,368 @@
+{
+ "electricity-cheapest-hours": [
+  {
+   "date": "2026-11-27",
+   "title": "Day-ahead electricity prices for 27 November 2026: Finland cheapest (204.92 €/MWh), Lithuania most expensive (326.51 €/MWh)",
+   "text": "Average day-ahead price in 27 European bidding zones for delivery on 27 November 2026: from 204.92 €/MWh in Finland to 326.51 €/MWh in Lithuania. In Finland, the cheapest 3-hour window starts at 00:15 CET (117.61 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-26"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Day-ahead electricity prices for 26 November 2026: Spain cheapest (178.51 €/MWh), Lithuania most expensive (304.09 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 26 November 2026: from 178.51 €/MWh in Spain to 304.09 €/MWh in Lithuania. In Spain, the cheapest 3-hour window starts at 12:15 CET (111.65 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-25"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Day-ahead electricity prices for 25 November 2026: Spain cheapest (106.53 €/MWh), Poland most expensive (310.98 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 25 November 2026: from 106.53 €/MWh in Spain to 310.98 €/MWh in Poland. In Spain, the cheapest 3-hour window starts at 11:00 CET (4.14 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-24"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Day-ahead electricity prices for 24 November 2026: Finland cheapest (94.80 €/MWh), Ireland (SEM) most expensive (286.64 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 24 November 2026: from 94.80 €/MWh in Finland to 286.64 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 00:15 CET (16.15 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-23"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Day-ahead electricity prices for 23 November 2026: Finland cheapest (14.02 €/MWh), Switzerland most expensive (245.39 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 23 November 2026: from 14.02 €/MWh in Finland to 245.39 €/MWh in Switzerland. In Finland, the cheapest 3-hour window starts at 00:15 CET (3.64 €/MWh on average). Zones with at least one hour at a negative price: Greece.",
+   "publie": "2026-11-22"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Day-ahead electricity prices for 22 November 2026: Finland cheapest (8.93 €/MWh), Italy North most expensive (219.12 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 22 November 2026: from 8.93 €/MWh in Finland to 219.12 €/MWh in Italy North. In Finland, the cheapest 3-hour window starts at 01:15 CET (4.64 €/MWh on average). Zones with at least one hour at a negative price: Poland, Portugal, Spain.",
+   "publie": "2026-11-21"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Day-ahead electricity prices for 21 November 2026: Finland cheapest (24.38 €/MWh), Ireland (SEM) most expensive (218.17 €/MWh)",
+   "text": "Average day-ahead price in 21 European bidding zones for delivery on 21 November 2026: from 24.38 €/MWh in Finland to 218.17 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 21:00 CET (13.27 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-20"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Day-ahead electricity prices for 20 November 2026: Finland cheapest (54.81 €/MWh), Ireland (SEM) most expensive (279.83 €/MWh)",
+   "text": "Average day-ahead price in 21 European bidding zones for delivery on 20 November 2026: from 54.81 €/MWh in Finland to 279.83 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 02:30 CET (31.76 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-19"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Day-ahead electricity prices for 19 November 2026: Portugal cheapest (33.80 €/MWh), Ireland (SEM) most expensive (244.71 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 19 November 2026: from 33.80 €/MWh in Portugal to 244.71 €/MWh in Ireland (SEM). In Portugal, the cheapest 3-hour window starts at 11:00 CET (-0.16 €/MWh on average). Zones with at least one hour at a negative price: France, Portugal, Spain.",
+   "publie": "2026-11-18"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Day-ahead electricity prices for 18 November 2026: Spain cheapest (53.17 €/MWh), Ireland (SEM) most expensive (269.94 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 18 November 2026: from 53.17 €/MWh in Spain to 269.94 €/MWh in Ireland (SEM). In Spain, the cheapest 3-hour window starts at 02:30 CET (-0.05 €/MWh on average). Zones with at least one hour at a negative price: Spain.",
+   "publie": "2026-11-17"
+  },
+  {
+   "date": "2026-11-17",
+   "title": "Day-ahead electricity prices for 17 November 2026: Portugal cheapest (63.53 €/MWh), Ireland (SEM) most expensive (265.63 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 17 November 2026: from 63.53 €/MWh in Portugal to 265.63 €/MWh in Ireland (SEM). In Portugal, the cheapest 3-hour window starts at 03:00 CET (4.73 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-16"
+  },
+  {
+   "date": "2026-11-16",
+   "title": "Day-ahead electricity prices for 16 November 2026: Finland cheapest (89.45 €/MWh), Ireland (SEM) most expensive (282.17 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 16 November 2026: from 89.45 €/MWh in Finland to 282.17 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 00:30 CET (17.81 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-15"
+  },
+  {
+   "date": "2026-11-15",
+   "title": "Day-ahead electricity prices for 15 November 2026: Finland cheapest (9.74 €/MWh), Ireland (SEM) most expensive (279.01 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 15 November 2026: from 9.74 €/MWh in Finland to 279.01 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 03:45 CET (4.83 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-14"
+  },
+  {
+   "date": "2026-11-14",
+   "title": "Day-ahead electricity prices for 14 November 2026: Finland cheapest (19.50 €/MWh), Ireland (SEM) most expensive (243.50 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 14 November 2026: from 19.50 €/MWh in Finland to 243.50 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 02:30 CET (13.44 €/MWh on average). Zones with at least one hour at a negative price: Greece.",
+   "publie": "2026-11-13"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Day-ahead electricity prices for 13 November 2026: Finland cheapest (31.54 €/MWh), Ireland (SEM) most expensive (389.81 €/MWh)",
+   "text": "Average day-ahead price in 28 European bidding zones for delivery on 13 November 2026: from 31.54 €/MWh in Finland to 389.81 €/MWh in Ireland (SEM). In Finland, the cheapest 3-hour window starts at 00:30 CET (12.06 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-12"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "Day-ahead electricity prices for 12 November 2026: Finland cheapest (33.14 €/MWh), Poland most expensive (331.62 €/MWh)",
+   "text": "Average day-ahead price in 27 European bidding zones for delivery on 12 November 2026: from 33.14 €/MWh in Finland to 331.62 €/MWh in Poland. In Finland, the cheapest 3-hour window starts at 21:00 CET (16.96 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-11"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Day-ahead electricity prices for 11 November 2026: Portugal cheapest (211.43 €/MWh), Hungary most expensive (354.42 €/MWh)",
+   "text": "Average day-ahead price in 27 European bidding zones for delivery on 11 November 2026: from 211.43 €/MWh in Portugal to 354.42 €/MWh in Hungary. In Portugal, the cheapest 3-hour window starts at 02:00 CET (172.71 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-11-10"
+  }
+ ],
+ "prix-carburants-villes": [
+  {
+   "date": "2026-11-26",
+   "title": "Fuel prices in 20 French cities on 26 November 2026: cheapest diesel 1.833 €/L near Marseille",
+   "text": "Within 10 km of 20 French cities on 26 November 2026: the cheapest diesel is 1.833 €/L near Marseille and the cheapest E10 is 1.808 €/L near Toulouse. The median diesel price goes from 1.989 €/L (Nantes) to 2.184 €/L (Paris).",
+   "publie": "2026-11-26"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Fuel prices in 20 French cities on 25 November 2026: cheapest diesel 1.833 €/L near Marseille",
+   "text": "Within 10 km of 20 French cities on 25 November 2026: the cheapest diesel is 1.833 €/L near Marseille and the cheapest E10 is 1.811 €/L near Montpellier. The median diesel price goes from 1.999 €/L (Nantes) to 2.150 €/L (Paris).",
+   "publie": "2026-11-25"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Fuel prices in 20 French cities on 24 November 2026: cheapest diesel 1.833 €/L near Marseille",
+   "text": "Within 10 km of 20 French cities on 24 November 2026: the cheapest diesel is 1.833 €/L near Marseille and the cheapest E10 is 1.821 €/L near Nîmes. The median diesel price goes from 2.009 €/L (Nantes) to 2.150 €/L (Paris).",
+   "publie": "2026-11-24"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Fuel prices in 20 French cities on 23 November 2026: cheapest diesel 1.959 €/L near Montpellier",
+   "text": "Within 10 km of 20 French cities on 23 November 2026: the cheapest diesel is 1.959 €/L near Montpellier and the cheapest E10 is 1.824 €/L near Nîmes. The median diesel price goes from 2.022 €/L (Nantes) to 2.169 €/L (Strasbourg).",
+   "publie": "2026-11-23"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Fuel prices in 20 French cities on 22 November 2026: cheapest diesel 1.959 €/L near Montpellier",
+   "text": "Within 10 km of 20 French cities on 22 November 2026: the cheapest diesel is 1.959 €/L near Montpellier and the cheapest E10 is 1.824 €/L near Nîmes. The median diesel price goes from 2.029 €/L (Nantes) to 2.169 €/L (Paris).",
+   "publie": "2026-11-22"
+  },
+  {
+   "date": "2026-11-21",
+   "title": "Fuel prices in 20 French cities on 21 November 2026: cheapest diesel 1.959 €/L near Montpellier",
+   "text": "Within 10 km of 20 French cities on 21 November 2026: the cheapest diesel is 1.959 €/L near Montpellier and the cheapest E10 is 1.824 €/L near Nîmes. The median diesel price goes from 2.029 €/L (Nantes) to 2.169 €/L (Paris).",
+   "publie": "2026-11-21"
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Fuel prices in 20 French cities on 20 November 2026: cheapest diesel 1.983 €/L near Bordeaux",
+   "text": "Within 10 km of 20 French cities on 20 November 2026: the cheapest diesel is 1.983 €/L near Bordeaux and the cheapest E10 is 1.834 €/L near Nîmes. The median diesel price goes from 2.035 €/L (Nantes) to 2.170 €/L (Paris).",
+   "publie": "2026-11-20"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Fuel prices in 20 French cities on 19 November 2026: cheapest diesel 1.994 €/L near Montpellier",
+   "text": "Within 10 km of 20 French cities on 19 November 2026: the cheapest diesel is 1.994 €/L near Montpellier and the cheapest E10 is 1.838 €/L near Montpellier. The median diesel price goes from 2.049 €/L (Nantes) to 2.228 €/L (Strasbourg).",
+   "publie": "2026-11-19"
+  },
+  {
+   "date": "2026-11-18",
+   "title": "Fuel prices in 20 French cities on 18 November 2026: cheapest diesel 2.011 €/L near Toulon",
+   "text": "Within 10 km of 20 French cities on 18 November 2026: the cheapest diesel is 2.011 €/L near Toulon and the cheapest E10 is 1.854 €/L near Marseille. The median diesel price goes from 2.049 €/L (Nantes) to 2.228 €/L (Strasbourg).",
+   "publie": "2026-11-18"
+  },
+  {
+   "date": "2026-11-17",
+   "title": "Fuel prices in 20 French cities on 17 November 2026: cheapest diesel 2.004 €/L near Bordeaux",
+   "text": "Within 10 km of 20 French cities on 17 November 2026: the cheapest diesel is 2.004 €/L near Bordeaux and the cheapest E10 is 1.847 €/L near Montpellier. The median diesel price goes from 2.049 €/L (Nantes) to 2.230 €/L (Strasbourg).",
+   "publie": "2026-11-17"
+  },
+  {
+   "date": "2026-11-16",
+   "title": "Fuel prices in 20 French cities on 16 November 2026: cheapest diesel 1.990 €/L near Bordeaux",
+   "text": "Within 10 km of 20 French cities on 16 November 2026: the cheapest diesel is 1.990 €/L near Bordeaux and the cheapest E10 is 1.860 €/L near Montpellier. The median diesel price goes from 2.049 €/L (Nantes) to 2.253 €/L (Strasbourg).",
+   "publie": "2026-11-16"
+  },
+  {
+   "date": "2026-11-15",
+   "title": "Fuel prices in 20 French cities on 15 November 2026: cheapest diesel 1.990 €/L near Toulouse",
+   "text": "Within 10 km of 20 French cities on 15 November 2026: the cheapest diesel is 1.990 €/L near Toulouse and the cheapest E10 is 1.860 €/L near Montpellier. The median diesel price goes from 2.052 €/L (Nantes) to 2.253 €/L (Strasbourg).",
+   "publie": "2026-11-15"
+  },
+  {
+   "date": "2026-11-14",
+   "title": "Fuel prices in 20 French cities on 14 November 2026: cheapest diesel 1.990 €/L near Toulouse",
+   "text": "Within 10 km of 20 French cities on 14 November 2026: the cheapest diesel is 1.990 €/L near Toulouse and the cheapest E10 is 1.860 €/L near Montpellier. The median diesel price goes from 2.049 €/L (Nantes) to 2.269 €/L (Strasbourg).",
+   "publie": "2026-11-14"
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Fuel prices in 20 French cities on 13 November 2026: cheapest diesel 1.990 €/L near Rennes",
+   "text": "Within 10 km of 20 French cities on 13 November 2026: the cheapest diesel is 1.990 €/L near Rennes and the cheapest E10 is 1.860 €/L near Montpellier. The median diesel price goes from 2.049 €/L (Nantes) to 2.269 €/L (Strasbourg).",
+   "publie": "2026-11-13"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "Fuel prices in 20 French cities on 12 November 2026: cheapest diesel 1.985 €/L near Montpellier",
+   "text": "Within 10 km of 20 French cities on 12 November 2026: the cheapest diesel is 1.985 €/L near Montpellier and the cheapest E10 is 1.860 €/L near Montpellier. The median diesel price goes from 2.069 €/L (Nantes) to 2.247 €/L (Strasbourg).",
+   "publie": "2026-11-12"
+  },
+  {
+   "date": "2026-11-11",
+   "title": "Fuel prices in 20 French cities on 11 November 2026: cheapest diesel 2.028 €/L near Bordeaux",
+   "text": "Within 10 km of 20 French cities on 11 November 2026: the cheapest diesel is 2.028 €/L near Bordeaux and the cheapest E10 is 1.897 €/L near Nantes. The median diesel price goes from 2.085 €/L (Lille) to 2.251 €/L (Strasbourg).",
+   "publie": "2026-11-11"
+  },
+  {
+   "date": "2026-11-10",
+   "title": "Fuel prices in 20 French cities on 10 November 2026: cheapest diesel 2.031 €/L near Toulouse",
+   "text": "Within 10 km of 20 French cities on 10 November 2026: the cheapest diesel is 2.031 €/L near Toulouse and the cheapest E10 is 1.901 €/L near Strasbourg. The median diesel price goes from 2.088 €/L (Lille) to 2.251 €/L (Strasbourg).",
+   "publie": "2026-11-10"
+  }
+ ],
+ "us-new-business-filings-per-day": [
+  {
+   "date": "2026-11-21",
+   "publie": "2026-11-22",
+   "title": "New business filings on 21 November 2026: New York 130, Colorado 210, Connecticut 62",
+   "text": "New business entities registered on 21 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 130, Colorado 210, Connecticut 62 (402 in total)."
+  },
+  {
+   "date": "2026-11-20",
+   "publie": "2026-11-21",
+   "title": "New business filings on 20 November 2026: New York 773, Colorado 498, Connecticut 192",
+   "text": "New business entities registered on 20 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 773, Colorado 498, Connecticut 192 (1,463 in total)."
+  },
+  {
+   "date": "2026-11-19",
+   "publie": "2026-11-20",
+   "title": "New business filings on 19 November 2026: New York 906, Colorado 631, Connecticut 206",
+   "text": "New business entities registered on 19 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 906, Colorado 631, Connecticut 206 (1,743 in total)."
+  },
+  {
+   "date": "2026-11-18",
+   "publie": "2026-11-19",
+   "title": "New business filings on 18 November 2026: New York 1,042, Colorado 614, Connecticut 206",
+   "text": "New business entities registered on 18 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,042, Colorado 614, Connecticut 206 (1,862 in total)."
+  },
+  {
+   "date": "2026-11-17",
+   "publie": "2026-11-18",
+   "title": "New business filings on 17 November 2026: New York 959, Colorado 703, Connecticut 242",
+   "text": "New business entities registered on 17 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 959, Colorado 703, Connecticut 242 (1,904 in total)."
+  },
+  {
+   "date": "2026-11-16",
+   "publie": "2026-11-17",
+   "title": "New business filings on 16 November 2026: New York 1,118, Colorado 757, Connecticut 235",
+   "text": "New business entities registered on 16 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,118, Colorado 757, Connecticut 235 (2,110 in total)."
+  },
+  {
+   "date": "2026-11-15",
+   "publie": "2026-11-16",
+   "title": "New business filings on 15 November 2026: New York 174, Colorado 97, Connecticut 64",
+   "text": "New business entities registered on 15 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 174, Colorado 97, Connecticut 64 (335 in total)."
+  },
+  {
+   "date": "2026-11-14",
+   "publie": "2026-11-15",
+   "title": "New business filings on 14 November 2026: New York 166, Colorado 211, Connecticut 77",
+   "text": "New business entities registered on 14 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 166, Colorado 211, Connecticut 77 (454 in total)."
+  },
+  {
+   "date": "2026-11-13",
+   "publie": "2026-11-14",
+   "title": "New business filings on 13 November 2026: New York 890, Colorado 535, Connecticut 187",
+   "text": "New business entities registered on 13 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 890, Colorado 535, Connecticut 187 (1,612 in total)."
+  },
+  {
+   "date": "2026-11-12",
+   "publie": "2026-11-13",
+   "title": "New business filings on 12 November 2026: New York 916, Colorado 581, Connecticut 210",
+   "text": "New business entities registered on 12 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 916, Colorado 581, Connecticut 210 (1,707 in total)."
+  },
+  {
+   "date": "2026-11-11",
+   "publie": "2026-11-12",
+   "title": "New business filings on 11 November 2026: New York 751, Colorado 598, Connecticut 175",
+   "text": "New business entities registered on 11 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 751, Colorado 598, Connecticut 175 (1,524 in total)."
+  },
+  {
+   "date": "2026-11-10",
+   "publie": "2026-11-11",
+   "title": "New business filings on 10 November 2026: New York 996, Colorado 593, Connecticut 255",
+   "text": "New business entities registered on 10 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 996, Colorado 593, Connecticut 255 (1,844 in total)."
+  },
+  {
+   "date": "2026-11-09",
+   "publie": "2026-11-10",
+   "title": "New business filings on 9 November 2026: New York 1,032, Colorado 622, Connecticut 263",
+   "text": "New business entities registered on 9 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,032, Colorado 622, Connecticut 263 (1,917 in total)."
+  },
+  {
+   "date": "2026-11-08",
+   "publie": "2026-11-09",
+   "title": "New business filings on 8 November 2026: New York 139, Colorado 202, Connecticut 69",
+   "text": "New business entities registered on 8 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 139, Colorado 202, Connecticut 69 (410 in total)."
+  },
+  {
+   "date": "2026-11-07",
+   "publie": "2026-11-08",
+   "title": "New business filings on 7 November 2026: New York 153, Colorado 222, Connecticut 81",
+   "text": "New business entities registered on 7 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 153, Colorado 222, Connecticut 81 (456 in total)."
+  },
+  {
+   "date": "2026-11-06",
+   "publie": "2026-11-07",
+   "title": "New business filings on 6 November 2026: New York 835, Colorado 538, Connecticut 185",
+   "text": "New business entities registered on 6 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 835, Colorado 538, Connecticut 185 (1,558 in total)."
+  },
+  {
+   "date": "2026-11-05",
+   "publie": "2026-11-06",
+   "title": "New business filings on 5 November 2026: New York 919, Colorado 569, Connecticut 212",
+   "text": "New business entities registered on 5 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 919, Colorado 569, Connecticut 212 (1,700 in total)."
+  },
+  {
+   "date": "2026-11-04",
+   "publie": "2026-11-05",
+   "title": "New business filings on 4 November 2026: New York 951, Colorado 614, Connecticut 214",
+   "text": "New business entities registered on 4 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 951, Colorado 614, Connecticut 214 (1,779 in total)."
+  },
+  {
+   "date": "2026-11-03",
+   "publie": "2026-11-04",
+   "title": "New business filings on 3 November 2026: New York 1,003, Colorado 677, Connecticut 212",
+   "text": "New business entities registered on 3 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,003, Colorado 677, Connecticut 212 (1,892 in total)."
+  },
+  {
+   "date": "2026-11-02",
+   "publie": "2026-11-03",
+   "title": "New business filings on 2 November 2026: New York 1,043, Colorado 638, Connecticut 232",
+   "text": "New business entities registered on 2 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,043, Colorado 638, Connecticut 232 (1,913 in total)."
+  },
+  {
+   "date": "2026-11-01",
+   "publie": "2026-11-02",
+   "title": "New business filings on 1 November 2026: New York 169, Colorado 260, Connecticut 66",
+   "text": "New business entities registered on 1 November 2026, as published in each state’s open-data portal on 28 November 2026: New York 169, Colorado 260, Connecticut 66 (495 in total)."
+  },
+  {
+   "date": "2026-10-31",
+   "publie": "2026-11-01",
+   "title": "New business filings on 31 October 2026: New York 148, Colorado 213, Connecticut 68",
+   "text": "New business entities registered on 31 October 2026, as published in each state’s open-data portal on 28 November 2026: New York 148, Colorado 213, Connecticut 68 (429 in total)."
+  },
+  {
+   "date": "2026-10-30",
+   "publie": "2026-10-31",
+   "title": "New business filings on 30 October 2026: New York 839, Colorado 549, Connecticut 180",
+   "text": "New business entities registered on 30 October 2026, as published in each state’s open-data portal on 28 November 2026: New York 839, Colorado 549, Connecticut 180 (1,568 in total)."
+  },
+  {
+   "date": "2026-10-29",
+   "publie": "2026-10-30",
+   "title": "New business filings on 29 October 2026: New York 930, Colorado 701, Connecticut 189",
+   "text": "New business entities registered on 29 October 2026, as published in each state’s open-data portal on 28 November 2026: New York 930, Colorado 701, Connecticut 189 (1,820 in total)."
+  },
+  {
+   "date": "2026-10-28",
+   "publie": "2026-10-29",
+   "title": "New business filings on 28 October 2026: New York 1,051, Colorado 772, Connecticut 210",
+   "text": "New business entities registered on 28 October 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,051, Colorado 772, Connecticut 210 (2,033 in total)."
+  },
+  {
+   "date": "2026-10-27",
+   "publie": "2026-10-28",
+   "title": "New business filings on 27 October 2026: New York 1,046, Colorado 823, Connecticut 210",
+   "text": "New business entities registered on 27 October 2026, as published in each state’s open-data portal on 28 November 2026: New York 1,046, Colorado 823, Connecticut 210 (2,079 in total)."
+  }
+ ]
+}

@@ -93,8 +93,9 @@ Ready-made sets, one server URL per need:
 | For | Server URL |
 |---|---|
 | Travel prices | `https://mcp.apify.com?tools=euroscrape/google-flights-prices,euroscrape/google-hotels-prices,euroscrape/ryanair-low-fares` |
-| Company data and B2B leads | `https://mcp.apify.com?tools=euroscrape/france-companies,euroscrape/uk-companies,euroscrape/company-identity,euroscrape/vat-validator,euroscrape/website-intelligence,euroscrape/trusted-shops-scraper,euroscrape/no-website-leads` |
-| Real estate and energy (France, EU) | `https://mcp.apify.com?tools=euroscrape/france-property-prices,euroscrape/france-energy-ratings,euroscrape/france-building-permits,euroscrape/eu-electricity-prices,euroscrape/france-fuel-prices` |
+| Company data and B2B leads | `https://mcp.apify.com?tools=euroscrape/france-companies,euroscrape/uk-companies,euroscrape/us-new-companies,euroscrape/switzerland-companies,euroscrape/company-identity,euroscrape/vat-validator,euroscrape/website-intelligence,euroscrape/trusted-shops-scraper,euroscrape/no-website-leads` |
+| US federal spending | `https://mcp.apify.com?tools=euroscrape/us-federal-contracts` |
+| Real estate and energy (France, UK, EU) | `https://mcp.apify.com?tools=euroscrape/france-property-prices,euroscrape/uk-sold-prices,euroscrape/france-energy-ratings,euroscrape/france-building-permits,euroscrape/eu-electricity-prices,euroscrape/france-fuel-prices` |
 | Second-hand marketplaces | `https://mcp.apify.com?tools=euroscrape/vinted-scraper,euroscrape/kleinanzeigen-scraper,euroscrape/eu-marketplace-deals` |
 | Public tenders and app reviews | `https://mcp.apify.com?tools=euroscrape/eu-public-tenders,euroscrape/app-reviews` |
 
@@ -122,13 +123,10 @@ Two small tables rebuilt every day from official open data: [the cheapest electr
 
 Six Actors read French public data: [prix immobilier (DVF)](fr/prix-immobilier.md), [DPE](fr/dpe.md), [permis de construire](fr/permis-de-construire.md), [prix des carburants](fr/prix-carburants.md), [entreprises (SIRENE)](fr/entreprises.md), [marchés publics](fr/marches-publics.md). Each has a page in French with a same-day example and prices: [les robots EuroScrape en français](fr/README.md).
 
-## ✈️ Flight price tracker
-
-A template repository that tracks Google Flights prices in Git: one CSV per route, updated every day by GitHub Actions, with a Telegram or Discord alert when a fare drops. One Python file, no dependency: [EuroScrape/flight-price-tracker](https://github.com/EuroScrape/flight-price-tracker).
 
 ## 🤖 MCP server
 
-All twenty Actors as tools for Claude, Cursor and any MCP client, with a spending cap per call: [EuroScrape/euroscrape-mcp](https://github.com/EuroScrape/euroscrape-mcp). In Claude Desktop it installs in one click from the [latest release](https://github.com/EuroScrape/euroscrape-mcp/releases/latest), and it is listed in the official MCP registry as `io.github.EuroScrape/euroscrape-mcp`.
+All twenty Actors as tools for Claude, Cursor and any MCP client, with a spending cap per call: [EuroScrape/euroscrape-mcp](https://github.com/EuroScrape-eu/euroscrape-mcp). In Claude Desktop it installs in one click from the [latest release](https://github.com/EuroScrape-eu/euroscrape-mcp/releases/latest), and it is listed in the official MCP registry as `io.github.EuroScrape/euroscrape-mcp`.
 
 ## 📚 Articles & guides
 
@@ -153,6 +151,13 @@ Real numbers, real code, from building and running these Actors:
 - [Fridays cost 25% more than Mondays on Ryanair - what the November fare calendars of three routes look like as data](articles/17-ryanair-fridays.md)
 - [Duolingo is rated 4.7 in both app stores, and its newest reviews in Germany average 3.1 - what a store rating hides, country by country](articles/18-duolingo-reviews-by-country.md)
 - [A month after registration, 18% of new Manchester companies have a website, up from 15% in their first week - how long a "no website" lead stays a lead](articles/19-new-companies-website-after-a-month.md)
+- [4,598 companies were filed in New York State last week, and Albany is the second county - what US state registers really say about new businesses](articles/20-us-new-companies-four-states.md)
+- [1,050 companies were registered in Switzerland last week, and every one of them was published three days after the fact - reading the Swiss commercial register as open data](articles/21-switzerland-new-companies-week.md)
+- [Manchester's median sold price in September 2026 was £257,000, and the register still has a third of the month to publish - what Land Registry Price Paid Data really tells you](articles/22-uk-sold-prices-manchester.md)
+- [Spain registered 2,293 companies in four issues of the BORME, and 68% of them started with exactly €3,000 - what the Spanish gazette gives you that a company database does not](articles/23-spain-new-companies-borme.md)
+- [370 US companies declared $10.6 billion of private fundraising in one week, and 179 of them were incorporated this year - what SEC Form D filings look like as data](articles/24-us-startup-funding-form-d.md)
+- [Six US cities issued 6,102 building permits in one week, and only 121 were for new buildings - what city open data says about construction right now](articles/25-us-building-permits-six-cities.md)
+- [Australia registered 5,995 companies in one week and deregistered 4,341, two thirds of them in two batches - what the weekly ASIC register says about company births and deaths](articles/26-australia-new-companies-asic.md)
 
 
 ## 🧪 Example projects

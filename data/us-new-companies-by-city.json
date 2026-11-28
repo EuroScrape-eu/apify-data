@@ -1,0 +1,505 @@
+{
+ "countedOn": "2026-11-28",
+ "note": "Domestic LLCs and corporations newly registered, same sources and filters as the us-new-companies Actor. New York is counted by county (its open data has no reliable city of the company); Texas and Oregon are counted up to their publication delay.",
+ "states": {
+  "NY": {
+   "name": "New York",
+   "unit": "county",
+   "from": "2026-10-29",
+   "to": "2026-11-27",
+   "new30": 18533,
+   "prev30": 20659,
+   "delayDays": 0,
+   "cities": [
+    {
+     "name": "Kings",
+     "key": "KINGS",
+     "new30": 2733,
+     "prev30": 2924
+    },
+    {
+     "name": "Albany",
+     "key": "ALBANY",
+     "new30": 2447,
+     "prev30": 2673
+    },
+    {
+     "name": "New York",
+     "key": "NEW YORK",
+     "new30": 2029,
+     "prev30": 2165
+    },
+    {
+     "name": "Queens",
+     "key": "QUEENS",
+     "new30": 1849,
+     "prev30": 2244
+    },
+    {
+     "name": "Nassau",
+     "key": "NASSAU",
+     "new30": 1691,
+     "prev30": 1855
+    },
+    {
+     "name": "Suffolk",
+     "key": "SUFFOLK",
+     "new30": 1344,
+     "prev30": 1786
+    },
+    {
+     "name": "Westchester",
+     "key": "WESTCHESTER",
+     "new30": 816,
+     "prev30": 974
+    },
+    {
+     "name": "Bronx",
+     "key": "BRONX",
+     "new30": 728,
+     "prev30": 832
+    },
+    {
+     "name": "Rockland",
+     "key": "ROCKLAND",
+     "new30": 656,
+     "prev30": 660
+    },
+    {
+     "name": "Erie",
+     "key": "ERIE",
+     "new30": 519,
+     "prev30": 586
+    },
+    {
+     "name": "Orange",
+     "key": "ORANGE",
+     "new30": 458,
+     "prev30": 442
+    },
+    {
+     "name": "Monroe",
+     "key": "MONROE",
+     "new30": 430,
+     "prev30": 484
+    },
+    {
+     "name": "Richmond",
+     "key": "RICHMOND",
+     "new30": 360,
+     "prev30": 407
+    },
+    {
+     "name": "Onondaga",
+     "key": "ONONDAGA",
+     "new30": 249,
+     "prev30": 325
+    },
+    {
+     "name": "Dutchess",
+     "key": "DUTCHESS",
+     "new30": 237,
+     "prev30": 243
+    }
+   ]
+  },
+  "CO": {
+   "name": "Colorado",
+   "unit": "city",
+   "from": "2026-10-29",
+   "to": "2026-11-27",
+   "new30": 10544,
+   "prev30": 13658,
+   "delayDays": 0,
+   "cities": [
+    {
+     "name": "Denver",
+     "key": "DENVER",
+     "new30": 3134,
+     "prev30": 3929
+    },
+    {
+     "name": "Colorado Springs",
+     "key": "COLORADO SPRINGS",
+     "new30": 758,
+     "prev30": 1307
+    },
+    {
+     "name": "Aurora",
+     "key": "AURORA",
+     "new30": 668,
+     "prev30": 880
+    },
+    {
+     "name": "Fort Collins",
+     "key": "FORT COLLINS",
+     "new30": 269,
+     "prev30": 351
+    },
+    {
+     "name": "Lakewood",
+     "key": "LAKEWOOD",
+     "new30": 235,
+     "prev30": 252
+    },
+    {
+     "name": "Boulder",
+     "key": "BOULDER",
+     "new30": 212,
+     "prev30": 275
+    },
+    {
+     "name": "Littleton",
+     "key": "LITTLETON",
+     "new30": 189,
+     "prev30": 317
+    },
+    {
+     "name": "Parker",
+     "key": "PARKER",
+     "new30": 173,
+     "prev30": 233
+    },
+    {
+     "name": "Englewood",
+     "key": "ENGLEWOOD",
+     "new30": 156,
+     "prev30": 198
+    },
+    {
+     "name": "Arvada",
+     "key": "ARVADA",
+     "new30": 156,
+     "prev30": 212
+    },
+    {
+     "name": "Grand Junction",
+     "key": "GRAND JUNCTION",
+     "new30": 152,
+     "prev30": 176
+    },
+    {
+     "name": "Centennial",
+     "key": "CENTENNIAL",
+     "new30": 150,
+     "prev30": 218
+    },
+    {
+     "name": "Castle Rock",
+     "key": "CASTLE ROCK",
+     "new30": 148,
+     "prev30": 195
+    },
+    {
+     "name": "Thornton",
+     "key": "THORNTON",
+     "new30": 145,
+     "prev30": 196
+    },
+    {
+     "name": "Longmont",
+     "key": "LONGMONT",
+     "new30": 145,
+     "prev30": 148
+    }
+   ]
+  },
+  "CT": {
+   "name": "Connecticut",
+   "unit": "city",
+   "from": "2026-10-29",
+   "to": "2026-11-27",
+   "new30": 3820,
+   "prev30": 4168,
+   "delayDays": 0,
+   "cities": [
+    {
+     "name": "Glastonbury",
+     "key": "GLASTONBURY",
+     "new30": 212,
+     "prev30": 239
+    },
+    {
+     "name": "Stamford",
+     "key": "STAMFORD",
+     "new30": 198,
+     "prev30": 186
+    },
+    {
+     "name": "Bridgeport",
+     "key": "BRIDGEPORT",
+     "new30": 169,
+     "prev30": 189
+    },
+    {
+     "name": "Waterbury",
+     "key": "WATERBURY",
+     "new30": 145,
+     "prev30": 122
+    },
+    {
+     "name": "Hartford",
+     "key": "HARTFORD",
+     "new30": 139,
+     "prev30": 152
+    },
+    {
+     "name": "New Haven",
+     "key": "NEW HAVEN",
+     "new30": 124,
+     "prev30": 138
+    },
+    {
+     "name": "Norwalk",
+     "key": "NORWALK",
+     "new30": 96,
+     "prev30": 99
+    },
+    {
+     "name": "Danbury",
+     "key": "DANBURY",
+     "new30": 90,
+     "prev30": 115
+    },
+    {
+     "name": "Fairfield",
+     "key": "FAIRFIELD",
+     "new30": 83,
+     "prev30": 95
+    },
+    {
+     "name": "Meriden",
+     "key": "MERIDEN",
+     "new30": 63,
+     "prev30": 50
+    },
+    {
+     "name": "West Hartford",
+     "key": "WEST HARTFORD",
+     "new30": 59,
+     "prev30": 104
+    },
+    {
+     "name": "Milford",
+     "key": "MILFORD",
+     "new30": 58,
+     "prev30": 43
+    },
+    {
+     "name": "Trumbull",
+     "key": "TRUMBULL",
+     "new30": 54,
+     "prev30": 33
+    },
+    {
+     "name": "Greenwich",
+     "key": "GREENWICH",
+     "new30": 54,
+     "prev30": 65
+    }
+   ]
+  },
+  "TX": {
+   "name": "Texas",
+   "unit": "city",
+   "from": "2026-10-19",
+   "to": "2026-11-17",
+   "new30": 33655,
+   "prev30": 31205,
+   "delayDays": 10,
+   "cities": [
+    {
+     "name": "Austin",
+     "key": "AUSTIN",
+     "new30": 5379,
+     "prev30": 4902
+    },
+    {
+     "name": "Houston",
+     "key": "HOUSTON",
+     "new30": 4380,
+     "prev30": 4031
+    },
+    {
+     "name": "Dallas",
+     "key": "DALLAS",
+     "new30": 1981,
+     "prev30": 1970
+    },
+    {
+     "name": "San Antonio",
+     "key": "SAN ANTONIO",
+     "new30": 1361,
+     "prev30": 1272
+    },
+    {
+     "name": "Fort Worth",
+     "key": "FORT WORTH",
+     "new30": 752,
+     "prev30": 758
+    },
+    {
+     "name": "Katy",
+     "key": "KATY",
+     "new30": 582,
+     "prev30": 567
+    },
+    {
+     "name": "Frisco",
+     "key": "FRISCO",
+     "new30": 464,
+     "prev30": 521
+    },
+    {
+     "name": "Spring",
+     "key": "SPRING",
+     "new30": 434,
+     "prev30": 403
+    },
+    {
+     "name": "El Paso",
+     "key": "EL PASO",
+     "new30": 423,
+     "prev30": 382
+    },
+    {
+     "name": "Plano",
+     "key": "PLANO",
+     "new30": 373,
+     "prev30": 348
+    },
+    {
+     "name": "Richmond",
+     "key": "RICHMOND",
+     "new30": 373,
+     "prev30": 307
+    },
+    {
+     "name": "Arlington",
+     "key": "ARLINGTON",
+     "new30": 297,
+     "prev30": 299
+    },
+    {
+     "name": "Cypress",
+     "key": "CYPRESS",
+     "new30": 284,
+     "prev30": 277
+    },
+    {
+     "name": "Irving",
+     "key": "IRVING",
+     "new30": 272,
+     "prev30": 273
+    },
+    {
+     "name": "Mckinney",
+     "key": "MCKINNEY",
+     "new30": 267,
+     "prev30": 289
+    }
+   ]
+  },
+  "OR": {
+   "name": "Oregon",
+   "unit": "city",
+   "from": "2026-10-21",
+   "to": "2026-11-19",
+   "new30": 4653,
+   "prev30": 5177,
+   "delayDays": 8,
+   "cities": [
+    {
+     "name": "Portland",
+     "key": "PORTLAND",
+     "new30": 1348,
+     "prev30": 1455
+    },
+    {
+     "name": "Bend",
+     "key": "BEND",
+     "new30": 241,
+     "prev30": 247
+    },
+    {
+     "name": "Eugene",
+     "key": "EUGENE",
+     "new30": 202,
+     "prev30": 204
+    },
+    {
+     "name": "Salem",
+     "key": "SALEM",
+     "new30": 187,
+     "prev30": 259
+    },
+    {
+     "name": "Beaverton",
+     "key": "BEAVERTON",
+     "new30": 149,
+     "prev30": 197
+    },
+    {
+     "name": "Hillsboro",
+     "key": "HILLSBORO",
+     "new30": 148,
+     "prev30": 164
+    },
+    {
+     "name": "Lake Oswego",
+     "key": "LAKE OSWEGO",
+     "new30": 102,
+     "prev30": 80
+    },
+    {
+     "name": "Medford",
+     "key": "MEDFORD",
+     "new30": 93,
+     "prev30": 111
+    },
+    {
+     "name": "Oregon City",
+     "key": "OREGON CITY",
+     "new30": 77,
+     "prev30": 82
+    },
+    {
+     "name": "Gresham",
+     "key": "GRESHAM",
+     "new30": 72,
+     "prev30": 103
+    },
+    {
+     "name": "Redmond",
+     "key": "REDMOND",
+     "new30": 70,
+     "prev30": 62
+    },
+    {
+     "name": "Grants Pass",
+     "key": "GRANTS PASS",
+     "new30": 65,
+     "prev30": 79
+    },
+    {
+     "name": "Albany",
+     "key": "ALBANY",
+     "new30": 59,
+     "prev30": 49
+    },
+    {
+     "name": "Tigard",
+     "key": "TIGARD",
+     "new30": 58,
+     "prev30": 55
+    },
+    {
+     "name": "Springfield",
+     "key": "SPRINGFIELD",
+     "new30": 53,
+     "prev30": 60
+    }
+   ]
+  }
+ }
+}

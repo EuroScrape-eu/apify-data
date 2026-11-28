@@ -58,7 +58,7 @@ Add a `monitorName`, schedule the Actor every morning with `publishedWithinDays:
 
 $0.003 per tender, $0.005 per award (winners lot by lot), $0.003 per run; summaries are free.
 
-Input templates and sample outputs: [github.com/EuroScrape/apify-actors](https://github.com/EuroScrape/apify-actors).
+Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
 ---
 

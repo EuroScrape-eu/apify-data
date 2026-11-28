@@ -1,0 +1,140 @@
+{
+ "countedOn": "2026-11-28",
+ "window": {
+  "from": "2026-10-29",
+  "to": "2026-11-27"
+ },
+ "previous": {
+  "from": "2026-09-29",
+  "to": "2026-10-28"
+ },
+ "note": "Totals shown by the Companies House advanced search for a registered office address containing the city name. new30/prev30: companies incorporated in the window (any status today); liquidation: companies whose status is liquidation today.",
+ "source": "https://find-and-update.company-information.service.gov.uk/advanced-search",
+ "cities": {
+  "London": {
+   "new30": 17279,
+   "prev30": 18932,
+   "liquidation": 18629
+  },
+  "Birmingham": {
+   "new30": 1517,
+   "prev30": 1679,
+   "liquidation": 3677
+  },
+  "Manchester": {
+   "new30": 1916,
+   "prev30": 2031,
+   "liquidation": 6164
+  },
+  "Leeds": {
+   "new30": 603,
+   "prev30": 635,
+   "liquidation": 2899
+  },
+  "Glasgow": {
+   "new30": 986,
+   "prev30": 916,
+   "liquidation": 1880
+  },
+  "Liverpool": {
+   "new30": 686,
+   "prev30": 733,
+   "liquidation": 1352
+  },
+  "Bristol": {
+   "new30": 617,
+   "prev30": 592,
+   "liquidation": 1245
+  },
+  "Sheffield": {
+   "new30": 453,
+   "prev30": 443,
+   "liquidation": 1394
+  },
+  "Edinburgh": {
+   "new30": 558,
+   "prev30": 553,
+   "liquidation": 953
+  },
+  "Leicester": {
+   "new30": 550,
+   "prev30": 624,
+   "liquidation": 1451
+  },
+  "Nottingham": {
+   "new30": 556,
+   "prev30": 555,
+   "liquidation": 1068
+  },
+  "Cardiff": {
+   "new30": 373,
+   "prev30": 489,
+   "liquidation": 1689
+  },
+  "Newcastle": {
+   "new30": 320,
+   "prev30": 430,
+   "liquidation": 1188
+  },
+  "Belfast": {
+   "new30": 257,
+   "prev30": 218,
+   "liquidation": 1279
+  },
+  "Brighton": {
+   "new30": 210,
+   "prev30": 186,
+   "liquidation": 1381
+  },
+  "Southampton": {
+   "new30": 258,
+   "prev30": 283,
+   "liquidation": 1162
+  },
+  "Coventry": {
+   "new30": 467,
+   "prev30": 457,
+   "liquidation": 621
+  },
+  "Bradford": {
+   "new30": 510,
+   "prev30": 503,
+   "liquidation": 1269
+  },
+  "Reading": {
+   "new30": 270,
+   "prev30": 269,
+   "liquidation": 326
+  },
+  "Milton Keynes": {
+   "new30": 345,
+   "prev30": 313,
+   "liquidation": 1178
+  },
+  "Cambridge": {
+   "new30": 297,
+   "prev30": 301,
+   "liquidation": 371
+  },
+  "Oxford": {
+   "new30": 276,
+   "prev30": 338,
+   "liquidation": 1204
+  },
+  "Aberdeen": {
+   "new30": 146,
+   "prev30": 158,
+   "liquidation": 416
+  },
+  "Norwich": {
+   "new30": 209,
+   "prev30": 242,
+   "liquidation": 3837
+  },
+  "Plymouth": {
+   "new30": 150,
+   "prev30": 125,
+   "liquidation": 285
+  }
+ }
+}

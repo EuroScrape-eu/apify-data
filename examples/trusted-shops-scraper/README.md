@@ -1,6 +1,6 @@
-# Trusted Shops Scraper: Shop Leads, Ratings, Reviews & Alerts
+# Trusted Shops Reviews Scraper: E-commerce Leads, Shop Leads
 
-E-commerce leads and e-commerce reviews (shop reviews) from Trusted Shops: online shops (Germany, Austria, Switzerland, France, Spain, Italy, Netherlands, Poland, UK) by keyword with company, email, phone, Handelsregister, rating. Customer reviews (Bewertungen, avis clients), negative-review alerts.
+Trusted Shops scraper: ratings, reviews and contact data (email, phone, Handelsregister) of online shops in DE, AT, CH, FR, ES, IT, NL, PL, UK. Search by keyword or shop domain; get e-commerce leads and negative-review alerts. Pay per result.
 
 **Run it on Apify:** [apify.com/euroscrape/trusted-shops-scraper](https://apify.com/euroscrape/trusted-shops-scraper) (full documentation, pay per result, no subscription).
 
