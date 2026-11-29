@@ -9,14 +9,6 @@ Small tables built each day from official open data with the EuroScrape Actors. 
 - [French company births and liquidations per day](france-company-births-and-liquidations-per-day.md): new businesses, liquidations and receiverships opened, and strike-offs published each day in the BODACC.
 - [French liquidations by department](france-liquidations-by-department): liquidation and receivership openings over the last 30 days in each of the 101 departments, with the national month-by-month series.
 - [New companies in France by department](france-new-companies-by-department): company creations over the last 30 days in each of the 101 departments, with the national month-by-month series.
-- [Food hygiene inspections by French department](france-food-hygiene-by-department): Alim'confiance results counted per department, four result levels and the share of unfavourable results (weekly).
-- [Certified organic operators by French department](france-organic-operators-by-department): engaged organic farms, processors and distributors per department, from the Agence Bio directory (weekly).
-- [New associations by French department](france-new-associations-by-department): associations created over the last 30 days per department, from the Journal officiel (weekly).
-- [Schools, collèges and lycées by French department](france-schools-by-department): open establishments per department from the official education directory, by type and public or private (weekly).
-- [RGE-certified companies by French department](france-rge-companies-by-department): companies holding an RGE qualification in force per department, from the ADEME directory (weekly).
-- [Public tenders by French department](france-public-tenders-by-department): BOAMP tender notices of the last 30 days per department, open ones and buyer types (weekly).
-- [Energy ratings of French homes by department](france-energy-ratings-by-department): DPE certificates since July 2021 per department and the share of F and G ratings (ADEME, weekly).
-- [Classified hotels and campsites by French department](france-classified-accommodation-by-department): Atout France star-classified accommodation per department, hotels by stars, campsites and capacity (weekly).
 - [New UK companies by city](/uk/new-companies/): companies incorporated at Companies House in the last 30 days, the 30 days before, and companies in liquidation, for 25 UK cities.
 - [New Swiss companies by canton](/de/neue-firmen/): new commercial register entries and deletions in the SOGC (SHAB) over the last 30 days, canton by canton (in German).
 - [New Spanish companies by province](/es/empresas-nuevas/): incorporations published in the BORME over the last 30 days, province by province and day by day (in Spanish).
@@ -31,3 +23,18 @@ Small tables built each day from official open data with the EuroScrape Actors. 
 Each table has a JSON copy next to it. For any other zone, city or date, run the Actor behind the page.
 
 [All EuroScrape Actors](../README.md)
+
+## Guides: one per French register
+
+How many there are by department, the free sources, what an export costs and what each register does not contain (figures dated, recounted weekly):
+
+- [French hotels database: classified hotels and campsites by stars and department](https://euroscrape.com/guides/french-hotels-database-classified)
+- [French schools database: every school, collège and lycée](https://euroscrape.com/guides/french-schools-database-directory)
+- [RGE contractors list: energy-renovation companies by trade and department](https://euroscrape.com/guides/french-rge-contractors-list)
+- [French food hygiene inspections data by department and rating](https://euroscrape.com/guides/french-restaurant-hygiene-inspections-data)
+- [French organic operators list: farms, processors, distributors](https://euroscrape.com/guides/french-organic-operators-list)
+- [French energy ratings data (DPE): F and G homes by department](https://euroscrape.com/guides/french-energy-ratings-dpe-data)
+- [French public tenders data: BOAMP notices by department](https://euroscrape.com/guides/french-public-tenders-boamp-data)
+- [New French associations data: JOAFE notices by department](https://euroscrape.com/guides/french-associations-registry-data)
+- [French property prices data: DVF sold prices by city](https://euroscrape.com/guides/french-property-prices-dvf-data)
+
