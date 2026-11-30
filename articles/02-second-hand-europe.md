@@ -82,7 +82,7 @@ for x in client.dataset(run["defaultDatasetId"]).iterate_items():
             print(c["country"], c["medianEur"])
 ```
 
-It costs $0.002 per listing ($2 per 1,000) and $0.003 per run; the market summary is free.
+It costs $0.001 per listing ($1 per 1,000) and $0.003 per run; the market summary is free.
 
 Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 
