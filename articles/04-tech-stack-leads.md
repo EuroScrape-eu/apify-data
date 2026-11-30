@@ -62,7 +62,7 @@ Or bring your own list:
 
 ## Cost
 
-$0.02 per website analysed (technologies, identity, contacts and signals together), $0.004 per search page and $0.003 per run.
+$0.004 per website analysed (technologies, identity, contacts and signals together), $0.004 per search page and $0.003 per run.
 
 Input templates and sample outputs: [euroscrape.com/examples](https://euroscrape.com/examples/).
 

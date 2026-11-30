@@ -56,7 +56,7 @@ Google Play reviews carry the app version. In the 400 newest reviews, 220 were w
 }
 ```
 
-The app name is enough: the Actor finds the app on both stores. URLs, App Store IDs and Android package names work too. Each run returns the reviews, one item per app with its store details (rating, number of ratings, version, installs, developer), and one summary per store: rating distribution, average per country, average per version, share of negative reviews, developer reply rate, topics of the negative reviews. The run behind this article costs about 15 cents: $0.0002 per review, plus $0.003 per run.
+The app name is enough: the Actor finds the app on both stores. URLs, App Store IDs and Android package names work too. Each run returns the reviews, one item per app with its store details (rating, number of ratings, version, installs, developer), and one summary per store: rating distribution, average per country, average per version, share of negative reviews, developer reply rate, topics of the negative reviews. The run behind this article cost about 15 cents: $0.0002 per review at the time (now $0.0001), plus $0.003 per run.
 
 *Reviews read on 9 October 2026 from the public App Store and Google Play storefronts of eight countries, newest first, 50 per country and store. Averages are of the collected reviews only and say nothing about the apps' lifetime ratings. No reviewer is named.*
 
