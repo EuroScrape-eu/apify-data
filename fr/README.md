@@ -76,6 +76,10 @@ Chaque robot a aussi un lancement prêt à l'emploi en français sur Apify : [pr
 
 [Impressum & Legal Notice Scraper](https://apify.com/euroscrape/company-identity) lit les mentions légales d'un site et rend la société qui est derrière (raison sociale, SIREN, TVA, dirigeants, contacts), vérifiée au registre pour la France et le Royaume-Uni : [trouver la société derrière un site web](https://apify.com/euroscrape/company-identity/examples/trouver-la-societe-derriere-un-site-web).
 
+## Dans ChatGPT, Claude ou Cursor
+
+[Brancher les robots sur votre assistant par MCP](donnees-entreprises-chatgpt-claude-mcp.md) : quatre packs prêts à coller (prospection, immobilier, marchés publics, prix), une connexion Apify, sans code. L'assistant lance lui-même le bon robot.
+
 ## Les autres robots
 
 Vols (Google Flights, Ryanair), hôtels, électricité en Europe, occasion (Vinted, Kleinanzeigen, 18 pays), entreprises britanniques, numéros de TVA, technologies des sites web, avis d'applications : [la liste complète, en anglais](../README.md).

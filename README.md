@@ -79,7 +79,7 @@ Every Actor here works as a tool for Claude, Cursor, VS Code and any MCP client,
 {
   "mcpServers": {
     "euroscrape": {
-      "url": "https://mcp.apify.com?tools=euroscrape/eu-electricity-prices,euroscrape/vat-validator",
+      "url": "https://mcp.apify.com?tools=euroscrape/france-companies,euroscrape/vat-validator",
       "headers": { "Authorization": "Bearer YOUR_APIFY_TOKEN" }
     }
   }
@@ -88,14 +88,16 @@ Every Actor here works as a tool for Claude, Cursor, VS Code and any MCP client,
 
 No token in a file? Open [mcp.apify.com](https://mcp.apify.com) and connect your client with OAuth instead.
 
+Step-by-step setup for Claude, ChatGPT, Cursor and VS Code, with one-click install links: [AI agents guide](guides/euroscrape-mcp-claude-chatgpt-cursor.md).
+
 Ready-made sets, one server URL per need:
 
 | For | Server URL |
 |---|---|
 | Travel prices | `https://mcp.apify.com?tools=euroscrape/google-flights-prices,euroscrape/google-hotels-prices,euroscrape/ryanair-low-fares` |
-| Company data and B2B leads | `https://mcp.apify.com?tools=euroscrape/france-companies,euroscrape/uk-companies,euroscrape/us-new-companies,euroscrape/switzerland-companies,euroscrape/company-identity,euroscrape/vat-validator,euroscrape/website-intelligence,euroscrape/trusted-shops-scraper,euroscrape/no-website-leads` |
+| Company data and B2B leads | `https://mcp.apify.com?tools=euroscrape/france-companies,euroscrape/uk-companies,euroscrape/us-new-companies,euroscrape/us-startup-funding,euroscrape/switzerland-companies,euroscrape/australia-companies,euroscrape/company-identity,euroscrape/vat-validator,euroscrape/website-intelligence,euroscrape/trusted-shops-scraper,euroscrape/no-website-leads` |
 | US federal spending | `https://mcp.apify.com?tools=euroscrape/us-federal-contracts` |
-| Real estate and energy (France, UK, EU) | `https://mcp.apify.com?tools=euroscrape/france-property-prices,euroscrape/uk-sold-prices,euroscrape/france-energy-ratings,euroscrape/france-building-permits,euroscrape/eu-electricity-prices,euroscrape/france-fuel-prices` |
+| Real estate and energy (France, UK, EU) | `https://mcp.apify.com?tools=euroscrape/france-property-prices,euroscrape/uk-sold-prices,euroscrape/france-energy-ratings,euroscrape/france-building-permits,euroscrape/us-building-permits,euroscrape/france-fuel-prices` |
 | Second-hand marketplaces | `https://mcp.apify.com?tools=euroscrape/vinted-scraper,euroscrape/kleinanzeigen-scraper,euroscrape/eu-marketplace-deals` |
 | Public tenders and app reviews | `https://mcp.apify.com?tools=euroscrape/eu-public-tenders,euroscrape/app-reviews` |
 
