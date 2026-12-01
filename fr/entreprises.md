@@ -99,6 +99,8 @@ Du registre SIRENE (INSEE) par l'API officielle de recherche d'entreprises, et d
 
 À lire aussi : [les permis de construire accordés par commune](permis-de-construire.md), pour repérer les promoteurs et constructeurs.
 
+Dans ChatGPT, Claude ou Cursor : [brancher ce robot par MCP](donnees-entreprises-chatgpt-claude-mcp.md), avec le BODACC, la TVA intracommunautaire et les commerces sans site web dans le même pack.
+
 ---
 
 *Un robot de la collection [EuroScrape](https://apify.com/euroscrape) · [les autres pages en français](README.md) · [English](../examples/france-companies/README.md)*
