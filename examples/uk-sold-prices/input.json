@@ -1,0 +1,8 @@
+{
+  "locations": [
+    "Manchester",
+    "M1"
+  ],
+  "monthsBack": 6,
+  "maxSalesPerLocation": 100
+}

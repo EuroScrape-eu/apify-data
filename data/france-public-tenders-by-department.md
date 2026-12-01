@@ -61,7 +61,7 @@ This page only counts. The [EU Public Tenders](https://apify.com/euroscrape/eu-p
 }
 ```
 
-Free, in the browser: [French public tenders this week](/tools/french-public-tenders-this-week), by département, with object, buyer and deadline.
+Free, in the browser: [French public tenders this week](/tools/french-public-tenders-this-week), by département, with object, buyer and deadline. Guide: [French public tenders data: BOAMP calls for tenders, awards and open bids, by department](/guides/french-public-tenders-boamp-data).
 
 ## Sources and method
 

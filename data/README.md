@@ -23,18 +23,3 @@ Small tables built each day from official open data with the EuroScrape Actors. 
 Each table has a JSON copy next to it. For any other zone, city or date, run the Actor behind the page.
 
 [All EuroScrape Actors](../README.md)
-
-## Guides: one per French register
-
-How many there are by department, the free sources, what an export costs and what each register does not contain (figures dated, recounted weekly):
-
-- [French hotels database: classified hotels and campsites by stars and department](https://euroscrape.com/guides/french-hotels-database-classified)
-- [French schools database: every school, collège and lycée](https://euroscrape.com/guides/french-schools-database-directory)
-- [RGE contractors list: energy-renovation companies by trade and department](https://euroscrape.com/guides/french-rge-contractors-list)
-- [French food hygiene inspections data by department and rating](https://euroscrape.com/guides/french-restaurant-hygiene-inspections-data)
-- [French organic operators list: farms, processors, distributors](https://euroscrape.com/guides/french-organic-operators-list)
-- [French energy ratings data (DPE): F and G homes by department](https://euroscrape.com/guides/french-energy-ratings-dpe-data)
-- [French public tenders data: BOAMP notices by department](https://euroscrape.com/guides/french-public-tenders-boamp-data)
-- [New French associations data: JOAFE notices by department](https://euroscrape.com/guides/french-associations-registry-data)
-- [French property prices data: DVF sold prices by city](https://euroscrape.com/guides/french-property-prices-dvf-data)
-

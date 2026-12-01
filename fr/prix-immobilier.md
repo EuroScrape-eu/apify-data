@@ -56,7 +56,7 @@ Le robot sert quand vous voulez **des données prêtes à exploiter** plutôt qu
 
 ## Ce que ça coûte
 
-0,0005 $ par vente livrée, plus 0,003 $ par lancement. Les 500 ventes ci-dessus : 0,25 $. Pas d'abonnement ; le plan gratuit d'Apify suffit pour essayer.
+0,0005 $ par vente livrée, plus 0,003 $ par lancement ; les 20 premières ventes de chaque lancement sont offertes. Les 500 ventes ci-dessus : environ 0,24 $. Pas d'abonnement ; le plan gratuit d'Apify suffit pour essayer.
 
 ## Lancer le robot
 
@@ -92,6 +92,8 @@ Pour aller plus loin : [les logements classés F ou G se vendent 16 % moins cher
 À lire aussi : [les diagnostics énergie (DPE)](dpe.md) pour croiser classe énergie et prix, et [les entreprises françaises](entreprises.md).
 
 **[Lancer le robot sur Apify](https://apify.com/euroscrape/france-property-prices)**
+
+**Prix demandés ou prix payés ?** [Le classement de 23 grandes villes](prix-annonces-vs-ventes.md). À Lyon, pour l'ancien, les annonces dépassent les ventes DVF de +1 % à +16 % selon l'arrondissement : [la comparaison du 30 novembre 2026](prix-annonces-vs-ventes-lyon.md). À Bordeaux, de +6 % à +21 % selon le code postal : [la comparaison de Bordeaux](prix-annonces-vs-ventes-bordeaux.md). À Paris, de +2 % (15e) à +15 % (1er) : [la comparaison de Paris](prix-annonces-vs-ventes-paris.md). À Marseille, de +4 % (7e) à +56 % (15e), où plus d'une annonce sur quatre est un programme neuf : [la comparaison de Marseille](prix-annonces-vs-ventes-marseille.md). Et par code postal : [Toulouse](prix-annonces-vs-ventes-toulouse.md) (+12 % à +39 %), [Nice](prix-annonces-vs-ventes-nice.md) (+20 % à +30 %), [Montpellier](prix-annonces-vs-ventes-montpellier.md) (+7 % à +27 %) et [Nantes](prix-annonces-vs-ventes-nantes.md) (0 à +6 %).
 
 ---
 

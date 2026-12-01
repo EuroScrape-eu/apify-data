@@ -1,0 +1,168 @@
+[
+  {
+    "type": "award",
+    "awardId": "75P00123F37007",
+    "generatedInternalId": "CONT_AWD_75P00123F37007_7570_75P00118D00009_7570",
+    "awardFamily": "contracts",
+    "awardType": "Delivery Order",
+    "recipientName": "SERVEFED INC.",
+    "recipientUei": "DJS8EKA7DLZ6",
+    "recipientAddress": "4539 Metropolitan Ct",
+    "recipientCity": "Frederick",
+    "recipientState": "MD",
+    "recipientZip": "21704",
+    "recipientCountry": "USA",
+    "recipientCounty": "Frederick",
+    "amount": 25979558.94,
+    "outlays": 18046506.22,
+    "description": "CLINICAL WEST OCCUPATIONAL HEALTH SUPPORT SERVICES",
+    "awardingAgency": "Department of Health and Human Services",
+    "awardingSubAgency": "Office of the Assistant Secretary for Administration",
+    "fundingAgency": "Department of Health and Human Services",
+    "startDate": "2023-05-01",
+    "endDate": "2027-03-31",
+    "lastModified": "2026-10-31",
+    "baseObligationDate": "2023-04-20",
+    "naicsCode": "621999",
+    "naicsLabel": "All Other Miscellaneous Ambulatory Health Care Services",
+    "pscCode": "Q999",
+    "pscLabel": "Medical- Other",
+    "assistanceListing": null,
+    "placeOfPerformanceState": "MD",
+    "placeOfPerformanceZip": "20810",
+    "placeOfPerformanceCountry": "USA",
+    "disasterEmergencyCodes": [
+      "Q"
+    ],
+    "url": "https://www.usaspending.gov/award/CONT_AWD_75P00123F37007_7570_75P00118D00009_7570",
+    "source": "USAspending.gov"
+  },
+  {
+    "type": "summary",
+    "summaryOf": "awards",
+    "awardFamily": "contracts",
+    "awardFamilyLabel": "Contracts",
+    "period": {
+      "from": "2026-10-31",
+      "to": "2026-11-07"
+    },
+    "awards": 400,
+    "totalAmount": 74636980004.59,
+    "medianAmount": 25986675.9,
+    "largestAmount": 27995864149.1,
+    "topAwardingAgencies": [
+      {
+        "name": "General Services Administration",
+        "count": 56
+      },
+      {
+        "name": "Department of Homeland Security",
+        "count": 49
+      },
+      {
+        "name": "Department of Transportation",
+        "count": 41
+      },
+      {
+        "name": "Department of Health and Human Services",
+        "count": 41
+      },
+      {
+        "name": "National Aeronautics and Space Administration",
+        "count": 32
+      }
+    ],
+    "topAwardingAgenciesByAmount": [
+      {
+        "name": "Department of Energy",
+        "amount": 31443056430.84
+      },
+      {
+        "name": "General Services Administration",
+        "amount": 8722894235.59
+      },
+      {
+        "name": "Department of Homeland Security",
+        "amount": 8491652218.72
+      },
+      {
+        "name": "Department of Transportation",
+        "amount": 6478470092.16
+      },
+      {
+        "name": "National Aeronautics and Space Administration",
+        "amount": 4841686318.67
+      }
+    ],
+    "topRecipients": [
+      {
+        "name": "SAVANNAH RIVER NUCLEAR SOLUTIONS LLC",
+        "amount": 27995864149.1
+      },
+      {
+        "name": "LEIDOS, INC.",
+        "amount": 6213125868.46
+      },
+      {
+        "name": "HARRIS CORPORATION",
+        "amount": 3765089753.68
+      },
+      {
+        "name": "FISHER SAND & GRAVEL CO",
+        "amount": 2594040000
+      },
+      {
+        "name": "AT&T ENTERPRISES, LLC",
+        "amount": 2009938979.67
+      }
+    ],
+    "topPlaceOfPerformanceStates": [
+      {
+        "name": "Virginia",
+        "count": 69
+      },
+      {
+        "name": "District of Columbia",
+        "count": 66
+      },
+      {
+        "name": "Maryland",
+        "count": 37
+      },
+      {
+        "name": "Texas",
+        "count": 30
+      },
+      {
+        "name": "California",
+        "count": 28
+      }
+    ],
+    "topNaics": [
+      {
+        "name": "541512 Computer Systems Design Services",
+        "count": 46
+      },
+      {
+        "name": "541330 Engineering Services",
+        "count": 38
+      },
+      {
+        "name": "236220 Commercial And Institutional Building Construction",
+        "count": 30
+      },
+      {
+        "name": "541511 Custom Computer Programming Services",
+        "count": 23
+      },
+      {
+        "name": "541715 Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
+        "count": 21
+      }
+    ],
+    "setAsideShare": 0,
+    "source": "USAspending.gov",
+    "note": null,
+    "generatedAt": "2026-11-07T17:59:06.064Z"
+  }
+]

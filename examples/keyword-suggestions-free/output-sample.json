@@ -1,0 +1,67 @@
+[
+  {
+    "keyword": "electric bike",
+    "seed": "electric bike",
+    "typed": "electric bike",
+    "source": "google",
+    "modifier": null,
+    "position": 1,
+    "level": 0,
+    "words": 2,
+    "isQuestion": false,
+    "country": "US",
+    "language": "en"
+  },
+  {
+    "keyword": "electric bike for adults",
+    "seed": "electric bike",
+    "typed": "electric bike",
+    "source": "google",
+    "modifier": null,
+    "position": 2,
+    "level": 0,
+    "words": 4,
+    "isQuestion": false,
+    "country": "US",
+    "language": "en"
+  },
+  {
+    "keyword": "electric bikes lyon",
+    "seed": "electric bike",
+    "typed": "electric bike",
+    "source": "google",
+    "modifier": null,
+    "position": 3,
+    "level": 0,
+    "words": 3,
+    "isQuestion": false,
+    "country": "US",
+    "language": "en"
+  },
+  {
+    "keyword": "electric bike for kids",
+    "seed": "electric bike",
+    "typed": "electric bike",
+    "source": "google",
+    "modifier": null,
+    "position": 4,
+    "level": 0,
+    "words": 4,
+    "isQuestion": false,
+    "country": "US",
+    "language": "en"
+  },
+  {
+    "keyword": "electric bikes for sale",
+    "seed": "electric bike",
+    "typed": "electric bike",
+    "source": "google",
+    "modifier": null,
+    "position": 5,
+    "level": 0,
+    "words": 4,
+    "isQuestion": false,
+    "country": "US",
+    "language": "en"
+  }
+]

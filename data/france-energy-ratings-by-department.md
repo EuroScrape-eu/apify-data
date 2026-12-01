@@ -46,7 +46,7 @@ This page keeps the same address and is refreshed with every weekly count. The 2
 
 This page only counts. The [France Energy Ratings](https://apify.com/euroscrape/france-energy-ratings) Actor returns each certificate of a town, street or department: address, floor area, energy and climate ratings, consumption, heating system, date and certificate number; in monitoring mode only the new certificates since the previous run. No person is named: a certificate describes a home.
 
-Free, in the browser: [check the energy rating of a French address](/fr/outils/dpe-adresse) and whether the home can still be rented (in French).
+Free, in the browser: [check the energy rating of a French address](/tools/french-energy-rating-check) and whether each home can still be let. Guide: [French energy ratings data (DPE): every home's label, the F and G thermal sieves, by department](/guides/french-energy-ratings-dpe-data).
 
 ## Sources and method
 

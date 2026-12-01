@@ -1,0 +1,68 @@
+/* EuroScrape : outils gratuits (/tools/, /fr/outils/) et pages /fr/metiers/. Complète /assets/site.css. */
+.outil{border:1px solid var(--trait);border-radius:var(--rayon);background:var(--surface);box-shadow:var(--ombre);padding:22px 22px 20px;margin:0 0 1.4em}
+.outil label{display:block;font-weight:600;font-size:14.5px;margin:0 0 6px}
+.outil .champ{position:relative;margin:0 0 16px}
+.outil input[type=text],.outil input[type=search],.outil select{width:100%;padding:12px 14px;border:1px solid var(--trait);border-radius:10px;font:inherit;font-size:16px;background:var(--fond);color:var(--texte)}
+.outil input:focus,.outil select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.outil button.action{padding:12px 20px;border:0;border-radius:10px;background:var(--accent-fonce);color:#fff;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
+@media (prefers-color-scheme:dark){.outil button.action{background:var(--accent);color:#06201d}}
+.outil button.action[disabled]{opacity:.6;cursor:progress}
+.outil .aide{font-size:13.5px;color:var(--faible);margin:6px 0 0}
+.suggestions{list-style:none;margin:4px 0 0;padding:4px;position:absolute;left:0;right:0;z-index:5;background:var(--surface);border:1px solid var(--trait);border-radius:10px;box-shadow:var(--ombre-haut);max-height:320px;overflow-y:auto}
+.suggestions li{margin:0}
+.suggestions button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--texte);font:inherit;font-size:15px;line-height:1.4;padding:8px 10px;border-radius:7px;cursor:pointer}
+.suggestions button:hover,.suggestions button:focus{background:var(--bloc);outline:none}
+.suggestions code,.resnaf code{font-weight:600}
+.resultat{border:1px solid var(--trait);border-radius:var(--rayon);background:var(--surface);box-shadow:var(--ombre);padding:22px;margin:0 0 1.4em}
+.resultat .grand{font-family:var(--titre);font-size:21px;line-height:1.25;margin:0 0 6px}
+.resultat .grand strong{font-size:44px;letter-spacing:-.02em;color:var(--accent-fonce);margin-right:6px}
+.resultat .quoi{color:var(--doux);font-size:15px;margin:0 0 16px}
+.resultat table{display:table;width:100%;margin:0 0 14px}
+.resultat td.n,.resultat th.n,table.chiffres td.n,table.chiffres th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.resultat h3{margin:1.2em 0 .4em}
+.resultat .erreur,.outil .erreur{color:#b42318;font-weight:500}
+@media (prefers-color-scheme:dark){.resultat .erreur,.outil .erreur{color:#fda29b}}
+.resultat pre{position:relative;margin:0 0 12px}
+.copier{border:1px solid var(--trait);background:var(--surface);color:var(--texte);border-radius:8px;font:inherit;font-size:13.5px;padding:5px 10px;cursor:pointer}
+.copier:hover{border-color:var(--accent)}
+.lien-fort{display:inline-block;background:var(--accent-fonce);color:#fff;padding:11px 18px;border-radius:10px;font-weight:600}
+.lien-fort:hover{text-decoration:none;filter:brightness(1.08)}
+@media (prefers-color-scheme:dark){.lien-fort{background:var(--accent);color:#06201d}}
+.tva{font:600 30px/1.2 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.02em;margin:0 10px 0 0;color:var(--accent-fonce)}
+.ligne{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.fiche{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0 0 14px;font-size:15.5px}
+.fiche dt{color:var(--doux)}.fiche dd{margin:0}
+@media (max-width:560px){.fiche{grid-template-columns:1fr;gap:0}.fiche dd{margin:0 0 8px}.resultat .grand strong{font-size:36px}}
+.resnaf{list-style:none;padding:0;margin:0}
+.resnaf li{border-bottom:1px solid var(--trait);padding:10px 0;margin:0;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.resnaf li span.l{flex:1;min-width:220px}
+.resnaf li a{font-size:14.5px;white-space:nowrap}
+.pastille-etat{display:inline-block;border-radius:999px;padding:1px 9px;font-size:13px;font-weight:600;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent-fonce)}
+.pastille-etat.ferme{background:color-mix(in srgb,#b42318 14%,transparent);color:#b42318}
+@media (prefers-color-scheme:dark){.pastille-etat.ferme{color:#fda29b}}
+table.chiffres{display:table;width:100%}
+@media (max-width:640px){table.chiffres{display:block;overflow-x:auto;max-width:100%}}   /* 01/12/2026 : sur téléphone, un tableau large défile dans son cadre au lieu d'élargir la page */
+.outils-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:0 0 1.6em}
+.outils-liste a.o{display:block;border:1px solid var(--trait);border-radius:var(--rayon);background:var(--surface);box-shadow:var(--ombre);padding:18px 20px;color:var(--texte)}
+.outils-liste a.o:hover{text-decoration:none;border-color:var(--accent)}
+.outils-liste a.o strong{display:block;font-family:var(--titre);font-size:17px;margin:0 0 6px}
+.outils-liste a.o span{color:var(--doux);font-size:14.5px;line-height:1.5;display:block}
+.metiers-index{columns:3 220px;padding-left:1.1em}
+/* outil DPE (/fr/outils/dpe-adresse), 12/11/2026 */
+.dpe-l{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:34px;height:34px;border-radius:8px;color:#fff;font:700 18px/1 var(--titre);text-shadow:0 1px 1px rgba(0,0,0,.35)}
+.dpe-liste{list-style:none;padding:0;margin:0 0 14px}
+.dpe-item{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid var(--trait);padding:12px 0;margin:0}
+.dpe-item p{margin:4px 0 0}
+.dpe-v{font-weight:600}.dpe-v.rouge{color:#b42318}.dpe-v.orange{color:#b54708}.dpe-v.vert{color:#067647}
+@media (prefers-color-scheme:dark){.dpe-v.rouge{color:#fda29b}.dpe-v.orange{color:#fec84b}.dpe-v.vert{color:#75e0a7}}
+.dpe-b{display:grid;grid-template-columns:34px 1fr 48px;align-items:center;gap:10px;margin:5px 0}
+.dpe-b .dpe-l{min-width:28px;height:24px;font-size:14px}
+.dpe-jauge{height:12px;background:var(--bloc);border-radius:6px;overflow:hidden}.dpe-jauge i{display:block;height:100%}
+.dpe-b .n{text-align:right;font-variant-numeric:tabular-nums}
+.dpe-cal{display:table;width:100%}
+.dpe-resume{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 6px}.dpe-resume .dpe-l{min-width:28px;height:26px;font-size:15px}
+.resultat details{margin:0 0 14px}.resultat summary{cursor:pointer;font-weight:600;color:var(--accent-fonce)}
+/* 28/11/2026 : pastilles de résultat de l'outil contrôles sanitaires (hygiene.js) */
+.niv{display:inline-block;padding:2px 9px;border-radius:12px;font-size:.88em;font-weight:600;background:var(--bloc);white-space:nowrap}
+.niv.ok2{color:#067647}.niv.ok1{color:#1d5fb8}.niv.moyen{color:#b54708}.niv.mauvais{color:#b42318}
+@media (prefers-color-scheme:dark){.niv.ok2{color:#75e0a7}.niv.ok1{color:#8ab8ff}.niv.moyen{color:#fec84b}.niv.mauvais{color:#fda29b}}

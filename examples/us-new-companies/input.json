@@ -1,0 +1,9 @@
+{
+  "daysBack": 7,
+  "states": [
+    "NY",
+    "CO",
+    "CT"
+  ],
+  "maxItems": 100
+}

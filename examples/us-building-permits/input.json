@@ -1,0 +1,11 @@
+{
+  "cities": [
+    "austin",
+    "seattle"
+  ],
+  "daysBack": 14,
+  "categories": [
+    "new_building"
+  ],
+  "maxPermitsPerCity": 100
+}

@@ -38,6 +38,13 @@ If you are named in a result and want it gone, the lasting fix is at the source:
 
 The Actors' code, the texts of this website and of the Actor pages, and the method notes are © EuroScrape, all rights reserved; copying them to publish a competing product or page is not allowed. The figures in our guides and reports can be quoted freely with the source "EuroScrape" and a link. Links from this website to apify.com carry EuroScrape's Apify affiliate code (`fpr=53ztcw`): if you later subscribe to a paid Apify plan, Apify may pay EuroScrape a commission, at no cost to you; prices are the same with or without it. The data returned by the Actors stays under the licence of its source (for example the Licence Ouverte 2.0 for French open data), which usually requires naming that source.
 
+## Security
+
+- The website is served over HTTPS only: plain `http://` and `www.` addresses redirect to `https://euroscrape.com`, with HSTS.
+- No third-party scripts, trackers or fonts: everything, fonts included, is served from euroscrape.com, and a strict Content Security Policy lets only the site's own scripts run.
+- The free tools query public sources (official French and EU registers) straight from your browser: what you type is not sent to EuroScrape. The one exception is the bulk VAT checker, whose numbers go through euroscrape.com to the EU's VIES service, because VIES does not answer browsers directly; they are not stored, and VIES answers are cached for 12 hours at the edge.
+- To report a vulnerability, write to euroscrape@proton.me (also in [/.well-known/security.txt](/.well-known/security.txt)).
+
 ## Contact
 
 Questions about this policy: write to euroscrape@proton.me or open an issue at [github.com/EuroScrape-eu/euroscrape-mcp/issues](https://github.com/EuroScrape-eu/euroscrape-mcp/issues).

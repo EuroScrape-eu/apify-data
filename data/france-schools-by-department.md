@@ -60,7 +60,7 @@ This page only counts. The [France Schools Directory](https://apify.com/euroscra
 }
 ```
 
-Free, in the browser: [schools, collèges and lycées in a French city](/tools/french-schools-list), with address, phone, e-mail, website and a CSV.
+Free, in the browser: [schools, collèges and lycées in a French city](/tools/french-schools-list), with address, phone, e-mail, website and a CSV. Guide: [French schools database: every school, collège and lycée, with contacts and options](/guides/french-schools-database-directory).
 
 ## Sources and method
 

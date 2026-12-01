@@ -1,0 +1,344 @@
+[
+  {
+    "bormeId": "497127",
+    "name": "FEVEH IBERIA SL",
+    "legalForm": "SL",
+    "inLiquidation": false,
+    "registryOffice": null,
+    "events": [
+      "incorporation",
+      "sole_shareholder_change",
+      "appointment"
+    ],
+    "acts": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Nombramientos"
+    ],
+    "operationsStart": "2026-07-31",
+    "businessPurpose": "a) La participación en sociedades nacionales o extranjeras, con o sin toma de control de las mismas cuando ella sea posible de conformidad con la normativa particular aplicable, que desarrollen actividades comerciales conformando un holding de actividad económica. b) El desarrclio de actividades com",
+    "cnae": null,
+    "cnaeCodes": [],
+    "address": "C/ PERU 6 A - BAJO 1 Y 2",
+    "postalCode": null,
+    "city": "ROZAS DE MADRID (LAS)",
+    "capitalEur": 3000,
+    "soleShareholder": "ESFRA GENERAL DE SERVICIOS Y CONSULTORIA SL",
+    "appointments": [
+      {
+        "role": "Adm. Unico",
+        "roleEn": "Sole director",
+        "name": "[person, removed in this sample]"
+      }
+    ],
+    "departures": [],
+    "reelections": [],
+    "revocations": [],
+    "capitalChangeEur": null,
+    "resultingCapitalEur": null,
+    "newName": null,
+    "newAddress": null,
+    "newCity": null,
+    "website": null,
+    "insolvencyDetails": null,
+    "dissolutionType": null,
+    "registry": {
+      "sheet": "M 896684",
+      "entry": "1",
+      "registeredOn": "2026-10-29"
+    },
+    "rawText": "Constitución. Comienzo de operaciones: 31.07.26. Objeto social: a) La participación en sociedades nacionales o extranjeras, con o sin toma de control de las mis… [shortened; names of officers removed in this sample]",
+    "province": "MADRID",
+    "publicationDate": "2026-11-06",
+    "bormeUrl": "https://www.boe.es/borme/dias/2026/11/06/pdfs/BORME-A-2026-214-28.pdf",
+    "scrapedAt": "2026-11-07T01:53:28.020Z"
+  },
+  {
+    "bormeId": "497134",
+    "name": "MALVA DEPARTMENT STORE SL",
+    "legalForm": "SL",
+    "inLiquidation": false,
+    "registryOffice": null,
+    "events": [
+      "incorporation",
+      "sole_shareholder_change",
+      "appointment"
+    ],
+    "acts": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Nombramientos"
+    ],
+    "operationsStart": "2026-10-08",
+    "businessPurpose": "Actividades de sociedades holding",
+    "cnae": null,
+    "cnaeCodes": [],
+    "address": "C/ SERRANO 12",
+    "postalCode": null,
+    "city": "MADRID",
+    "capitalEur": 3000,
+    "soleShareholder": "[person, removed in this sample]",
+    "appointments": [
+      {
+        "role": "Adm. Solid.",
+        "roleEn": "Joint and several director",
+        "name": "[person, removed in this sample]"
+      },
+      {
+        "role": "Adm. Solid.",
+        "roleEn": "Joint and several director",
+        "name": "[person, removed in this sample]"
+      }
+    ],
+    "departures": [],
+    "reelections": [],
+    "revocations": [],
+    "capitalChangeEur": null,
+    "resultingCapitalEur": null,
+    "newName": null,
+    "newAddress": null,
+    "newCity": null,
+    "website": null,
+    "insolvencyDetails": null,
+    "dissolutionType": null,
+    "registry": {
+      "sheet": "M 900261",
+      "entry": "1",
+      "registeredOn": "2026-10-29"
+    },
+    "rawText": "Constitución. Comienzo de operaciones: 8.10.26. Objeto social: Actividades de sociedades holding. Domicilio: C/ SERRANO 12 (MADRID). Capital: 3.000,00 Euros. De… [shortened; names of officers removed in this sample]",
+    "province": "MADRID",
+    "publicationDate": "2026-11-06",
+    "bormeUrl": "https://www.boe.es/borme/dias/2026/11/06/pdfs/BORME-A-2026-214-28.pdf",
+    "scrapedAt": "2026-11-07T01:53:28.020Z"
+  },
+  {
+    "bormeId": "497135",
+    "name": "RJ GEST HOLDING SL",
+    "legalForm": "SL",
+    "inLiquidation": false,
+    "registryOffice": null,
+    "events": [
+      "incorporation",
+      "sole_shareholder_change",
+      "appointment"
+    ],
+    "acts": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Nombramientos"
+    ],
+    "operationsStart": "2026-03-10",
+    "businessPurpose": "ACTIVIDADES DE SOICEDADES HOLDING",
+    "cnae": null,
+    "cnaeCodes": [],
+    "address": "C/ GALIANA 22",
+    "postalCode": null,
+    "city": "PARACUELLOS DE JARAMA",
+    "capitalEur": 2923650,
+    "soleShareholder": "[person, removed in this sample]",
+    "appointments": [
+      {
+        "role": "Adm. Unico",
+        "roleEn": "Sole director",
+        "name": "[person, removed in this sample]"
+      }
+    ],
+    "departures": [],
+    "reelections": [],
+    "revocations": [],
+    "capitalChangeEur": null,
+    "resultingCapitalEur": null,
+    "newName": null,
+    "newAddress": null,
+    "newCity": null,
+    "website": null,
+    "insolvencyDetails": null,
+    "dissolutionType": null,
+    "registry": {
+      "sheet": "M 900722",
+      "entry": "1",
+      "registeredOn": "2026-10-29"
+    },
+    "rawText": "Constitución. Comienzo de operaciones: 10.03.26. Objeto social: ACTIVIDADES DE SOICEDADES HOLDING. Domicilio: C/ GALIANA 22 (PARACUELLOS DE JARAMA). Capital: 2.… [shortened; names of officers removed in this sample]",
+    "province": "MADRID",
+    "publicationDate": "2026-11-06",
+    "bormeUrl": "https://www.boe.es/borme/dias/2026/11/06/pdfs/BORME-A-2026-214-28.pdf",
+    "scrapedAt": "2026-11-07T01:53:28.020Z"
+  },
+  {
+    "bormeId": "497146",
+    "name": "FORESTER SUPERMARKET SL",
+    "legalForm": "SL",
+    "inLiquidation": false,
+    "registryOffice": null,
+    "events": [
+      "incorporation",
+      "sole_shareholder_change",
+      "appointment"
+    ],
+    "acts": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Nombramientos"
+    ],
+    "operationsStart": "2026-10-19",
+    "businessPurpose": "COMPRAVENTA, IMPORTACION, EXPORTACION, DISTRIBUCION Y COMERCIALIZACION AL POR MAYOR Y AL POR MENOR DE PRODUCTOS DE ALIMENTACION, BEBIDAS, PRODUCTOS FRESCOS, CONGELADOS, PANADERIA Y ARTICULOS DE GRAN CONSUMO",
+    "cnae": null,
+    "cnaeCodes": [],
+    "address": "C/ LAGO CONSTANZA 8 - LOCAL",
+    "postalCode": null,
+    "city": "MADRID",
+    "capitalEur": 3000,
+    "soleShareholder": "[person, removed in this sample]",
+    "appointments": [
+      {
+        "role": "Adm. Unico",
+        "roleEn": "Sole director",
+        "name": "[person, removed in this sample]"
+      }
+    ],
+    "departures": [],
+    "reelections": [],
+    "revocations": [],
+    "capitalChangeEur": null,
+    "resultingCapitalEur": null,
+    "newName": null,
+    "newAddress": null,
+    "newCity": null,
+    "website": null,
+    "insolvencyDetails": null,
+    "dissolutionType": null,
+    "registry": {
+      "sheet": "M 900293",
+      "entry": "1",
+      "registeredOn": "2026-10-29"
+    },
+    "rawText": "Constitución. Comienzo de operaciones: 19.10.26. Objeto social: COMPRAVENTA, IMPORTACION, EXPORTACION, DISTRIBUCION Y COMERCIALIZACION AL POR MAYOR Y AL POR MEN… [shortened; names of officers removed in this sample]",
+    "province": "MADRID",
+    "publicationDate": "2026-11-06",
+    "bormeUrl": "https://www.boe.es/borme/dias/2026/11/06/pdfs/BORME-A-2026-214-28.pdf",
+    "scrapedAt": "2026-11-07T01:53:28.020Z"
+  },
+  {
+    "bormeId": "497150",
+    "name": "JUPITER GSM SL",
+    "legalForm": "SL",
+    "inLiquidation": false,
+    "registryOffice": null,
+    "events": [
+      "incorporation",
+      "sole_shareholder_change",
+      "appointment"
+    ],
+    "acts": [
+      "Constitución",
+      "Declaración de unipersonalidad",
+      "Nombramientos"
+    ],
+    "operationsStart": "2026-09-24",
+    "businessPurpose": "La importación, exportación, adquisición, venta, distribución, comercialización, representación, intermediación y comercio al por mayor de productos electrónicos,informáticos, tecnológicosy de telecomunicaciones, incluyendo, entre otros, ordenadores,dispositivos móviles, tablets,",
+    "cnae": null,
+    "cnaeCodes": [],
+    "address": "C/ MARGARITA NELKEN 14, NAVE 2, MODULO 1 , PROLOGI",
+    "postalCode": null,
+    "city": "SAN FERNANDO DE HENARES",
+    "capitalEur": 3000,
+    "soleShareholder": "[person, removed in this sample]",
+    "appointments": [
+      {
+        "role": "Adm. Unico",
+        "roleEn": "Sole director",
+        "name": "[person, removed in this sample]"
+      }
+    ],
+    "departures": [],
+    "reelections": [],
+    "revocations": [],
+    "capitalChangeEur": null,
+    "resultingCapitalEur": null,
+    "newName": null,
+    "newAddress": null,
+    "newCity": null,
+    "website": null,
+    "insolvencyDetails": null,
+    "dissolutionType": null,
+    "registry": {
+      "sheet": "M 900955",
+      "entry": "1",
+      "registeredOn": "2026-10-29"
+    },
+    "rawText": "Constitución. Comienzo de operaciones: 24.09.26. Objeto social: La importación, exportación, adquisición, venta, distribución, comercialización, representación,… [shortened; names of officers removed in this sample]",
+    "province": "MADRID",
+    "publicationDate": "2026-11-06",
+    "bormeUrl": "https://www.boe.es/borme/dias/2026/11/06/pdfs/BORME-A-2026-214-28.pdf",
+    "scrapedAt": "2026-11-07T01:53:28.020Z"
+  },
+  {
+    "bormeId": "497160",
+    "name": "VERDICCHIO INVESTIGACIONES AIE",
+    "legalForm": "AIE",
+    "inLiquidation": false,
+    "registryOffice": null,
+    "events": [
+      "incorporation",
+      "appointment"
+    ],
+    "acts": [
+      "Constitución",
+      "Nombramientos"
+    ],
+    "operationsStart": "2026-09-14",
+    "businessPurpose": "El desarrollo,sin ánimo de lucro para símisma, de actividades de Investigación, Desarrollo e Innovación (I+D+I), como actividades complementarias y auxiliares de las que desarrollan sus socios, tal y como se definen dichos conceptos a continuación: Investigación: Indagación original planificada.",
+    "cnae": null,
+    "cnaeCodes": [],
+    "address": "PLAZA DE LA BEATA MARIA ANA DE JESUS - 13, 6º B",
+    "postalCode": null,
+    "city": "MADRID",
+    "capitalEur": 0,
+    "soleShareholder": null,
+    "appointments": [
+      {
+        "role": "Socio Miembr",
+        "roleEn": "Partner (member)",
+        "name": "[person, removed in this sample]"
+      },
+      {
+        "role": "Adm. Solid.",
+        "roleEn": "Joint and several director",
+        "name": "[person, removed in this sample]"
+      },
+      {
+        "role": "Adm. Solid.",
+        "roleEn": "Joint and several director",
+        "name": "[person, removed in this sample]"
+      },
+      {
+        "role": "Socio Miembr",
+        "roleEn": "Partner (member)",
+        "name": "[person, removed in this sample]"
+      }
+    ],
+    "departures": [],
+    "reelections": [],
+    "revocations": [],
+    "capitalChangeEur": null,
+    "resultingCapitalEur": null,
+    "newName": null,
+    "newAddress": null,
+    "newCity": null,
+    "website": null,
+    "insolvencyDetails": null,
+    "dissolutionType": null,
+    "registry": {
+      "sheet": "M 901249",
+      "entry": "1",
+      "registeredOn": "2026-10-29"
+    },
+    "rawText": "Constitución. Comienzo de operaciones: 14.09.26. Objeto social: El desarrollo,sin ánimo de lucro para símisma, de actividades de Investigación, Desarrollo e Inn… [shortened; names of officers removed in this sample]",
+    "province": "MADRID",
+    "publicationDate": "2026-11-06",
+    "bormeUrl": "https://www.boe.es/borme/dias/2026/11/06/pdfs/BORME-A-2026-214-28.pdf",
+    "scrapedAt": "2026-11-07T01:53:28.020Z"
+  }
+]

@@ -1,0 +1,504 @@
+[
+  {
+    "type": "rgeCompany",
+    "list": "rge",
+    "siret": "10963356000015",
+    "siren": "109633560",
+    "name": "PHENIX",
+    "address": "50 RUE TETE D'OR",
+    "postalCode": "69006",
+    "city": "LYON",
+    "department": "69",
+    "latitude": null,
+    "longitude": null,
+    "phone": "(removed)",
+    "phoneE164": "(removed)",
+    "email": "(removed)",
+    "website": null,
+    "certifierPageUrl": "https://www.qualit-enr.org/acs_entreprise.php?id=86998",
+    "worksForIndividuals": true,
+    "domains": [
+      "Pompe à chaleur : chauffage",
+      "Chauffage et/ou eau chaude solaire",
+      "Chauffe-Eau Thermodynamique"
+    ],
+    "domainsEn": [
+      "Heat pump (heating)",
+      "Solar heating or hot water",
+      "Heat pump water heater"
+    ],
+    "matchedDomains": [
+      "Pompe à chaleur : chauffage"
+    ],
+    "metaDomains": [
+      "Installations d'énergies renouvelables"
+    ],
+    "certificationBodies": [
+      "qualitenr"
+    ],
+    "qualificationCount": 3,
+    "firstCertifiedOn": "2026-10-31",
+    "latestCertifiedOn": "2026-10-31",
+    "nextExpiryOn": "2027-10-31",
+    "qualifications": [
+      {
+        "code": "41",
+        "name": "QualiPAC Chauffage - Pose de pompe à chaleur (PAC aérothermique ou géothermique et chauffe-eau thermodynamique)",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Pompe à chaleur : chauffage",
+        "domainEn": "Heat pump (heating)",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-31",
+        "validUntil": "2027-10-31",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=e42762eb-594d-45df-addf-efcd29491a3d"
+      },
+      {
+        "code": "11",
+        "name": "Qualisol - Pose de chauffe-eau solaire individuel (eau chaude solaire)",
+        "certificate": "Qualisol CESI",
+        "domain": "Chauffage et/ou eau chaude solaire",
+        "domainEn": "Solar heating or hot water",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-31",
+        "validUntil": "2027-10-31",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=5678b59d-7495-49cf-a4ae-73daf797a972"
+      },
+      {
+        "code": "43",
+        "name": "QualiPAC Chauffage - Pose de chauffe-eau thermodynamique",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Chauffe-Eau Thermodynamique",
+        "domainEn": "Heat pump water heater",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-31",
+        "validUntil": "2027-10-31",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=e42762eb-594d-45df-addf-efcd29491a3d"
+      }
+    ],
+    "scrapedAt": "2026-11-10T01:34:15.861Z"
+  },
+  {
+    "type": "rgeCompany",
+    "list": "rge",
+    "siret": "91191851400025",
+    "siren": "911918514",
+    "name": "GROUPE VALMOND",
+    "address": "19 RUE DU PEROU",
+    "postalCode": "69100",
+    "city": "VILLEURBANNE",
+    "department": "69",
+    "latitude": 45.7773753399385,
+    "longitude": 4.87930093414012,
+    "phone": "(removed)",
+    "phoneE164": "(removed)",
+    "email": "(removed)",
+    "website": null,
+    "certifierPageUrl": "https://www.qualit-enr.org/entreprises/groupe-valmond",
+    "worksForIndividuals": true,
+    "domains": [
+      "Pompe à chaleur : chauffage",
+      "Panneaux solaires photovoltaïques",
+      "Chauffage et/ou eau chaude solaire",
+      "Chauffe-Eau Thermodynamique"
+    ],
+    "domainsEn": [
+      "Heat pump (heating)",
+      "Solar PV panels",
+      "Solar heating or hot water",
+      "Heat pump water heater"
+    ],
+    "matchedDomains": [
+      "Pompe à chaleur : chauffage"
+    ],
+    "metaDomains": [
+      "Installations d'énergies renouvelables"
+    ],
+    "certificationBodies": [
+      "qualitenr"
+    ],
+    "qualificationCount": 4,
+    "firstCertifiedOn": "2026-10-23",
+    "latestCertifiedOn": "2026-10-23",
+    "nextExpiryOn": "2027-10-23",
+    "qualifications": [
+      {
+        "code": "41",
+        "name": "QualiPAC Chauffage - Pose de pompe à chaleur (PAC aérothermique ou géothermique et chauffe-eau thermodynamique)",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Pompe à chaleur : chauffage",
+        "domainEn": "Heat pump (heating)",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-23",
+        "validUntil": "2027-10-23",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=47cd36a3-e39c-49a8-ab2b-15388c57fe3f"
+      },
+      {
+        "code": "32",
+        "name": "QualiPV Elec - Pose de générateur photovoltaïque raccordé au réseau",
+        "certificate": "QualiPV 36",
+        "domain": "Panneaux solaires photovoltaïques",
+        "domainEn": "Solar PV panels",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-23",
+        "validUntil": "2027-10-23",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=ebb14ceb-c8f2-4f61-a73e-a8732f53ff4c"
+      },
+      {
+        "code": "12",
+        "name": "Qualisol Combi - Pose de système solaire combiné (eau chaude et chauffage solaire)",
+        "certificate": "Qualisol Combi",
+        "domain": "Chauffage et/ou eau chaude solaire",
+        "domainEn": "Solar heating or hot water",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-23",
+        "validUntil": "2027-10-23",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=3568140d-4677-4606-8f37-8b5a16461a03"
+      },
+      {
+        "code": "43",
+        "name": "QualiPAC Chauffage - Pose de chauffe-eau thermodynamique",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Chauffe-Eau Thermodynamique",
+        "domainEn": "Heat pump water heater",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-23",
+        "validUntil": "2027-10-23",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=47cd36a3-e39c-49a8-ab2b-15388c57fe3f"
+      }
+    ],
+    "scrapedAt": "2026-11-10T01:34:16.113Z"
+  },
+  {
+    "type": "rgeCompany",
+    "list": "rge",
+    "siret": "34116386300036",
+    "siren": "341163863",
+    "name": "GIRAUD ENERGIES",
+    "address": "220 RUE DE L’AEROPOSTALE",
+    "postalCode": "69124",
+    "city": "COLOMBIER-SAUGNIEU",
+    "department": "69",
+    "latitude": 45.706779483,
+    "longitude": 5.1069357426,
+    "phone": "(removed)",
+    "phoneE164": "(removed)",
+    "email": "(removed)",
+    "website": null,
+    "certifierPageUrl": "https://www.qualit-enr.org/entreprises/giraud-energies",
+    "worksForIndividuals": true,
+    "domains": [
+      "Pompe à chaleur : chauffage",
+      "Chauffe-Eau Thermodynamique"
+    ],
+    "domainsEn": [
+      "Heat pump (heating)",
+      "Heat pump water heater"
+    ],
+    "matchedDomains": [
+      "Pompe à chaleur : chauffage"
+    ],
+    "metaDomains": [
+      "Installations d'énergies renouvelables"
+    ],
+    "certificationBodies": [
+      "qualitenr"
+    ],
+    "qualificationCount": 2,
+    "firstCertifiedOn": "2026-10-18",
+    "latestCertifiedOn": "2026-10-18",
+    "nextExpiryOn": "2027-10-18",
+    "qualifications": [
+      {
+        "code": "41",
+        "name": "QualiPAC Chauffage - Pose de pompe à chaleur (PAC aérothermique ou géothermique et chauffe-eau thermodynamique)",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Pompe à chaleur : chauffage",
+        "domainEn": "Heat pump (heating)",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-18",
+        "validUntil": "2027-10-18",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=b4ff9a00-fae2-42b6-8eb5-3f65e161ccf0"
+      },
+      {
+        "code": "43",
+        "name": "QualiPAC Chauffage - Pose de chauffe-eau thermodynamique",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Chauffe-Eau Thermodynamique",
+        "domainEn": "Heat pump water heater",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-18",
+        "validUntil": "2027-10-18",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=b4ff9a00-fae2-42b6-8eb5-3f65e161ccf0"
+      }
+    ],
+    "scrapedAt": "2026-11-10T01:34:16.348Z"
+  },
+  {
+    "type": "rgeCompany",
+    "list": "rge",
+    "siret": "81497338400146",
+    "siren": "814973384",
+    "name": "CK ENERGIE",
+    "address": "2 CHEMIN DE LA CHAUDERAIE",
+    "postalCode": "69340",
+    "city": "FRANCHEVILLE",
+    "department": "69",
+    "latitude": 45.7450328484912,
+    "longitude": 4.77229566858138,
+    "phone": "(removed)",
+    "phoneE164": "(removed)",
+    "email": "(removed)",
+    "website": "http://www.freeenergie.fr",
+    "certifierPageUrl": null,
+    "worksForIndividuals": true,
+    "domains": [
+      "Chauffe-Eau Thermodynamique",
+      "Pompe à chaleur : chauffage"
+    ],
+    "domainsEn": [
+      "Heat pump water heater",
+      "Heat pump (heating)"
+    ],
+    "matchedDomains": [
+      "Pompe à chaleur : chauffage"
+    ],
+    "metaDomains": [
+      "Installations d'énergies renouvelables"
+    ],
+    "certificationBodies": [
+      "qualitenr"
+    ],
+    "qualificationCount": 2,
+    "firstCertifiedOn": "2026-10-18",
+    "latestCertifiedOn": "2026-10-18",
+    "nextExpiryOn": "2027-10-18",
+    "qualifications": [
+      {
+        "code": "43",
+        "name": "QualiPAC Chauffage - Pose de chauffe-eau thermodynamique",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Chauffe-Eau Thermodynamique",
+        "domainEn": "Heat pump water heater",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-18",
+        "validUntil": "2027-10-18",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=0fe5397c-cb6b-428e-b5eb-3a2b339f75c0"
+      },
+      {
+        "code": "41",
+        "name": "QualiPAC Chauffage - Pose de pompe à chaleur (PAC aérothermique ou géothermique et chauffe-eau thermodynamique)",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Pompe à chaleur : chauffage",
+        "domainEn": "Heat pump (heating)",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-18",
+        "validUntil": "2027-10-18",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=0fe5397c-cb6b-428e-b5eb-3a2b339f75c0"
+      }
+    ],
+    "scrapedAt": "2026-11-10T01:34:16.406Z"
+  },
+  {
+    "type": "rgeCompany",
+    "list": "rge",
+    "siret": "10192101300013",
+    "siren": "101921013",
+    "name": "RHONE KLIMA CONSEILS",
+    "address": "46 RUE MARGUERITE",
+    "postalCode": "69100",
+    "city": "VILLEURBANNE",
+    "department": "69",
+    "latitude": 45.7778805709799,
+    "longitude": 4.87193720231875,
+    "phone": "(removed)",
+    "phoneE164": "(removed)",
+    "email": "(removed)",
+    "website": null,
+    "certifierPageUrl": "https://www.qualit-enr.org/entreprises/rhone-klima-conseils",
+    "worksForIndividuals": true,
+    "domains": [
+      "Pompe à chaleur : chauffage",
+      "Chauffe-Eau Thermodynamique"
+    ],
+    "domainsEn": [
+      "Heat pump (heating)",
+      "Heat pump water heater"
+    ],
+    "matchedDomains": [
+      "Pompe à chaleur : chauffage"
+    ],
+    "metaDomains": [
+      "Installations d'énergies renouvelables"
+    ],
+    "certificationBodies": [
+      "qualitenr"
+    ],
+    "qualificationCount": 2,
+    "firstCertifiedOn": "2026-10-14",
+    "latestCertifiedOn": "2026-10-14",
+    "nextExpiryOn": "2027-10-14",
+    "qualifications": [
+      {
+        "code": "41",
+        "name": "QualiPAC Chauffage - Pose de pompe à chaleur (PAC aérothermique ou géothermique et chauffe-eau thermodynamique)",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Pompe à chaleur : chauffage",
+        "domainEn": "Heat pump (heating)",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-14",
+        "validUntil": "2027-10-14",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=015f1592-f78f-431f-835f-2a824398aa0e"
+      },
+      {
+        "code": "43",
+        "name": "QualiPAC Chauffage - Pose de chauffe-eau thermodynamique",
+        "certificate": "QualiPAC module Chauffage et ECS",
+        "domain": "Chauffe-Eau Thermodynamique",
+        "domainEn": "Heat pump water heater",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualitenr",
+        "validFrom": "2026-10-14",
+        "validUntil": "2027-10-14",
+        "certificateUrl": "https://www.qualypso.fr/download_file.php?id=015f1592-f78f-431f-835f-2a824398aa0e"
+      }
+    ],
+    "scrapedAt": "2026-11-10T01:34:16.611Z"
+  },
+  {
+    "type": "rgeCompany",
+    "list": "rge",
+    "siret": "55211976000122",
+    "siren": "552119760",
+    "name": "SPIE BATIGNOLLES ENERGIE",
+    "address": "ZA LA CROIX DES HORMES",
+    "postalCode": "69250",
+    "city": "MONTANAY",
+    "department": "69",
+    "latitude": 45.881524491,
+    "longitude": 4.8749498819,
+    "phone": "(removed)",
+    "phoneE164": "(removed)",
+    "email": "(removed)",
+    "website": "http://www.spiebatignolles.fr",
+    "certifierPageUrl": null,
+    "worksForIndividuals": true,
+    "domains": [
+      "Pompe à chaleur : chauffage",
+      "Chauffe-Eau Thermodynamique",
+      "Chaudière condensation ou micro-cogénération gaz ou fioul"
+    ],
+    "domainsEn": [
+      "Heat pump (heating)",
+      "Heat pump water heater",
+      "Condensing or micro-CHP boiler (gas, oil)"
+    ],
+    "matchedDomains": [
+      "Pompe à chaleur : chauffage"
+    ],
+    "metaDomains": [
+      "Installations d'énergies renouvelables",
+      "Travaux d'efficacité énergétique"
+    ],
+    "certificationBodies": [
+      "qualibat"
+    ],
+    "qualificationCount": 3,
+    "firstCertifiedOn": "2024-04-11",
+    "latestCertifiedOn": "2026-10-07",
+    "nextExpiryOn": "2027-10-05",
+    "qualifications": [
+      {
+        "code": "5232D105",
+        "name": "Installation de pompe à chaleur et groupe froid en habitat individuel, collectif et tertiaire supérieur à 1000 m²",
+        "certificate": "QUALIBAT-RGE",
+        "domain": "Pompe à chaleur : chauffage",
+        "domainEn": "Heat pump (heating)",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualibat",
+        "validFrom": "2026-10-07",
+        "validUntil": "2030-10-05",
+        "certificateUrl": "https://www.qualibat.com/Views/GetFichier.aspx?fn=2026\\SIEG-Certificat-183215-E183215-3-20261020-RGEAnnexe.pdf"
+      },
+      {
+        "code": "5232D106",
+        "name": "Installation de pompe à chaleur et groupe froid en habitat individuel, collectif et tertiaire supérieur à 1000 m²",
+        "certificate": "QUALIBAT-RGE",
+        "domain": "Chauffe-Eau Thermodynamique",
+        "domainEn": "Heat pump water heater",
+        "metaDomain": "Installations d'énergies renouvelables",
+        "metaDomainEn": "Renewable energy installations",
+        "certificationBody": "qualibat",
+        "validFrom": "2026-10-07",
+        "validUntil": "2030-10-05",
+        "certificateUrl": "https://www.qualibat.com/Views/GetFichier.aspx?fn=2026\\SIEG-Certificat-183215-E183215-3-20261020-RGEAnnexe.pdf"
+      },
+      {
+        "code": "5213D101",
+        "name": "Installation de chauffage avec chaudière gaz/fuel en habitat individuel, collectif et tertiaire supérieur à 1000 m2",
+        "certificate": "QUALIBAT-RGE",
+        "domain": "Chaudière condensation ou micro-cogénération gaz ou fioul",
+        "domainEn": "Condensing or micro-CHP boiler (gas, oil)",
+        "metaDomain": "Travaux d'efficacité énergétique",
+        "metaDomainEn": "Energy efficiency works",
+        "certificationBody": "qualibat",
+        "validFrom": "2024-04-11",
+        "validUntil": "2027-10-05",
+        "certificateUrl": "https://www.qualibat.com/Views/GetFichier.aspx?fn=2026\\SIEG-Certificat-183215-E183215-3-20261020-RGEAnnexe.pdf"
+      }
+    ],
+    "scrapedAt": "2026-11-10T01:34:16.736Z"
+  },
+  {
+    "type": "summary",
+    "list": "rge",
+    "matchingCompanies": 418,
+    "matchingQualifications": 421,
+    "delivered": 20,
+    "withPhoneOrEmail": null,
+    "withWebsite": 5,
+    "byDepartment": {
+      "69": 20
+    },
+    "byDomain": {
+      "Heat pump (heating)": 20,
+      "Heat pump water heater": 20,
+      "Solar PV panels": 4,
+      "Solar heating or hot water": 2,
+      "Condensing or micro-CHP boiler (gas, oil)": 2,
+      "Loft insulation": 1,
+      "External wall insulation": 1
+    },
+    "byCertificationBody": {
+      "qualitenr": 17,
+      "qualibat": 6
+    },
+    "source": "ADEME — Liste des entreprises RGE (data.ademe.fr), Licence Ouverte / Open Licence",
+    "generatedAt": "2026-11-10T01:34:17.482Z"
+  }
+]

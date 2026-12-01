@@ -46,7 +46,7 @@ This page keeps the same address and is refreshed with every weekly count. The 2
 
 This page only counts. The [French Associations](https://apify.com/euroscrape/french-associations) Actor returns each notice: name, purpose, field of activity, registered office, postcode, town, department, RNA number, website when declared, publication and declaration dates; filters by department, notice type, period and keyword. In monitoring mode it only returns the new notices since the previous run. The first rows of every run are free. No person is named: the journal does not publish officers.
 
-Free, in the browser: [new French associations this week](/tools/new-french-associations), with purpose, website and a CSV.
+Free, in the browser: [new French associations this week](/tools/new-french-associations), with purpose, website and a CSV. Guide: [New French associations data: every creation, change and dissolution, by department](/guides/french-associations-registry-data).
 
 ## Sources and method
 

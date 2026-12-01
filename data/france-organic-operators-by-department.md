@@ -59,7 +59,7 @@ This page only counts. The [France Organic Operators](https://apify.com/euroscra
 }
 ```
 
-Free, in the browser: [certified organic operators in a French département](/tools/organic-operators-france), with products, website, sales channels and a CSV.
+Free, in the browser: [certified organic operators in a French département](/tools/organic-operators-france), with products, website, sales channels and a CSV. Guide: [French organic operators list: every certified farm, processor and distributor, by department and product](/guides/french-organic-operators-list).
 
 ## Sources and method
 

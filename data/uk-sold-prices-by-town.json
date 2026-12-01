@@ -1,1727 +1,1727 @@
 {
- "countedOn": "2026-11-25",
+ "countedOn": "2026-12-01",
  "source": "Contains HM Land Registry data © Crown copyright and database right 2026. Licensed under the Open Government Licence v3.0.",
  "note": "Standard residential sales registered in the last 6 months, by town of the address (England and Wales). Latest month incomplete (1 to 3 months of delay).",
  "towns": {
-  "Sheffield": {
+  "Birmingham": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 1322,
-   "registeredSalesInPeriod": 1537,
-   "medianPrice": 215000,
-   "meanPrice": 246754,
+   "sales": 2381,
+   "registeredSalesInPeriod": 3017,
+   "medianPrice": 237000,
+   "meanPrice": 263349,
    "byPropertyType": {
     "semi-detached": {
-     "sales": 473,
-     "medianPrice": 215000
+     "sales": 896,
+     "medianPrice": 270000
     },
     "terraced": {
-     "sales": 424,
-     "medianPrice": 192000
-    },
-    "detached": {
-     "sales": 248,
-     "medianPrice": 350000
+     "sales": 889,
+     "medianPrice": 219000
     },
     "flat": {
-     "sales": 177,
-     "medianPrice": 142000
+     "sales": 362,
+     "medianPrice": 135000
+    },
+    "detached": {
+     "sales": 234,
+     "medianPrice": 410000
     }
    },
    "byTenure": {
-    "freehold": 780,
-    "leasehold": 542
+    "leasehold": 466,
+    "freehold": 1915
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 102,
-    "2026-06": 369,
-    "2026-07": 411,
-    "2026-08": 335,
-    "2026-09": 105
+    "2026-06": 555,
+    "2026-07": 605,
+    "2026-08": 531,
+    "2026-09": 479,
+    "2026-10": 211
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
   },
   "Liverpool": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 1607,
-   "registeredSalesInPeriod": 2021,
+   "sales": 1983,
+   "registeredSalesInPeriod": 2533,
    "medianPrice": 210000,
-   "meanPrice": 238186,
+   "meanPrice": 240387,
    "byPropertyType": {
     "semi-detached": {
-     "sales": 581,
+     "sales": 713,
      "medianPrice": 250000
     },
     "terraced": {
-     "sales": 540,
-     "medianPrice": 177000
+     "sales": 685,
+     "medianPrice": 175000
     },
     "flat": {
-     "sales": 294,
-     "medianPrice": 146750
+     "sales": 348,
+     "medianPrice": 145000
     },
     "detached": {
-     "sales": 192,
+     "sales": 237,
      "medianPrice": 350000
     }
    },
    "byTenure": {
-    "freehold": 1130,
-    "leasehold": 477
+    "freehold": 1412,
+    "leasehold": 571
    },
    "newBuildShare": 0.1,
    "salesByMonth": {
-    "2026-05": 107,
-    "2026-06": 420,
-    "2026-07": 526,
-    "2026-08": 404,
-    "2026-09": 150
+    "2026-06": 463,
+    "2026-07": 542,
+    "2026-08": 443,
+    "2026-09": 377,
+    "2026-10": 158
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
   },
-  "Birmingham": {
+  "Sheffield": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 1949,
-   "registeredSalesInPeriod": 2418,
-   "medianPrice": 240000,
-   "meanPrice": 265073,
+   "sales": 1665,
+   "registeredSalesInPeriod": 1925,
+   "medianPrice": 212500,
+   "meanPrice": 245955,
    "byPropertyType": {
-    "terraced": {
-     "sales": 744,
-     "medianPrice": 220000
-    },
     "semi-detached": {
-     "sales": 730,
-     "medianPrice": 272000
+     "sales": 593,
+     "medianPrice": 215000
     },
-    "flat": {
-     "sales": 280,
-     "medianPrice": 135000
+    "terraced": {
+     "sales": 546,
+     "medianPrice": 190000
     },
     "detached": {
-     "sales": 195,
-     "medianPrice": 398000
+     "sales": 305,
+     "medianPrice": 350000
+    },
+    "flat": {
+     "sales": 221,
+     "medianPrice": 140000
     }
    },
    "byTenure": {
-    "freehold": 1585,
-    "leasehold": 364
+    "freehold": 962,
+    "leasehold": 703
    },
-   "newBuildShare": 0,
+   "newBuildShare": 0.1,
    "salesByMonth": {
-    "2026-05": 138,
-    "2026-06": 518,
-    "2026-07": 585,
-    "2026-08": 493,
-    "2026-09": 215
+    "2026-06": 398,
+    "2026-07": 422,
+    "2026-08": 378,
+    "2026-09": 347,
+    "2026-10": 120
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-30"
-  },
-  "Leeds": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1837,
-   "registeredSalesInPeriod": 2112,
-   "medianPrice": 245000,
-   "meanPrice": 279689,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 754,
-     "medianPrice": 268367
-    },
-    "terraced": {
-     "sales": 540,
-     "medianPrice": 200000
-    },
-    "detached": {
-     "sales": 294,
-     "medianPrice": 420000
-    },
-    "flat": {
-     "sales": 249,
-     "medianPrice": 147500
-    }
-   },
-   "byTenure": {
-    "freehold": 1569,
-    "leasehold": 268
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 136,
-    "2026-06": 490,
-    "2026-07": 536,
-    "2026-08": 455,
-    "2026-09": 220
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
   },
   "Manchester": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 2376,
-   "registeredSalesInPeriod": 2897,
-   "medianPrice": 255000,
-   "meanPrice": 283802,
+   "sales": 2937,
+   "registeredSalesInPeriod": 3750,
+   "medianPrice": 253000,
+   "meanPrice": 283607,
    "byPropertyType": {
     "semi-detached": {
-     "sales": 860,
-     "medianPrice": 283250
-    },
-    "terraced": {
-     "sales": 789,
-     "medianPrice": 235000
-    },
-    "flat": {
-     "sales": 486,
-     "medianPrice": 185000
-    },
-    "detached": {
-     "sales": 241,
-     "medianPrice": 392500
-    }
-   },
-   "byTenure": {
-    "leasehold": 1176,
-    "freehold": 1200
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 173,
-    "2026-06": 638,
-    "2026-07": 761,
-    "2026-08": 553,
-    "2026-09": 251
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
-  },
-  "Coventry": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 848,
-   "registeredSalesInPeriod": 1046,
-   "medianPrice": 240000,
-   "meanPrice": 268420,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 426,
-     "medianPrice": 215000
-    },
-    "semi-detached": {
-     "sales": 256,
+     "sales": 1102,
      "medianPrice": 280000
     },
-    "detached": {
-     "sales": 106,
-     "medianPrice": 481250
-    },
-    "flat": {
-     "sales": 60,
-     "medianPrice": 123000
-    }
-   },
-   "byTenure": {
-    "freehold": 777,
-    "leasehold": 71
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 65,
-    "2026-06": 228,
-    "2026-07": 279,
-    "2026-08": 197,
-    "2026-09": 79
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
-  },
-  "Leicester": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1380,
-   "registeredSalesInPeriod": 1581,
-   "medianPrice": 273000,
-   "meanPrice": 300402,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 522,
-     "medianPrice": 268000
-    },
-    "detached": {
-     "sales": 420,
-     "medianPrice": 390000
-    },
     "terraced": {
-     "sales": 349,
-     "medianPrice": 222000
+     "sales": 953,
+     "medianPrice": 230000
     },
     "flat": {
-     "sales": 89,
-     "medianPrice": 130000
-    }
-   },
-   "byTenure": {
-    "freehold": 1280,
-    "leasehold": 100
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 90,
-    "2026-06": 375,
-    "2026-07": 421,
-    "2026-08": 358,
-    "2026-09": 136
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Newcastle Upon Tyne": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1075,
-   "registeredSalesInPeriod": 1237,
-   "medianPrice": 210000,
-   "meanPrice": 257974,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 342,
-     "medianPrice": 215750
-    },
-    "terraced": {
-     "sales": 337,
-     "medianPrice": 178000
-    },
-    "detached": {
-     "sales": 207,
-     "medianPrice": 380000
-    },
-    "flat": {
-     "sales": 189,
-     "medianPrice": 135000
-    }
-   },
-   "byTenure": {
-    "leasehold": 282,
-    "freehold": 793
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 76,
-    "2026-06": 307,
-    "2026-07": 318,
-    "2026-08": 259,
-    "2026-09": 115
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-30"
-  },
-  "Bristol": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 2917,
-   "registeredSalesInPeriod": 3135,
-   "medianPrice": 360000,
-   "meanPrice": 394006,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 1101,
-     "medianPrice": 348500
-    },
-    "semi-detached": {
-     "sales": 765,
-     "medianPrice": 370000
-    },
-    "flat": {
-     "sales": 588,
-     "medianPrice": 233500
-    },
-    "detached": {
-     "sales": 463,
-     "medianPrice": 524650
-    }
-   },
-   "byTenure": {
-    "freehold": 2265,
-    "leasehold": 652
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 191,
-    "2026-06": 755,
-    "2026-07": 840,
-    "2026-08": 802,
-    "2026-09": 329
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
-  },
-  "Nottingham": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 2187,
-   "registeredSalesInPeriod": 2537,
-   "medianPrice": 232000,
-   "meanPrice": 263423,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 836,
-     "medianPrice": 225000
-    },
-    "detached": {
-     "sales": 693,
-     "medianPrice": 350000
-    },
-    "terraced": {
-     "sales": 473,
-     "medianPrice": 182500
-    },
-    "flat": {
-     "sales": 185,
-     "medianPrice": 133000
-    }
-   },
-   "byTenure": {
-    "freehold": 1984,
-    "leasehold": 203
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 162,
-    "2026-06": 557,
-    "2026-07": 671,
-    "2026-08": 513,
-    "2026-09": 284
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
-  },
-  "Southampton": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1337,
-   "registeredSalesInPeriod": 1470,
-   "medianPrice": 300000,
-   "meanPrice": 324748,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 355,
-     "medianPrice": 325000
-    },
-    "terraced": {
-     "sales": 347,
-     "medianPrice": 272500
-    },
-    "detached": {
-     "sales": 331,
-     "medianPrice": 455000
-    },
-    "flat": {
-     "sales": 304,
-     "medianPrice": 179500
-    }
-   },
-   "byTenure": {
-    "freehold": 1003,
-    "leasehold": 334
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 100,
-    "2026-06": 340,
-    "2026-07": 432,
-    "2026-08": 321,
-    "2026-09": 144
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Cardiff": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 994,
-   "registeredSalesInPeriod": 1134,
-   "medianPrice": 275000,
-   "meanPrice": 304096,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 395,
-     "medianPrice": 272000
-    },
-    "semi-detached": {
-     "sales": 249,
-     "medianPrice": 305000
-    },
-    "flat": {
-     "sales": 223,
-     "medianPrice": 166000
-    },
-    "detached": {
-     "sales": 127,
-     "medianPrice": 440000
-    }
-   },
-   "byTenure": {
-    "freehold": 762,
-    "leasehold": 232
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 60,
-    "2026-06": 294,
-    "2026-07": 277,
-    "2026-08": 281,
-    "2026-09": 82
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
-  },
-  "Bradford": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 881,
-   "registeredSalesInPeriod": 1063,
-   "medianPrice": 173000,
-   "meanPrice": 186477,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 370,
-     "medianPrice": 140750
-    },
-    "semi-detached": {
-     "sales": 359,
-     "medianPrice": 193000
-    },
-    "detached": {
-     "sales": 97,
-     "medianPrice": 315000
-    },
-    "flat": {
-     "sales": 55,
-     "medianPrice": 96000
-    }
-   },
-   "byTenure": {
-    "freehold": 818,
-    "leasehold": 63
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 49,
-    "2026-06": 249,
-    "2026-07": 256,
-    "2026-08": 215,
-    "2026-09": 112
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Plymouth": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1012,
-   "registeredSalesInPeriod": 1128,
-   "medianPrice": 240000,
-   "meanPrice": 262280,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 442,
-     "medianPrice": 220000
-    },
-    "semi-detached": {
-     "sales": 321,
-     "medianPrice": 267500
-    },
-    "flat": {
-     "sales": 134,
-     "medianPrice": 140500
-    },
-    "detached": {
-     "sales": 115,
-     "medianPrice": 425000
-    }
-   },
-   "byTenure": {
-    "freehold": 870,
-    "leasehold": 142
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 60,
-    "2026-06": 255,
-    "2026-07": 283,
-    "2026-08": 255,
-    "2026-09": 159
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Reading": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1033,
-   "registeredSalesInPeriod": 1115,
-   "medianPrice": 398000,
-   "meanPrice": 447773,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 307,
-     "medianPrice": 450000
-    },
-    "terraced": {
-     "sales": 295,
-     "medianPrice": 350000
-    },
-    "detached": {
-     "sales": 244,
-     "medianPrice": 655000
-    },
-    "flat": {
-     "sales": 187,
-     "medianPrice": 220000
-    }
-   },
-   "byTenure": {
-    "leasehold": 197,
-    "freehold": 836
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 82,
-    "2026-06": 276,
-    "2026-07": 298,
-    "2026-08": 247,
-    "2026-09": 130
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Brighton": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 597,
-   "registeredSalesInPeriod": 643,
-   "medianPrice": 430000,
-   "meanPrice": 472658,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 228,
-     "medianPrice": 470000
-    },
-    "flat": {
-     "sales": 169,
-     "medianPrice": 286000
-    },
-    "semi-detached": {
-     "sales": 126,
-     "medianPrice": 467500
-    },
-    "detached": {
-     "sales": 74,
-     "medianPrice": 607500
-    }
-   },
-   "byTenure": {
-    "freehold": 423,
-    "leasehold": 174
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 45,
-    "2026-06": 171,
-    "2026-07": 172,
-    "2026-08": 139,
-    "2026-09": 70
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Swansea": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 702,
-   "registeredSalesInPeriod": 809,
-   "medianPrice": 205000,
-   "meanPrice": 236655,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 253,
-     "medianPrice": 205000
-    },
-    "terraced": {
-     "sales": 210,
-     "medianPrice": 158500
-    },
-    "detached": {
-     "sales": 186,
-     "medianPrice": 329250
-    },
-    "flat": {
-     "sales": 53,
-     "medianPrice": 110000
-    }
-   },
-   "byTenure": {
-    "leasehold": 83,
-    "freehold": 619
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 51,
-    "2026-06": 190,
-    "2026-07": 188,
-    "2026-08": 193,
-    "2026-09": 80
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Milton Keynes": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 809,
-   "registeredSalesInPeriod": 910,
-   "medianPrice": 340000,
-   "meanPrice": 366894,
-   "byPropertyType": {
-    "detached": {
-     "sales": 255,
-     "medianPrice": 505000
-    },
-    "semi-detached": {
-     "sales": 229,
-     "medianPrice": 325000
-    },
-    "terraced": {
-     "sales": 221,
-     "medianPrice": 295000
-    },
-    "flat": {
-     "sales": 104,
+     "sales": 598,
      "medianPrice": 185000
+    },
+    "detached": {
+     "sales": 284,
+     "medianPrice": 395000
     }
    },
    "byTenure": {
-    "freehold": 661,
-    "leasehold": 148
+    "leasehold": 1451,
+    "freehold": 1486
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 61,
-    "2026-06": 204,
-    "2026-07": 240,
-    "2026-08": 214,
-    "2026-09": 90
+    "2026-06": 692,
+    "2026-07": 783,
+    "2026-08": 612,
+    "2026-09": 613,
+    "2026-10": 237
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
   },
-  "Norwich": {
+  "Leeds": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 1400,
-   "registeredSalesInPeriod": 1537,
-   "medianPrice": 275000,
-   "meanPrice": 304559,
+   "sales": 2255,
+   "registeredSalesInPeriod": 2609,
+   "medianPrice": 246000,
+   "meanPrice": 278980,
    "byPropertyType": {
-    "detached": {
-     "sales": 483,
-     "medianPrice": 380000
-    },
     "semi-detached": {
-     "sales": 387,
-     "medianPrice": 268000
+     "sales": 941,
+     "medianPrice": 269500
     },
     "terraced": {
-     "sales": 363,
-     "medianPrice": 236280
-    },
-    "flat": {
-     "sales": 167,
-     "medianPrice": 152000
-    }
-   },
-   "byTenure": {
-    "freehold": 1214,
-    "leasehold": 186
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 80,
-    "2026-06": 369,
-    "2026-07": 403,
-    "2026-08": 399,
-    "2026-09": 149
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Derby": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 1067,
-   "registeredSalesInPeriod": 1202,
-   "medianPrice": 245000,
-   "meanPrice": 268656,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 402,
-     "medianPrice": 225000
+     "sales": 658,
+     "medianPrice": 200750
     },
     "detached": {
-     "sales": 376,
-     "medianPrice": 347750
-    },
-    "terraced": {
-     "sales": 236,
-     "medianPrice": 177500
-    },
-    "flat": {
-     "sales": 53,
-     "medianPrice": 124000
-    }
-   },
-   "byTenure": {
-    "freehold": 1012,
-    "leasehold": 55
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 74,
-    "2026-06": 291,
-    "2026-07": 338,
-    "2026-08": 256,
-    "2026-09": 108
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Portsmouth": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 367,
-   "registeredSalesInPeriod": 407,
-   "medianPrice": 257000,
-   "meanPrice": 277812,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 233,
-     "medianPrice": 257000
-    },
-    "semi-detached": {
-     "sales": 67,
-     "medianPrice": 322500
-    },
-    "flat": {
-     "sales": 55,
-     "medianPrice": 170000
-    },
-    "detached": {
-     "sales": 12,
-     "medianPrice": 472500
-    }
-   },
-   "byTenure": {
-    "freehold": 309,
-    "leasehold": 58
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 25,
-    "2026-06": 105,
-    "2026-07": 100,
-    "2026-08": 104,
-    "2026-09": 33
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-30"
-  },
-  "Wolverhampton": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 531,
-   "registeredSalesInPeriod": 624,
-   "medianPrice": 250000,
-   "meanPrice": 278294,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 241,
-     "medianPrice": 240000
-    },
-    "detached": {
-     "sales": 148,
-     "medianPrice": 383000
-    },
-    "terraced": {
-     "sales": 101,
-     "medianPrice": 200000
-    },
-    "flat": {
-     "sales": 41,
-     "medianPrice": 120000
-    }
-   },
-   "byTenure": {
-    "freehold": 481,
-    "leasehold": 50
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 42,
-    "2026-06": 141,
-    "2026-07": 168,
-    "2026-08": 132,
-    "2026-09": 48
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Stoke-On-Trent": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 982,
-   "registeredSalesInPeriod": 1170,
-   "medianPrice": 184475,
-   "meanPrice": 207053,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 445,
-     "medianPrice": 182000
-    },
-    "terraced": {
-     "sales": 265,
-     "medianPrice": 135000
-    },
-    "detached": {
-     "sales": 237,
-     "medianPrice": 300000
-    },
-    "flat": {
-     "sales": 35,
-     "medianPrice": 90000
-    }
-   },
-   "byTenure": {
-    "freehold": 930,
-    "leasehold": 52
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 71,
-    "2026-06": 238,
-    "2026-07": 304,
-    "2026-08": 257,
-    "2026-09": 112
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Preston": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 869,
-   "registeredSalesInPeriod": 993,
-   "medianPrice": 220000,
-   "meanPrice": 248693,
-   "byPropertyType": {
-    "semi-detached": {
      "sales": 355,
-     "medianPrice": 212000
-    },
-    "detached": {
-     "sales": 281,
-     "medianPrice": 330000
-    },
-    "terraced": {
-     "sales": 187,
-     "medianPrice": 145000
+     "medianPrice": 418000
     },
     "flat": {
-     "sales": 46,
-     "medianPrice": 110000
-    }
-   },
-   "byTenure": {
-    "freehold": 764,
-    "leasehold": 105
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 60,
-    "2026-06": 219,
-    "2026-07": 256,
-    "2026-08": 240,
-    "2026-09": 94
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Northampton": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 948,
-   "registeredSalesInPeriod": 1112,
-   "medianPrice": 285000,
-   "meanPrice": 318166,
-   "byPropertyType": {
-    "detached": {
-     "sales": 320,
-     "medianPrice": 400000
-    },
-    "semi-detached": {
-     "sales": 292,
-     "medianPrice": 275500
-    },
-    "terraced": {
-     "sales": 267,
-     "medianPrice": 235000
-    },
-    "flat": {
-     "sales": 69,
+     "sales": 301,
      "medianPrice": 152500
     }
    },
    "byTenure": {
-    "freehold": 870,
-    "leasehold": 78
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 55,
-    "2026-06": 280,
-    "2026-07": 309,
-    "2026-08": 210,
-    "2026-09": 94
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
-  },
-  "Sunderland": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 405,
-   "registeredSalesInPeriod": 546,
-   "medianPrice": 150000,
-   "meanPrice": 178391,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 181,
-     "medianPrice": 165000
-    },
-    "terraced": {
-     "sales": 148,
-     "medianPrice": 135000
-    },
-    "detached": {
-     "sales": 40,
-     "medianPrice": 318330
-    },
-    "flat": {
-     "sales": 36,
-     "medianPrice": 101750
-    }
-   },
-   "byTenure": {
-    "freehold": 336,
-    "leasehold": 69
+    "freehold": 1927,
+    "leasehold": 328
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 34,
-    "2026-06": 108,
-    "2026-07": 123,
-    "2026-08": 87,
-    "2026-09": 53
+    "2026-06": 502,
+    "2026-07": 549,
+    "2026-08": 497,
+    "2026-09": 463,
+    "2026-10": 244
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
   },
-  "Bournemouth": {
+  "Nottingham": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 582,
-   "registeredSalesInPeriod": 669,
-   "medianPrice": 314500,
-   "meanPrice": 342848,
+   "sales": 2657,
+   "registeredSalesInPeriod": 3093,
+   "medianPrice": 230000,
+   "meanPrice": 266878,
    "byPropertyType": {
-    "flat": {
-     "sales": 240,
-     "medianPrice": 203750
+    "semi-detached": {
+     "sales": 1036,
+     "medianPrice": 225000
     },
     "detached": {
-     "sales": 204,
-     "medianPrice": 444682.5
-    },
-    "semi-detached": {
-     "sales": 87,
-     "medianPrice": 330000
+     "sales": 853,
+     "medianPrice": 350000
     },
     "terraced": {
-     "sales": 51,
-     "medianPrice": 299000
+     "sales": 572,
+     "medianPrice": 180000
+    },
+    "flat": {
+     "sales": 196,
+     "medianPrice": 133062.5
     }
    },
    "byTenure": {
-    "leasehold": 243,
-    "freehold": 339
+    "freehold": 2437,
+    "leasehold": 220
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 27,
-    "2026-06": 161,
-    "2026-07": 179,
-    "2026-08": 149,
-    "2026-09": 66
+    "2026-06": 627,
+    "2026-07": 682,
+    "2026-08": 538,
+    "2026-09": 583,
+    "2026-10": 227
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
   },
-  "Hull": {
+  "Coventry": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 939,
-   "registeredSalesInPeriod": 1136,
-   "medianPrice": 152500,
-   "meanPrice": 179920,
+   "sales": 1049,
+   "registeredSalesInPeriod": 1296,
+   "medianPrice": 240000,
+   "meanPrice": 266589,
    "byPropertyType": {
     "terraced": {
-     "sales": 437,
-     "medianPrice": 130000
+     "sales": 512,
+     "medianPrice": 215000
     },
     "semi-detached": {
-     "sales": 317,
-     "medianPrice": 175000
+     "sales": 319,
+     "medianPrice": 278000
     },
     "detached": {
-     "sales": 137,
-     "medianPrice": 285000
+     "sales": 133,
+     "medianPrice": 475000
     },
     "flat": {
-     "sales": 48,
-     "medianPrice": 96000
+     "sales": 85,
+     "medianPrice": 125000
     }
    },
    "byTenure": {
-    "freehold": 873,
-    "leasehold": 66
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 50,
-    "2026-06": 239,
-    "2026-07": 301,
-    "2026-08": 250,
-    "2026-09": 99
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Cambridge": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 641,
-   "registeredSalesInPeriod": 698,
-   "medianPrice": 425250,
-   "meanPrice": 497634,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 203,
-     "medianPrice": 395000
-    },
-    "detached": {
-     "sales": 184,
-     "medianPrice": 568750
-    },
-    "semi-detached": {
-     "sales": 163,
-     "medianPrice": 430000
-    },
-    "flat": {
-     "sales": 91,
-     "medianPrice": 300000
-    }
-   },
-   "byTenure": {
-    "freehold": 544,
+    "freehold": 952,
     "leasehold": 97
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 40,
-    "2026-06": 139,
-    "2026-07": 203,
-    "2026-08": 178,
-    "2026-09": 81
+    "2026-06": 241,
+    "2026-07": 283,
+    "2026-08": 231,
+    "2026-09": 211,
+    "2026-10": 83
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
+  },
+  "Newcastle Upon Tyne": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1300,
+   "registeredSalesInPeriod": 1514,
+   "medianPrice": 214500,
+   "meanPrice": 262652,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 422,
+     "medianPrice": 183750
+    },
+    "semi-detached": {
+     "sales": 401,
+     "medianPrice": 218500
+    },
+    "detached": {
+     "sales": 257,
+     "medianPrice": 375000
+    },
+    "flat": {
+     "sales": 220,
+     "medianPrice": 135000
+    }
+   },
+   "byTenure": {
+    "freehold": 964,
+    "leasehold": 336
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 342,
+    "2026-07": 330,
+    "2026-08": 274,
+    "2026-09": 236,
+    "2026-10": 118
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
+  },
+  "Bristol": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 3586,
+   "registeredSalesInPeriod": 3863,
+   "medianPrice": 355250,
+   "meanPrice": 391852,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 1315,
+     "medianPrice": 346000
+    },
+    "semi-detached": {
+     "sales": 946,
+     "medianPrice": 366250
+    },
+    "flat": {
+     "sales": 744,
+     "medianPrice": 235000
+    },
+    "detached": {
+     "sales": 581,
+     "medianPrice": 520000
+    }
+   },
+   "byTenure": {
+    "freehold": 2762,
+    "leasehold": 824
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 792,
+    "2026-07": 860,
+    "2026-08": 876,
+    "2026-09": 715,
+    "2026-10": 343
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
+  },
+  "Leicester": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1674,
+   "registeredSalesInPeriod": 1948,
+   "medianPrice": 275000,
+   "meanPrice": 301759,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 625,
+     "medianPrice": 267000
+    },
+    "detached": {
+     "sales": 523,
+     "medianPrice": 390000
+    },
+    "terraced": {
+     "sales": 417,
+     "medianPrice": 222000
+    },
+    "flat": {
+     "sales": 109,
+     "medianPrice": 125000
+    }
+   },
+   "byTenure": {
+    "freehold": 1551,
+    "leasehold": 123
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 405,
+    "2026-07": 431,
+    "2026-08": 383,
+    "2026-09": 306,
+    "2026-10": 149
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
+  },
+  "Plymouth": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1233,
+   "registeredSalesInPeriod": 1375,
+   "medianPrice": 239200,
+   "meanPrice": 262318,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 528,
+     "medianPrice": 218250
+    },
+    "semi-detached": {
+     "sales": 383,
+     "medianPrice": 265000
+    },
+    "flat": {
+     "sales": 170,
+     "medianPrice": 138750
+    },
+    "detached": {
+     "sales": 152,
+     "medianPrice": 415500
+    }
+   },
+   "byTenure": {
+    "leasehold": 177,
+    "freehold": 1056
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 279,
+    "2026-07": 298,
+    "2026-08": 268,
+    "2026-09": 284,
+    "2026-10": 104
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
+  },
+  "Southampton": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1615,
+   "registeredSalesInPeriod": 1801,
+   "medianPrice": 300000,
+   "meanPrice": 328494,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 433,
+     "medianPrice": 330000
+    },
+    "detached": {
+     "sales": 419,
+     "medianPrice": 460000
+    },
+    "terraced": {
+     "sales": 417,
+     "medianPrice": 270000
+    },
+    "flat": {
+     "sales": 346,
+     "medianPrice": 175000
+    }
+   },
+   "byTenure": {
+    "freehold": 1223,
+    "leasehold": 392
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 356,
+    "2026-07": 440,
+    "2026-08": 340,
+    "2026-09": 311,
+    "2026-10": 168
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-29"
+  },
+  "Reading": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1221,
+   "registeredSalesInPeriod": 1321,
+   "medianPrice": 400000,
+   "meanPrice": 448280,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 365,
+     "medianPrice": 350000
+    },
+    "semi-detached": {
+     "sales": 351,
+     "medianPrice": 450000
+    },
+    "detached": {
+     "sales": 297,
+     "medianPrice": 635000
+    },
+    "flat": {
+     "sales": 208,
+     "medianPrice": 215000
+    }
+   },
+   "byTenure": {
+    "freehold": 1002,
+    "leasehold": 219
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 297,
+    "2026-07": 303,
+    "2026-08": 254,
+    "2026-09": 274,
+    "2026-10": 93
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-29"
+  },
+  "Bradford": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1087,
+   "registeredSalesInPeriod": 1301,
+   "medianPrice": 173000,
+   "meanPrice": 187817,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 469,
+     "medianPrice": 140000
+    },
+    "semi-detached": {
+     "sales": 436,
+     "medianPrice": 198500
+    },
+    "detached": {
+     "sales": 117,
+     "medianPrice": 310000
+    },
+    "flat": {
+     "sales": 65,
+     "medianPrice": 95000
+    }
+   },
+   "byTenure": {
+    "freehold": 1011,
+    "leasehold": 76
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 262,
+    "2026-07": 267,
+    "2026-08": 233,
+    "2026-09": 222,
+    "2026-10": 103
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
+  },
+  "Cardiff": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1225,
+   "registeredSalesInPeriod": 1418,
+   "medianPrice": 277000,
+   "meanPrice": 309886,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 489,
+     "medianPrice": 271000
+    },
+    "semi-detached": {
+     "sales": 308,
+     "medianPrice": 305000
+    },
+    "flat": {
+     "sales": 262,
+     "medianPrice": 164500
+    },
+    "detached": {
+     "sales": 166,
+     "medianPrice": 440000
+    }
+   },
+   "byTenure": {
+    "freehold": 952,
+    "leasehold": 273
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 318,
+    "2026-07": 284,
+    "2026-08": 307,
+    "2026-09": 225,
+    "2026-10": 91
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-29"
+  },
+  "Brighton": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 724,
+   "registeredSalesInPeriod": 788,
+   "medianPrice": 430000,
+   "meanPrice": 475560,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 280,
+     "medianPrice": 482607.5
+    },
+    "flat": {
+     "sales": 213,
+     "medianPrice": 285000
+    },
+    "semi-detached": {
+     "sales": 143,
+     "medianPrice": 470000
+    },
+    "detached": {
+     "sales": 88,
+     "medianPrice": 645000
+    }
+   },
+   "byTenure": {
+    "freehold": 507,
+    "leasehold": 217
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 176,
+    "2026-07": 178,
+    "2026-08": 157,
+    "2026-09": 148,
+    "2026-10": 65
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-29"
+  },
+  "Norwich": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1706,
+   "registeredSalesInPeriod": 1898,
+   "medianPrice": 275000,
+   "meanPrice": 308992,
+   "byPropertyType": {
+    "detached": {
+     "sales": 593,
+     "medianPrice": 380000
+    },
+    "semi-detached": {
+     "sales": 487,
+     "medianPrice": 265000
+    },
+    "terraced": {
+     "sales": 439,
+     "medianPrice": 238000
+    },
+    "flat": {
+     "sales": 187,
+     "medianPrice": 150000
+    }
+   },
+   "byTenure": {
+    "freehold": 1496,
+    "leasehold": 210
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 395,
+    "2026-07": 411,
+    "2026-08": 413,
+    "2026-09": 313,
+    "2026-10": 174
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
+  },
+  "Swansea": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 881,
+   "registeredSalesInPeriod": 1024,
+   "medianPrice": 210000,
+   "meanPrice": 239690,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 303,
+     "medianPrice": 205555
+    },
+    "terraced": {
+     "sales": 268,
+     "medianPrice": 159997.5
+    },
+    "detached": {
+     "sales": 248,
+     "medianPrice": 330750
+    },
+    "flat": {
+     "sales": 62,
+     "medianPrice": 112500
+    }
+   },
+   "byTenure": {
+    "freehold": 783,
+    "leasehold": 98
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 223,
+    "2026-07": 189,
+    "2026-08": 209,
+    "2026-09": 174,
+    "2026-10": 86
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
+  },
+  "Derby": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1270,
+   "registeredSalesInPeriod": 1440,
+   "medianPrice": 249972.5,
+   "meanPrice": 274107,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 467,
+     "medianPrice": 227000
+    },
+    "detached": {
+     "sales": 455,
+     "medianPrice": 352500
+    },
+    "terraced": {
+     "sales": 287,
+     "medianPrice": 180000
+    },
+    "flat": {
+     "sales": 61,
+     "medianPrice": 122000
+    }
+   },
+   "byTenure": {
+    "freehold": 1208,
+    "leasehold": 62
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 295,
+    "2026-07": 344,
+    "2026-08": 278,
+    "2026-09": 241,
+    "2026-10": 112
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
+  },
+  "Milton Keynes": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 931,
+   "registeredSalesInPeriod": 1060,
+   "medianPrice": 336000,
+   "meanPrice": 370575,
+   "byPropertyType": {
+    "detached": {
+     "sales": 288,
+     "medianPrice": 510000
+    },
+    "semi-detached": {
+     "sales": 268,
+     "medianPrice": 328750
+    },
+    "terraced": {
+     "sales": 251,
+     "medianPrice": 291000
+    },
+    "flat": {
+     "sales": 124,
+     "medianPrice": 184500
+    }
+   },
+   "byTenure": {
+    "freehold": 759,
+    "leasehold": 172
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 215,
+    "2026-07": 244,
+    "2026-08": 224,
+    "2026-09": 161,
+    "2026-10": 87
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
+  },
+  "Preston": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1082,
+   "registeredSalesInPeriod": 1258,
+   "medianPrice": 225000,
+   "meanPrice": 248325,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 428,
+     "medianPrice": 215000
+    },
+    "detached": {
+     "sales": 349,
+     "medianPrice": 330000
+    },
+    "terraced": {
+     "sales": 253,
+     "medianPrice": 145000
+    },
+    "flat": {
+     "sales": 52,
+     "medianPrice": 109500
+    }
+   },
+   "byTenure": {
+    "freehold": 939,
+    "leasehold": 143
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 228,
+    "2026-07": 262,
+    "2026-08": 261,
+    "2026-09": 237,
+    "2026-10": 94
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
+  },
+  "Portsmouth": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 459,
+   "registeredSalesInPeriod": 513,
+   "medianPrice": 260000,
+   "meanPrice": 280966,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 290,
+     "medianPrice": 257000
+    },
+    "semi-detached": {
+     "sales": 85,
+     "medianPrice": 330000
+    },
+    "flat": {
+     "sales": 67,
+     "medianPrice": 173500
+    },
+    "detached": {
+     "sales": 17,
+     "medianPrice": 470000
+    }
+   },
+   "byTenure": {
+    "freehold": 390,
+    "leasehold": 69
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 116,
+    "2026-07": 101,
+    "2026-08": 109,
+    "2026-09": 78,
+    "2026-10": 55
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
+  },
+  "Wolverhampton": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 674,
+   "registeredSalesInPeriod": 797,
+   "medianPrice": 250000,
+   "meanPrice": 281869,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 302,
+     "medianPrice": 245000
+    },
+    "detached": {
+     "sales": 188,
+     "medianPrice": 383000
+    },
+    "terraced": {
+     "sales": 129,
+     "medianPrice": 190000
+    },
+    "flat": {
+     "sales": 55,
+     "medianPrice": 117500
+    }
+   },
+   "byTenure": {
+    "freehold": 607,
+    "leasehold": 67
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 165,
+    "2026-07": 172,
+    "2026-08": 141,
+    "2026-09": 135,
+    "2026-10": 61
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-23"
+  },
+  "Northampton": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1206,
+   "registeredSalesInPeriod": 1391,
+   "medianPrice": 282250,
+   "meanPrice": 313916,
+   "byPropertyType": {
+    "detached": {
+     "sales": 392,
+     "medianPrice": 403000
+    },
+    "semi-detached": {
+     "sales": 368,
+     "medianPrice": 276250
+    },
+    "terraced": {
+     "sales": 359,
+     "medianPrice": 230000
+    },
+    "flat": {
+     "sales": 87,
+     "medianPrice": 147000
+    }
+   },
+   "byTenure": {
+    "freehold": 1105,
+    "leasehold": 101
+   },
+   "newBuildShare": 0.2,
+   "salesByMonth": {
+    "2026-06": 286,
+    "2026-07": 316,
+    "2026-08": 239,
+    "2026-09": 251,
+    "2026-10": 114
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
+  },
+  "Stoke-On-Trent": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1231,
+   "registeredSalesInPeriod": 1487,
+   "medianPrice": 185000,
+   "meanPrice": 209844,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 548,
+     "medianPrice": 180000
+    },
+    "terraced": {
+     "sales": 337,
+     "medianPrice": 135000
+    },
+    "detached": {
+     "sales": 310,
+     "medianPrice": 303000
+    },
+    "flat": {
+     "sales": 36,
+     "medianPrice": 90000
+    }
+   },
+   "byTenure": {
+    "freehold": 1173,
+    "leasehold": 58
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 284,
+    "2026-07": 314,
+    "2026-08": 273,
+    "2026-09": 239,
+    "2026-10": 121
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-29"
   },
   "York": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 990,
-   "registeredSalesInPeriod": 1085,
-   "medianPrice": 309000,
-   "meanPrice": 353174,
+   "sales": 1237,
+   "registeredSalesInPeriod": 1356,
+   "medianPrice": 310000,
+   "meanPrice": 350162,
    "byPropertyType": {
-    "detached": {
-     "sales": 303,
-     "medianPrice": 434455
-    },
     "semi-detached": {
-     "sales": 296,
-     "medianPrice": 285000
+     "sales": 390,
+     "medianPrice": 290000
+    },
+    "detached": {
+     "sales": 369,
+     "medianPrice": 435000
     },
     "terraced": {
-     "sales": 291,
-     "medianPrice": 270000
+     "sales": 358,
+     "medianPrice": 266550
     },
     "flat": {
-     "sales": 100,
-     "medianPrice": 190000
+     "sales": 120,
+     "medianPrice": 184000
     }
    },
    "byTenure": {
-    "freehold": 879,
-    "leasehold": 111
+    "freehold": 1103,
+    "leasehold": 134
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 55,
-    "2026-06": 275,
-    "2026-07": 280,
-    "2026-08": 258,
-    "2026-09": 122
+    "2026-06": 287,
+    "2026-07": 284,
+    "2026-08": 280,
+    "2026-09": 270,
+    "2026-10": 116
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-29"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
   },
-  "Ipswich": {
+  "Sunderland": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 712,
-   "registeredSalesInPeriod": 802,
-   "medianPrice": 267000,
-   "meanPrice": 290904,
+   "sales": 521,
+   "registeredSalesInPeriod": 702,
+   "medianPrice": 151100,
+   "meanPrice": 180656,
    "byPropertyType": {
     "semi-detached": {
-     "sales": 299,
-     "medianPrice": 270000
+     "sales": 233,
+     "medianPrice": 167000
     },
     "terraced": {
-     "sales": 181,
-     "medianPrice": 215000
+     "sales": 190,
+     "medianPrice": 135000
     },
     "detached": {
-     "sales": 171,
-     "medianPrice": 395000
+     "sales": 54,
+     "medianPrice": 313750
     },
     "flat": {
-     "sales": 61,
-     "medianPrice": 128000
+     "sales": 44,
+     "medianPrice": 98000
     }
    },
    "byTenure": {
-    "freehold": 643,
-    "leasehold": 69
+    "leasehold": 94,
+    "freehold": 427
+   },
+   "newBuildShare": 0.2,
+   "salesByMonth": {
+    "2026-06": 125,
+    "2026-07": 126,
+    "2026-08": 93,
+    "2026-09": 111,
+    "2026-10": 66
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
+  },
+  "Cambridge": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 806,
+   "registeredSalesInPeriod": 882,
+   "medianPrice": 430000,
+   "meanPrice": 503795,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 263,
+     "medianPrice": 410000
+    },
+    "detached": {
+     "sales": 228,
+     "medianPrice": 566833
+    },
+    "semi-detached": {
+     "sales": 205,
+     "medianPrice": 425250
+    },
+    "flat": {
+     "sales": 110,
+     "medianPrice": 300000
+    }
+   },
+   "byTenure": {
+    "freehold": 686,
+    "leasehold": 120
    },
    "newBuildShare": 0.1,
    "salesByMonth": {
-    "2026-05": 51,
-    "2026-06": 166,
-    "2026-07": 215,
-    "2026-08": 207,
-    "2026-09": 73
+    "2026-06": 161,
+    "2026-07": 206,
+    "2026-08": 190,
+    "2026-09": 167,
+    "2026-10": 82
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
   },
-  "Exeter": {
+  "Bournemouth": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 517,
-   "registeredSalesInPeriod": 583,
-   "medianPrice": 308750,
-   "meanPrice": 350959,
+   "sales": 726,
+   "registeredSalesInPeriod": 844,
+   "medianPrice": 310000,
+   "meanPrice": 343263,
    "byPropertyType": {
-    "terraced": {
-     "sales": 197,
-     "medianPrice": 278000
+    "flat": {
+     "sales": 293,
+     "medianPrice": 208000
     },
     "detached": {
-     "sales": 130,
-     "medianPrice": 465000
+     "sales": 256,
+     "medianPrice": 445000
     },
     "semi-detached": {
-     "sales": 115,
-     "medianPrice": 324000
+     "sales": 110,
+     "medianPrice": 330000
     },
-    "flat": {
-     "sales": 75,
-     "medianPrice": 165000
+    "terraced": {
+     "sales": 67,
+     "medianPrice": 293000
     }
    },
    "byTenure": {
-    "freehold": 439,
-    "leasehold": 78
+    "freehold": 430,
+    "leasehold": 296
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 33,
-    "2026-06": 136,
-    "2026-07": 151,
-    "2026-08": 129,
-    "2026-09": 68
+    "2026-06": 165,
+    "2026-07": 181,
+    "2026-08": 158,
+    "2026-09": 130,
+    "2026-10": 92
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
+  },
+  "Hull": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1139,
+   "registeredSalesInPeriod": 1412,
+   "medianPrice": 155000,
+   "meanPrice": 181217,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 524,
+     "medianPrice": 130000
+    },
+    "semi-detached": {
+     "sales": 384,
+     "medianPrice": 179975
+    },
+    "detached": {
+     "sales": 170,
+     "medianPrice": 286250
+    },
+    "flat": {
+     "sales": 61,
+     "medianPrice": 92000
+    }
+   },
+   "byTenure": {
+    "freehold": 1061,
+    "leasehold": 78
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 237,
+    "2026-07": 307,
+    "2026-08": 267,
+    "2026-09": 221,
+    "2026-10": 107
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
   },
   "Bath": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 394,
-   "registeredSalesInPeriod": 434,
-   "medianPrice": 414250,
-   "meanPrice": 489297,
+   "sales": 479,
+   "registeredSalesInPeriod": 526,
+   "medianPrice": 418400,
+   "meanPrice": 508674,
    "byPropertyType": {
     "terraced": {
-     "sales": 131,
+     "sales": 169,
      "medianPrice": 418400
     },
     "flat": {
-     "sales": 112,
-     "medianPrice": 300000
+     "sales": 131,
+     "medianPrice": 322500
     },
     "semi-detached": {
-     "sales": 84,
-     "medianPrice": 457500
+     "sales": 98,
+     "medianPrice": 452500
     },
     "detached": {
-     "sales": 67,
-     "medianPrice": 640000
-    }
-   },
-   "byTenure": {
-    "freehold": 270,
-    "leasehold": 124
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 32,
-    "2026-06": 97,
-    "2026-07": 123,
-    "2026-08": 99,
-    "2026-09": 43
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Oxford": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 402,
-   "registeredSalesInPeriod": 429,
-   "medianPrice": 450000,
-   "meanPrice": 557345,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 135,
-     "medianPrice": 455000
-    },
-    "semi-detached": {
-     "sales": 130,
-     "medianPrice": 450225
-    },
-    "flat": {
-     "sales": 69,
-     "medianPrice": 305900
-    },
-    "detached": {
-     "sales": 68,
-     "medianPrice": 723000
+     "sales": 81,
+     "medianPrice": 700000
     }
    },
    "byTenure": {
     "freehold": 327,
-    "leasehold": 75
+    "leasehold": 152
    },
    "newBuildShare": 0,
    "salesByMonth": {
-    "2026-05": 28,
-    "2026-06": 118,
-    "2026-07": 100,
-    "2026-08": 107,
-    "2026-09": 49
+    "2026-06": 106,
+    "2026-07": 124,
+    "2026-08": 108,
+    "2026-09": 90,
+    "2026-10": 51
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
   },
   "Peterborough": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 750,
-   "registeredSalesInPeriod": 868,
-   "medianPrice": 248500,
-   "meanPrice": 280936,
+   "sales": 927,
+   "registeredSalesInPeriod": 1074,
+   "medianPrice": 250000,
+   "meanPrice": 279765,
    "byPropertyType": {
     "detached": {
-     "sales": 272,
-     "medianPrice": 350000
+     "sales": 342,
+     "medianPrice": 347475
     },
     "semi-detached": {
-     "sales": 256,
+     "sales": 308,
      "medianPrice": 240000
     },
     "terraced": {
-     "sales": 184,
-     "medianPrice": 192250
+     "sales": 229,
+     "medianPrice": 190000
     },
     "flat": {
-     "sales": 38,
-     "medianPrice": 119000
+     "sales": 48,
+     "medianPrice": 120000
     }
    },
    "byTenure": {
-    "freehold": 704,
-    "leasehold": 46
-   },
-   "newBuildShare": 0.1,
-   "salesByMonth": {
-    "2026-05": 51,
-    "2026-06": 185,
-    "2026-07": 210,
-    "2026-08": 232,
-    "2026-09": 72
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Luton": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 354,
-   "registeredSalesInPeriod": 424,
-   "medianPrice": 324000,
-   "meanPrice": 330739,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 162,
-     "medianPrice": 345000
-    },
-    "terraced": {
-     "sales": 91,
-     "medianPrice": 277000
-    },
-    "detached": {
-     "sales": 58,
-     "medianPrice": 485000
-    },
-    "flat": {
-     "sales": 43,
-     "medianPrice": 163000
-    }
-   },
-   "byTenure": {
-    "freehold": 308,
-    "leasehold": 46
-   },
-   "newBuildShare": 0.3,
-   "salesByMonth": {
-    "2026-05": 22,
-    "2026-06": 103,
-    "2026-07": 102,
-    "2026-08": 82,
-    "2026-09": 45
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-28"
-  },
-  "Chelmsford": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 626,
-   "registeredSalesInPeriod": 670,
-   "medianPrice": 400000,
-   "meanPrice": 427964,
-   "byPropertyType": {
-    "detached": {
-     "sales": 188,
-     "medianPrice": 575000
-    },
-    "semi-detached": {
-     "sales": 177,
-     "medianPrice": 415000
-    },
-    "terraced": {
-     "sales": 142,
-     "medianPrice": 354250
-    },
-    "flat": {
-     "sales": 119,
-     "medianPrice": 215000
-    }
-   },
-   "byTenure": {
-    "leasehold": 123,
-    "freehold": 503
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 42,
-    "2026-06": 150,
-    "2026-07": 180,
-    "2026-08": 170,
-    "2026-09": 84
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Gloucester": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 584,
-   "registeredSalesInPeriod": 644,
-   "medianPrice": 283500,
-   "meanPrice": 314392,
-   "byPropertyType": {
-    "semi-detached": {
-     "sales": 201,
-     "medianPrice": 290000
-    },
-    "detached": {
-     "sales": 165,
-     "medianPrice": 425000
-    },
-    "terraced": {
-     "sales": 157,
-     "medianPrice": 226000
-    },
-    "flat": {
-     "sales": 61,
-     "medianPrice": 142000
-    }
-   },
-   "byTenure": {
-    "freehold": 518,
-    "leasehold": 66
-   },
-   "newBuildShare": 0,
-   "salesByMonth": {
-    "2026-05": 53,
-    "2026-06": 154,
-    "2026-07": 174,
-    "2026-08": 151,
-    "2026-09": 52
-   },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
-  },
-  "Swindon": {
-   "matchedBy": "town",
-   "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
-   },
-   "sales": 854,
-   "registeredSalesInPeriod": 930,
-   "medianPrice": 284500,
-   "meanPrice": 301926,
-   "byPropertyType": {
-    "terraced": {
-     "sales": 319,
-     "medianPrice": 250000
-    },
-    "semi-detached": {
-     "sales": 249,
-     "medianPrice": 310000
-    },
-    "detached": {
-     "sales": 179,
-     "medianPrice": 430000
-    },
-    "flat": {
-     "sales": 107,
-     "medianPrice": 149000
-    }
-   },
-   "byTenure": {
-    "freehold": 724,
-    "leasehold": 130
+    "freehold": 866,
+    "leasehold": 61
    },
    "newBuildShare": 0.2,
    "salesByMonth": {
-    "2026-05": 50,
-    "2026-06": 240,
-    "2026-07": 248,
-    "2026-08": 219,
-    "2026-09": 97
+    "2026-06": 201,
+    "2026-07": 214,
+    "2026-08": 252,
+    "2026-09": 156,
+    "2026-10": 104
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-25"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
   },
-  "Colchester": {
+  "Ipswich": {
    "matchedBy": "town",
    "period": {
-    "from": "2026-05-26",
-    "to": "2026-11-25"
+    "from": "2026-06-02",
+    "to": "2026-12-01"
    },
-   "sales": 813,
-   "registeredSalesInPeriod": 896,
-   "medianPrice": 320000,
-   "meanPrice": 348164,
+   "sales": 849,
+   "registeredSalesInPeriod": 967,
+   "medianPrice": 270000,
+   "meanPrice": 294128,
    "byPropertyType": {
     "semi-detached": {
-     "sales": 262,
-     "medianPrice": 325750
-    },
-    "detached": {
-     "sales": 257,
-     "medianPrice": 450000
+     "sales": 346,
+     "medianPrice": 270000
     },
     "terraced": {
-     "sales": 165,
-     "medianPrice": 277500
+     "sales": 220,
+     "medianPrice": 210000
+    },
+    "detached": {
+     "sales": 212,
+     "medianPrice": 400000
     },
     "flat": {
-     "sales": 129,
+     "sales": 71,
+     "medianPrice": 136000
+    }
+   },
+   "byTenure": {
+    "freehold": 771,
+    "leasehold": 78
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 180,
+    "2026-07": 216,
+    "2026-08": 222,
+    "2026-09": 170,
+    "2026-10": 61
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
+  },
+  "Exeter": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 640,
+   "registeredSalesInPeriod": 729,
+   "medianPrice": 307500,
+   "meanPrice": 349469,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 247,
+     "medianPrice": 275000
+    },
+    "detached": {
+     "sales": 160,
+     "medianPrice": 449000
+    },
+    "semi-detached": {
+     "sales": 143,
+     "medianPrice": 324000
+    },
+    "flat": {
+     "sales": 90,
      "medianPrice": 165000
     }
    },
    "byTenure": {
-    "freehold": 684,
-    "leasehold": 129
+    "freehold": 542,
+    "leasehold": 98
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 143,
+    "2026-07": 155,
+    "2026-08": 138,
+    "2026-09": 136,
+    "2026-10": 68
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
+  },
+  "Oxford": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 492,
+   "registeredSalesInPeriod": 528,
+   "medianPrice": 450000,
+   "meanPrice": 559263,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 155,
+     "medianPrice": 455000
+    },
+    "terraced": {
+     "sales": 153,
+     "medianPrice": 455000
+    },
+    "flat": {
+     "sales": 94,
+     "medianPrice": 296250
+    },
+    "detached": {
+     "sales": 90,
+     "medianPrice": 701638
+    }
+   },
+   "byTenure": {
+    "freehold": 392,
+    "leasehold": 100
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 125,
+    "2026-07": 103,
+    "2026-08": 116,
+    "2026-09": 101,
+    "2026-10": 47
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
+  },
+  "Chelmsford": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 759,
+   "registeredSalesInPeriod": 815,
+   "medianPrice": 400000,
+   "meanPrice": 429929,
+   "byPropertyType": {
+    "detached": {
+     "sales": 228,
+     "medianPrice": 585000
+    },
+    "semi-detached": {
+     "sales": 217,
+     "medianPrice": 410000
+    },
+    "terraced": {
+     "sales": 175,
+     "medianPrice": 350000
+    },
+    "flat": {
+     "sales": 139,
+     "medianPrice": 212500
+    }
+   },
+   "byTenure": {
+    "freehold": 615,
+    "leasehold": 144
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 160,
+    "2026-07": 184,
+    "2026-08": 176,
+    "2026-09": 165,
+    "2026-10": 74
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-27"
+  },
+  "Luton": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 462,
+   "registeredSalesInPeriod": 557,
+   "medianPrice": 322750,
+   "meanPrice": 330605,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 204,
+     "medianPrice": 344500
+    },
+    "terraced": {
+     "sales": 120,
+     "medianPrice": 279500
+    },
+    "detached": {
+     "sales": 81,
+     "medianPrice": 470000
+    },
+    "flat": {
+     "sales": 57,
+     "medianPrice": 160000
+    }
+   },
+   "byTenure": {
+    "freehold": 402,
+    "leasehold": 60
    },
    "newBuildShare": 0.2,
    "salesByMonth": {
-    "2026-05": 59,
-    "2026-06": 225,
-    "2026-07": 214,
-    "2026-08": 208,
-    "2026-09": 107
+    "2026-06": 124,
+    "2026-07": 106,
+    "2026-08": 93,
+    "2026-09": 99,
+    "2026-10": 40
    },
-   "firstDate": "2026-05-26",
-   "lastDate": "2026-09-24"
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-30"
+  },
+  "Gloucester": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 732,
+   "registeredSalesInPeriod": 812,
+   "medianPrice": 280000,
+   "meanPrice": 305377,
+   "byPropertyType": {
+    "semi-detached": {
+     "sales": 252,
+     "medianPrice": 290000
+    },
+    "terraced": {
+     "sales": 206,
+     "medianPrice": 225000
+    },
+    "detached": {
+     "sales": 191,
+     "medianPrice": 425000
+    },
+    "flat": {
+     "sales": 83,
+     "medianPrice": 142000
+    }
+   },
+   "byTenure": {
+    "freehold": 642,
+    "leasehold": 90
+   },
+   "newBuildShare": 0,
+   "salesByMonth": {
+    "2026-06": 170,
+    "2026-07": 177,
+    "2026-08": 173,
+    "2026-09": 151,
+    "2026-10": 61
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-28"
+  },
+  "Swindon": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1063,
+   "registeredSalesInPeriod": 1162,
+   "medianPrice": 285000,
+   "meanPrice": 304221,
+   "byPropertyType": {
+    "terraced": {
+     "sales": 377,
+     "medianPrice": 250000
+    },
+    "semi-detached": {
+     "sales": 318,
+     "medianPrice": 306500
+    },
+    "detached": {
+     "sales": 234,
+     "medianPrice": 430250
+    },
+    "flat": {
+     "sales": 134,
+     "medianPrice": 145000
+    }
+   },
+   "byTenure": {
+    "freehold": 904,
+    "leasehold": 159
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 252,
+    "2026-07": 250,
+    "2026-08": 241,
+    "2026-09": 235,
+    "2026-10": 85
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-26"
+  },
+  "Colchester": {
+   "matchedBy": "town",
+   "period": {
+    "from": "2026-06-02",
+    "to": "2026-12-01"
+   },
+   "sales": 1013,
+   "registeredSalesInPeriod": 1120,
+   "medianPrice": 322000,
+   "meanPrice": 351379,
+   "byPropertyType": {
+    "detached": {
+     "sales": 342,
+     "medianPrice": 450000
+    },
+    "semi-detached": {
+     "sales": 305,
+     "medianPrice": 325000
+    },
+    "terraced": {
+     "sales": 207,
+     "medianPrice": 277500
+    },
+    "flat": {
+     "sales": 159,
+     "medianPrice": 161500
+    }
+   },
+   "byTenure": {
+    "freehold": 855,
+    "leasehold": 158
+   },
+   "newBuildShare": 0.1,
+   "salesByMonth": {
+    "2026-06": 239,
+    "2026-07": 219,
+    "2026-08": 223,
+    "2026-09": 215,
+    "2026-10": 117
+   },
+   "firstDate": "2026-06-02",
+   "lastDate": "2026-10-29"
   }
  }
 }

@@ -51,7 +51,7 @@ Avant d'exporter, le [compteur d'entreprises](/fr/outils/compteur-entreprises) g
 
 ## Ce que ça coûte
 
-0,004 $ par entreprise livrée, plus 0,003 $ par lancement. Mille entreprises : 4 $. Avec l'option contacts, une entreprise dont le site a été trouvé et lu (site, e-mails, téléphones) coûte 0,025 $ au lieu de 0,004 $. Pas d'abonnement.
+0,004 $ par entreprise livrée, plus 0,003 $ par lancement. Mille entreprises : 4 $. Les 50 premières entreprises sont offertes, une fois par compte Apify (les contacts restent payants). Avec l'option contacts, une entreprise dont le site a été trouvé et lu (site, e-mails, téléphones) coûte 0,025 $ au lieu de 0,004 $. Pas d'abonnement.
 
 ## Lancer le robot
 

@@ -1,14 +1,14 @@
 {
- "countedOn": "2026-11-28",
- "from": "2026-10-29",
- "to": "2026-11-28",
+ "countedOn": "2026-12-01",
+ "from": "2026-11-01",
+ "to": "2026-12-01",
  "source": "https://api.usaspending.gov",
  "note": "Federal contracts (award types A-D) with an action in the period, by state of performance. Amount = net obligations in the period (USAspending geography search).",
  "states": {
   "AL": {
    "name": "Alabama",
-   "amount30": 58840463,
-   "contracts30": 434,
+   "amount30": 63253459,
+   "contracts30": 398,
    "top": [
     {
      "recipient": "The Boeing Company",
@@ -53,19 +53,19 @@
    ],
    "naics": [
     {
-     "code": "541330",
-     "name": "Engineering Services",
-     "amount": 17021920
-    },
-    {
      "code": "541715",
      "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
-     "amount": 17005386
+     "amount": 16912321
+    },
+    {
+     "code": "541330",
+     "name": "Engineering Services",
+     "amount": 16370661
     },
     {
      "code": "541519",
      "name": "Other Computer Related Services",
-     "amount": 7625440
+     "amount": 7169953
     },
     {
      "code": "611519",
@@ -73,25 +73,17 @@
      "amount": 4392908
     },
     {
-     "code": "561210",
-     "name": "Facilities Support Services",
-     "amount": 3484701
+     "code": "336415",
+     "name": "Guided Missile And Space Vehicle Propulsion Unit And Propulsion Unit Parts Manufacturing",
+     "amount": 4000000
     }
    ]
   },
   "AK": {
    "name": "Alaska",
-   "amount30": 152148431,
-   "contracts30": 686,
+   "amount30": 39167737,
+   "contracts30": 662,
    "top": [
-    {
-     "recipient": "Gilbane Federal",
-     "amount": 113748477.0,
-     "agency": "U.S. Coast Guard",
-     "description": "DESIGN BUILD RECAPITALIZE BASE KODIAK WATERLINES",
-     "naics": "236220",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_70ZS0327FKODI0002_7008_70Z04723DPCNI0007_7008"
-    },
     {
      "recipient": "Paragon Professional Services LLC",
      "amount": 67070820.87,
@@ -123,18 +115,21 @@
      "description": "THIS CONTRACT IS FOR THE OPERATION OF ALASKA JOB CORPS CENTER WITH OUTREACH & ADMISSIONS AND CAREER TRANSITION SERVICES.",
      "naics": "611519",
      "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW24C0001_1605_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Arctic Information Technology, Inc.",
+     "amount": 28155496.5,
+     "agency": "Departmental Offices",
+     "description": "RF- RBMS SUPPORT AND SUSTAINMENT SERVICE",
+     "naics": "541512",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140P2123C0043_1443_-NONE-_-NONE-"
     }
    ],
    "naics": [
     {
-     "code": "236220",
-     "name": "Commercial And Institutional Building Construction",
-     "amount": 113746477
-    },
-    {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
-     "amount": 31182022
+     "amount": 29280675
     },
     {
      "code": "336611",
@@ -147,6 +142,11 @@
      "amount": 1474136
     },
     {
+     "code": "334511",
+     "name": "Search, Detection, Navigation, Guidance, Aeronautical, And Nautical System And Instrument Manufacturing",
+     "amount": 1296350
+    },
+    {
      "code": "541690",
      "name": "Other Scientific And Technical Consulting Services",
      "amount": 1134039
@@ -155,8 +155,8 @@
   },
   "AZ": {
    "name": "Arizona",
-   "amount30": 128630306,
-   "contracts30": 612,
+   "amount30": 121654428,
+   "contracts30": 540,
    "top": [
     {
      "recipient": "University Of Arizona",
@@ -213,7 +213,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 7464238
+     "amount": 7137428
     },
     {
      "code": "332994",
@@ -229,8 +229,8 @@
   },
   "AR": {
    "name": "Arkansas",
-   "amount30": 42336942,
-   "contracts30": 169,
+   "amount30": 42249908,
+   "contracts30": 153,
    "top": [
     {
      "recipient": "Innovative Technology Partnerships LLC",
@@ -282,7 +282,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 10496391
+     "amount": 10511289
     },
     {
      "code": "561210",
@@ -297,18 +297,18 @@
     {
      "code": "311615",
      "name": "Poultry Processing",
-     "amount": 2322004
+     "amount": 2322960
     }
    ]
   },
   "CA": {
    "name": "California",
-   "amount30": 1485124677,
-   "contracts30": 5237,
+   "amount30": 902846194,
+   "contracts30": 4905,
    "top": [
     {
      "recipient": "Lawrence Livermore National Security, LLC",
-     "amount": 42157425910.2,
+     "amount": 42238286341.01,
      "agency": "Department of Energy",
      "description": "TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). TH",
      "naics": "541710",
@@ -349,36 +349,36 @@
    ],
    "naics": [
     {
-     "code": "541710",
-     "name": "Research And Development In The Physical, Engineering, And Life Sciences",
-     "amount": 582406747
-    },
-    {
      "code": "541715",
      "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
-     "amount": 214075866
+     "amount": 198405815
     },
     {
-     "code": "541712",
-     "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Biotechnology)",
-     "amount": 81036823
+     "code": "541710",
+     "name": "Research And Development In The Physical, Engineering, And Life Sciences",
+     "amount": 112689637
     },
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 79960197
+     "amount": 77550648
     },
     {
      "code": "238290",
      "name": "Other Building Equipment Contractors",
-     "amount": 54873107
+     "amount": 54875847
+    },
+    {
+     "code": "541511",
+     "name": "Custom Computer Programming Services",
+     "amount": 49830014
     }
    ]
   },
   "CO": {
    "name": "Colorado",
-   "amount30": 177380506,
-   "contracts30": 679,
+   "amount30": 108523685,
+   "contracts30": 591,
    "top": [
     {
      "recipient": "Alliance For Energy Innovation, LLC",
@@ -423,36 +423,36 @@
    ],
    "naics": [
     {
-     "code": "336414",
-     "name": "Guided Missile And Space Vehicle Manufacturing",
-     "amount": 41138705
-    },
-    {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
-     "amount": 35312208
-    },
-    {
-     "code": "336415",
-     "name": "Guided Missile And Space Vehicle Propulsion Unit And Propulsion Unit Parts Manufacturing",
-     "amount": 22000000
+     "amount": 30905985
     },
     {
      "code": "237990",
      "name": "Other Heavy And Civil Engineering Construction",
-     "amount": 17507540
+     "amount": 11330828
+    },
+    {
+     "code": "336414",
+     "name": "Guided Missile And Space Vehicle Manufacturing",
+     "amount": 11138705
     },
     {
      "code": "541712",
      "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Biotechnology)",
      "amount": 9441517
+    },
+    {
+     "code": "513210",
+     "name": "Software Publishers",
+     "amount": 5892908
     }
    ]
   },
   "CT": {
    "name": "Connecticut",
-   "amount30": 194006406,
-   "contracts30": 622,
+   "amount30": 181006789,
+   "contracts30": 593,
    "top": [
     {
      "recipient": "Whiting-turner Contracting Company, The",
@@ -499,7 +499,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 159312388
+     "amount": 155988303
     },
     {
      "code": "611519",
@@ -507,26 +507,26 @@
      "amount": 7608883
     },
     {
-     "code": "623220",
-     "name": "Residential Mental Health And Substance Abuse Facilities",
-     "amount": 6643000
-    },
-    {
-     "code": "541519",
-     "name": "Other Computer Related Services",
-     "amount": 3789163
-    },
-    {
      "code": "336411",
      "name": "Aircraft Manufacturing",
      "amount": 3537446
+    },
+    {
+     "code": "336413",
+     "name": "Other Aircraft Parts And Auxiliary Equipment Manufacturing",
+     "amount": 2024064
+    },
+    {
+     "code": "541611",
+     "name": "Administrative Management And General Management Consulting Services",
+     "amount": 1693211
     }
    ]
   },
   "DE": {
    "name": "Delaware",
-   "amount30": 3874867,
-   "contracts30": 138,
+   "amount30": 2585038,
+   "contracts30": 129,
    "top": [
     {
      "recipient": "Education & Training Resources LLC",
@@ -571,11 +571,6 @@
    ],
    "naics": [
     {
-     "code": "611519",
-     "name": "Other Technical And Trade Schools",
-     "amount": 1249627
-    },
-    {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
      "amount": 1020774
@@ -594,13 +589,18 @@
      "code": "334517",
      "name": "Irradiation Apparatus Manufacturing",
      "amount": 151864
+    },
+    {
+     "code": "511210",
+     "name": "Software Publishers",
+     "amount": 135257
     }
    ]
   },
   "DC": {
    "name": "District of Columbia",
-   "amount30": 821755679,
-   "contracts30": 2601,
+   "amount30": 741727299,
+   "contracts30": 2384,
    "top": [
     {
      "recipient": "Harris Corporation",
@@ -647,34 +647,34 @@
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 120096616
+     "amount": 105552512
     },
     {
      "code": "541519",
      "name": "Other Computer Related Services",
-     "amount": 102530789
+     "amount": 78432871
     },
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 67628968
+     "amount": 64378987
     },
     {
      "code": "541611",
      "name": "Administrative Management And General Management Consulting Services",
-     "amount": 63465468
+     "amount": 62114737
     },
     {
      "code": "518210",
      "name": "Computing Infrastructure Providers, Data Processing, Web Hosting, And Related Services",
-     "amount": 59540538
+     "amount": 59297360
     }
    ]
   },
   "FL": {
    "name": "Florida",
-   "amount30": 491088322,
-   "contracts30": 2643,
+   "amount30": 487060086,
+   "contracts30": 2563,
    "top": [
     {
      "recipient": "Harris Corporation",
@@ -721,34 +721,34 @@
     {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
-     "amount": 101788285
+     "amount": 98804073
     },
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 91670682
+     "amount": 90031134
     },
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 71264618
+     "amount": 71112142
+    },
+    {
+     "code": "481212",
+     "name": "Nonscheduled Chartered Freight Air Transportation",
+     "amount": 61095772
     },
     {
      "code": "517310",
      "name": "Telecommunications Resellers",
      "amount": 38787824
-    },
-    {
-     "code": "481212",
-     "name": "Nonscheduled Chartered Freight Air Transportation",
-     "amount": 32970000
     }
    ]
   },
   "GA": {
    "name": "Georgia",
-   "amount30": 257995840,
-   "contracts30": 2056,
+   "amount30": 257896848,
+   "contracts30": 1802,
    "top": [
     {
      "recipient": "Plowshare Group, INC",
@@ -795,17 +795,17 @@
     {
      "code": "561210",
      "name": "Facilities Support Services",
-     "amount": 52257851
+     "amount": 52162708
     },
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 38775898
+     "amount": 38853915
     },
     {
      "code": "541611",
      "name": "Administrative Management And General Management Consulting Services",
-     "amount": 21132769
+     "amount": 20908471
     },
     {
      "code": "561612",
@@ -821,8 +821,8 @@
   },
   "HI": {
    "name": "Hawaii",
-   "amount30": 16133817,
-   "contracts30": 1107,
+   "amount30": 16937997,
+   "contracts30": 1057,
    "top": [
     {
      "recipient": "Amentum Services, Inc.",
@@ -877,42 +877,34 @@
      "amount": 5974253
     },
     {
+     "code": "531311",
+     "name": "Residential Property Managers",
+     "amount": 802500
+    },
+    {
      "code": "493190",
      "name": "Other Warehousing And Storage",
-     "amount": 462811
+     "amount": 479203
     },
     {
      "code": "237120",
      "name": "Oil And Gas Pipeline And Related Structures Construction",
      "amount": 416829
-    },
-    {
-     "code": "561621",
-     "name": "Security Systems Services (Except Locksmiths)",
-     "amount": 410776
     }
    ]
   },
   "ID": {
    "name": "Idaho",
-   "amount30": 209112925,
-   "contracts30": 169,
+   "amount30": 412876461,
+   "contracts30": 157,
    "top": [
     {
      "recipient": "Battelle Energy Alliance, LLC",
-     "amount": 26808905230.95,
+     "amount": 27187610809.83,
      "agency": "Department of Energy",
      "description": "MANAGEMENT AND OPERATIONS OF THE INL",
      "naics": "541990",
      "url": "https://www.usaspending.gov/award/CONT_AWD_DEAC0705ID14517_8900_-NONE-_-NONE-"
-    },
-    {
-     "recipient": "Idaho Environmental Coalition LLC",
-     "amount": 1740524376.37,
-     "agency": "Department of Energy",
-     "description": "THE PURPOSE OF THIS ACTION IS TO AWARD THE ICP TEN YEAR PLAN HYBRID TASK ORDER UNDER SINGLE AWARD MASTER IDIQ CONTRACT 89303321DEM000061.  CLIN 05 S1W D&D IS IN",
-     "naics": "562910",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_89304223FEM400000_8900_89303321DEM000061_8900"
     },
     {
      "recipient": "Walsh Federal LLC",
@@ -937,18 +929,21 @@
      "description": "NATIONAL RETARDANT - DAILY RATE - OPERATIONS 2026 IQ COMMIT INITIAL FUNDING - $36M",
      "naics": "325998",
      "url": "https://www.usaspending.gov/award/CONT_AWD_1202SC26K2502_12C2_1202SC26T2500_12C2"
+    },
+    {
+     "recipient": "Coulson Aviation (usa), Inc.",
+     "amount": 37226652.33,
+     "agency": "Forest Service",
+     "description": "COULSON - AIRTANKER MATCO 2023 EXCLUSIVE USE TASK ORDER 160 DAY MAP",
+     "naics": "481212",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1202SA24K9116_12C2_1202SA23T9103_12C2"
     }
    ],
    "naics": [
     {
      "code": "541990",
      "name": "All Other Professional, Scientific, And Technical Services",
-     "amount": 90496362
-    },
-    {
-     "code": "562910",
-     "name": "Remediation Services",
-     "amount": 83219200
+     "amount": 378705579
     },
     {
      "code": "325998",
@@ -963,14 +958,19 @@
     {
      "code": "237310",
      "name": "Highway, Street, And Bridge Construction",
-     "amount": 6016026
+     "amount": 5980386
+    },
+    {
+     "code": "541330",
+     "name": "Engineering Services",
+     "amount": 2899429
     }
    ]
   },
   "IL": {
    "name": "Illinois",
-   "amount30": 275098903,
-   "contracts30": 16514,
+   "amount30": 251462123,
+   "contracts30": 15434,
    "top": [
     {
      "recipient": "Uchicago Argonne, LLC",
@@ -1017,7 +1017,7 @@
     {
      "code": "423450",
      "name": "Medical, Dental, And Hospital Equipment And Supplies Merchant Wholesalers",
-     "amount": 87898814
+     "amount": 87834512
     },
     {
      "code": "541910",
@@ -1032,19 +1032,19 @@
     {
      "code": "492110",
      "name": "Couriers And Express Delivery Services",
-     "amount": 20023261
+     "amount": 20022261
     },
     {
-     "code": "425120",
-     "name": "Wholesale Trade Agents And Brokers",
-     "amount": 19188018
+     "code": "444110",
+     "name": "Home Centers",
+     "amount": 15025322
     }
    ]
   },
   "IN": {
    "name": "Indiana",
-   "amount30": 106216836,
-   "contracts30": 1027,
+   "amount30": 103328018,
+   "contracts30": 941,
    "top": [
     {
      "recipient": "L3harris Technologies, Inc.",
@@ -1063,14 +1063,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC20C0026_7530_-NONE-_-NONE-"
     },
     {
-     "recipient": "Wellpoint Federal Solutions, Inc.",
-     "amount": 483699367.85,
-     "agency": "Centers for Medicare and Medicaid Services",
-     "description": "PART A/PART B MEDICARE ADMINISTRATIVE CONTRACTOR (MAC) JURISDICTION K (JK)",
-     "naics": "524114",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC22C0003_7530_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Life Science Logistics LLC",
      "amount": 61595234.14,
      "agency": "Federal Acquisition Service",
@@ -1085,18 +1077,26 @@
      "description": "ATTERBURY JCC W/ OACTS",
      "naics": "611519",
      "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW25C0002_1605_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Energy Systems Group, LLC",
+     "amount": 46090803.65,
+     "agency": "National Aeronautics and Space Administration",
+     "description": "IGF::OT::IGF ENERGY SAVINGS PERFORMANCE CONTRACT (ESPC) TASK ORDER NASA JSC COMBINED HEAT AND POWER (CHP) PROJECT",
+     "naics": "541330",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_NNJ15JM10T_8000_DEAM3609GO29030_8900"
     }
    ],
    "naics": [
     {
      "code": "524114",
      "name": "Direct Health And Medical Insurance Carriers",
-     "amount": 62640779
+     "amount": 62514487
     },
     {
      "code": "611519",
      "name": "Other Technical And Trade Schools",
-     "amount": 9578670
+     "amount": 9537834
     },
     {
      "code": "493110",
@@ -1104,21 +1104,21 @@
      "amount": 7012213
     },
     {
+     "code": "334511",
+     "name": "Search, Detection, Navigation, Guidance, Aeronautical, And Nautical System And Instrument Manufacturing",
+     "amount": 4221493
+    },
+    {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
      "amount": 3086797
-    },
-    {
-     "code": "311824",
-     "name": "Dry Pasta, Dough, And Flour Mixes Manufacturing From Purchased Flour",
-     "amount": 2762245
     }
    ]
   },
   "IA": {
    "name": "Iowa",
-   "amount30": 41639383,
-   "contracts30": 133,
+   "amount30": 40946956,
+   "contracts30": 125,
    "top": [
     {
      "recipient": "Iowa State University Of Science And Technology",
@@ -1137,28 +1137,28 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_2032H521F00136_2050_GS23F0230P_4730"
     },
     {
-     "recipient": "The University Of Iowa",
-     "amount": 188814792.75,
-     "agency": "National Aeronautics and Space Administration",
-     "description": "THE TANDEM RECONNECTION AND CUSP ELECTRODYNAMICS RECONNAISSANCE SATELLITE (TRACERS) IS PROPOSED BY THE CONTRACTOR IN RESPONSE TO THE NATIONAL AERONAUTIC AND SPA",
-     "naics": "541713",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC18C0008_8000_-NONE-_-NONE-"
-    },
-    {
-     "recipient": "Career Systems Development Corporation",
-     "amount": 36011288.14,
-     "agency": "Office of the Assistant Secretary for Administration and Management",
-     "description": "OPERATION OF THE OTTUMWA JCC W/OACTS",
-     "naics": "611519",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW23C0005_1605_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Dean Snyder Construction Co.",
      "amount": 33078929.16,
      "agency": "Animal and Plant Health Inspection Service",
      "description": "CONSTRUCTION OF ANIMAL AND ZOONOTIC DISEASE CENTER",
      "naics": "236220",
      "url": "https://www.usaspending.gov/award/CONT_AWD_12639526C0001_12K3_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Pmx Industries, Inc.",
+     "amount": 13511482.97,
+     "agency": "United States Mint",
+     "description": "BASE METAL COIL AND FREIGHT MINT MAC BASE METAL STRIP",
+     "naics": "331420",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_2031JG27F71131_2044_2031JG23D00002_2044"
+    },
+    {
+     "recipient": "The Cbe Group, Inc.",
+     "amount": 11419918.99,
+     "agency": "Departmental Offices",
+     "description": "PCA SERVICES BRIDGE CONTRACT (CBE)",
+     "naics": "541211",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_2033H624F00062_2036_GS23F0230P_4730"
     }
    ],
    "naics": [
@@ -1191,16 +1191,16 @@
   },
   "KS": {
    "name": "Kansas",
-   "amount30": 86927193,
-   "contracts30": 1755,
+   "amount30": 79318945,
+   "contracts30": 1635,
    "top": [
     {
      "recipient": "Oracle Health Government Services, Inc.",
-     "amount": 299999848.61,
+     "amount": 155882857.18,
      "agency": "Department of Veterans Affairs",
-     "description": "OPTIMIZATION OF THE EHRM SYSTEM",
+     "description": "TO 34 - EHRM  SOFTWARE DEVELOPMENT. THE CONTRACTOR SHALL PROVIDE SOFTWARE DEVELOPMENT TO ADDRESS REQUIREMENTS IN FUNCTIONAL AREAS SUCH AS CLINICAL, DENTAL AND R",
      "naics": "541512",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B24N0063EHRM_3600_36C10B18D5000_3600"
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C10B20N0034EHRM_3600_36C10B18D5000_3600"
     },
     {
      "recipient": "Oracle Health Government Services, Inc.",
@@ -1247,11 +1247,6 @@
      "amount": 17746195
     },
     {
-     "code": "562910",
-     "name": "Remediation Services",
-     "amount": 3975224
-    },
-    {
      "code": "311611",
      "name": "Animal (Except Poultry) Slaughtering",
      "amount": 2592000
@@ -1260,13 +1255,18 @@
      "code": "624221",
      "name": "Temporary Shelters",
      "amount": 2390557
+    },
+    {
+     "code": "611519",
+     "name": "Other Technical And Trade Schools",
+     "amount": 2260146
     }
    ]
   },
   "KY": {
    "name": "Kentucky",
-   "amount30": 19879022,
-   "contracts30": 303,
+   "amount30": 23675887,
+   "contracts30": 285,
    "top": [
     {
      "recipient": "Insights Training Group, LLC",
@@ -1285,14 +1285,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_9531CB21F0046_955F_GS35F0623R_4730"
     },
     {
-     "recipient": "Insights Training Group, LLC",
-     "amount": 49955415.39,
-     "agency": "Office of the Assistant Secretary for Administration and Management",
-     "description": "IGF::CT::IGF   CENTER OPERATIONS - MUHLENBERG JOB CORPS CENTER",
-     "naics": "611519",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_DOLETA17C0034_1605_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Wieland Rolled Products North America, LLC",
      "amount": 18833256.95,
      "agency": "United States Mint",
@@ -1307,6 +1299,14 @@
      "description": "THIS IS A TASK ORDER ISSUED AGAINST THE IDIQ CLIN 0401 OF DE-EM0004895 FOR THE SHIPMENT AND DESTRUCTION OF LEGACY R-114 FROM THE PADUCAH SITE.",
      "naics": "562910",
      "url": "https://www.usaspending.gov/award/CONT_AWD_89303123FEM400244_8900_DEEM0004895_8900"
+    },
+    {
+     "recipient": "Sigo Valiant JV LLC",
+     "amount": 18053876.08,
+     "agency": "Department of Veterans Affairs",
+     "description": "CONTRACTOR IS TO PROVIDE ALL CONSTRUCTION SERVICES TO COMPLETE THE ELECTRONIC HEALTH RECORD MODERNIZATION INFRASTRUCTURE UPGRADES CONSTRUCTION PROJECT AT THE LE",
+     "naics": "236220",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C77624C0041_3600_-NONE-_-NONE-"
     }
    ],
    "naics": [
@@ -1323,24 +1323,24 @@
     {
      "code": "492110",
      "name": "Couriers And Express Delivery Services",
-     "amount": 3262365
+     "amount": 3149582
+    },
+    {
+     "code": "339115",
+     "name": "Ophthalmic Goods Manufacturing",
+     "amount": 3131530
     },
     {
      "code": "622110",
      "name": "General Medical And Surgical Hospitals",
      "amount": 1566314
-    },
-    {
-     "code": "623990",
-     "name": "Other Residential Care Facilities",
-     "amount": 1387808
     }
    ]
   },
   "LA": {
    "name": "Louisiana",
-   "amount30": 105974574,
-   "contracts30": 628,
+   "amount30": 72983475,
+   "contracts30": 619,
    "top": [
     {
      "recipient": "Bollinger Shipyards Lockport, L.l.c.",
@@ -1359,14 +1359,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_HSCG2316CAFR625_7008_-NONE-_-NONE-"
     },
     {
-     "recipient": "Strategic Storage Partners, Llc.",
-     "amount": 461092546.47,
-     "agency": "Department of Energy",
-     "description": "MANAGEMENT AND OPERATION OF THE STRATEGIC PETROLEUM RESERVE FACILITIES",
-     "naics": "561210",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_89243525CCR000073_8900_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Nova Space Solutions, LLC",
      "amount": 142563023.76,
      "agency": "National Aeronautics and Space Administration",
@@ -1381,6 +1373,14 @@
      "description": "DEBT COLLECTION SERVICES",
      "naics": "522310",
      "url": "https://www.usaspending.gov/award/CONT_AWD_2032H521F00137_2050_GS23F0009U_4730"
+    },
+    {
+     "recipient": "Couvillion Group LLC",
+     "amount": 57780000.0,
+     "agency": "U.S. Coast Guard",
+     "description": "UCGPN13024 PROVIDE LABOR, MATERIALS AND EQUIPMENT TO MITIGATE THE HARMFUL AFFECT OF OIL SPILL OR HAZARDOUS CHEMICAL INCIDENT, AS DIRECTED BY THE FEDERAL ON SCEN",
+     "naics": "562910",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z08425FNEWO0001_7008_70Z08421GN0008700_7008"
     }
    ],
    "naics": [
@@ -1388,11 +1388,6 @@
      "code": "336611",
      "name": "Ship Building And Repairing",
      "amount": 42541630
-    },
-    {
-     "code": "561210",
-     "name": "Facilities Support Services",
-     "amount": 34228007
     },
     {
      "code": "483111",
@@ -1405,16 +1400,21 @@
      "amount": 5390345
     },
     {
-     "code": "562910",
-     "name": "Remediation Services",
-     "amount": 2767829
+     "code": "561210",
+     "name": "Facilities Support Services",
+     "amount": 3228007
+    },
+    {
+     "code": "325414",
+     "name": "Biological Product (Except Diagnostic) Manufacturing",
+     "amount": 1965040
     }
    ]
   },
   "ME": {
    "name": "Maine",
-   "amount30": 10741601,
-   "contracts30": 69,
+   "amount30": 10213551,
+   "contracts30": 59,
    "top": [
     {
      "recipient": "Career Systems Development Corporation",
@@ -1466,7 +1466,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 966332
+     "amount": 885206
     },
     {
      "code": "237310",
@@ -1487,8 +1487,8 @@
   },
   "MD": {
    "name": "Maryland",
-   "amount30": 1003632523,
-   "contracts30": 2445,
+   "amount30": 883319544,
+   "contracts30": 2242,
    "top": [
     {
      "recipient": "Association Of Universities For Research In Astronomy, Inc.",
@@ -1535,43 +1535,35 @@
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 275242111
-    },
-    {
-     "code": "541519",
-     "name": "Other Computer Related Services",
-     "amount": 139446297
+     "amount": 265454479
     },
     {
      "code": "541715",
      "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
-     "amount": 107666679
+     "amount": 109837393
+    },
+    {
+     "code": "541519",
+     "name": "Other Computer Related Services",
+     "amount": 93749092
     },
     {
      "code": "541511",
      "name": "Custom Computer Programming Services",
-     "amount": 98013405
+     "amount": 81138996
     },
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 43681168
+     "amount": 45936315
     }
    ]
   },
   "MA": {
    "name": "Massachusetts",
-   "amount30": 177944846,
-   "contracts30": 3804,
+   "amount30": 164205091,
+   "contracts30": 3662,
    "top": [
-    {
-     "recipient": "Smithsonian Institution",
-     "amount": 1348956652.0,
-     "agency": "National Aeronautics and Space Administration",
-     "description": "FOLLOW ON CONTRACT TO PROVIDE OPERATIONS AND SCIENCE SUPPORT TO THE CXO",
-     "naics": "541710",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_MSFC0200308DNAS803060_8000_-NONE-_-NONE-"
-    },
     {
      "recipient": "Raytheon Company",
      "amount": 438115378.44,
@@ -1603,18 +1595,26 @@
      "description": "TRANSITING EXOPLANET SURVEY SATELLITE (TESS) PROJECT.  THIS CONTRACT IS FOR PERFORMANCE OF THE PHASE B BRIDGE PHASE OF THE TESS MISSION. EFFORTS INCLUDED, BUT L",
      "naics": "611310",
      "url": "https://www.usaspending.gov/award/CONT_AWD_NNG14FC03C_8000_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Healthedge Software, Inc.",
+     "amount": 93075403.2,
+     "agency": "Centers for Medicare and Medicaid Services",
+     "description": "THE CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) SEEKS TO REPLATFORM ITS MEDICARE FEE-FOR-SERVICE (FFS) CLAIMS ADJUDICATION ENVIRONMENT BY REPLACING FOUR LEGA",
+     "naics": "541512",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC26C0015_7530_-NONE-_-NONE-"
     }
    ],
    "naics": [
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 91698196
+     "amount": 91667940
     },
     {
      "code": "611519",
      "name": "Other Technical And Trade Schools",
-     "amount": 20552273
+     "amount": 18384927
     },
     {
      "code": "322120",
@@ -1629,14 +1629,14 @@
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 9927068
+     "amount": 6934693
     }
    ]
   },
   "MI": {
    "name": "Michigan",
-   "amount30": 154366513,
-   "contracts30": 7544,
+   "amount30": 129160249,
+   "contracts30": 7399,
    "top": [
     {
      "recipient": "Serrato Corporation",
@@ -1655,14 +1655,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW23C0010_1605_-NONE-_-NONE-"
     },
     {
-     "recipient": "Daniels Building Co INC",
-     "amount": 23397000.0,
-     "agency": "Department of Veterans Affairs",
-     "description": "PROJECT 515-15-117 - REPLACE ELECTRICAL PRIMARY DISTRIBUTION",
-     "naics": "238210",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_36C25027C0020_3600_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Detyens Shipyards INC",
      "amount": 20091240.75,
      "agency": "U.S. Coast Guard",
@@ -1677,18 +1669,21 @@
      "description": "SOAR-D12-KELLY -- TASK ORDER # 460 SCIENTIFIC, OPERATIONS, AND ADMINISTRATIVE RESOURCES (SOAR) TO THE NIH",
      "naics": "541690",
      "url": "https://www.usaspending.gov/award/CONT_AWD_75N95024F00126_7529_75N95021D00012_7529"
+    },
+    {
+     "recipient": "Kelly Services, Inc.",
+     "amount": 18955283.34,
+     "agency": "National Institutes of Health",
+     "description": "SOAR-D12-KELLY -- TASK ORDER # 453 SCIENTIFIC, OPERATIONS, AND ADMINISTRATIVE RESOURCES (SOAR) TO THE NIH",
+     "naics": "541690",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_75N95024F00119_7529_75N95021D00012_7529"
     }
    ],
    "naics": [
     {
      "code": "336110",
      "name": "Automobile And Light Duty Motor Vehicle Manufacturing",
-     "amount": 34263069
-    },
-    {
-     "code": "238210",
-     "name": "Electrical Contractors And Other Wiring Installation Contractors",
-     "amount": 23676906
+     "amount": 38664458
     },
     {
      "code": "311421",
@@ -1701,16 +1696,21 @@
      "amount": 14680312
     },
     {
+     "code": "561612",
+     "name": "Security Guards And Patrol Services",
+     "amount": 8660588
+    },
+    {
      "code": "336111",
      "name": "Automobile Manufacturing",
-     "amount": 10368198
+     "amount": 8413420
     }
    ]
   },
   "MN": {
    "name": "Minnesota",
-   "amount30": 53684931,
-   "contracts30": 1173,
+   "amount30": 50433268,
+   "contracts30": 1055,
    "top": [
     {
      "recipient": "Education & Training Resources LLC",
@@ -1760,14 +1760,14 @@
      "amount": 10919509
     },
     {
-     "code": "611519",
-     "name": "Other Technical And Trade Schools",
-     "amount": 7052669
-    },
-    {
      "code": "311513",
      "name": "Cheese Manufacturing",
      "amount": 6978174
+    },
+    {
+     "code": "611519",
+     "name": "Other Technical And Trade Schools",
+     "amount": 6929454
     },
     {
      "code": "311611",
@@ -1783,8 +1783,8 @@
   },
   "MS": {
    "name": "Mississippi",
-   "amount30": 23689211,
-   "contracts30": 2258,
+   "amount30": 22976823,
+   "contracts30": 2193,
    "top": [
     {
      "recipient": "Syncom Space Services LLC",
@@ -1831,12 +1831,12 @@
     {
      "code": "621498",
      "name": "All Other Outpatient Care Centers",
-     "amount": 6003683
+     "amount": 5034260
     },
     {
      "code": "611519",
      "name": "Other Technical And Trade Schools",
-     "amount": 3949263
+     "amount": 3819729
     },
     {
      "code": "238210",
@@ -1857,12 +1857,12 @@
   },
   "MO": {
    "name": "Missouri",
-   "amount30": 390581636,
-   "contracts30": 8440,
+   "amount30": 97982981,
+   "contracts30": 8010,
    "top": [
     {
      "recipient": "Honeywell Federal Manufacturing & Technologies, LLC",
-     "amount": 18055468609.71,
+     "amount": 18098909897.15,
      "agency": "Department of Energy",
      "description": "IGF::CL,CT::IGF MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS -- CONTRACT NO. DE-NA0002839",
      "naics": "561210",
@@ -1905,17 +1905,12 @@
     {
      "code": "561210",
      "name": "Facilities Support Services",
-     "amount": 323994740
+     "amount": 44101298
     },
     {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
-     "amount": 27683457
-    },
-    {
-     "code": "562910",
-     "name": "Remediation Services",
-     "amount": 8750865
+     "amount": 27234653
     },
     {
      "code": "311230",
@@ -1923,16 +1918,21 @@
      "amount": 6772349
     },
     {
-     "code": "541519",
-     "name": "Other Computer Related Services",
-     "amount": 3005442
+     "code": "453210",
+     "name": "Office Supplies And Stationery Stores",
+     "amount": 2478809
+    },
+    {
+     "code": "541330",
+     "name": "Engineering Services",
+     "amount": 2111040
     }
    ]
   },
   "MT": {
    "name": "Montana",
-   "amount30": 32570508,
-   "contracts30": 266,
+   "amount30": 37587997,
+   "contracts30": 236,
    "top": [
     {
      "recipient": "Swank Enterprises, Inc.",
@@ -1941,14 +1941,6 @@
      "description": "DESIGN-BUILD CONSTRUCTION SERVICES FOR MIKE MANSFIELD FEDERAL BUILDING & US COURTHOUSE SEISMIC RETROFIT & LTD MODERNIZATION IN BUTTE, MT",
      "naics": "236220",
      "url": "https://www.usaspending.gov/award/CONT_AWD_47PJ0025C0017_4740_-NONE-_-NONE-"
-    },
-    {
-     "recipient": "Paulsen Construction LLC",
-     "amount": 27201807.0,
-     "agency": "Departmental Offices",
-     "description": "YELL 307127 - REHABILITATE EXTERIORS OF HISTORIC FT. YELLOWSTONE BUILDINGS, YELLOWSTONE NATIONAL PARK",
-     "naics": "236220",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_140P2025C0017_1443_-NONE-_-NONE-"
     },
     {
      "recipient": "S&k Engineering And Research, LLC",
@@ -1973,13 +1965,31 @@
      "description": "YELL 326141 YELLOWSTONE MODULAR HOUSING",
      "naics": "236220",
      "url": "https://www.usaspending.gov/award/CONT_AWD_140PP027C0008_1406_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Helicopter Transport Services, LLC",
+     "amount": 20566012.33,
+     "agency": "Forest Service",
+     "description": "HTS - T1 EU FOR HELENA, MT",
+     "naics": "481212",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1202SA25K9204_12C2_1202SA25T9217_12C2"
     }
    ],
    "naics": [
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 22098275
+     "amount": 21827531
+    },
+    {
+     "code": "336211",
+     "name": "Motor Vehicle Body Manufacturing",
+     "amount": 5000000
+    },
+    {
+     "code": "561320",
+     "name": "Temporary Help Services",
+     "amount": 2158284
     },
     {
      "code": "481212",
@@ -1987,26 +1997,16 @@
      "amount": 1639507
     },
     {
-     "code": "561320",
-     "name": "Temporary Help Services",
-     "amount": 1580043
-    },
-    {
      "code": "311824",
      "name": "Dry Pasta, Dough, And Flour Mixes Manufacturing From Purchased Flour",
      "amount": 1212570
-    },
-    {
-     "code": "541620",
-     "name": "Environmental Consulting Services",
-     "amount": 842792
     }
    ]
   },
   "NE": {
    "name": "Nebraska",
-   "amount30": 15078128,
-   "contracts30": 99,
+   "amount30": 17384023,
+   "contracts30": 91,
    "top": [
     {
      "recipient": "Nelnet Servicing LLC",
@@ -2053,7 +2053,12 @@
     {
      "code": "238220",
      "name": "Plumbing, Heating, And Air-Conditioning Contractors",
-     "amount": 10521750
+     "amount": 10502055
+    },
+    {
+     "code": "621498",
+     "name": "All Other Outpatient Care Centers",
+     "amount": 2445194
     },
     {
      "code": "541519",
@@ -2069,18 +2074,13 @@
      "code": "541511",
      "name": "Custom Computer Programming Services",
      "amount": 383442
-    },
-    {
-     "code": "322291",
-     "name": "Sanitary Paper Product Manufacturing",
-     "amount": 254636
     }
    ]
   },
   "NV": {
    "name": "Nevada",
-   "amount30": 44768979,
-   "contracts30": 193,
+   "amount30": 43212909,
+   "contracts30": 179,
    "top": [
     {
      "recipient": "Mission Support & Test Services LLC",
@@ -2140,21 +2140,21 @@
      "amount": 5607207
     },
     {
-     "code": "115210",
-     "name": "Support Activities For Animal Production",
-     "amount": 1505550
-    },
-    {
      "code": "237110",
      "name": "Water And Sewer Line And Related Structures Construction",
      "amount": 1022220
+    },
+    {
+     "code": "115210",
+     "name": "Support Activities For Animal Production",
+     "amount": 786000
     }
    ]
   },
   "NH": {
    "name": "New Hampshire",
-   "amount30": 29366442,
-   "contracts30": 136,
+   "amount30": 27390228,
+   "contracts30": 131,
    "top": [
     {
      "recipient": "Choisys Technology Inc.",
@@ -2174,14 +2174,6 @@
     },
     {
      "recipient": "University System Of New Hampshire",
-     "amount": 19189068.75,
-     "agency": "National Aeronautics and Space Administration",
-     "description": "HELIOSWARM PROGRAM SUPPORT",
-     "naics": "541715",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_80ARC025CA001_8000_-NONE-_-NONE-"
-    },
-    {
-     "recipient": "University System Of New Hampshire",
      "amount": 17106476.0,
      "agency": "National Aeronautics and Space Administration",
      "description": "THE PURPOSE OF THIS NEGOTIATION IS TO DEFINITIZE THE UNIVERSITY OF NEW HAMPSHIRE (UNH) PROPOSAL FOR PHASE E EFFORT ON THE COSMIC RAY TELESCOPE FOR THE EFFECTS O",
@@ -2195,6 +2187,14 @@
      "description": "ENROUTE BIL FUNDED PROJECT TASK - ZME UNDERGROUND UTILITY PROJECT",
      "naics": "541330",
      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK22F00729_6920_697DCK19D00002_6920"
+    },
+    {
+     "recipient": "Merchants Automotive Group, LLC",
+     "amount": 14164344.0,
+     "agency": "U.S. Marshals Service",
+     "description": "MISSION CRITICAL  NATIONAL VEHICLE MAINTENANCE SERVICE CONTRACT BPA CALL",
+     "naics": "811111",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_15M10326FA4700015_1544_15M10320AA4100059_1544"
     }
    ],
    "naics": [
@@ -2209,11 +2209,6 @@
      "amount": 6183040
     },
     {
-     "code": "541715",
-     "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
-     "amount": 4217451
-    },
-    {
      "code": "561110",
      "name": "Office Administrative Services",
      "amount": 3331596
@@ -2222,13 +2217,18 @@
      "code": "541330",
      "name": "Engineering Services",
      "amount": 2671590
+    },
+    {
+     "code": "541715",
+     "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
+     "amount": 2262781
     }
    ]
   },
   "NJ": {
    "name": "New Jersey",
-   "amount30": 231252825,
-   "contracts30": 696,
+   "amount30": 232300383,
+   "contracts30": 649,
    "top": [
     {
      "recipient": "The Trustees Of Princeton University",
@@ -2275,7 +2275,7 @@
     {
      "code": "562910",
      "name": "Remediation Services",
-     "amount": 40059576
+     "amount": 40020696
     },
     {
      "code": "561612",
@@ -2301,12 +2301,12 @@
   },
   "NM": {
    "name": "New Mexico",
-   "amount30": 684763252,
-   "contracts30": 376,
+   "amount30": 152097358,
+   "contracts30": 340,
    "top": [
     {
      "recipient": "National Technology & Engineering Solutions Of Sandia, LLC",
-     "amount": 44093914875.26,
+     "amount": 44203520945.12,
      "agency": "Department of Energy",
      "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPA",
      "naics": "561210",
@@ -2337,19 +2337,19 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW21C0007_1605_-NONE-_-NONE-"
     },
     {
-     "recipient": "Cast Specialty Transportation INC",
-     "amount": 44972177.0,
+     "recipient": "Mclane Advanced Technologies LLC",
+     "amount": 33731064.75,
      "agency": "Department of Energy",
-     "description": "TRANSURANIC (TRU) WASTE TRANSPORTATION SERVICES BASE TASK ORDER.",
-     "naics": "484230",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_89303222FEM400018_8900_89303322DEM000076_8900"
+     "description": "DOE/NNSA IT SUPPORT SERVICES NA-15- TOTAL SMALL-BUSINESS SET-ASIDE RFP.",
+     "naics": "541519",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_89233121FNA400365_8900_W52P1J18DA005_9700"
     }
    ],
    "naics": [
     {
      "code": "561210",
      "name": "Facilities Support Services",
-     "amount": 634871452
+     "amount": 111245441
     },
     {
      "code": "311513",
@@ -2364,7 +2364,7 @@
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 6527137
+     "amount": 6498150
     },
     {
      "code": "561320",
@@ -2375,8 +2375,8 @@
   },
   "NY": {
    "name": "New York",
-   "amount30": 245790692,
-   "contracts30": 17342,
+   "amount30": 235400751,
+   "contracts30": 16642,
    "top": [
     {
      "recipient": "Brookhaven Science Associates LLC",
@@ -2423,7 +2423,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 35029473
+     "amount": 35019636
     },
     {
      "code": "611519",
@@ -2438,19 +2438,19 @@
     {
      "code": "561210",
      "name": "Facilities Support Services",
-     "amount": 21491148
+     "amount": 21216603
     },
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 20209862
+     "amount": 20409862
     }
    ]
   },
   "NC": {
    "name": "North Carolina",
-   "amount30": 187825334,
-   "contracts30": 4642,
+   "amount30": 183876716,
+   "contracts30": 4388,
    "top": [
     {
      "recipient": "Caci Nss, LLC",
@@ -2507,7 +2507,7 @@
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 13875431
+     "amount": 13802898
     },
     {
      "code": "622110",
@@ -2523,8 +2523,8 @@
   },
   "ND": {
    "name": "North Dakota",
-   "amount30": 76776984,
-   "contracts30": 98,
+   "amount30": 76413129,
+   "contracts30": 93,
    "top": [
     {
      "recipient": "Noridian Healthcare Solutions, LLC",
@@ -2591,14 +2591,14 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 2565464
+     "amount": 2339568
     }
    ]
   },
   "OH": {
    "name": "Ohio",
-   "amount30": 104659544,
-   "contracts30": 634,
+   "amount30": 103726750,
+   "contracts30": 575,
    "top": [
     {
      "recipient": "Southern Ohio Cleanup Company LLC",
@@ -2617,14 +2617,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_75A50123F33006_7505_75A50120D00017_7505"
     },
     {
-     "recipient": "Alcyon Technical Services (ats) Jv, LLC",
-     "amount": 143233202.13,
-     "agency": "National Aeronautics and Space Administration",
-     "description": "IGF::OT::IGF  - TECHNICAL INFORMATION, ADMINISTRATIVE, AND LOGISTICS SERVICES (TIALS 2) TO SUPPORT THE INSTITUTIONAL NEEDS OF NASA'S GLENN RESEARCH CENTER.  LOG",
-     "naics": "561210",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_NNC16JB01T_8000_NNC16CA11C_8000"
-    },
-    {
      "recipient": "Whiting-turner Contracting Company, The",
      "amount": 99582409.1,
      "agency": "Public Buildings Service",
@@ -2639,6 +2631,14 @@
      "description": "AFLCMCWB AAS ADVISORY AND ASSISTANCE SERVICES AWARD",
      "naics": "541330",
      "url": "https://www.usaspending.gov/award/CONT_AWD_47QFNA23F0098_4732_GS00Q14OADU106_4732"
+    },
+    {
+     "recipient": "Linquest Corporation",
+     "amount": 75972658.19,
+     "agency": "Federal Acquisition Service",
+     "description": "IDEAAS TASK ORDER 02 ENTERPRISE IMPLEMENTATION",
+     "naics": "541715",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_47QFLA23F0178_4732_47QFLA23D0007_4732"
     }
    ],
    "naics": [
@@ -2650,7 +2650,7 @@
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 13778049
+     "amount": 13778091
     },
     {
      "code": "541990",
@@ -2660,7 +2660,7 @@
     {
      "code": "423450",
      "name": "Medical, Dental, And Hospital Equipment And Supplies Merchant Wholesalers",
-     "amount": 6810413
+     "amount": 6363215
     },
     {
      "code": "311513",
@@ -2671,17 +2671,9 @@
   },
   "OK": {
    "name": "Oklahoma",
-   "amount30": 45144021,
-   "contracts30": 407,
+   "amount30": 44632388,
+   "contracts30": 371,
    "top": [
-    {
-     "recipient": "The Bizzell Group LLC",
-     "amount": 35775708.73,
-     "agency": "Office of the Assistant Secretary for Administration and Management",
-     "description": "OPS/OA/CTS FOR THE TULSA JCC",
-     "naics": "611519",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW22C0013_1605_-NONE-_-NONE-"
-    },
     {
      "recipient": "Att Mobility LLC",
      "amount": 34214184.39,
@@ -2689,14 +2681,6 @@
      "description": "AT&T - CELLULAR DEVICES AND SERVICES FOR DOT",
      "naics": "517312",
      "url": "https://www.usaspending.gov/award/CONT_AWD_6973GH22F00163_6920_6973GH22A00007_6920"
-    },
-    {
-     "recipient": "Cherokee Nation Strategic Programs, L.l.c.",
-     "amount": 24753962.69,
-     "agency": "Internal Revenue Service",
-     "description": "HCO ADMINISTRATIVE, PROJECT MANAGEMENT AND EXECUTIVE SUPPORT",
-     "naics": "541330",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_2032H824F00038_2050_47QRAD20D8141_4732"
     },
     {
      "recipient": "Booz Allen Hamilton INC",
@@ -2707,29 +2691,45 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_47QFWA26F0015_4732_47QTCK18D0004_4732"
     },
     {
-     "recipient": "Chickasaw Business Solutions, LLC",
-     "amount": 20099896.91,
-     "agency": "Office of the Assistant Secretary for Administration",
-     "description": "SUPPORT FOR THE OFFICE OF CIVIL RIGHTS E-CONSULTING AND INVESTIGATIVE TASK #2",
-     "naics": "541611",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_75P00123F37003_7570_75P00122D00008_7570"
+     "recipient": "Five Rivers Analytics, LLC",
+     "amount": 19918277.87,
+     "agency": "Federal Aviation Administration",
+     "description": "FUNDING OPTION YEAR II OF THE TECHNICAL SUPPORT SERVICES CONTRACT, 6973GH-24-D-00040 FROM 05/01/26 TO 04/30/27.",
+     "naics": "541990",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00762_6920_6973GH24D00040_6920"
+    },
+    {
+     "recipient": "King Aerospace, Inc.",
+     "amount": 16332200.0,
+     "agency": "Federal Aviation Administration",
+     "description": "ADD BASE YEAR FUNDING TO CLIN 0001 AND CLIN0007 OF KING AIR BE300/360 MX SUPPORT CONTRACT 6973GH-26-D-00006",
+     "naics": "488190",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00213_6920_6973GH26D00006_6920"
+    },
+    {
+     "recipient": "Cherokee Nation System Solutions LLC",
+     "amount": 16320825.11,
+     "agency": "U.S. Citizenship and Immigration Services",
+     "description": "AFGHAN COMMUNITY INTEGRATION SUPPORT SERVICES IN ACCORDANCE WITH THE ATTACHED PERFORMANCE WORK STATEMENT.",
+     "naics": "624230",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR22C00000020_7003_-NONE-_-NONE-"
     }
    ],
    "naics": [
     {
-     "code": "541330",
-     "name": "Engineering Services",
-     "amount": 5686661
-    },
-    {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 5657596
+     "amount": 5651742
     },
     {
-     "code": "623990",
-     "name": "Other Residential Care Facilities",
-     "amount": 3796870
+     "code": "541330",
+     "name": "Engineering Services",
+     "amount": 5207821
+    },
+    {
+     "code": "115210",
+     "name": "Support Activities For Animal Production",
+     "amount": 4384403
     },
     {
      "code": "334511",
@@ -2739,14 +2739,14 @@
     {
      "code": "541990",
      "name": "All Other Professional, Scientific, And Technical Services",
-     "amount": 3175630
+     "amount": 3123999
     }
    ]
   },
   "OR": {
    "name": "Oregon",
-   "amount30": 35426586,
-   "contracts30": 597,
+   "amount30": 29312759,
+   "contracts30": 554,
    "top": [
     {
      "recipient": "Siga Technologies, Inc.",
@@ -2755,14 +2755,6 @@
      "description": "PROCUREMENT AND LATE-STAGE DEVELOPMENT OF SMALLPOX ANTIVIRAL DRUG(S) IGF::OT::IGF",
      "naics": "541714",
      "url": "https://www.usaspending.gov/award/CONT_AWD_75A50118C00019_7505_-NONE-_-NONE-"
-    },
-    {
-     "recipient": "Jag Alaska Inc.",
-     "amount": 95958031.0,
-     "agency": "National Oceanic and Atmospheric Administration",
-     "description": "1305M225C0004 - OSCAR DYSON FSV MIDLIFE EXTENSION PROGRAM",
-     "naics": "336611",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M225C0004_1330_-NONE-_-NONE-"
     },
     {
      "recipient": "Steve Manning Construction INC",
@@ -2781,29 +2773,32 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_68HE0720F0078_6800_68HE0318D0003_6800"
     },
     {
-     "recipient": "North Wind General Contractors LLC",
-     "amount": 39188909.62,
-     "agency": "Department of Energy",
-     "description": "IRA FUNDED B-34 ADVANCED ALLOY SIGNATURE CENTER FACILITY  SBA REQUIREMENT #LV1705525898S",
+     "recipient": "Gwwh A Joint Venture",
+     "amount": 35012846.79,
+     "agency": "U.S. Coast Guard",
+     "description": "DESIGN AND CONSTRUCT FRC HOMEPORT ASTORIA IN ASTORIA, OR",
      "naics": "236220",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_89243324CFE000093_8900_-NONE-_-NONE-"
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z05022F43000011_7008_70Z04718DGWWHJV00_7008"
+    },
+    {
+     "recipient": "Rocky Mountain Construction, LLC",
+     "amount": 23899487.25,
+     "agency": "Federal Highway Administration",
+     "description": "OR DOT 140(1), OR 140 - KLAMATH COUNTY BOAT MARINA TO LAKESHORE DRIVE",
+     "naics": "237310",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_69056723C000003_6925_-NONE-_-NONE-"
     }
    ],
    "naics": [
     {
      "code": "115310",
      "name": "Support Activities For Forestry",
-     "amount": 8447901
+     "amount": 7593648
     },
     {
      "code": "237310",
      "name": "Highway, Street, And Bridge Construction",
-     "amount": 4083669
-    },
-    {
-     "code": "561210",
-     "name": "Facilities Support Services",
-     "amount": 3751121
+     "amount": 4071725
     },
     {
      "code": "541519",
@@ -2814,13 +2809,18 @@
      "code": "311411",
      "name": "Frozen Fruit, Juice, And Vegetable Manufacturing",
      "amount": 1575831
+    },
+    {
+     "code": "541330",
+     "name": "Engineering Services",
+     "amount": 1290329
     }
    ]
   },
   "PA": {
    "name": "Pennsylvania",
-   "amount30": 232363677,
-   "contracts30": 1248,
+   "amount30": 132680765,
+   "contracts30": 1138,
    "top": [
     {
      "recipient": "Novitas Solutions, Inc.",
@@ -2847,32 +2847,27 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_1605JE21C0013_1605_-NONE-_-NONE-"
     },
     {
-     "recipient": "Richard Group LLC",
-     "amount": 64910819.0,
-     "agency": "Department of Veterans Affairs",
-     "description": "EHRM PITTSBURG UD",
-     "naics": "236220",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_36C77627C0021_3600_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Basilea Pharmaceutica International Ltd, Allschwil",
      "amount": 45192122.0,
      "agency": "Office of Assistant Secretary for Preparedness and Response",
      "description": "VENATORX PHARMACEUTICALS: NEW ANTIBIOTICS TO TREAT DRUG-RESISTANT GRAM-NEGATIVE BACTERIA INCLUDING PUBLIC HEALTH PATHOGENS.",
      "naics": "541714",
      "url": "https://www.usaspending.gov/award/CONT_AWD_75A50123C00050_7505_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Adams And Associates INC",
+     "amount": 44114333.96,
+     "agency": "Office of the Assistant Secretary for Administration and Management",
+     "description": "OPERATION OF THE PHILADELPHIA JOB CORPS CENTER, WITH OA AND CTS - BASE AWARD",
+     "naics": "611519",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1605JE22C0005_1605_-NONE-_-NONE-"
     }
    ],
    "naics": [
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 113719443
-    },
-    {
-     "code": "611519",
-     "name": "Other Technical And Trade Schools",
-     "amount": 23030779
+     "amount": 43053760
     },
     {
      "code": "311615",
@@ -2882,19 +2877,24 @@
     {
      "code": "334517",
      "name": "Irradiation Apparatus Manufacturing",
-     "amount": 11087907
+     "amount": 10670730
     },
     {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
      "amount": 8214794
+    },
+    {
+     "code": "561210",
+     "name": "Facilities Support Services",
+     "amount": 5564126
     }
    ]
   },
   "RI": {
    "name": "Rhode Island",
-   "amount30": 6316650,
-   "contracts30": 284,
+   "amount30": 6054924,
+   "contracts30": 279,
    "top": [
     {
      "recipient": "Adams And Associates INC",
@@ -2959,16 +2959,16 @@
      "amount": 458878
     },
     {
-     "code": "561210",
-     "name": "Facilities Support Services",
-     "amount": 263934
+     "code": "541199",
+     "name": "All Other Legal Services",
+     "amount": 224500
     }
    ]
   },
   "SC": {
    "name": "South Carolina",
-   "amount30": 522468954,
-   "contracts30": 280,
+   "amount30": 142059215,
+   "contracts30": 262,
    "top": [
     {
      "recipient": "Savannah River Nuclear Solutions LLC",
@@ -3015,7 +3015,7 @@
     {
      "code": "561210",
      "name": "Facilities Support Services",
-     "amount": 455252678
+     "amount": 75427723
     },
     {
      "code": "541715",
@@ -3035,14 +3035,14 @@
     {
      "code": "336611",
      "name": "Ship Building And Repairing",
-     "amount": 4876574
+     "amount": 4874593
     }
    ]
   },
   "SD": {
    "name": "South Dakota",
-   "amount30": 14127320,
-   "contracts30": 154,
+   "amount30": 11803176,
+   "contracts30": 136,
    "top": [
     {
      "recipient": "R.c.s. Construction, Inc.",
@@ -3094,38 +3094,30 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 2186649
+     "amount": 2183106
     },
     {
      "code": "561320",
      "name": "Temporary Help Services",
-     "amount": 1313098
+     "amount": 1377679
     },
     {
-     "code": "621111",
-     "name": "Offices Of Physicians (Except Mental Health Specialists)",
-     "amount": 945660
+     "code": "621399",
+     "name": "Offices Of All Other Miscellaneous Health Practitioners",
+     "amount": 561627
     },
     {
-     "code": "237110",
-     "name": "Water And Sewer Line And Related Structures Construction",
-     "amount": 562781
+     "code": "541990",
+     "name": "All Other Professional, Scientific, And Technical Services",
+     "amount": 526296
     }
    ]
   },
   "TN": {
    "name": "Tennessee",
-   "amount30": 997676087,
-   "contracts30": 415,
+   "amount30": 89055764,
+   "contracts30": 386,
    "top": [
-    {
-     "recipient": "Ut-battelle LLC",
-     "amount": 42970738616.89,
-     "agency": "Department of Energy",
-     "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
-     "naics": "561210",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_DEAC0500OR22725_8900_-NONE-_-NONE-"
-    },
     {
      "recipient": "Consolidated Nuclear Security, LLC",
      "amount": 35106991746.75,
@@ -3157,19 +3149,17 @@
      "description": "HIGH PURITY DEPLETED URANIUM (HPDU) PRODUCTION SERVICES",
      "naics": "325180",
      "url": "https://www.usaspending.gov/award/CONT_AWD_89233125CNA000429_8900_-NONE-_-NONE-"
+    },
+    {
+     "recipient": "Edfinancial Services LLC",
+     "amount": 194351203.01,
+     "agency": "Department of Education",
+     "description": "OPERATIONS AND MAINTENANCE (O&M) TASK ORDER FOR STUDENT LOAN SERVICING IN ACCORDANCE WITH THE REQUIREMENTS OF THE USDS CONTRACT. ALL WORK AND DELIVERABLES PROVI",
+     "naics": "522390",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_91003126F0020_9100_91003123D0003_9100"
     }
    ],
    "naics": [
-    {
-     "code": "561210",
-     "name": "Facilities Support Services",
-     "amount": 753114999
-    },
-    {
-     "code": "562910",
-     "name": "Remediation Services",
-     "amount": 114003206
-    },
     {
      "code": "325180",
      "name": "Other Basic Inorganic Chemical Manufacturing",
@@ -3178,19 +3168,29 @@
     {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
-     "amount": 28340936
+     "amount": 24488187
     },
     {
      "code": "238220",
      "name": "Plumbing, Heating, And Air-Conditioning Contractors",
      "amount": 10520562
+    },
+    {
+     "code": "611519",
+     "name": "Other Technical And Trade Schools",
+     "amount": 5725452
+    },
+    {
+     "code": "425120",
+     "name": "Wholesale Trade Agents And Brokers",
+     "amount": 2869254
     }
    ]
   },
   "TX": {
    "name": "Texas",
-   "amount30": 1706441992,
-   "contracts30": 2387,
+   "amount30": 1003293616,
+   "contracts30": 2223,
    "top": [
     {
      "recipient": "The Boeing Company",
@@ -3240,31 +3240,31 @@
      "amount": 352812323
     },
     {
-     "code": "561210",
-     "name": "Facilities Support Services",
-     "amount": 293632543
-    },
-    {
-     "code": "561599",
-     "name": "All Other Travel Arrangement And Reservation Services",
-     "amount": 277973696
-    },
-    {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 260532823
+     "amount": 258777101
+    },
+    {
+     "code": "517110",
+     "name": "Wired Telecommunications Carriers",
+     "amount": 65706634
+    },
+    {
+     "code": "541330",
+     "name": "Engineering Services",
+     "amount": 47166241
     },
     {
      "code": "561612",
      "name": "Security Guards And Patrol Services",
-     "amount": 76650641
+     "amount": 46727698
     }
    ]
   },
   "UT": {
    "name": "Utah",
-   "amount30": 80370266,
-   "contracts30": 290,
+   "amount30": 72357288,
+   "contracts30": 250,
    "top": [
     {
      "recipient": "Northrop Grumman Systems Corporation",
@@ -3326,19 +3326,19 @@
     {
      "code": "541519",
      "name": "Other Computer Related Services",
-     "amount": 3702645
+     "amount": 3674440
     },
     {
-     "code": "113210",
-     "name": "Forest Nurseries And Gathering Of Forest Products",
-     "amount": 3616161
+     "code": "311514",
+     "name": "Dry, Condensed, And Evaporated Dairy Product Manufacturing",
+     "amount": 3096267
     }
    ]
   },
   "VT": {
    "name": "Vermont",
-   "amount30": 4978273,
-   "contracts30": 82,
+   "amount30": 4756353,
+   "contracts30": 73,
    "top": [
     {
      "recipient": "Education & Training Resources LLC",
@@ -3357,14 +3357,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR25F00000032_7003_47QTCK18D0014_4732"
     },
     {
-     "recipient": "Lantana Consulting Group, INC",
-     "amount": 4866049.0,
-     "agency": "Centers for Medicare and Medicaid Services",
-     "description": "HOSPITAL QUALITY INITIATIVES (HQI) PUBLIC REPORTING SUPPORT AWARD",
-     "naics": "541690",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC23F0001_7530_75FCMC18D0029_7530"
-    },
-    {
      "recipient": "Ameritech Contracting LLC",
      "amount": 4661861.01,
      "agency": "Department of Veterans Affairs",
@@ -3379,6 +3371,14 @@
      "description": "BASE AWARD FOR THE RICHFORD LPOE CMA PROJECT",
      "naics": "236220",
      "url": "https://www.usaspending.gov/award/CONT_AWD_47PB0025F0266_4740_47PD0224A0007_4740"
+    },
+    {
+     "recipient": "Aecom Technical Services, Inc.",
+     "amount": 3107922.91,
+     "agency": "Environmental Protection Agency",
+     "description": "REMEDIAL ACQUISITION FRAMEWORK (RAF), DESIGN AND ENGINEERING SERVICES (DES) TASK ORDER JARD COMPANY RI/FS AWARD",
+     "naics": "562910",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_68HE0121F0026_6800_68HE0318D0002_6800"
     }
    ],
    "naics": [
@@ -3390,7 +3390,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 658324
+     "amount": 624234
     },
     {
      "code": "561320",
@@ -3411,8 +3411,8 @@
   },
   "VA": {
    "name": "Virginia",
-   "amount30": 1562304026,
-   "contracts30": 14498,
+   "amount30": 1345814369,
+   "contracts30": 13644,
    "top": [
     {
      "recipient": "Peraton Inc.",
@@ -3459,12 +3459,12 @@
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 522875413
+     "amount": 460992056
     },
     {
      "code": "541519",
      "name": "Other Computer Related Services",
-     "amount": 156755492
+     "amount": 155691793
     },
     {
      "code": "481211",
@@ -3472,21 +3472,21 @@
      "amount": 150000000
     },
     {
-     "code": "541611",
-     "name": "Administrative Management And General Management Consulting Services",
-     "amount": 105679906
-    },
-    {
      "code": "541511",
      "name": "Custom Computer Programming Services",
-     "amount": 92377829
+     "amount": 83459779
+    },
+    {
+     "code": "541611",
+     "name": "Administrative Management And General Management Consulting Services",
+     "amount": 72089016
     }
    ]
   },
   "WA": {
    "name": "Washington",
-   "amount30": 426018270,
-   "contracts30": 2257,
+   "amount30": 304363107,
+   "contracts30": 2125,
    "top": [
     {
      "recipient": "Battelle Memorial Institute",
@@ -3531,19 +3531,19 @@
    ],
    "naics": [
     {
-     "code": "541710",
-     "name": "Research And Development In The Physical, Engineering, And Life Sciences",
-     "amount": 145466320
-    },
-    {
      "code": "562910",
      "name": "Remediation Services",
-     "amount": 115690984
+     "amount": 115693128
     },
     {
      "code": null,
      "name": "",
      "amount": 73017404
+    },
+    {
+     "code": "541710",
+     "name": "Research And Development In The Physical, Engineering, And Life Sciences",
+     "amount": 34477863
     },
     {
      "code": "561612",
@@ -3559,8 +3559,8 @@
   },
   "WV": {
    "name": "West Virginia",
-   "amount30": 20560254,
-   "contracts30": 371,
+   "amount30": 16925541,
+   "contracts30": 319,
    "top": [
     {
      "recipient": "Leidos, Inc.",
@@ -3579,14 +3579,6 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_89243323CFE000075_8900_-NONE-_-NONE-"
     },
     {
-     "recipient": "Kbc Energy Solutions LLC",
-     "amount": 172584811.45,
-     "agency": "Department of Energy",
-     "description": "MISSION EXECUTION SUPPORT SERVICES",
-     "naics": "541330",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_89243323CFE000074_8900_-NONE-_-NONE-"
-    },
-    {
      "recipient": "Science Applications International Corporation",
      "amount": 109641707.1,
      "agency": "National Aeronautics and Space Administration",
@@ -3601,57 +3593,49 @@
      "description": "TO-40: RDHPCS - NESCC COMPUTE AND FILE SYSTEMS UPDATE",
      "naics": "541512",
      "url": "https://www.usaspending.gov/award/CONT_AWD_1305M424F0170_1330_DOCST133018CQ0073_1330"
+    },
+    {
+     "recipient": "Fusion Technology LLC",
+     "amount": 72600180.99,
+     "agency": "Federal Bureau of Investigation",
+     "description": "CJIS FAST LESS",
+     "naics": "541511",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_15F06724F0000127_1549_GS35F0425W_4730"
     }
    ],
    "naics": [
     {
      "code": "541330",
      "name": "Engineering Services",
-     "amount": 4317477
+     "amount": 3317477
     },
     {
      "code": "541512",
      "name": "Computer Systems Design Services",
-     "amount": 3241720
+     "amount": 3233464
     },
     {
      "code": "541519",
      "name": "Other Computer Related Services",
-     "amount": 2949537
-    },
-    {
-     "code": "561320",
-     "name": "Temporary Help Services",
-     "amount": 2169991
+     "amount": 2532454
     },
     {
      "code": "622110",
      "name": "General Medical And Surgical Hospitals",
-     "amount": 1680344
+     "amount": 1676985
+    },
+    {
+     "code": "541715",
+     "name": "Research And Development In The Physical, Engineering, And Life Sciences (Except Nanotechnology And Biotechnology)",
+     "amount": 1385186
     }
    ]
   },
   "WI": {
    "name": "Wisconsin",
-   "amount30": 163615434,
-   "contracts30": 699,
+   "amount30": 120750540,
+   "contracts30": 650,
    "top": [
-    {
-     "recipient": "Wisconsin Physicians Service Insurance Corp.",
-     "amount": 429071137.0,
-     "agency": "Centers for Medicare and Medicaid Services",
-     "description": "MEDICARE ADMINISTRATIVE CONTRACTOR JURISDICTION 5",
-     "naics": "524114",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC19C0043_7530_-NONE-_-NONE-"
-    },
-    {
-     "recipient": "Wisconsin Physicians Service Insurance Corp.",
-     "amount": 381215520.37,
-     "agency": "Centers for Medicare and Medicaid Services",
-     "description": "J8 A/B MAC",
-     "naics": "524114",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC19C0002_7530_-NONE-_-NONE-"
-    },
     {
      "recipient": "Optumserve Health Services, Inc.",
      "amount": 83406416.48,
@@ -3669,12 +3653,28 @@
      "url": "https://www.usaspending.gov/award/CONT_AWD_75D30122C15521_7523_-NONE-_-NONE-"
     },
     {
-     "recipient": "Horizons Youth Services, L.c.",
-     "amount": 29259914.08,
-     "agency": "Office of the Assistant Secretary for Administration and Management",
-     "description": "MILWAUKEE JOB CORPS CENTER WITH OA/CTS",
-     "naics": "611519",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_1605JW24C0003_1605_-NONE-_-NONE-"
+     "recipient": "Jacobs Engineering Group Inc.",
+     "amount": 12897971.87,
+     "agency": "Environmental Protection Agency",
+     "description": "SFGLAES: MILWAUKEE ESTUARY REMEDIAL DESIGN",
+     "naics": "562910",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_68HE0525F0027_6800_68HE0523D0003_6800"
+    },
+    {
+     "recipient": "Ge Precision Healthcare LLC",
+     "amount": 6067642.21,
+     "agency": "Department of Veterans Affairs",
+     "description": "RADIOLOGY SERVICE PLAN",
+     "naics": "334517",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_36C24925N0032_3600_VA797H17D0024_3600"
+    },
+    {
+     "recipient": "1000 Island Airboats LLC",
+     "amount": 4927800.0,
+     "agency": "U.S. Coast Guard",
+     "description": "DELIVERY ORDER FOR 8 SPC-IRT IIS AND INTEGRATED CONTRACTOR LOGISTICS SUPPORT",
+     "naics": "336612",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02326F93250011_7008_70Z02326D93250001_7008"
     }
    ],
    "naics": [
@@ -3684,11 +3684,6 @@
      "amount": 83406416
     },
     {
-     "code": "524114",
-     "name": "Direct Health And Medical Insurance Carriers",
-     "amount": 41836062
-    },
-    {
      "code": "311421",
      "name": "Fruit And Vegetable Canning",
      "amount": 10418478
@@ -3696,28 +3691,25 @@
     {
      "code": "334517",
      "name": "Irradiation Apparatus Manufacturing",
-     "amount": 4056179
+     "amount": 4049354
     },
     {
      "code": "311513",
      "name": "Cheese Manufacturing",
      "amount": 2785368
+    },
+    {
+     "code": "333618",
+     "name": "Other Engine Equipment Manufacturing",
+     "amount": 2688280
     }
    ]
   },
   "WY": {
    "name": "Wyoming",
-   "amount30": 4551008,
-   "contracts30": 76,
+   "amount30": 3769213,
+   "contracts30": 70,
    "top": [
-    {
-     "recipient": "Record Steel And Construction, Inc.",
-     "amount": 129239568.0,
-     "agency": "Departmental Offices",
-     "description": "YELL 326133 REHABILITATE CANYON VILLAGE WASTEWATER TREATMENT SYSTEMS",
-     "naics": "237110",
-     "url": "https://www.usaspending.gov/award/CONT_AWD_140P2026C0016_1443_-NONE-_-NONE-"
-    },
     {
      "recipient": "M.a. Deatley Construction, Inc.",
      "amount": 33479848.45,
@@ -3749,6 +3741,14 @@
      "description": "EXCLUSIVE USE SMOKEJUMPER FLIGHT SERVICES IN SUPPORT OF BLM AT BOISE, IDAHO - FY26 MAP",
      "naics": "115310",
      "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0264_1406_140D0426D0003_1406"
+    },
+    {
+     "recipient": "Stephen R Mantle",
+     "amount": 4072809.71,
+     "agency": "Departmental Offices",
+     "description": "WYOMING WILD HORSE AND BURRO TRAINING AND ADOPTION SERVICES CONTRACT",
+     "naics": "115210",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_140L0122C0002_1422_-NONE-_-NONE-"
     }
    ],
    "naics": [
@@ -3758,31 +3758,31 @@
      "amount": 3807191
     },
     {
-     "code": "334517",
-     "name": "Irradiation Apparatus Manufacturing",
-     "amount": 521606
-    },
-    {
      "code": "213112",
      "name": "Support Activities For Oil And Gas Operations",
      "amount": 410839
     },
     {
-     "code": "722310",
-     "name": "Food Service Contractors",
-     "amount": 341877
-    },
-    {
      "code": "541330",
      "name": "Engineering Services",
      "amount": 277050
+    },
+    {
+     "code": "722310",
+     "name": "Food Service Contractors",
+     "amount": 163940
+    },
+    {
+     "code": "611710",
+     "name": "Educational Support Services",
+     "amount": 120000
     }
    ]
   },
   "PR": {
    "name": "Puerto Rico",
-   "amount30": 4860812,
-   "contracts30": 186,
+   "amount30": 4607849,
+   "contracts30": 171,
    "top": [
     {
      "recipient": "Arbor E & T LLC",
@@ -3834,7 +3834,7 @@
     {
      "code": "236220",
      "name": "Commercial And Institutional Building Construction",
-     "amount": 1134735
+     "amount": 1130687
     },
     {
      "code": "541620",

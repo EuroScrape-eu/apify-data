@@ -1,0 +1,60 @@
+[
+  {
+    "type": "company",
+    "companyNumber": "CT-3546983",
+    "name": "Gaynor Digital LLC",
+    "tradeName": null,
+    "legalForm": "Limited liability company (LLC)",
+    "entityType": "llc",
+    "registeredOn": "2026-11-07",
+    "activity": "Custom Computer Programming Services (NAICS 541511)",
+    "address": "751 Daniels Farm Rd, Trumbull, CT 06611",
+    "city": "Trumbull",
+    "postcode": "06611",
+    "area": null,
+    "stateCode": "CT",
+    "stateName": "Connecticut",
+    "sourceCode": "CT",
+    "sourceKind": "state_register",
+    "source": "Connecticut register (Secretary of the State)",
+    "sourceUrl": "https://data.ct.gov/resource/n7gp-d28j.json?accountnumber=3546983&$select=accountnumber,name,status,date_registration,business_type,naics_code,billingcity,billingstate",
+    "changeType": null,
+    "scrapedAt": "2026-11-07T18:09:03.597Z"
+  },
+  {
+    "type": "summary",
+    "sourceCode": "NY",
+    "sourceKind": "state_register",
+    "source": "New York State register (Department of State)",
+    "stateName": "New York",
+    "from": "2026-10-31",
+    "to": "2026-11-07",
+    "companies": 14,
+    "byEntityType": {
+      "llc": 12,
+      "corporation": 2
+    },
+    "topCities": [
+      {
+        "city": "Hempstead",
+        "companies": 2
+      },
+      {
+        "city": "New York",
+        "companies": 1
+      },
+      {
+        "city": "Bronx",
+        "companies": 1
+      },
+      {
+        "city": "Brooklyn",
+        "companies": 1
+      }
+    ],
+    "newestFilingDate": "2026-11-06",
+    "oldestFilingDate": "2026-11-06",
+    "publicationDelayNote": null,
+    "generatedAt": "2026-11-07T18:09:03.633Z"
+  }
+]

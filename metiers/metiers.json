@@ -1,0 +1,26 @@
+{
+  "_note": "Métiers et départements des pages /fr/metiers/ (idée 6 du 10/11/2026). Les comptes viennent de outils/metiers_comptes.py (API officielle Recherche d'entreprises, gratuite) et sont écrits dans comptes.json. Ajouter un métier ou un département ici, relancer le script, reconstruire le site.",
+  "departements": ["75", "13", "69", "59", "33", "31", "44", "34", "06", "38"],
+  "metiers": [
+    {"slug": "plombiers", "naf": "43.22A", "nom": "plombiers", "un": "plombier", "en": "plumbers", "batiment": true},
+    {"slug": "electriciens", "naf": "43.21A", "nom": "électriciens", "un": "électricien", "en": "electricians", "batiment": true},
+    {"slug": "chauffagistes", "naf": "43.22B", "nom": "chauffagistes et installateurs de climatisation", "un": "chauffagiste", "en": "heating and air-conditioning installers", "batiment": true},
+    {"slug": "menuisiers", "naf": "43.32A", "nom": "menuisiers", "un": "menuisier", "en": "joiners", "batiment": true},
+    {"slug": "peintres-en-batiment", "naf": "43.34Z", "nom": "peintres en bâtiment", "un": "peintre en bâtiment", "en": "painters and decorators", "batiment": true},
+    {"slug": "macons", "naf": "43.99C", "nom": "maçons", "un": "maçon", "en": "masons", "batiment": true},
+    {"slug": "couvreurs", "naf": "43.91B", "nom": "couvreurs", "un": "couvreur", "en": "roofers", "batiment": true},
+    {"slug": "paysagistes", "naf": "81.30Z", "nom": "paysagistes", "un": "paysagiste", "en": "landscapers", "batiment": false},
+    {"slug": "restaurants", "naf": "56.10A", "nom": "restaurants", "un": "restaurant", "en": "restaurants", "batiment": false},
+    {"slug": "restauration-rapide", "naf": "56.10C", "nom": "enseignes de restauration rapide", "un": "restaurant rapide", "en": "fast-food outlets", "batiment": false},
+    {"slug": "boulangeries", "naf": "10.71C", "nom": "boulangeries", "un": "boulangerie", "en": "bakeries", "batiment": false},
+    {"slug": "coiffeurs", "naf": "96.02A", "nom": "salons de coiffure", "un": "salon de coiffure", "en": "hairdressers", "batiment": false},
+    {"slug": "instituts-de-beaute", "naf": "96.02B", "nom": "instituts de beauté", "un": "institut de beauté", "en": "beauty salons", "batiment": false},
+    {"slug": "garages", "naf": "45.20A", "nom": "garages automobiles", "un": "garage automobile", "en": "car repair shops", "batiment": false},
+    {"slug": "agences-immobilieres", "naf": "68.31Z", "nom": "agences immobilières", "un": "agence immobilière", "en": "real-estate agencies", "batiment": false},
+    {"slug": "experts-comptables", "naf": "69.20Z", "nom": "cabinets comptables", "un": "cabinet comptable", "en": "accounting firms", "batiment": false},
+    {"slug": "developpement-logiciel", "naf": "62.01Z", "nom": "entreprises de programmation informatique", "un": "entreprise de programmation informatique", "en": "software development companies", "batiment": false},
+    {"slug": "pharmacies", "naf": "47.73Z", "nom": "pharmacies", "un": "pharmacie", "en": "pharmacies", "batiment": false},
+    {"slug": "architectes", "naf": "71.11Z", "nom": "cabinets d'architecture", "un": "cabinet d'architecture", "en": "architecture firms", "batiment": false},
+    {"slug": "entreprises-de-nettoyage", "naf": "81.21Z", "nom": "entreprises de nettoyage", "un": "entreprise de nettoyage", "en": "cleaning companies", "batiment": false}
+  ]
+}

@@ -1,0 +1,1485 @@
+{
+ "date": "2026-11-10",
+ "source": "API Recherche d'entreprises (DINUM), Licence Ouverte 2.0",
+ "definition": "entreprises actives dont l'activité principale est le code NAF indiqué, avec au moins un établissement dans le département",
+ "comptes": {
+  "plombiers|75": {
+   "actives": 3740,
+   "individuelles": 1156,
+   "employeuses": 782,
+   "dix_salaries_et_plus": 117,
+   "rge": 59,
+   "plafond": false
+  },
+  "plombiers|13": {
+   "actives": 2835,
+   "individuelles": 1499,
+   "employeuses": 551,
+   "dix_salaries_et_plus": 41,
+   "rge": 83,
+   "plafond": false
+  },
+  "plombiers|69": {
+   "actives": 2272,
+   "individuelles": 966,
+   "employeuses": 515,
+   "dix_salaries_et_plus": 64,
+   "rge": 186,
+   "plafond": false
+  },
+  "plombiers|59": {
+   "actives": 1637,
+   "individuelles": 862,
+   "employeuses": 317,
+   "dix_salaries_et_plus": 37,
+   "rge": 146,
+   "plafond": false
+  },
+  "plombiers|33": {
+   "actives": 1988,
+   "individuelles": 1096,
+   "employeuses": 384,
+   "dix_salaries_et_plus": 49,
+   "rge": 125,
+   "plafond": false
+  },
+  "plombiers|31": {
+   "actives": 1429,
+   "individuelles": 734,
+   "employeuses": 318,
+   "dix_salaries_et_plus": 37,
+   "rge": 152,
+   "plafond": false
+  },
+  "plombiers|44": {
+   "actives": 1207,
+   "individuelles": 463,
+   "employeuses": 308,
+   "dix_salaries_et_plus": 46,
+   "rge": 179,
+   "plafond": false
+  },
+  "plombiers|34": {
+   "actives": 1780,
+   "individuelles": 1034,
+   "employeuses": 302,
+   "dix_salaries_et_plus": 23,
+   "rge": 90,
+   "plafond": false
+  },
+  "plombiers|06": {
+   "actives": 2487,
+   "individuelles": 1335,
+   "employeuses": 465,
+   "dix_salaries_et_plus": 39,
+   "rge": 63,
+   "plafond": false
+  },
+  "plombiers|38": {
+   "actives": 1638,
+   "individuelles": 751,
+   "employeuses": 394,
+   "dix_salaries_et_plus": 35,
+   "rge": 202,
+   "plafond": false
+  },
+  "electriciens|75": {
+   "actives": 6053,
+   "individuelles": 2020,
+   "employeuses": 1112,
+   "dix_salaries_et_plus": 179,
+   "rge": 40,
+   "plafond": false
+  },
+  "electriciens|13": {
+   "actives": 5135,
+   "individuelles": 2713,
+   "employeuses": 957,
+   "dix_salaries_et_plus": 158,
+   "rge": 114,
+   "plafond": false
+  },
+  "electriciens|69": {
+   "actives": 4119,
+   "individuelles": 1778,
+   "employeuses": 1014,
+   "dix_salaries_et_plus": 198,
+   "rge": 174,
+   "plafond": false
+  },
+  "electriciens|59": {
+   "actives": 3477,
+   "individuelles": 1770,
+   "employeuses": 735,
+   "dix_salaries_et_plus": 181,
+   "rge": 149,
+   "plafond": false
+  },
+  "electriciens|33": {
+   "actives": 3480,
+   "individuelles": 1916,
+   "employeuses": 660,
+   "dix_salaries_et_plus": 121,
+   "rge": 157,
+   "plafond": false
+  },
+  "electriciens|31": {
+   "actives": 2886,
+   "individuelles": 1459,
+   "employeuses": 610,
+   "dix_salaries_et_plus": 120,
+   "rge": 132,
+   "plafond": false
+  },
+  "electriciens|44": {
+   "actives": 1838,
+   "individuelles": 700,
+   "employeuses": 508,
+   "dix_salaries_et_plus": 125,
+   "rge": 138,
+   "plafond": false
+  },
+  "electriciens|34": {
+   "actives": 3381,
+   "individuelles": 1881,
+   "employeuses": 574,
+   "dix_salaries_et_plus": 95,
+   "rge": 158,
+   "plafond": false
+  },
+  "electriciens|06": {
+   "actives": 3851,
+   "individuelles": 2082,
+   "employeuses": 666,
+   "dix_salaries_et_plus": 89,
+   "rge": 40,
+   "plafond": false
+  },
+  "electriciens|38": {
+   "actives": 2863,
+   "individuelles": 1352,
+   "employeuses": 659,
+   "dix_salaries_et_plus": 119,
+   "rge": 136,
+   "plafond": false
+  },
+  "chauffagistes|75": {
+   "actives": 2058,
+   "individuelles": 226,
+   "employeuses": 513,
+   "dix_salaries_et_plus": 120,
+   "rge": 113,
+   "plafond": false
+  },
+  "chauffagistes|13": {
+   "actives": 1873,
+   "individuelles": 610,
+   "employeuses": 524,
+   "dix_salaries_et_plus": 112,
+   "rge": 148,
+   "plafond": false
+  },
+  "chauffagistes|69": {
+   "actives": 1563,
+   "individuelles": 358,
+   "employeuses": 535,
+   "dix_salaries_et_plus": 142,
+   "rge": 255,
+   "plafond": false
+  },
+  "chauffagistes|59": {
+   "actives": 1251,
+   "individuelles": 381,
+   "employeuses": 435,
+   "dix_salaries_et_plus": 145,
+   "rge": 259,
+   "plafond": false
+  },
+  "chauffagistes|33": {
+   "actives": 1301,
+   "individuelles": 404,
+   "employeuses": 403,
+   "dix_salaries_et_plus": 99,
+   "rge": 243,
+   "plafond": false
+  },
+  "chauffagistes|31": {
+   "actives": 1113,
+   "individuelles": 341,
+   "employeuses": 355,
+   "dix_salaries_et_plus": 107,
+   "rge": 214,
+   "plafond": false
+  },
+  "chauffagistes|44": {
+   "actives": 498,
+   "individuelles": 79,
+   "employeuses": 215,
+   "dix_salaries_et_plus": 82,
+   "rge": 122,
+   "plafond": false
+  },
+  "chauffagistes|34": {
+   "actives": 1150,
+   "individuelles": 404,
+   "employeuses": 335,
+   "dix_salaries_et_plus": 83,
+   "rge": 151,
+   "plafond": false
+  },
+  "chauffagistes|06": {
+   "actives": 1220,
+   "individuelles": 466,
+   "employeuses": 362,
+   "dix_salaries_et_plus": 82,
+   "rge": 101,
+   "plafond": false
+  },
+  "chauffagistes|38": {
+   "actives": 1027,
+   "individuelles": 286,
+   "employeuses": 365,
+   "dix_salaries_et_plus": 83,
+   "rge": 211,
+   "plafond": false
+  },
+  "menuisiers|75": {
+   "actives": 2304,
+   "individuelles": 826,
+   "employeuses": 460,
+   "dix_salaries_et_plus": 70,
+   "rge": 29,
+   "plafond": false
+  },
+  "menuisiers|13": {
+   "actives": 1921,
+   "individuelles": 998,
+   "employeuses": 381,
+   "dix_salaries_et_plus": 46,
+   "rge": 102,
+   "plafond": false
+  },
+  "menuisiers|69": {
+   "actives": 1997,
+   "individuelles": 923,
+   "employeuses": 483,
+   "dix_salaries_et_plus": 89,
+   "rge": 204,
+   "plafond": false
+  },
+  "menuisiers|59": {
+   "actives": 2198,
+   "individuelles": 982,
+   "employeuses": 542,
+   "dix_salaries_et_plus": 113,
+   "rge": 219,
+   "plafond": false
+  },
+  "menuisiers|33": {
+   "actives": 2328,
+   "individuelles": 1312,
+   "employeuses": 428,
+   "dix_salaries_et_plus": 67,
+   "rge": 119,
+   "plafond": false
+  },
+  "menuisiers|31": {
+   "actives": 1372,
+   "individuelles": 706,
+   "employeuses": 283,
+   "dix_salaries_et_plus": 40,
+   "rge": 119,
+   "plafond": false
+  },
+  "menuisiers|44": {
+   "actives": 1753,
+   "individuelles": 702,
+   "employeuses": 490,
+   "dix_salaries_et_plus": 90,
+   "rge": 198,
+   "plafond": false
+  },
+  "menuisiers|34": {
+   "actives": 1553,
+   "individuelles": 935,
+   "employeuses": 285,
+   "dix_salaries_et_plus": 38,
+   "rge": 84,
+   "plafond": false
+  },
+  "menuisiers|06": {
+   "actives": 1563,
+   "individuelles": 928,
+   "employeuses": 239,
+   "dix_salaries_et_plus": 26,
+   "rge": 44,
+   "plafond": false
+  },
+  "menuisiers|38": {
+   "actives": 1587,
+   "individuelles": 764,
+   "employeuses": 351,
+   "dix_salaries_et_plus": 46,
+   "rge": 197,
+   "plafond": false
+  },
+  "peintres-en-batiment|75": {
+   "actives": 8231,
+   "individuelles": 2030,
+   "employeuses": 1296,
+   "dix_salaries_et_plus": 139,
+   "rge": 40,
+   "plafond": false
+  },
+  "peintres-en-batiment|13": {
+   "actives": 4011,
+   "individuelles": 2358,
+   "employeuses": 546,
+   "dix_salaries_et_plus": 37,
+   "rge": 22,
+   "plafond": false
+  },
+  "peintres-en-batiment|69": {
+   "actives": 2963,
+   "individuelles": 1470,
+   "employeuses": 495,
+   "dix_salaries_et_plus": 64,
+   "rge": 82,
+   "plafond": false
+  },
+  "peintres-en-batiment|59": {
+   "actives": 2070,
+   "individuelles": 1250,
+   "employeuses": 380,
+   "dix_salaries_et_plus": 78,
+   "rge": 17,
+   "plafond": false
+  },
+  "peintres-en-batiment|33": {
+   "actives": 3309,
+   "individuelles": 2285,
+   "employeuses": 434,
+   "dix_salaries_et_plus": 50,
+   "rge": 22,
+   "plafond": false
+  },
+  "peintres-en-batiment|31": {
+   "actives": 2451,
+   "individuelles": 1571,
+   "employeuses": 330,
+   "dix_salaries_et_plus": 42,
+   "rge": 32,
+   "plafond": false
+  },
+  "peintres-en-batiment|44": {
+   "actives": 2060,
+   "individuelles": 1232,
+   "employeuses": 414,
+   "dix_salaries_et_plus": 73,
+   "rge": 39,
+   "plafond": false
+  },
+  "peintres-en-batiment|34": {
+   "actives": 2648,
+   "individuelles": 1744,
+   "employeuses": 310,
+   "dix_salaries_et_plus": 34,
+   "rge": 33,
+   "plafond": false
+  },
+  "peintres-en-batiment|06": {
+   "actives": 4262,
+   "individuelles": 2307,
+   "employeuses": 504,
+   "dix_salaries_et_plus": 36,
+   "rge": 32,
+   "plafond": false
+  },
+  "peintres-en-batiment|38": {
+   "actives": 2305,
+   "individuelles": 1482,
+   "employeuses": 335,
+   "dix_salaries_et_plus": 42,
+   "rge": 60,
+   "plafond": false
+  },
+  "macons|75": {
+   "actives": 8124,
+   "individuelles": 1070,
+   "employeuses": 1060,
+   "dix_salaries_et_plus": 203,
+   "rge": 32,
+   "plafond": false
+  },
+  "macons|13": {
+   "actives": 9425,
+   "individuelles": 3113,
+   "employeuses": 1912,
+   "dix_salaries_et_plus": 160,
+   "rge": 68,
+   "plafond": false
+  },
+  "macons|69": {
+   "actives": 3229,
+   "individuelles": 1054,
+   "employeuses": 709,
+   "dix_salaries_et_plus": 115,
+   "rge": 64,
+   "plafond": false
+  },
+  "macons|59": {
+   "actives": 2766,
+   "individuelles": 1097,
+   "employeuses": 652,
+   "dix_salaries_et_plus": 139,
+   "rge": 109,
+   "plafond": false
+  },
+  "macons|33": {
+   "actives": 4688,
+   "individuelles": 2010,
+   "employeuses": 981,
+   "dix_salaries_et_plus": 117,
+   "rge": 32,
+   "plafond": false
+  },
+  "macons|31": {
+   "actives": 3791,
+   "individuelles": 1470,
+   "employeuses": 784,
+   "dix_salaries_et_plus": 94,
+   "rge": 49,
+   "plafond": false
+  },
+  "macons|44": {
+   "actives": 2080,
+   "individuelles": 594,
+   "employeuses": 592,
+   "dix_salaries_et_plus": 105,
+   "rge": 24,
+   "plafond": false
+  },
+  "macons|34": {
+   "actives": 6027,
+   "individuelles": 2553,
+   "employeuses": 1042,
+   "dix_salaries_et_plus": 102,
+   "rge": 74,
+   "plafond": false
+  },
+  "macons|06": {
+   "actives": 9582,
+   "individuelles": 4423,
+   "employeuses": 1146,
+   "dix_salaries_et_plus": 108,
+   "rge": 24,
+   "plafond": false
+  },
+  "macons|38": {
+   "actives": 3116,
+   "individuelles": 1411,
+   "employeuses": 740,
+   "dix_salaries_et_plus": 88,
+   "rge": 68,
+   "plafond": false
+  },
+  "couvreurs|75": {
+   "actives": 941,
+   "individuelles": 413,
+   "employeuses": 174,
+   "dix_salaries_et_plus": 41,
+   "rge": 18,
+   "plafond": false
+  },
+  "couvreurs|13": {
+   "actives": 662,
+   "individuelles": 469,
+   "employeuses": 68,
+   "dix_salaries_et_plus": 8,
+   "rge": 18,
+   "plafond": false
+  },
+  "couvreurs|69": {
+   "actives": 583,
+   "individuelles": 286,
+   "employeuses": 140,
+   "dix_salaries_et_plus": 24,
+   "rge": 38,
+   "plafond": false
+  },
+  "couvreurs|59": {
+   "actives": 1895,
+   "individuelles": 1053,
+   "employeuses": 480,
+   "dix_salaries_et_plus": 83,
+   "rge": 174,
+   "plafond": false
+  },
+  "couvreurs|33": {
+   "actives": 1464,
+   "individuelles": 1048,
+   "employeuses": 206,
+   "dix_salaries_et_plus": 40,
+   "rge": 47,
+   "plafond": false
+  },
+  "couvreurs|31": {
+   "actives": 836,
+   "individuelles": 533,
+   "employeuses": 130,
+   "dix_salaries_et_plus": 20,
+   "rge": 26,
+   "plafond": false
+  },
+  "couvreurs|44": {
+   "actives": 1219,
+   "individuelles": 739,
+   "employeuses": 271,
+   "dix_salaries_et_plus": 41,
+   "rge": 71,
+   "plafond": false
+  },
+  "couvreurs|34": {
+   "actives": 480,
+   "individuelles": 308,
+   "employeuses": 93,
+   "dix_salaries_et_plus": 15,
+   "rge": 20,
+   "plafond": false
+  },
+  "couvreurs|06": {
+   "actives": 486,
+   "individuelles": 322,
+   "employeuses": 53,
+   "dix_salaries_et_plus": 8,
+   "rge": 9,
+   "plafond": false
+  },
+  "couvreurs|38": {
+   "actives": 424,
+   "individuelles": 259,
+   "employeuses": 90,
+   "dix_salaries_et_plus": 17,
+   "rge": 29,
+   "plafond": false
+  },
+  "paysagistes|75": {
+   "actives": 827,
+   "individuelles": 345,
+   "employeuses": 138,
+   "dix_salaries_et_plus": 34,
+   "plafond": false
+  },
+  "paysagistes|13": {
+   "actives": 2072,
+   "individuelles": 1054,
+   "employeuses": 515,
+   "dix_salaries_et_plus": 72,
+   "plafond": false
+  },
+  "paysagistes|69": {
+   "actives": 1342,
+   "individuelles": 486,
+   "employeuses": 469,
+   "dix_salaries_et_plus": 75,
+   "plafond": false
+  },
+  "paysagistes|59": {
+   "actives": 1351,
+   "individuelles": 594,
+   "employeuses": 461,
+   "dix_salaries_et_plus": 90,
+   "plafond": false
+  },
+  "paysagistes|33": {
+   "actives": 1605,
+   "individuelles": 910,
+   "employeuses": 381,
+   "dix_salaries_et_plus": 69,
+   "plafond": false
+  },
+  "paysagistes|31": {
+   "actives": 1272,
+   "individuelles": 712,
+   "employeuses": 290,
+   "dix_salaries_et_plus": 48,
+   "plafond": false
+  },
+  "paysagistes|44": {
+   "actives": 1207,
+   "individuelles": 459,
+   "employeuses": 451,
+   "dix_salaries_et_plus": 83,
+   "plafond": false
+  },
+  "paysagistes|34": {
+   "actives": 1285,
+   "individuelles": 660,
+   "employeuses": 303,
+   "dix_salaries_et_plus": 42,
+   "plafond": false
+  },
+  "paysagistes|06": {
+   "actives": 2646,
+   "individuelles": 1674,
+   "employeuses": 573,
+   "dix_salaries_et_plus": 68,
+   "plafond": false
+  },
+  "paysagistes|38": {
+   "actives": 1252,
+   "individuelles": 634,
+   "employeuses": 342,
+   "dix_salaries_et_plus": 45,
+   "plafond": false
+  },
+  "restaurants|75": {
+   "actives": 24592,
+   "individuelles": 1927,
+   "employeuses": 8720,
+   "dix_salaries_et_plus": 2802,
+   "plafond": false,
+   "decoupe": "codes postaux de Paris (21 recherches)",
+   "date_decoupe": "2026-11-16"
+  },
+  "restaurants|13": {
+   "actives": 5965,
+   "individuelles": 767,
+   "employeuses": 2292,
+   "dix_salaries_et_plus": 429,
+   "plafond": false
+  },
+  "restaurants|69": {
+   "actives": 5412,
+   "individuelles": 665,
+   "employeuses": 2152,
+   "dix_salaries_et_plus": 425,
+   "plafond": false
+  },
+  "restaurants|59": {
+   "actives": 3995,
+   "individuelles": 519,
+   "employeuses": 1765,
+   "dix_salaries_et_plus": 456,
+   "plafond": false
+  },
+  "restaurants|33": {
+   "actives": 3833,
+   "individuelles": 503,
+   "employeuses": 1686,
+   "dix_salaries_et_plus": 417,
+   "plafond": false
+  },
+  "restaurants|31": {
+   "actives": 2947,
+   "individuelles": 302,
+   "employeuses": 1262,
+   "dix_salaries_et_plus": 292,
+   "plafond": false
+  },
+  "restaurants|44": {
+   "actives": 2520,
+   "individuelles": 247,
+   "employeuses": 1272,
+   "dix_salaries_et_plus": 247,
+   "plafond": false
+  },
+  "restaurants|34": {
+   "actives": 4419,
+   "individuelles": 535,
+   "employeuses": 1581,
+   "dix_salaries_et_plus": 260,
+   "plafond": false
+  },
+  "restaurants|06": {
+   "actives": 5308,
+   "individuelles": 586,
+   "employeuses": 2060,
+   "dix_salaries_et_plus": 443,
+   "plafond": false
+  },
+  "restaurants|38": {
+   "actives": 3227,
+   "individuelles": 448,
+   "employeuses": 1262,
+   "dix_salaries_et_plus": 214,
+   "plafond": false
+  },
+  "restauration-rapide|75": {
+   "actives": 16588,
+   "individuelles": 1601,
+   "employeuses": 4768,
+   "dix_salaries_et_plus": 836,
+   "plafond": false,
+   "decoupe": "codes postaux de Paris (21 recherches)",
+   "date_decoupe": "2026-11-16"
+  },
+  "restauration-rapide|13": {
+   "actives": 7970,
+   "individuelles": 2377,
+   "employeuses": 2039,
+   "dix_salaries_et_plus": 346,
+   "plafond": false
+  },
+  "restauration-rapide|69": {
+   "actives": 5196,
+   "individuelles": 1296,
+   "employeuses": 1588,
+   "dix_salaries_et_plus": 321,
+   "plafond": false
+  },
+  "restauration-rapide|59": {
+   "actives": 6251,
+   "individuelles": 1452,
+   "employeuses": 2015,
+   "dix_salaries_et_plus": 376,
+   "plafond": false
+  },
+  "restauration-rapide|33": {
+   "actives": 4932,
+   "individuelles": 1713,
+   "employeuses": 1345,
+   "dix_salaries_et_plus": 255,
+   "plafond": false
+  },
+  "restauration-rapide|31": {
+   "actives": 4150,
+   "individuelles": 1356,
+   "employeuses": 1208,
+   "dix_salaries_et_plus": 265,
+   "plafond": false
+  },
+  "restauration-rapide|44": {
+   "actives": 2434,
+   "individuelles": 738,
+   "employeuses": 859,
+   "dix_salaries_et_plus": 171,
+   "plafond": false
+  },
+  "restauration-rapide|34": {
+   "actives": 5101,
+   "individuelles": 1540,
+   "employeuses": 1294,
+   "dix_salaries_et_plus": 184,
+   "plafond": false
+  },
+  "restauration-rapide|06": {
+   "actives": 5060,
+   "individuelles": 1268,
+   "employeuses": 1395,
+   "dix_salaries_et_plus": 226,
+   "plafond": false
+  },
+  "restauration-rapide|38": {
+   "actives": 3203,
+   "individuelles": 1155,
+   "employeuses": 886,
+   "dix_salaries_et_plus": 148,
+   "plafond": false
+  },
+  "boulangeries|75": {
+   "actives": 2333,
+   "individuelles": 324,
+   "employeuses": 1134,
+   "dix_salaries_et_plus": 441,
+   "plafond": false
+  },
+  "boulangeries|13": {
+   "actives": 1603,
+   "individuelles": 223,
+   "employeuses": 758,
+   "dix_salaries_et_plus": 203,
+   "plafond": false
+  },
+  "boulangeries|69": {
+   "actives": 1149,
+   "individuelles": 172,
+   "employeuses": 636,
+   "dix_salaries_et_plus": 198,
+   "plafond": false
+  },
+  "boulangeries|59": {
+   "actives": 1363,
+   "individuelles": 399,
+   "employeuses": 755,
+   "dix_salaries_et_plus": 228,
+   "plafond": false
+  },
+  "boulangeries|33": {
+   "actives": 855,
+   "individuelles": 106,
+   "employeuses": 502,
+   "dix_salaries_et_plus": 174,
+   "plafond": false
+  },
+  "boulangeries|31": {
+   "actives": 639,
+   "individuelles": 96,
+   "employeuses": 372,
+   "dix_salaries_et_plus": 138,
+   "plafond": false
+  },
+  "boulangeries|44": {
+   "actives": 799,
+   "individuelles": 137,
+   "employeuses": 492,
+   "dix_salaries_et_plus": 190,
+   "plafond": false
+  },
+  "boulangeries|34": {
+   "actives": 727,
+   "individuelles": 141,
+   "employeuses": 394,
+   "dix_salaries_et_plus": 119,
+   "plafond": false
+  },
+  "boulangeries|06": {
+   "actives": 842,
+   "individuelles": 142,
+   "employeuses": 396,
+   "dix_salaries_et_plus": 128,
+   "plafond": false
+  },
+  "boulangeries|38": {
+   "actives": 741,
+   "individuelles": 136,
+   "employeuses": 418,
+   "dix_salaries_et_plus": 103,
+   "plafond": false
+  },
+  "coiffeurs|75": {
+   "actives": 5307,
+   "individuelles": 1185,
+   "employeuses": 1888,
+   "dix_salaries_et_plus": 88,
+   "plafond": false
+  },
+  "coiffeurs|13": {
+   "actives": 3942,
+   "individuelles": 1910,
+   "employeuses": 1174,
+   "dix_salaries_et_plus": 24,
+   "plafond": false
+  },
+  "coiffeurs|69": {
+   "actives": 3015,
+   "individuelles": 1190,
+   "employeuses": 1037,
+   "dix_salaries_et_plus": 26,
+   "plafond": false
+  },
+  "coiffeurs|59": {
+   "actives": 3899,
+   "individuelles": 2218,
+   "employeuses": 1136,
+   "dix_salaries_et_plus": 41,
+   "plafond": false
+  },
+  "coiffeurs|33": {
+   "actives": 2750,
+   "individuelles": 1476,
+   "employeuses": 866,
+   "dix_salaries_et_plus": 28,
+   "plafond": false
+  },
+  "coiffeurs|31": {
+   "actives": 2292,
+   "individuelles": 1067,
+   "employeuses": 727,
+   "dix_salaries_et_plus": 35,
+   "plafond": false
+  },
+  "coiffeurs|44": {
+   "actives": 1783,
+   "individuelles": 815,
+   "employeuses": 728,
+   "dix_salaries_et_plus": 20,
+   "plafond": false
+  },
+  "coiffeurs|34": {
+   "actives": 2513,
+   "individuelles": 1336,
+   "employeuses": 675,
+   "dix_salaries_et_plus": 16,
+   "plafond": false
+  },
+  "coiffeurs|06": {
+   "actives": 2755,
+   "individuelles": 1407,
+   "employeuses": 722,
+   "dix_salaries_et_plus": 25,
+   "plafond": false
+  },
+  "coiffeurs|38": {
+   "actives": 2032,
+   "individuelles": 1079,
+   "employeuses": 625,
+   "dix_salaries_et_plus": 12,
+   "plafond": false
+  },
+  "instituts-de-beaute|75": {
+   "actives": 5128,
+   "individuelles": 1706,
+   "employeuses": 1429,
+   "dix_salaries_et_plus": 50,
+   "plafond": false
+  },
+  "instituts-de-beaute|13": {
+   "actives": 4297,
+   "individuelles": 3255,
+   "employeuses": 396,
+   "dix_salaries_et_plus": 13,
+   "plafond": false
+  },
+  "instituts-de-beaute|69": {
+   "actives": 2561,
+   "individuelles": 1773,
+   "employeuses": 328,
+   "dix_salaries_et_plus": 15,
+   "plafond": false
+  },
+  "instituts-de-beaute|59": {
+   "actives": 2842,
+   "individuelles": 2301,
+   "employeuses": 234,
+   "dix_salaries_et_plus": 13,
+   "plafond": false
+  },
+  "instituts-de-beaute|33": {
+   "actives": 2823,
+   "individuelles": 2224,
+   "employeuses": 276,
+   "dix_salaries_et_plus": 9,
+   "plafond": false
+  },
+  "instituts-de-beaute|31": {
+   "actives": 2038,
+   "individuelles": 1546,
+   "employeuses": 196,
+   "dix_salaries_et_plus": 8,
+   "plafond": false
+  },
+  "instituts-de-beaute|44": {
+   "actives": 1338,
+   "individuelles": 1006,
+   "employeuses": 207,
+   "dix_salaries_et_plus": 6,
+   "plafond": false
+  },
+  "instituts-de-beaute|34": {
+   "actives": 2322,
+   "individuelles": 1849,
+   "employeuses": 199,
+   "dix_salaries_et_plus": 6,
+   "plafond": false
+  },
+  "instituts-de-beaute|06": {
+   "actives": 3466,
+   "individuelles": 2763,
+   "employeuses": 292,
+   "dix_salaries_et_plus": 14,
+   "plafond": false
+  },
+  "instituts-de-beaute|38": {
+   "actives": 1795,
+   "individuelles": 1367,
+   "employeuses": 182,
+   "dix_salaries_et_plus": 7,
+   "plafond": false
+  },
+  "garages|75": {
+   "actives": 2043,
+   "individuelles": 724,
+   "employeuses": 319,
+   "dix_salaries_et_plus": 61,
+   "plafond": false
+  },
+  "garages|13": {
+   "actives": 4223,
+   "individuelles": 1452,
+   "employeuses": 1238,
+   "dix_salaries_et_plus": 96,
+   "plafond": false
+  },
+  "garages|69": {
+   "actives": 3083,
+   "individuelles": 1091,
+   "employeuses": 965,
+   "dix_salaries_et_plus": 123,
+   "plafond": false
+  },
+  "garages|59": {
+   "actives": 2674,
+   "individuelles": 1198,
+   "employeuses": 751,
+   "dix_salaries_et_plus": 86,
+   "plafond": false
+  },
+  "garages|33": {
+   "actives": 2615,
+   "individuelles": 1124,
+   "employeuses": 822,
+   "dix_salaries_et_plus": 103,
+   "plafond": false
+  },
+  "garages|31": {
+   "actives": 2114,
+   "individuelles": 863,
+   "employeuses": 686,
+   "dix_salaries_et_plus": 87,
+   "plafond": false
+  },
+  "garages|44": {
+   "actives": 1491,
+   "individuelles": 485,
+   "employeuses": 597,
+   "dix_salaries_et_plus": 95,
+   "plafond": false
+  },
+  "garages|34": {
+   "actives": 2269,
+   "individuelles": 1019,
+   "employeuses": 650,
+   "dix_salaries_et_plus": 75,
+   "plafond": false
+  },
+  "garages|06": {
+   "actives": 2530,
+   "individuelles": 1130,
+   "employeuses": 719,
+   "dix_salaries_et_plus": 62,
+   "plafond": false
+  },
+  "garages|38": {
+   "actives": 2501,
+   "individuelles": 1058,
+   "employeuses": 784,
+   "dix_salaries_et_plus": 66,
+   "plafond": false
+  },
+  "agences-immobilieres|75": {
+   "actives": 17767,
+   "individuelles": 2984,
+   "employeuses": 2403,
+   "dix_salaries_et_plus": 241,
+   "plafond": false,
+   "decoupe": "codes postaux de Paris (21 recherches)",
+   "date_decoupe": "2026-11-16"
+  },
+  "agences-immobilieres|13": {
+   "actives": 5153,
+   "individuelles": 2189,
+   "employeuses": 882,
+   "dix_salaries_et_plus": 80,
+   "plafond": false
+  },
+  "agences-immobilieres|69": {
+   "actives": 4240,
+   "individuelles": 2035,
+   "employeuses": 703,
+   "dix_salaries_et_plus": 90,
+   "plafond": false
+  },
+  "agences-immobilieres|59": {
+   "actives": 3138,
+   "individuelles": 1503,
+   "employeuses": 502,
+   "dix_salaries_et_plus": 68,
+   "plafond": false
+  },
+  "agences-immobilieres|33": {
+   "actives": 3758,
+   "individuelles": 1635,
+   "employeuses": 693,
+   "dix_salaries_et_plus": 89,
+   "plafond": false
+  },
+  "agences-immobilieres|31": {
+   "actives": 2935,
+   "individuelles": 1370,
+   "employeuses": 584,
+   "dix_salaries_et_plus": 76,
+   "plafond": false
+  },
+  "agences-immobilieres|44": {
+   "actives": 2891,
+   "individuelles": 1669,
+   "employeuses": 464,
+   "dix_salaries_et_plus": 93,
+   "plafond": false
+  },
+  "agences-immobilieres|34": {
+   "actives": 3650,
+   "individuelles": 1897,
+   "employeuses": 621,
+   "dix_salaries_et_plus": 63,
+   "plafond": false
+  },
+  "agences-immobilieres|06": {
+   "actives": 6673,
+   "individuelles": 2795,
+   "employeuses": 1071,
+   "dix_salaries_et_plus": 65,
+   "plafond": false
+  },
+  "agences-immobilieres|38": {
+   "actives": 2683,
+   "individuelles": 1739,
+   "employeuses": 347,
+   "dix_salaries_et_plus": 31,
+   "plafond": false
+  },
+  "experts-comptables|75": {
+   "actives": 6625,
+   "individuelles": 1272,
+   "employeuses": 2788,
+   "dix_salaries_et_plus": 808,
+   "plafond": false
+  },
+  "experts-comptables|13": {
+   "actives": 1950,
+   "individuelles": 393,
+   "employeuses": 920,
+   "dix_salaries_et_plus": 243,
+   "plafond": false
+  },
+  "experts-comptables|69": {
+   "actives": 1758,
+   "individuelles": 197,
+   "employeuses": 834,
+   "dix_salaries_et_plus": 310,
+   "plafond": false
+  },
+  "experts-comptables|59": {
+   "actives": 1051,
+   "individuelles": 198,
+   "employeuses": 497,
+   "dix_salaries_et_plus": 178,
+   "plafond": false
+  },
+  "experts-comptables|33": {
+   "actives": 1149,
+   "individuelles": 183,
+   "employeuses": 513,
+   "dix_salaries_et_plus": 214,
+   "plafond": false
+  },
+  "experts-comptables|31": {
+   "actives": 1063,
+   "individuelles": 174,
+   "employeuses": 521,
+   "dix_salaries_et_plus": 185,
+   "plafond": false
+  },
+  "experts-comptables|44": {
+   "actives": 621,
+   "individuelles": 62,
+   "employeuses": 300,
+   "dix_salaries_et_plus": 155,
+   "plafond": false
+  },
+  "experts-comptables|34": {
+   "actives": 964,
+   "individuelles": 131,
+   "employeuses": 486,
+   "dix_salaries_et_plus": 170,
+   "plafond": false
+  },
+  "experts-comptables|06": {
+   "actives": 1082,
+   "individuelles": 210,
+   "employeuses": 532,
+   "dix_salaries_et_plus": 149,
+   "plafond": false
+  },
+  "experts-comptables|38": {
+   "actives": 654,
+   "individuelles": 87,
+   "employeuses": 351,
+   "dix_salaries_et_plus": 150,
+   "plafond": false
+  },
+  "developpement-logiciel|75": {
+   "actives": 27885,
+   "individuelles": 7790,
+   "employeuses": 3661,
+   "dix_salaries_et_plus": 1078,
+   "plafond": false,
+   "decoupe": "codes postaux de Paris (21 recherches)",
+   "date_decoupe": "2026-11-16"
+  },
+  "developpement-logiciel|13": {
+   "actives": 4122,
+   "individuelles": 2016,
+   "employeuses": 513,
+   "dix_salaries_et_plus": 155,
+   "plafond": false
+  },
+  "developpement-logiciel|69": {
+   "actives": 5535,
+   "individuelles": 2903,
+   "employeuses": 794,
+   "dix_salaries_et_plus": 256,
+   "plafond": false
+  },
+  "developpement-logiciel|59": {
+   "actives": 3433,
+   "individuelles": 1979,
+   "employeuses": 415,
+   "dix_salaries_et_plus": 132,
+   "plafond": false
+  },
+  "developpement-logiciel|33": {
+   "actives": 4095,
+   "individuelles": 2543,
+   "employeuses": 463,
+   "dix_salaries_et_plus": 132,
+   "plafond": false
+  },
+  "developpement-logiciel|31": {
+   "actives": 3201,
+   "individuelles": 1875,
+   "employeuses": 404,
+   "dix_salaries_et_plus": 140,
+   "plafond": false
+  },
+  "developpement-logiciel|44": {
+   "actives": 2534,
+   "individuelles": 1437,
+   "employeuses": 361,
+   "dix_salaries_et_plus": 118,
+   "plafond": false
+  },
+  "developpement-logiciel|34": {
+   "actives": 2757,
+   "individuelles": 1511,
+   "employeuses": 353,
+   "dix_salaries_et_plus": 103,
+   "plafond": false
+  },
+  "developpement-logiciel|06": {
+   "actives": 3008,
+   "individuelles": 1532,
+   "employeuses": 345,
+   "dix_salaries_et_plus": 86,
+   "plafond": false
+  },
+  "developpement-logiciel|38": {
+   "actives": 2081,
+   "individuelles": 1195,
+   "employeuses": 277,
+   "dix_salaries_et_plus": 80,
+   "plafond": false
+  },
+  "pharmacies|75": {
+   "actives": 1431,
+   "individuelles": 323,
+   "employeuses": 837,
+   "dix_salaries_et_plus": 181,
+   "plafond": false
+  },
+  "pharmacies|13": {
+   "actives": 1028,
+   "individuelles": 153,
+   "employeuses": 705,
+   "dix_salaries_et_plus": 155,
+   "plafond": false
+  },
+  "pharmacies|69": {
+   "actives": 641,
+   "individuelles": 102,
+   "employeuses": 509,
+   "dix_salaries_et_plus": 98,
+   "plafond": false
+  },
+  "pharmacies|59": {
+   "actives": 1096,
+   "individuelles": 205,
+   "employeuses": 817,
+   "dix_salaries_et_plus": 106,
+   "plafond": false
+  },
+  "pharmacies|33": {
+   "actives": 658,
+   "individuelles": 87,
+   "employeuses": 480,
+   "dix_salaries_et_plus": 103,
+   "plafond": false
+  },
+  "pharmacies|31": {
+   "actives": 484,
+   "individuelles": 47,
+   "employeuses": 386,
+   "dix_salaries_et_plus": 89,
+   "plafond": false
+  },
+  "pharmacies|44": {
+   "actives": 468,
+   "individuelles": 47,
+   "employeuses": 373,
+   "dix_salaries_et_plus": 78,
+   "plafond": false
+  },
+  "pharmacies|34": {
+   "actives": 517,
+   "individuelles": 96,
+   "employeuses": 372,
+   "dix_salaries_et_plus": 94,
+   "plafond": false
+  },
+  "pharmacies|06": {
+   "actives": 638,
+   "individuelles": 114,
+   "employeuses": 421,
+   "dix_salaries_et_plus": 83,
+   "plafond": false
+  },
+  "pharmacies|38": {
+   "actives": 423,
+   "individuelles": 51,
+   "employeuses": 341,
+   "dix_salaries_et_plus": 58,
+   "plafond": false
+  },
+  "architectes|75": {
+   "actives": 9710,
+   "individuelles": 4969,
+   "employeuses": 2141,
+   "dix_salaries_et_plus": 415,
+   "plafond": false
+  },
+  "architectes|13": {
+   "actives": 2056,
+   "individuelles": 1108,
+   "employeuses": 409,
+   "dix_salaries_et_plus": 53,
+   "plafond": false
+  },
+  "architectes|69": {
+   "actives": 1739,
+   "individuelles": 722,
+   "employeuses": 504,
+   "dix_salaries_et_plus": 101,
+   "plafond": false
+  },
+  "architectes|59": {
+   "actives": 1206,
+   "individuelles": 547,
+   "employeuses": 316,
+   "dix_salaries_et_plus": 42,
+   "plafond": false
+  },
+  "architectes|33": {
+   "actives": 1702,
+   "individuelles": 809,
+   "employeuses": 424,
+   "dix_salaries_et_plus": 76,
+   "plafond": false
+  },
+  "architectes|31": {
+   "actives": 1254,
+   "individuelles": 607,
+   "employeuses": 316,
+   "dix_salaries_et_plus": 42,
+   "plafond": false
+  },
+  "architectes|44": {
+   "actives": 1258,
+   "individuelles": 501,
+   "employeuses": 359,
+   "dix_salaries_et_plus": 66,
+   "plafond": false
+  },
+  "architectes|34": {
+   "actives": 1095,
+   "individuelles": 585,
+   "employeuses": 230,
+   "dix_salaries_et_plus": 27,
+   "plafond": false
+  },
+  "architectes|06": {
+   "actives": 1159,
+   "individuelles": 592,
+   "employeuses": 237,
+   "dix_salaries_et_plus": 26,
+   "plafond": false
+  },
+  "architectes|38": {
+   "actives": 854,
+   "individuelles": 437,
+   "employeuses": 190,
+   "dix_salaries_et_plus": 24,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|75": {
+   "actives": 9464,
+   "individuelles": 5738,
+   "employeuses": 1015,
+   "dix_salaries_et_plus": 477,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|13": {
+   "actives": 7789,
+   "individuelles": 6416,
+   "employeuses": 564,
+   "dix_salaries_et_plus": 227,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|69": {
+   "actives": 7277,
+   "individuelles": 5731,
+   "employeuses": 646,
+   "dix_salaries_et_plus": 245,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|59": {
+   "actives": 5031,
+   "individuelles": 4306,
+   "employeuses": 336,
+   "dix_salaries_et_plus": 174,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|33": {
+   "actives": 6108,
+   "individuelles": 5352,
+   "employeuses": 313,
+   "dix_salaries_et_plus": 144,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|31": {
+   "actives": 5151,
+   "individuelles": 4390,
+   "employeuses": 342,
+   "dix_salaries_et_plus": 151,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|44": {
+   "actives": 2682,
+   "individuelles": 2186,
+   "employeuses": 268,
+   "dix_salaries_et_plus": 140,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|34": {
+   "actives": 4773,
+   "individuelles": 3861,
+   "employeuses": 344,
+   "dix_salaries_et_plus": 121,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|06": {
+   "actives": 8313,
+   "individuelles": 7138,
+   "employeuses": 443,
+   "dix_salaries_et_plus": 137,
+   "plafond": false
+  },
+  "entreprises-de-nettoyage|38": {
+   "actives": 4542,
+   "individuelles": 3774,
+   "employeuses": 365,
+   "dix_salaries_et_plus": 138,
+   "plafond": false
+  }
+ }
+}

@@ -1,0 +1,3 @@
+Inter and Sora are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org/).
+Copyright their respective authors: https://fonts.google.com/specimen/Inter and https://fonts.google.com/specimen/Sora
+Files served unmodified, as distributed by Google Fonts.

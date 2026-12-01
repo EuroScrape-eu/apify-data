@@ -1,0 +1,187 @@
+{
+ "source": "BODACC creation notices (DILA open data, Licence Ouverte 2.0) and public DNS; counted by EuroScrape",
+ "latest": {
+  "mesure_le": "2026-11-30T08:56",
+  "periode": {
+   "depuis": "2026-11-23",
+   "jours": 7
+  },
+  "annonces_creation": 12970,
+  "entrepreneurs_individuels": 8010,
+  "societes": 4960,
+  "societes_ecartees_sci_holdings_sans_activite": 2590,
+  "societes_retenues": 2370,
+  "echantillon": 1500,
+  "requetes_dns": 5730,
+  "resultat": {
+   "n": 1500,
+   "aucun": 698,
+   "enregistre": 22,
+   "actif": 778,
+   "inconnu": 2,
+   "part_aucun_pct": 46.5
+  },
+  "par_famille": {
+   "autre": {
+    "n": 340,
+    "aucun": 213,
+    "enregistre": 7,
+    "actif": 119,
+    "inconnu": 1,
+    "part_aucun_pct": 62.6
+   },
+   "batiment": {
+    "n": 263,
+    "aucun": 124,
+    "enregistre": 4,
+    "actif": 134,
+    "inconnu": 1,
+    "part_aucun_pct": 47.1
+   },
+   "beaute": {
+    "n": 3,
+    "aucun": 1,
+    "enregistre": 0,
+    "actif": 2,
+    "inconnu": 0,
+    "part_aucun_pct": 33.3
+   },
+   "commerce": {
+    "n": 289,
+    "aucun": 130,
+    "enregistre": 6,
+    "actif": 153,
+    "inconnu": 0,
+    "part_aucun_pct": 45.0
+   },
+   "conseil": {
+    "n": 293,
+    "aucun": 96,
+    "enregistre": 4,
+    "actif": 193,
+    "inconnu": 0,
+    "part_aucun_pct": 32.8
+   },
+   "immobilier_services": {
+    "n": 22,
+    "aucun": 8,
+    "enregistre": 0,
+    "actif": 14,
+    "inconnu": 0,
+    "part_aucun_pct": 36.4
+   },
+   "informatique": {
+    "n": 101,
+    "aucun": 30,
+    "enregistre": 1,
+    "actif": 70,
+    "inconnu": 0,
+    "part_aucun_pct": 29.7
+   },
+   "restauration": {
+    "n": 159,
+    "aucun": 79,
+    "enregistre": 0,
+    "actif": 80,
+    "inconnu": 0,
+    "part_aucun_pct": 49.7
+   },
+   "transport": {
+    "n": 30,
+    "aucun": 17,
+    "enregistre": 0,
+    "actif": 13,
+    "inconnu": 0,
+    "part_aucun_pct": 56.7
+   }
+  },
+  "par_departement_30_et_plus": {
+   "13": {
+    "n": 50,
+    "aucun": 27,
+    "enregistre": 1,
+    "actif": 22,
+    "inconnu": 0,
+    "part_aucun_pct": 54.0
+   },
+   "59": {
+    "n": 44,
+    "aucun": 26,
+    "enregistre": 0,
+    "actif": 18,
+    "inconnu": 0,
+    "part_aucun_pct": 59.1
+   },
+   "69": {
+    "n": 53,
+    "aucun": 22,
+    "enregistre": 0,
+    "actif": 30,
+    "inconnu": 1,
+    "part_aucun_pct": 41.5
+   },
+   "75": {
+    "n": 276,
+    "aucun": 102,
+    "enregistre": 4,
+    "actif": 170,
+    "inconnu": 0,
+    "part_aucun_pct": 37.0
+   },
+   "78": {
+    "n": 32,
+    "aucun": 14,
+    "enregistre": 0,
+    "actif": 18,
+    "inconnu": 0,
+    "part_aucun_pct": 43.8
+   },
+   "92": {
+    "n": 56,
+    "aucun": 15,
+    "enregistre": 1,
+    "actif": 40,
+    "inconnu": 0,
+    "part_aucun_pct": 26.8
+   },
+   "93": {
+    "n": 48,
+    "aucun": 16,
+    "enregistre": 1,
+    "actif": 31,
+    "inconnu": 0,
+    "part_aucun_pct": 33.3
+   },
+   "972": {
+    "n": 147,
+    "aucun": 110,
+    "enregistre": 4,
+    "actif": 33,
+    "inconnu": 0,
+    "part_aucun_pct": 74.8
+   },
+   "974": {
+    "n": 32,
+    "aucun": 17,
+    "enregistre": 0,
+    "actif": 15,
+    "inconnu": 0,
+    "part_aucun_pct": 53.1
+   }
+  },
+  "methode": "BODACC créations (DILA, open data), sociétés seulement ; filtres et domaines devinés identiques au robot no-website-leads ; DNS over HTTPS (Google). Domaines .fr et .com au nom de la société seulement."
+ },
+ "history": [
+  {
+   "mesure_le": "2026-11-30T08:56",
+   "depuis": "2026-11-23",
+   "jours": 7,
+   "annonces_creation": 12970,
+   "societes_retenues": 2370,
+   "echantillon": 1500,
+   "sans_domaine": 698,
+   "part_sans_domaine_pct": 46.5,
+   "estimation_par_semaine": 1103
+  }
+ ]
+}

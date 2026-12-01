@@ -1,0 +1,86 @@
+{
+ "source": "New York, Colorado and Connecticut business registers (state open data) and public DNS; counted by EuroScrape",
+ "latest": {
+  "mesure_le": "2026-11-30T09:20",
+  "periode": {
+   "depuis": "2026-11-23",
+   "jours": 7
+  },
+  "etats": {
+   "NY": {
+    "etat": "New York",
+    "depots": 3079,
+    "ecartes_holdings_patrimoine": 254,
+    "retenus": 2825,
+    "echantillon": 400,
+    "aucun": 245,
+    "enregistre": 16,
+    "actif": 137,
+    "inconnu": 2,
+    "part_aucun_pct": 61.2,
+    "estimation_sans_domaine": 1730
+   },
+   "CO": {
+    "etat": "Colorado",
+    "depots": 2438,
+    "ecartes_holdings_patrimoine": 141,
+    "retenus": 2297,
+    "echantillon": 400,
+    "aucun": 212,
+    "enregistre": 8,
+    "actif": 171,
+    "inconnu": 9,
+    "part_aucun_pct": 53.0,
+    "estimation_sans_domaine": 1217
+   },
+   "CT": {
+    "etat": "Connecticut",
+    "depots": 532,
+    "ecartes_holdings_patrimoine": 41,
+    "retenus": 491,
+    "echantillon": 400,
+    "aucun": 198,
+    "enregistre": 13,
+    "actif": 186,
+    "inconnu": 3,
+    "part_aucun_pct": 49.5,
+    "estimation_sans_domaine": 243
+   }
+  },
+  "methode": "State open data (Socrata), domestic companies filed over the period; holdings, property, condo-association and street-address names set aside like the No-Website Leads Actor; .com and .net names built from the company name checked through public DNS over HTTPS (Google)."
+ },
+ "history": [
+  {
+   "mesure_le": "2026-11-30T09:20",
+   "depuis": "2026-11-23",
+   "jours": 7,
+   "estimation_par_semaine": 3190,
+   "etats": {
+    "NY": {
+     "depots": 3079,
+     "retenus": 2825,
+     "echantillon": 400,
+     "aucun": 245,
+     "part_aucun_pct": 61.2,
+     "estimation_sans_domaine": 1730
+    },
+    "CO": {
+     "depots": 2438,
+     "retenus": 2297,
+     "echantillon": 400,
+     "aucun": 212,
+     "part_aucun_pct": 53.0,
+     "estimation_sans_domaine": 1217
+    },
+    "CT": {
+     "depots": 532,
+     "retenus": 491,
+     "echantillon": 400,
+     "aucun": 198,
+     "part_aucun_pct": 49.5,
+     "estimation_sans_domaine": 243
+    }
+   }
+  }
+ ]
+}
