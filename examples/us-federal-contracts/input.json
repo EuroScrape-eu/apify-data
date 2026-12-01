@@ -1,0 +1,9 @@
+{
+  "daysBack": 7,
+  "awardTypes": [
+    "contracts"
+  ],
+  "minAmount": 1000000,
+  "maxItems": 400,
+  "sortBy": "amount"
+}

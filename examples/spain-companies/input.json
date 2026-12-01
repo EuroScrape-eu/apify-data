@@ -1,0 +1,10 @@
+{
+  "daysBack": 7,
+  "provinces": [
+    "Madrid"
+  ],
+  "eventTypes": [
+    "incorporation"
+  ],
+  "maxItems": 50
+}

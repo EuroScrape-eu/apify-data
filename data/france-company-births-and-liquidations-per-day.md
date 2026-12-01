@@ -1,12 +1,14 @@
 ---
 lang: en
 ---
-# French company births and liquidations per day in the BODACC (8 November to 27 November 2026)
+# French company births and liquidations per day in the BODACC (12 November to 30 November 2026)
 
-The number of notices published each day in the BODACC, the French official bulletin of commercial notices, counted on 28 November 2026 through its open-data API. Updated every day. New businesses are the notices of the "Créations" category; liquidations and receiverships are the court judgments that open them; struck off are the "Radiations". The BODACC does not appear every day: days without an issue are not listed.
+The number of notices published each day in the BODACC, the French official bulletin of commercial notices, counted on 1 December 2026 through its open-data API. Updated every day. New businesses are the notices of the "Créations" category; liquidations and receiverships are the court judgments that open them; struck off are the "Radiations". The BODACC does not appear every day: days without an issue are not listed.
 
 | Day | New businesses | Liquidations opened | Receiverships opened | Struck off |
 |---|---|---|---|---|
+| Mon 30 November | 2,945 | 154 | 77 | 2,105 |
+| Sun 29 November | 2,091 | 194 | 94 | 8,128 |
 | Fri 27 November | 2,554 | 434 | 122 | 1,587 |
 | Thu 26 November | 1,925 | 208 | 80 | 1,295 |
 | Wed 25 November | 3,729 | 609 | 253 | 2,429 |
@@ -19,10 +21,8 @@ The number of notices published each day in the BODACC, the French official bull
 | Sun 15 November | 1,098 | 246 | 104 | 567 |
 | Fri 13 November | 4,326 | 478 | 199 | 2,635 |
 | Thu 12 November | 1,347 | 139 | 27 | 572 |
-| Tue 10 November | 4,455 | 257 | 106 | 2,643 |
-| Sun 8 November | 2,199 | 53 | 14 | 1,308 |
 
-Over these 14 publication days: 38,480 new businesses, 3,332 liquidations and 1,291 receiverships opened, 24,693 businesses struck off.
+Over these 14 publication days: 36,862 new businesses, 3,370 liquidations and 1,342 receiverships opened, 30,975 businesses struck off.
 
 ## Get the companies behind the numbers
 

@@ -1,0 +1,76 @@
+[{
+  "type": "trendingNow",
+  "geo": "FR",
+  "rank": 1,
+  "title": "dragon ball super",
+  "approxTraffic": "100+",
+  "approxTrafficMin": 100,
+  "startedAt": "2026-11-08T07:50:00.000Z",
+  "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCB3pk5VqwP_z_kbqIyJUbz4eVzJyFyqjNFLqNX54Cq_S2zgTLu9csUNmGSP0",
+  "news": [
+    {
+      "title": "Voltage, Toei Animation Reveal Kakan Ruirui: The Caged Lantern of Yomi Otome Game For Release in 2027 on Switch",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-02/voltage-toei-animation-reveal-kakan-ruirui-the-caged-lantern-of-yomi-otome-game-for-release-in-2027-/.243441",
+      "source": "Anime News Network"
+    },
+    {
+      "title": "Dragon Ball’s Mid-Card Fighters Deserve More Screen Time",
+      "url": "https://comicbook.com/anime/feature/dragon-balls-mid-card-fighters-deserve-more-screen-time/",
+      "source": "ComicBook.com"
+    }
+  ]
+},
+{
+  "type": "trendingNow",
+  "geo": "FR",
+  "rank": 2,
+  "title": "démolition",
+  "approxTraffic": "500+",
+  "approxTrafficMin": 500,
+  "startedAt": "2026-11-08T07:40:00.000Z",
+  "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmT15MhsKS1AC9GimEmed6dfuVJZVvm_K2UAa6BcexHz33gZGZoArfi4Ophc0",
+  "news": [
+    {
+      "title": "Démolition ou transfert de «La Ferraille de Salmia» à Casablanca? L’incertitude plane",
+      "url": "https://fr.le360.ma/societe/demolition-ou-transfert-de-la-ferraille-de-salmia-a-casablanca-lincertitude-plane_4C7YEMKYGJCPPM5LJOX7RUZRFA/",
+      "source": "Le360"
+    },
+    {
+      "title": "REPORTAGE. « Que va-t-on devenir ? » : à Jérusalem-Est, les Palestiniens à l’épreuve des démolitions de leur maison",
+      "url": "https://www.ouest-france.fr/monde/israel/reportage-que-va-t-on-devenir-a-jerusalem-est-les-palestiniens-a-lepreuve-des-demolitions-de-leur-maison-79b7206a-d927-11f1-a1e1-ae8104d72c9a",
+      "source": "Ouest-France"
+    },
+    {
+      "title": "Cisjordanie: des engins de chantier israéliens démolissent cinq maisons",
+      "url": "https://www.bfmtv.com/international/moyen-orient/israel/video-cisjordanie-des-engins-de-chantier-israeliens-demolissent-cinq-maisons_VN-202611060427.html",
+      "source": "BFM"
+    }
+  ]
+},
+{
+  "type": "trendingNow",
+  "geo": "FR",
+  "rank": 3,
+  "title": "murateddu",
+  "approxTraffic": "500+",
+  "approxTrafficMin": 500,
+  "startedAt": "2026-11-08T07:40:00.000Z",
+  "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjJhiwnDb2sjWCo9-Hg11cIUV6sexjwusqXplQ_pBQ-_K4y4Qpau8rhqQ9rT4",
+  "news": [
+    {
+      "title": "\"Un désastre\" : à Murateddu, les habitants évacués découvrent avec effroi ce qu&apos;il reste de leurs maisons",
+      "url": "https://www.corsematin.com/article/societe/12439733363291/un-desastre-a-murateddu-les-habitants-evacues-decouvrent-avec-effroi-ce-quil-reste-de-leurs-maisons",
+      "source": "Corse Matin"
+    },
+    {
+      "title": "Trois inondations en un mois : Sommières à nouveau inondée",
+      "url": "https://www.tf1.fr/tf1/jt-20h/videos/trois-inondations-en-un-mois-sommieres-a-nouveau-inondee-68709084.html",
+      "source": "TF1+"
+    },
+    {
+      "title": "Intempéries en Corse-du-Sud : deux personnes retrouvées mortes après que leur véhicule a été emporté par les eaux",
+      "url": "https://www.lemonde.fr/planete/article/2026/11/06/intemperies-en-corse-du-sud-deux-personnes-retrouvees-mortes-apres-que-leur-vehicule-a-ete-emporte-par-les-eaux_6807740_3244.html",
+      "source": "Le Monde.fr"
+    }
+  ]
+}]

@@ -1,0 +1,12 @@
+{
+  "daysBack": 7,
+  "industries": [
+    "Technology",
+    "Health Care"
+  ],
+  "securityTypes": [
+    "equity"
+  ],
+  "minAmountSold": 1000000,
+  "maxItems": 100
+}

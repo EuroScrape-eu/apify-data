@@ -48,7 +48,7 @@ So each row says where its facts come from: `legalNoticeUrl` and `pagesScanned`.
 - `vatIds`, `managingDirectors`, `address`, `emails`, `phones`, `socials`
 - `registryCheck` for France and the UK: official name, active or ceased, activity, creation date
 
-The scraper is on Apify: [Impressum & Legal Notice Scraper](https://apify.com/euroscrape/company-identity), $0.004 per website. A ready-made run: [find the company behind any German shop](https://apify.com/euroscrape/company-identity/examples/find-the-company-behind-any-german-shop).
+The scraper is on Apify: [Impressum & Legal Notice Scraper](https://apify.com/euroscrape/company-identity), $0.004 per website, the first 50 free once per Apify account. A ready-made run: [find the company behind any German shop](https://apify.com/euroscrape/company-identity/examples/find-the-company-behind-any-german-shop).
 
 *One search, forty shops, one day: it shows what a legal notice contains and how reading it fails, not statistics on German e-commerce. No shop is named because the failures are the scraper's, not theirs. The misreads listed here are on the list of fixes.*
 

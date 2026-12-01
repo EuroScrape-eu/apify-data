@@ -61,7 +61,7 @@ This page only counts. The [France Food Hygiene Inspections](https://apify.com/e
 }
 ```
 
-Free, in the browser: [restaurant hygiene inspections in a French city](/tools/restaurant-hygiene-france), with a CSV.
+Free, in the browser: [restaurant hygiene inspections in a French city](/tools/restaurant-hygiene-france), with a CSV. Guide: [French food hygiene inspections data: restaurants, food shops and canteens, by department and rating](/guides/french-restaurant-hygiene-inspections-data).
 
 ## Sources and method
 

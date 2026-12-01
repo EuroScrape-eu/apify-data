@@ -47,7 +47,7 @@ This page keeps the same address and is refreshed with every weekly count. The 2
 
 This page only counts. The [France Classified Accommodation](https://apify.com/euroscrape/france-classified-accommodation) Actor returns every classified establishment of a town, department or the whole country: name, address, stars, type, capacity, rooms or pitches, website and classification date; in monitoring mode only the establishments classified since the previous run.
 
-Free, in the browser: [classified hotels and campsites in a French city](/tools/classified-hotels-france), with a CSV.
+Free, in the browser: [classified hotels and campsites in a French city](/tools/classified-hotels-france), with a CSV. Guide: [French hotels database: every classified hotel and campsite, by stars and department](/guides/french-hotels-database-classified).
 
 ## Sources and method
 

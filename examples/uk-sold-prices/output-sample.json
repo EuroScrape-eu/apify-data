@@ -1,0 +1,127 @@
+[
+  {
+    "type": "sale",
+    "transactionId": "••••••••",
+    "price": 290000,
+    "date": "2026-09-29",
+    "propertyType": "terraced",
+    "newBuild": false,
+    "tenure": "leasehold",
+    "category": "standard",
+    "address": "••, Ashbourne Road",
+    "paon": "••",
+    "saon": null,
+    "street": "Ashbourne Road",
+    "locality": "Eccles",
+    "town": "Manchester",
+    "district": "Salford",
+    "county": "Greater Manchester",
+    "postcode": "M30 •••",
+    "outwardCode": "M30",
+    "location": "Manchester",
+    "sourceUrl": "http://landregistry.data.gov.uk/data/ppi/transaction/••••••••",
+    "scrapedAt": "2026-11-07T23:52:58.936Z"
+  },
+  {
+    "type": "sale",
+    "transactionId": "••••••••",
+    "price": 309000,
+    "date": "2026-09-25",
+    "propertyType": "terraced",
+    "newBuild": false,
+    "tenure": "leasehold",
+    "category": "standard",
+    "address": "••, Marley Road",
+    "paon": "••",
+    "saon": null,
+    "street": "Marley Road",
+    "locality": null,
+    "town": "Manchester",
+    "district": "Manchester",
+    "county": "Greater Manchester",
+    "postcode": "M19 •••",
+    "outwardCode": "M19",
+    "location": "Manchester",
+    "sourceUrl": "http://landregistry.data.gov.uk/data/ppi/transaction/••••••••",
+    "scrapedAt": "2026-11-07T23:52:58.936Z"
+  },
+  {
+    "type": "summary",
+    "location": "Manchester",
+    "matchedBy": "town",
+    "period": {
+      "from": "2026-09-01",
+      "to": "2026-09-30"
+    },
+    "sales": 60,
+    "medianPrice": 257500,
+    "meanPrice": 289587,
+    "minPrice": 115000,
+    "maxPrice": 795000,
+    "byPropertyType": {
+      "terraced": {
+        "sales": 30,
+        "medianPrice": 249225
+      },
+      "semi-detached": {
+        "sales": 15,
+        "medianPrice": 265000
+      },
+      "detached": {
+        "sales": 9,
+        "medianPrice": 345000
+      },
+      "flat": {
+        "sales": 6,
+        "medianPrice": 165000
+      }
+    },
+    "byTenure": {
+      "leasehold": 26,
+      "freehold": 34
+    },
+    "newBuildShare": 0,
+    "salesByMonth": {
+      "2026-09": 60
+    },
+    "firstDate": "2026-09-17",
+    "lastDate": "2026-09-29",
+    "knownDelay": "HM Land Registry publishes a sale 1 to 3 months after completion: the latest month is always incomplete and fills in over the following months.",
+    "source": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "registeredSalesInPeriod": 295,
+    "note": "Free row. Sales are paid per row; the first 20 of every run are free."
+  },
+  {
+    "type": "summary",
+    "location": "M1",
+    "matchedBy": "postcode_area",
+    "period": {
+      "from": "2026-09-01",
+      "to": "2026-09-30"
+    },
+    "sales": 4,
+    "medianPrice": 210000,
+    "meanPrice": 211125,
+    "minPrice": 99500,
+    "maxPrice": 325000,
+    "byPropertyType": {
+      "flat": {
+        "sales": 4,
+        "medianPrice": 210000
+      }
+    },
+    "byTenure": {
+      "leasehold": 4
+    },
+    "newBuildShare": 0,
+    "salesByMonth": {
+      "2026-09": 4
+    },
+    "firstDate": "2026-09-02",
+    "lastDate": "2026-09-10",
+    "knownDelay": "HM Land Registry publishes a sale 1 to 3 months after completion: the latest month is always incomplete and fills in over the following months.",
+    "source": "Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed under the Open Government Licence v3.0.",
+    "registeredSalesInPeriod": 5,
+    "note": "Free row. Sales are paid per row; the first 20 of every run are free."
+  }
+]

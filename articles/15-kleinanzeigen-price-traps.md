@@ -56,7 +56,7 @@ It still fails in one way worth knowing. Two consoles sold "with controllers" fo
 - `marketMedianPrice`, `marketConfidence`, `priceVsMarketPct` and a 0-100 `dealScore`
 - `comparableAds`, and `riskFlags` such as `no_images` or `new_account`
 
-The scraper is on Apify: [Kleinanzeigen Scraper](https://apify.com/euroscrape/kleinanzeigen-scraper), $0.002 per ad. A ready-made run: [instant alerts on new Kleinanzeigen ads](https://apify.com/euroscrape/kleinanzeigen-scraper/examples/instant-alerts-new-kleinanzeigen-ads).
+The scraper is on Apify: [Kleinanzeigen Scraper](https://apify.com/euroscrape/kleinanzeigen-scraper), $0.002 per ad, the first 100 ads free once per Apify account. A ready-made run: [instant alerts on new Kleinanzeigen ads](https://apify.com/euroscrape/kleinanzeigen-scraper/examples/instant-alerts-new-kleinanzeigen-ads).
 
 *The numbers come from 464 distinct ads collected by our test runs on 29 September 2026; the 370 offers are those of the five keyword searches, in Berlin, Hamburg, Cologne, Frankfurt, Stuttgart and elsewhere in Germany. A small sample of one day: it shows the traps, not the German market.*
 

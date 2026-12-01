@@ -1,0 +1,13 @@
+{
+  "daysBack": 14,
+  "events": [
+    "registration"
+  ],
+  "companyTypes": [
+    "APTY"
+  ],
+  "subClasses": [
+    "PROP"
+  ],
+  "maxItems": 100
+}

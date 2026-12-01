@@ -47,6 +47,8 @@ Pour voir tout de suite les avis de la semaine dans un département, avec un mot
 
 ## Les solutions gratuites, et ce que le robot ajoute
 
+Gratuit et sans inscription, dans le navigateur : [les avis de marché de la semaine d'un département](/fr/outils/appels-offres-semaine), avec objet, acheteur et date limite, et [les appels d'offres par département sur 30 jours](/fr/appels-offres/) (avis ouverts, types, acheteurs publics les plus actifs).
+
 Les deux sources sont ouvertes, et il faut le dire. Le BOAMP, bulletin officiel des annonces des marchés publics tenu par la DILA, expose ses avis en données ouvertes avec une API de recherche. TED, le journal officiel européen, propose lui aussi une API gratuite pour les avis publiés au niveau de l'Union. Si vous avez un développeur et le temps de lire deux documentations, vous pouvez les appeler directement.
 
 Ce que le robot fait de plus : **une seule requête pour les deux sources** (avis français et européens dans le même format), un filtre par mot-clé, département, pays, code CPV et montant, un mode « marchés attribués » qui donne le gagnant et le nombre d'offres reçues, un export JSON, CSV ou Excel, et surtout **des alertes** : avec un `monitorName` et une programmation quotidienne, chaque lancement ne rend que les avis nouveaux et vous prévient sur Telegram, Discord ou Slack. C'est la veille sur les marchés publics sans surveiller trois sites chaque matin.

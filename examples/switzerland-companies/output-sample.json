@@ -1,0 +1,137 @@
+[
+ {
+  "publicationNumber": "HR01-1006804349",
+  "publicationId": "acc1dfe0-0a7a-43d8-80d3-10ea78c68c33",
+  "type": "incorporation",
+  "name": "FB Création SARL",
+  "nameTranslations": [
+   "FB Création GMBH",
+   "FB Création SAGL",
+   "FB Création LLC"
+  ],
+  "uid": "CHE-234.177.761",
+  "legalFormCode": "0107",
+  "legalForm": "Limited liability company (GmbH / Sàrl)",
+  "legalFormLocal": "Société à responsabilité limitée",
+  "seat": "Genève",
+  "canton": "GE",
+  "cantonName": "Genève",
+  "address": {
+   "careOf": null,
+   "street": "Rue de Lyon",
+   "houseNumber": "45",
+   "postalCode": "1203",
+   "town": "Genève"
+  },
+  "addressLine": "Rue de Lyon 45, 1203 Genève",
+  "liquidationAddressLine": null,
+  "inLiquidation": false,
+  "businessPurpose": "La société a pour but toutes activités de conseil, de conception, de réalisation et de coordination de projets dans les domaines de la décoration, du design et de l'aménagement d'intérieurs et d'extérieurs; elle fournit notamment des prestations d'étude, de conseil, de création, de rénovation, de transformation, d'agencement, de suivi de chantier et de mise en valeur d'espaces, pour une clientèle privée ou professionnelle; la société peut exécuter elle-même les travaux ou les faire réaliser par des tiers qualifiés; elle peut effectuer toutes opérations commerciales et mobilières en rapport direct ou indirect avec son but. La société peut établir des succursales et filiales en Suisse et à l'étranger et prendre des participations dans d'autres entreprises en Suisse et à l'étranger ainsi qu'effectuer toutes les opérations qui sont en relation directe ou indirecte avec son objet social. La société peut acquérir, hypothéquer, vendre et gérer des biens immobiliers. Elle peut procéder à des financements pour son compte ou pour le compte de tiers ainsi qu'accorder des garanties et sûretés à ses filiales et aux tiers.",
+  "capitalChf": 20000,
+  "capitalPaidChf": 20000,
+  "auditOptingOut": true,
+  "registryOffice": "Registre du commerce du Canton de Genève",
+  "language": "fr",
+  "publicationDate": "2026-11-06",
+  "journalDate": "2026-11-03",
+  "journalNumber": "27346",
+  "sogcUrl": "https://www.shab.ch/#!/search/publications/detail/acc1dfe0-0a7a-43d8-80d3-10ea78c68c33",
+  "xmlUrl": "https://amtsblattportal.ch/api/v1/publications/acc1dfe0-0a7a-43d8-80d3-10ea78c68c33/xml",
+  "scrapedAt": "2026-11-07T21:44:57.813Z"
+ },
+ {
+  "publicationNumber": "HR01-1006803112",
+  "publicationId": "95a8b35f-c3c9-43ce-a40a-427b545ed54d",
+  "type": "incorporation",
+  "name": "Kamps Import AG",
+  "nameTranslations": [
+   "Kamps Import SA",
+   "Kamps Import Ltd."
+  ],
+  "uid": "CHE-424.920.608",
+  "legalFormCode": "0106",
+  "legalForm": "Company limited by shares (AG / SA)",
+  "legalFormLocal": "Aktiengesellschaft",
+  "seat": "Opfikon",
+  "canton": "ZH",
+  "cantonName": "Zürich",
+  "address": {
+   "careOf": null,
+   "street": "Alpenstrasse",
+   "houseNumber": "3",
+   "postalCode": "8152",
+   "town": "Glattpark (Opfikon)"
+  },
+  "addressLine": "Alpenstrasse 3, 8152 Glattpark (Opfikon)",
+  "liquidationAddressLine": null,
+  "inLiquidation": false,
+  "businessPurpose": "Zweck der Gesellschaft ist der Import, der Vertrieb und die Vermarktung von Fahrzeugen, insbesondere von Personenwagen mit alternativen Antriebstechnologien, sowie von Ersatzteilen, Zubehör und damit verbundenen Produkten in der Schweiz. Die Gesellschaft kann sämtliche damit zusammenhängenden Dienstleistungen erbringen, insbesondere in den Bereichen Logistik, Marketing, Händlernetzbetreuung, After Sales und technische Unterstützung. Die Gesellschaft kann Zweigniederlassungen und Tochtergesellschaften im In- und Ausland errichten und sich an anderen Unternehmen im In- und Ausland beteiligen, mit diesen kooperieren oder sich mit diesen zusammenschliessen sowie alle Geschäfte tätigen, die direkt oder indirekt mit ihrem Zweck in Zusammenhang stehen. Die Gesellschaft kann im In- und Ausland Grundeigentum erwerben, belasten, veräussern und verwalten. Sie kann auch Finanzierungen für eigene oder fremde Rechnung vornehmen sowie Garantien und Bürgschaften für Tochtergesellschaften und Dritte eingehen.",
+  "capitalChf": 100000,
+  "capitalPaidChf": 100000,
+  "auditOptingOut": true,
+  "registryOffice": "Handelsregisteramt des Kantons Zürich",
+  "language": "de",
+  "publicationDate": "2026-11-06",
+  "journalDate": "2026-11-03",
+  "journalNumber": "51636",
+  "sogcUrl": "https://www.shab.ch/#!/search/publications/detail/95a8b35f-c3c9-43ce-a40a-427b545ed54d",
+  "xmlUrl": "https://amtsblattportal.ch/api/v1/publications/95a8b35f-c3c9-43ce-a40a-427b545ed54d/xml",
+  "scrapedAt": "2026-11-07T21:44:57.813Z"
+ },
+ {
+  "type": "summary",
+  "companies": 236,
+  "byCanton": {
+   "ZH": 47,
+   "VD": 22,
+   "GE": 20,
+   "AG": 20,
+   "ZG": 18,
+   "BE": 18,
+   "LU": 14,
+   "SO": 12,
+   "SG": 11,
+   "TG": 11,
+   "VS": 9,
+   "BL": 7,
+   "TI": 6,
+   "BS": 4,
+   "FR": 4,
+   "GR": 3,
+   "SZ": 2,
+   "NW": 2,
+   "NE": 2,
+   "SH": 1,
+   "JU": 1,
+   "AR": 1,
+   "GL": 1
+  },
+  "byLegalForm": {
+   "Limited liability company (GmbH / Sàrl)": 99,
+   "Sole proprietorship": 78,
+   "Company limited by shares (AG / SA)": 35,
+   "Association": 10,
+   "General partnership": 6,
+   "Branch of a foreign company": 4,
+   "Limited partnership for collective investment": 3,
+   "Limited partnership": 1
+  },
+  "byLanguage": {
+   "de": 173,
+   "fr": 55,
+   "it": 8
+  },
+  "withCapital": 134,
+  "medianCapitalChf": 20000,
+  "totalCapitalChf": 5491000,
+  "period": {
+   "from": "2026-11-06",
+   "to": "2026-11-06"
+  },
+  "eventTypes": [
+   "incorporation"
+  ],
+  "source": "Swiss Official Gazette of Commerce (SOGC/SHAB/FOSC), amtsblattportal.ch API",
+  "note": "Free row. Companies are paid per row; the first 20 of every run are free."
+ }
+]

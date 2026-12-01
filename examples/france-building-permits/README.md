@@ -105,4 +105,5 @@ Apify subscribers get 10–30% off depending on their plan.
 - Ready-made example: [Permis de construire accordés par commune (Sitadel)](https://apify.com/euroscrape/france-building-permits/examples/permis-de-construire-par-commune)
 - Ready-made example: [Find new commercial building projects in France](https://apify.com/euroscrape/france-building-permits/examples/new-commercial-building-projects-in-france)
 - Article: [Companies file 1 French building permit in 5 and build 3 homes in 4 - and the register names them 8 months before the site opens](../../articles/13-building-permits-window.md)
+- Guide: [French building permits data (Sitadel): new projects by town, with the company behind each](../../guides/french-building-permits-sitadel-data.md)
 - [All EuroScrape Actors](../../README.md)

@@ -1,0 +1,76 @@
+[
+  {
+    "type": "item",
+    "title": "The PlayStation Plus PC app is shutting down next month",
+    "url": "https://www.theverge.com/games/1031144/sony-playstation-plus-windows-pc-app-shutting-down",
+    "id": "https://www.theverge.com/?p=1031144",
+    "publishedAt": "2026-11-10T19:40:52.000Z",
+    "updatedAt": "2026-11-10T19:40:52.000Z",
+    "author": "Stevie Bonifield",
+    "summary": "Sony is retiring the PlayStation Plus app for PC on December 10th. Sony says it will notify users directly about the shutdown. The app allowed PlayStation Plus Premium subscribers to stream certain ga…",
+    "categories": [
+      "Entertainment",
+      "Gaming",
+      "News",
+      "PC Gaming",
+      "PlayStation",
+      "Sony",
+      "Tech"
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23426446/playstation_plus_logo_blog.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "feedTitle": "The Verge",
+    "feedUrl": "https://www.theverge.com/rss/index.xml",
+    "siteUrl": "https://www.theverge.com",
+    "feedFormat": "atom",
+    "inputUrl": "https://www.theverge.com/rss/index.xml",
+    "scrapedAt": "2026-11-10T20:33:12.758Z"
+  },
+  {
+    "type": "item",
+    "title": "Starlink Mini 2 adds a swappable battery",
+    "url": "https://www.theverge.com/tech/1031028/spacex-starlink-mini-2-satellite-internet-terminal-hot-swap-battery",
+    "id": "https://www.theverge.com/?p=1031028",
+    "publishedAt": "2026-11-10T19:19:12.000Z",
+    "updatedAt": "2026-11-10T19:19:55.000Z",
+    "author": "Andrew Liszewski",
+    "summary": "SpaceX announced a new version of its all-in-one satellite internet terminal that integrates a dish, Wi-Fi router, and now a battery into a single device about the size of a laptop. According to some …",
+    "categories": [
+      "Gadgets",
+      "News",
+      "Science",
+      "Space",
+      "SpaceX",
+      "Tech"
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/starlinkmini2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "feedTitle": "The Verge",
+    "feedUrl": "https://www.theverge.com/rss/index.xml",
+    "siteUrl": "https://www.theverge.com",
+    "feedFormat": "atom",
+    "inputUrl": "https://www.theverge.com/rss/index.xml",
+    "scrapedAt": "2026-11-10T20:33:12.758Z"
+  },
+  {
+    "type": "item",
+    "title": "The US is winning the AI race. Jensen Huang could have blown it",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
+    "id": "https://www.theverge.com/?p=1031063",
+    "publishedAt": "2026-11-10T19:04:05.000Z",
+    "updatedAt": "2026-11-10T19:31:58.000Z",
+    "author": "Robert Hart",
+    "summary": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth. The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI …",
+    "categories": [
+      "AI",
+      "Nvidia",
+      "Security",
+      "Tech"
+    ],
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2285784039.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "feedTitle": "The Verge",
+    "feedUrl": "https://www.theverge.com/rss/index.xml",
+    "siteUrl": "https://www.theverge.com",
+    "feedFormat": "atom",
+    "inputUrl": "https://www.theverge.com/rss/index.xml",
+    "scrapedAt": "2026-11-10T20:33:12.758Z"
+  }
+]

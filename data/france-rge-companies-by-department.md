@@ -60,7 +60,7 @@ This page only counts. The [France Certified Companies](https://apify.com/eurosc
 }
 ```
 
-Free, in the browser: [RGE-certified contractors in a French city](/tools/rge-certified-contractors-france), with qualifications, certifier, validity, certificate and a CSV.
+Free, in the browser: [RGE-certified contractors in a French city](/tools/rge-certified-contractors-france), with qualifications, certifier, validity, certificate and a CSV. Guide: [RGE contractors list: every French energy-renovation company certified by trade and department](/guides/french-rge-contractors-list).
 
 ## Sources and method
 

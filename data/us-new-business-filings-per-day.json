@@ -1,8 +1,8 @@
 {
- "countedOn": "2026-11-28",
+ "countedOn": "2026-12-01",
  "period": {
-  "from": "2026-11-14",
-  "to": "2026-11-27"
+  "from": "2026-11-17",
+  "to": "2026-11-30"
  },
  "note": "New business entities registered per day, as published by each state portal on the day of counting. Recent days still rise while states publish late filings. null = not published yet.",
  "states": [
@@ -162,33 +162,48 @@
   },
   "2026-11-22": {
    "NY": 153,
-   "CO": null,
+   "CO": 227,
    "CT": 60
   },
   "2026-11-23": {
    "NY": 1033,
-   "CO": null,
-   "CT": 242
+   "CO": 661,
+   "CT": 241
   },
   "2026-11-24": {
    "NY": 882,
-   "CO": null,
-   "CT": 188
+   "CO": 611,
+   "CT": 190
   },
   "2026-11-25": {
    "NY": 768,
-   "CO": null,
-   "CT": 133
+   "CO": 568,
+   "CT": 137
   },
   "2026-11-26": {
    "NY": 166,
-   "CO": null,
+   "CO": 283,
    "CT": 30
   },
   "2026-11-27": {
    "NY": 280,
-   "CO": null,
+   "CO": 330,
    "CT": 49
+  },
+  "2026-11-28": {
+   "NY": 148,
+   "CO": 202,
+   "CT": 28
+  },
+  "2026-11-29": {
+   "NY": 155,
+   "CO": 241,
+   "CT": 37
+  },
+  "2026-11-30": {
+   "NY": null,
+   "CO": 1,
+   "CT": null
   }
  }
 }

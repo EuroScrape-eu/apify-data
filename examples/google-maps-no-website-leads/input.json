@@ -1,0 +1,13 @@
+{
+  "searches": [
+    "plumber",
+    "electrician",
+    "roofer"
+  ],
+  "locations": [
+    "Plymouth, UK"
+  ],
+  "maxPlacesPerSearch": 60,
+  "maxLeads": 100,
+  "language": "en"
+}

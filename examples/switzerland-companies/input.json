@@ -1,0 +1,12 @@
+{
+  "daysBack": 7,
+  "cantons": [
+    "ZH",
+    "GE",
+    "VD"
+  ],
+  "eventTypes": [
+    "incorporation"
+  ],
+  "maxItems": 50
+}
