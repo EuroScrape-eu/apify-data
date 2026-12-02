@@ -1,0 +1,2034 @@
+{
+ "title": "France business failures per month (BODACC)",
+ "countedOn": "2026-12-02",
+ "method": "exact opening notices, 2026-12-01",
+ "definition": "failures = receivership openings + direct judicial liquidation openings: first notice (typeavis=annonce) of the opening judgment, exact nature, famille \"Jugement d'ouverture\"; corrections, cancellations, extensions and other opening judgments not counted; safeguards shown apart, not counted. By month of publication in the BODACC; not the Banque de France statistic.",
+ "source": "https://bodacc-datadila.opendatasoft.com/explore/dataset/annonces-commerciales/",
+ "license": "Licence Ouverte 2.0 (DILA)",
+ "reuse": "Source: EuroScrape (euroscrape.com), from the BODACC open data (DILA)",
+ "latest": {
+  "month": "2026-11",
+  "failures": 5232,
+  "liquidations": 3581,
+  "receiverships": 1651,
+  "safeguards": 116,
+  "yearAgo": 5437,
+  "change": -3.8,
+  "rolling12": 62591,
+  "rolling12From": "2025-12",
+  "rolling12YearAgo": 63874,
+  "rolling12Change": -2.0,
+  "yearToDate": 56234,
+  "yearToDateYearAgo": 57807,
+  "yearToDateChange": -2.7,
+  "rank": {
+   "kind": "except",
+   "firstFullYear": 2009,
+   "years": [
+    {
+     "year": 2025,
+     "failures": 64164
+    }
+   ]
+  }
+ },
+ "years": [
+  {
+   "year": 2008,
+   "failures": 53461,
+   "liquidations": 35625,
+   "receiverships": 17836,
+   "safeguards": 634,
+   "months": 12,
+   "complete": false
+  },
+  {
+   "year": 2009,
+   "failures": 58323,
+   "liquidations": 38021,
+   "receiverships": 20302,
+   "safeguards": 1355,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2010,
+   "failures": 55971,
+   "liquidations": 36310,
+   "receiverships": 19661,
+   "safeguards": 1331,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2011,
+   "failures": 54398,
+   "liquidations": 35554,
+   "receiverships": 18844,
+   "safeguards": 1391,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2012,
+   "failures": 53357,
+   "liquidations": 34967,
+   "receiverships": 18390,
+   "safeguards": 1486,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2013,
+   "failures": 55801,
+   "liquidations": 37121,
+   "receiverships": 18680,
+   "safeguards": 1625,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2014,
+   "failures": 55480,
+   "liquidations": 37255,
+   "receiverships": 18225,
+   "safeguards": 1635,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2015,
+   "failures": 56893,
+   "liquidations": 38056,
+   "receiverships": 18837,
+   "safeguards": 1557,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2016,
+   "failures": 53584,
+   "liquidations": 35973,
+   "receiverships": 17611,
+   "safeguards": 1341,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2017,
+   "failures": 47207,
+   "liquidations": 33012,
+   "receiverships": 14195,
+   "safeguards": 1068,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2018,
+   "failures": 46504,
+   "liquidations": 33271,
+   "receiverships": 13233,
+   "safeguards": 850,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2019,
+   "failures": 47837,
+   "liquidations": 31746,
+   "receiverships": 16091,
+   "safeguards": 987,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2020,
+   "failures": 30005,
+   "liquidations": 21889,
+   "receiverships": 8116,
+   "safeguards": 852,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2021,
+   "failures": 26236,
+   "liquidations": 19695,
+   "receiverships": 6541,
+   "safeguards": 772,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2022,
+   "failures": 37942,
+   "liquidations": 28176,
+   "receiverships": 9766,
+   "safeguards": 1126,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2023,
+   "failures": 52319,
+   "liquidations": 37747,
+   "receiverships": 14572,
+   "safeguards": 1491,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2024,
+   "failures": 62073,
+   "liquidations": 43266,
+   "receiverships": 18807,
+   "safeguards": 1573,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2025,
+   "failures": 64164,
+   "liquidations": 44127,
+   "receiverships": 20037,
+   "safeguards": 1503,
+   "months": 12,
+   "complete": true
+  },
+  {
+   "year": 2026,
+   "failures": 56462,
+   "liquidations": 38753,
+   "receiverships": 17709,
+   "safeguards": 1209,
+   "months": 12,
+   "complete": false
+  }
+ ],
+ "months": [
+  {
+   "month": "2008-01",
+   "failures": 748,
+   "liquidations": 513,
+   "receiverships": 235,
+   "safeguards": 6,
+   "partial": true
+  },
+  {
+   "month": "2008-02",
+   "failures": 5665,
+   "liquidations": 3840,
+   "receiverships": 1825,
+   "safeguards": 52,
+   "partial": false
+  },
+  {
+   "month": "2008-03",
+   "failures": 5657,
+   "liquidations": 3724,
+   "receiverships": 1933,
+   "safeguards": 48,
+   "partial": false
+  },
+  {
+   "month": "2008-04",
+   "failures": 4511,
+   "liquidations": 2978,
+   "receiverships": 1533,
+   "safeguards": 48,
+   "partial": false
+  },
+  {
+   "month": "2008-05",
+   "failures": 5486,
+   "liquidations": 3713,
+   "receiverships": 1773,
+   "safeguards": 55,
+   "partial": false
+  },
+  {
+   "month": "2008-06",
+   "failures": 4953,
+   "liquidations": 3246,
+   "receiverships": 1707,
+   "safeguards": 42,
+   "partial": false
+  },
+  {
+   "month": "2008-07",
+   "failures": 4493,
+   "liquidations": 2974,
+   "receiverships": 1519,
+   "safeguards": 79,
+   "partial": false
+  },
+  {
+   "month": "2008-08",
+   "failures": 2662,
+   "liquidations": 1770,
+   "receiverships": 892,
+   "safeguards": 39,
+   "partial": false
+  },
+  {
+   "month": "2008-09",
+   "failures": 4425,
+   "liquidations": 2932,
+   "receiverships": 1493,
+   "safeguards": 52,
+   "partial": false
+  },
+  {
+   "month": "2008-10",
+   "failures": 4801,
+   "liquidations": 3189,
+   "receiverships": 1612,
+   "safeguards": 71,
+   "partial": false
+  },
+  {
+   "month": "2008-11",
+   "failures": 4415,
+   "liquidations": 2999,
+   "receiverships": 1416,
+   "safeguards": 58,
+   "partial": false
+  },
+  {
+   "month": "2008-12",
+   "failures": 5645,
+   "liquidations": 3747,
+   "receiverships": 1898,
+   "safeguards": 84,
+   "partial": false
+  },
+  {
+   "month": "2009-01",
+   "failures": 3264,
+   "liquidations": 2208,
+   "receiverships": 1056,
+   "safeguards": 65,
+   "partial": false
+  },
+  {
+   "month": "2009-02",
+   "failures": 6400,
+   "liquidations": 4230,
+   "receiverships": 2170,
+   "safeguards": 128,
+   "partial": false
+  },
+  {
+   "month": "2009-03",
+   "failures": 6017,
+   "liquidations": 3984,
+   "receiverships": 2033,
+   "safeguards": 143,
+   "partial": false
+  },
+  {
+   "month": "2009-04",
+   "failures": 4710,
+   "liquidations": 3031,
+   "receiverships": 1679,
+   "safeguards": 148,
+   "partial": false
+  },
+  {
+   "month": "2009-05",
+   "failures": 4380,
+   "liquidations": 2868,
+   "receiverships": 1512,
+   "safeguards": 105,
+   "partial": false
+  },
+  {
+   "month": "2009-06",
+   "failures": 5207,
+   "liquidations": 3390,
+   "receiverships": 1817,
+   "safeguards": 121,
+   "partial": false
+  },
+  {
+   "month": "2009-07",
+   "failures": 5321,
+   "liquidations": 3385,
+   "receiverships": 1936,
+   "safeguards": 155,
+   "partial": false
+  },
+  {
+   "month": "2009-08",
+   "failures": 3607,
+   "liquidations": 2394,
+   "receiverships": 1213,
+   "safeguards": 102,
+   "partial": false
+  },
+  {
+   "month": "2009-09",
+   "failures": 4675,
+   "liquidations": 3190,
+   "receiverships": 1485,
+   "safeguards": 81,
+   "partial": false
+  },
+  {
+   "month": "2009-10",
+   "failures": 5744,
+   "liquidations": 3612,
+   "receiverships": 2132,
+   "safeguards": 102,
+   "partial": false
+  },
+  {
+   "month": "2009-11",
+   "failures": 4693,
+   "liquidations": 2934,
+   "receiverships": 1759,
+   "safeguards": 125,
+   "partial": false
+  },
+  {
+   "month": "2009-12",
+   "failures": 4305,
+   "liquidations": 2795,
+   "receiverships": 1510,
+   "safeguards": 80,
+   "partial": false
+  },
+  {
+   "month": "2010-01",
+   "failures": 4117,
+   "liquidations": 2723,
+   "receiverships": 1394,
+   "safeguards": 89,
+   "partial": false
+  },
+  {
+   "month": "2010-02",
+   "failures": 4608,
+   "liquidations": 3057,
+   "receiverships": 1551,
+   "safeguards": 115,
+   "partial": false
+  },
+  {
+   "month": "2010-03",
+   "failures": 5056,
+   "liquidations": 3172,
+   "receiverships": 1884,
+   "safeguards": 138,
+   "partial": false
+  },
+  {
+   "month": "2010-04",
+   "failures": 5394,
+   "liquidations": 3458,
+   "receiverships": 1936,
+   "safeguards": 115,
+   "partial": false
+  },
+  {
+   "month": "2010-05",
+   "failures": 3794,
+   "liquidations": 2404,
+   "receiverships": 1390,
+   "safeguards": 85,
+   "partial": false
+  },
+  {
+   "month": "2010-06",
+   "failures": 4767,
+   "liquidations": 3124,
+   "receiverships": 1643,
+   "safeguards": 111,
+   "partial": false
+  },
+  {
+   "month": "2010-07",
+   "failures": 5230,
+   "liquidations": 3298,
+   "receiverships": 1932,
+   "safeguards": 141,
+   "partial": false
+  },
+  {
+   "month": "2010-08",
+   "failures": 2856,
+   "liquidations": 1897,
+   "receiverships": 959,
+   "safeguards": 87,
+   "partial": false
+  },
+  {
+   "month": "2010-09",
+   "failures": 5291,
+   "liquidations": 3582,
+   "receiverships": 1709,
+   "safeguards": 108,
+   "partial": false
+  },
+  {
+   "month": "2010-10",
+   "failures": 4787,
+   "liquidations": 3158,
+   "receiverships": 1629,
+   "safeguards": 97,
+   "partial": false
+  },
+  {
+   "month": "2010-11",
+   "failures": 4594,
+   "liquidations": 2891,
+   "receiverships": 1703,
+   "safeguards": 126,
+   "partial": false
+  },
+  {
+   "month": "2010-12",
+   "failures": 5477,
+   "liquidations": 3546,
+   "receiverships": 1931,
+   "safeguards": 119,
+   "partial": false
+  },
+  {
+   "month": "2011-01",
+   "failures": 4070,
+   "liquidations": 2736,
+   "receiverships": 1334,
+   "safeguards": 103,
+   "partial": false
+  },
+  {
+   "month": "2011-02",
+   "failures": 4574,
+   "liquidations": 3034,
+   "receiverships": 1540,
+   "safeguards": 100,
+   "partial": false
+  },
+  {
+   "month": "2011-03",
+   "failures": 4471,
+   "liquidations": 3017,
+   "receiverships": 1454,
+   "safeguards": 104,
+   "partial": false
+  },
+  {
+   "month": "2011-04",
+   "failures": 5079,
+   "liquidations": 3313,
+   "receiverships": 1766,
+   "safeguards": 157,
+   "partial": false
+  },
+  {
+   "month": "2011-05",
+   "failures": 4869,
+   "liquidations": 3137,
+   "receiverships": 1732,
+   "safeguards": 127,
+   "partial": false
+  },
+  {
+   "month": "2011-06",
+   "failures": 4415,
+   "liquidations": 2829,
+   "receiverships": 1586,
+   "safeguards": 82,
+   "partial": false
+  },
+  {
+   "month": "2011-07",
+   "failures": 4058,
+   "liquidations": 2607,
+   "receiverships": 1451,
+   "safeguards": 129,
+   "partial": false
+  },
+  {
+   "month": "2011-08",
+   "failures": 3519,
+   "liquidations": 2320,
+   "receiverships": 1199,
+   "safeguards": 131,
+   "partial": false
+  },
+  {
+   "month": "2011-09",
+   "failures": 4597,
+   "liquidations": 3107,
+   "receiverships": 1490,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2011-10",
+   "failures": 4693,
+   "liquidations": 3034,
+   "receiverships": 1659,
+   "safeguards": 111,
+   "partial": false
+  },
+  {
+   "month": "2011-11",
+   "failures": 4530,
+   "liquidations": 2910,
+   "receiverships": 1620,
+   "safeguards": 127,
+   "partial": false
+  },
+  {
+   "month": "2011-12",
+   "failures": 5523,
+   "liquidations": 3510,
+   "receiverships": 2013,
+   "safeguards": 146,
+   "partial": false
+  },
+  {
+   "month": "2012-01",
+   "failures": 3688,
+   "liquidations": 2504,
+   "receiverships": 1184,
+   "safeguards": 102,
+   "partial": false
+  },
+  {
+   "month": "2012-02",
+   "failures": 4774,
+   "liquidations": 3172,
+   "receiverships": 1602,
+   "safeguards": 128,
+   "partial": false
+  },
+  {
+   "month": "2012-03",
+   "failures": 5444,
+   "liquidations": 3590,
+   "receiverships": 1854,
+   "safeguards": 153,
+   "partial": false
+  },
+  {
+   "month": "2012-04",
+   "failures": 4677,
+   "liquidations": 3027,
+   "receiverships": 1650,
+   "safeguards": 127,
+   "partial": false
+  },
+  {
+   "month": "2012-05",
+   "failures": 4118,
+   "liquidations": 2620,
+   "receiverships": 1498,
+   "safeguards": 103,
+   "partial": false
+  },
+  {
+   "month": "2012-06",
+   "failures": 4924,
+   "liquidations": 3170,
+   "receiverships": 1754,
+   "safeguards": 134,
+   "partial": false
+  },
+  {
+   "month": "2012-07",
+   "failures": 4897,
+   "liquidations": 3204,
+   "receiverships": 1693,
+   "safeguards": 139,
+   "partial": false
+  },
+  {
+   "month": "2012-08",
+   "failures": 2286,
+   "liquidations": 1499,
+   "receiverships": 787,
+   "safeguards": 89,
+   "partial": false
+  },
+  {
+   "month": "2012-09",
+   "failures": 3967,
+   "liquidations": 2669,
+   "receiverships": 1298,
+   "safeguards": 82,
+   "partial": false
+  },
+  {
+   "month": "2012-10",
+   "failures": 5428,
+   "liquidations": 3592,
+   "receiverships": 1836,
+   "safeguards": 180,
+   "partial": false
+  },
+  {
+   "month": "2012-11",
+   "failures": 4730,
+   "liquidations": 3104,
+   "receiverships": 1626,
+   "safeguards": 123,
+   "partial": false
+  },
+  {
+   "month": "2012-12",
+   "failures": 4424,
+   "liquidations": 2816,
+   "receiverships": 1608,
+   "safeguards": 126,
+   "partial": false
+  },
+  {
+   "month": "2013-01",
+   "failures": 4516,
+   "liquidations": 3029,
+   "receiverships": 1487,
+   "safeguards": 111,
+   "partial": false
+  },
+  {
+   "month": "2013-02",
+   "failures": 3891,
+   "liquidations": 2646,
+   "receiverships": 1245,
+   "safeguards": 90,
+   "partial": false
+  },
+  {
+   "month": "2013-03",
+   "failures": 5473,
+   "liquidations": 3611,
+   "receiverships": 1862,
+   "safeguards": 154,
+   "partial": false
+  },
+  {
+   "month": "2013-04",
+   "failures": 4175,
+   "liquidations": 2756,
+   "receiverships": 1419,
+   "safeguards": 178,
+   "partial": false
+  },
+  {
+   "month": "2013-05",
+   "failures": 5338,
+   "liquidations": 3576,
+   "receiverships": 1762,
+   "safeguards": 139,
+   "partial": false
+  },
+  {
+   "month": "2013-06",
+   "failures": 5710,
+   "liquidations": 3816,
+   "receiverships": 1894,
+   "safeguards": 177,
+   "partial": false
+  },
+  {
+   "month": "2013-07",
+   "failures": 4485,
+   "liquidations": 2928,
+   "receiverships": 1557,
+   "safeguards": 150,
+   "partial": false
+  },
+  {
+   "month": "2013-08",
+   "failures": 3236,
+   "liquidations": 2124,
+   "receiverships": 1112,
+   "safeguards": 126,
+   "partial": false
+  },
+  {
+   "month": "2013-09",
+   "failures": 3968,
+   "liquidations": 2698,
+   "receiverships": 1270,
+   "safeguards": 94,
+   "partial": false
+  },
+  {
+   "month": "2013-10",
+   "failures": 5277,
+   "liquidations": 3500,
+   "receiverships": 1777,
+   "safeguards": 141,
+   "partial": false
+  },
+  {
+   "month": "2013-11",
+   "failures": 4275,
+   "liquidations": 2879,
+   "receiverships": 1396,
+   "safeguards": 99,
+   "partial": false
+  },
+  {
+   "month": "2013-12",
+   "failures": 5457,
+   "liquidations": 3558,
+   "receiverships": 1899,
+   "safeguards": 166,
+   "partial": false
+  },
+  {
+   "month": "2014-01",
+   "failures": 3684,
+   "liquidations": 2537,
+   "receiverships": 1147,
+   "safeguards": 97,
+   "partial": false
+  },
+  {
+   "month": "2014-02",
+   "failures": 5967,
+   "liquidations": 3931,
+   "receiverships": 2036,
+   "safeguards": 162,
+   "partial": false
+  },
+  {
+   "month": "2014-03",
+   "failures": 4865,
+   "liquidations": 3203,
+   "receiverships": 1662,
+   "safeguards": 167,
+   "partial": false
+  },
+  {
+   "month": "2014-04",
+   "failures": 5600,
+   "liquidations": 3827,
+   "receiverships": 1773,
+   "safeguards": 131,
+   "partial": false
+  },
+  {
+   "month": "2014-05",
+   "failures": 5043,
+   "liquidations": 3362,
+   "receiverships": 1681,
+   "safeguards": 113,
+   "partial": false
+  },
+  {
+   "month": "2014-06",
+   "failures": 4812,
+   "liquidations": 3237,
+   "receiverships": 1575,
+   "safeguards": 135,
+   "partial": false
+  },
+  {
+   "month": "2014-07",
+   "failures": 5065,
+   "liquidations": 3463,
+   "receiverships": 1602,
+   "safeguards": 200,
+   "partial": false
+  },
+  {
+   "month": "2014-08",
+   "failures": 3110,
+   "liquidations": 2105,
+   "receiverships": 1005,
+   "safeguards": 115,
+   "partial": false
+  },
+  {
+   "month": "2014-09",
+   "failures": 4164,
+   "liquidations": 2815,
+   "receiverships": 1349,
+   "safeguards": 92,
+   "partial": false
+  },
+  {
+   "month": "2014-10",
+   "failures": 4924,
+   "liquidations": 3311,
+   "receiverships": 1613,
+   "safeguards": 146,
+   "partial": false
+  },
+  {
+   "month": "2014-11",
+   "failures": 5330,
+   "liquidations": 3635,
+   "receiverships": 1695,
+   "safeguards": 154,
+   "partial": false
+  },
+  {
+   "month": "2014-12",
+   "failures": 2916,
+   "liquidations": 1829,
+   "receiverships": 1087,
+   "safeguards": 123,
+   "partial": false
+  },
+  {
+   "month": "2015-01",
+   "failures": 4124,
+   "liquidations": 2877,
+   "receiverships": 1247,
+   "safeguards": 114,
+   "partial": false
+  },
+  {
+   "month": "2015-02",
+   "failures": 5313,
+   "liquidations": 3561,
+   "receiverships": 1752,
+   "safeguards": 132,
+   "partial": false
+  },
+  {
+   "month": "2015-03",
+   "failures": 5685,
+   "liquidations": 3726,
+   "receiverships": 1959,
+   "safeguards": 161,
+   "partial": false
+  },
+  {
+   "month": "2015-04",
+   "failures": 5561,
+   "liquidations": 3730,
+   "receiverships": 1831,
+   "safeguards": 170,
+   "partial": false
+  },
+  {
+   "month": "2015-05",
+   "failures": 3775,
+   "liquidations": 2614,
+   "receiverships": 1161,
+   "safeguards": 115,
+   "partial": false
+  },
+  {
+   "month": "2015-06",
+   "failures": 5500,
+   "liquidations": 3616,
+   "receiverships": 1884,
+   "safeguards": 137,
+   "partial": false
+  },
+  {
+   "month": "2015-07",
+   "failures": 4460,
+   "liquidations": 2897,
+   "receiverships": 1563,
+   "safeguards": 141,
+   "partial": false
+  },
+  {
+   "month": "2015-08",
+   "failures": 2382,
+   "liquidations": 1542,
+   "receiverships": 840,
+   "safeguards": 95,
+   "partial": false
+  },
+  {
+   "month": "2015-09",
+   "failures": 4808,
+   "liquidations": 3301,
+   "receiverships": 1507,
+   "safeguards": 94,
+   "partial": false
+  },
+  {
+   "month": "2015-10",
+   "failures": 5944,
+   "liquidations": 3945,
+   "receiverships": 1999,
+   "safeguards": 156,
+   "partial": false
+  },
+  {
+   "month": "2015-11",
+   "failures": 4315,
+   "liquidations": 2887,
+   "receiverships": 1428,
+   "safeguards": 105,
+   "partial": false
+  },
+  {
+   "month": "2015-12",
+   "failures": 5026,
+   "liquidations": 3360,
+   "receiverships": 1666,
+   "safeguards": 137,
+   "partial": false
+  },
+  {
+   "month": "2016-01",
+   "failures": 3565,
+   "liquidations": 2444,
+   "receiverships": 1121,
+   "safeguards": 114,
+   "partial": false
+  },
+  {
+   "month": "2016-02",
+   "failures": 4881,
+   "liquidations": 3405,
+   "receiverships": 1476,
+   "safeguards": 102,
+   "partial": false
+  },
+  {
+   "month": "2016-03",
+   "failures": 5398,
+   "liquidations": 3602,
+   "receiverships": 1796,
+   "safeguards": 141,
+   "partial": false
+  },
+  {
+   "month": "2016-04",
+   "failures": 4237,
+   "liquidations": 2853,
+   "receiverships": 1384,
+   "safeguards": 123,
+   "partial": false
+  },
+  {
+   "month": "2016-05",
+   "failures": 4238,
+   "liquidations": 2829,
+   "receiverships": 1409,
+   "safeguards": 94,
+   "partial": false
+  },
+  {
+   "month": "2016-06",
+   "failures": 4652,
+   "liquidations": 3087,
+   "receiverships": 1565,
+   "safeguards": 115,
+   "partial": false
+  },
+  {
+   "month": "2016-07",
+   "failures": 4314,
+   "liquidations": 2770,
+   "receiverships": 1544,
+   "safeguards": 109,
+   "partial": false
+  },
+  {
+   "month": "2016-08",
+   "failures": 2170,
+   "liquidations": 1449,
+   "receiverships": 721,
+   "safeguards": 61,
+   "partial": false
+  },
+  {
+   "month": "2016-09",
+   "failures": 4626,
+   "liquidations": 3130,
+   "receiverships": 1496,
+   "safeguards": 99,
+   "partial": false
+  },
+  {
+   "month": "2016-10",
+   "failures": 4930,
+   "liquidations": 3272,
+   "receiverships": 1658,
+   "safeguards": 130,
+   "partial": false
+  },
+  {
+   "month": "2016-11",
+   "failures": 4000,
+   "liquidations": 2688,
+   "receiverships": 1312,
+   "safeguards": 94,
+   "partial": false
+  },
+  {
+   "month": "2016-12",
+   "failures": 6573,
+   "liquidations": 4444,
+   "receiverships": 2129,
+   "safeguards": 159,
+   "partial": false
+  },
+  {
+   "month": "2017-01",
+   "failures": 3184,
+   "liquidations": 2268,
+   "receiverships": 916,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2017-02",
+   "failures": 4418,
+   "liquidations": 3111,
+   "receiverships": 1307,
+   "safeguards": 117,
+   "partial": false
+  },
+  {
+   "month": "2017-03",
+   "failures": 4916,
+   "liquidations": 3424,
+   "receiverships": 1492,
+   "safeguards": 127,
+   "partial": false
+  },
+  {
+   "month": "2017-04",
+   "failures": 3867,
+   "liquidations": 2657,
+   "receiverships": 1210,
+   "safeguards": 110,
+   "partial": false
+  },
+  {
+   "month": "2017-05",
+   "failures": 3982,
+   "liquidations": 2703,
+   "receiverships": 1279,
+   "safeguards": 86,
+   "partial": false
+  },
+  {
+   "month": "2017-06",
+   "failures": 4032,
+   "liquidations": 2792,
+   "receiverships": 1240,
+   "safeguards": 87,
+   "partial": false
+  },
+  {
+   "month": "2017-07",
+   "failures": 4046,
+   "liquidations": 2832,
+   "receiverships": 1214,
+   "safeguards": 92,
+   "partial": false
+  },
+  {
+   "month": "2017-08",
+   "failures": 2296,
+   "liquidations": 1607,
+   "receiverships": 689,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2017-09",
+   "failures": 3528,
+   "liquidations": 2637,
+   "receiverships": 891,
+   "safeguards": 49,
+   "partial": false
+  },
+  {
+   "month": "2017-10",
+   "failures": 4486,
+   "liquidations": 3080,
+   "receiverships": 1406,
+   "safeguards": 86,
+   "partial": false
+  },
+  {
+   "month": "2017-11",
+   "failures": 3917,
+   "liquidations": 2696,
+   "receiverships": 1221,
+   "safeguards": 72,
+   "partial": false
+  },
+  {
+   "month": "2017-12",
+   "failures": 4535,
+   "liquidations": 3205,
+   "receiverships": 1330,
+   "safeguards": 94,
+   "partial": false
+  },
+  {
+   "month": "2018-01",
+   "failures": 3472,
+   "liquidations": 2480,
+   "receiverships": 992,
+   "safeguards": 76,
+   "partial": false
+  },
+  {
+   "month": "2018-02",
+   "failures": 3949,
+   "liquidations": 2847,
+   "receiverships": 1102,
+   "safeguards": 65,
+   "partial": false
+  },
+  {
+   "month": "2018-03",
+   "failures": 4390,
+   "liquidations": 3079,
+   "receiverships": 1311,
+   "safeguards": 92,
+   "partial": false
+  },
+  {
+   "month": "2018-04",
+   "failures": 4161,
+   "liquidations": 2938,
+   "receiverships": 1223,
+   "safeguards": 93,
+   "partial": false
+  },
+  {
+   "month": "2018-05",
+   "failures": 2597,
+   "liquidations": 1918,
+   "receiverships": 679,
+   "safeguards": 36,
+   "partial": false
+  },
+  {
+   "month": "2018-06",
+   "failures": 4151,
+   "liquidations": 3105,
+   "receiverships": 1046,
+   "safeguards": 60,
+   "partial": false
+  },
+  {
+   "month": "2018-07",
+   "failures": 3747,
+   "liquidations": 2742,
+   "receiverships": 1005,
+   "safeguards": 67,
+   "partial": false
+  },
+  {
+   "month": "2018-08",
+   "failures": 2336,
+   "liquidations": 1853,
+   "receiverships": 483,
+   "safeguards": 40,
+   "partial": false
+  },
+  {
+   "month": "2018-09",
+   "failures": 3765,
+   "liquidations": 2881,
+   "receiverships": 884,
+   "safeguards": 36,
+   "partial": false
+  },
+  {
+   "month": "2018-10",
+   "failures": 4771,
+   "liquidations": 3379,
+   "receiverships": 1392,
+   "safeguards": 69,
+   "partial": false
+  },
+  {
+   "month": "2018-11",
+   "failures": 4797,
+   "liquidations": 3125,
+   "receiverships": 1672,
+   "safeguards": 102,
+   "partial": false
+  },
+  {
+   "month": "2018-12",
+   "failures": 4368,
+   "liquidations": 2924,
+   "receiverships": 1444,
+   "safeguards": 114,
+   "partial": false
+  },
+  {
+   "month": "2019-01",
+   "failures": 3569,
+   "liquidations": 2389,
+   "receiverships": 1180,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2019-02",
+   "failures": 4472,
+   "liquidations": 2877,
+   "receiverships": 1595,
+   "safeguards": 88,
+   "partial": false
+  },
+  {
+   "month": "2019-03",
+   "failures": 4742,
+   "liquidations": 3140,
+   "receiverships": 1602,
+   "safeguards": 92,
+   "partial": false
+  },
+  {
+   "month": "2019-04",
+   "failures": 3940,
+   "liquidations": 2565,
+   "receiverships": 1375,
+   "safeguards": 73,
+   "partial": false
+  },
+  {
+   "month": "2019-05",
+   "failures": 3616,
+   "liquidations": 2354,
+   "receiverships": 1262,
+   "safeguards": 83,
+   "partial": false
+  },
+  {
+   "month": "2019-06",
+   "failures": 4223,
+   "liquidations": 2831,
+   "receiverships": 1392,
+   "safeguards": 86,
+   "partial": false
+  },
+  {
+   "month": "2019-07",
+   "failures": 4402,
+   "liquidations": 2814,
+   "receiverships": 1588,
+   "safeguards": 79,
+   "partial": false
+  },
+  {
+   "month": "2019-08",
+   "failures": 1769,
+   "liquidations": 1256,
+   "receiverships": 513,
+   "safeguards": 50,
+   "partial": false
+  },
+  {
+   "month": "2019-09",
+   "failures": 3666,
+   "liquidations": 2543,
+   "receiverships": 1123,
+   "safeguards": 72,
+   "partial": false
+  },
+  {
+   "month": "2019-10",
+   "failures": 4741,
+   "liquidations": 3135,
+   "receiverships": 1606,
+   "safeguards": 113,
+   "partial": false
+  },
+  {
+   "month": "2019-11",
+   "failures": 4303,
+   "liquidations": 2873,
+   "receiverships": 1430,
+   "safeguards": 79,
+   "partial": false
+  },
+  {
+   "month": "2019-12",
+   "failures": 4394,
+   "liquidations": 2969,
+   "receiverships": 1425,
+   "safeguards": 98,
+   "partial": false
+  },
+  {
+   "month": "2020-01",
+   "failures": 2990,
+   "liquidations": 2104,
+   "receiverships": 886,
+   "safeguards": 79,
+   "partial": false
+  },
+  {
+   "month": "2020-02",
+   "failures": 4238,
+   "liquidations": 2936,
+   "receiverships": 1302,
+   "safeguards": 84,
+   "partial": false
+  },
+  {
+   "month": "2020-03",
+   "failures": 3201,
+   "liquidations": 2231,
+   "receiverships": 970,
+   "safeguards": 93,
+   "partial": false
+  },
+  {
+   "month": "2020-04",
+   "failures": 966,
+   "liquidations": 692,
+   "receiverships": 274,
+   "safeguards": 39,
+   "partial": false
+  },
+  {
+   "month": "2020-05",
+   "failures": 1180,
+   "liquidations": 975,
+   "receiverships": 205,
+   "safeguards": 40,
+   "partial": false
+  },
+  {
+   "month": "2020-06",
+   "failures": 2520,
+   "liquidations": 1840,
+   "receiverships": 680,
+   "safeguards": 77,
+   "partial": false
+  },
+  {
+   "month": "2020-07",
+   "failures": 3272,
+   "liquidations": 2373,
+   "receiverships": 899,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2020-08",
+   "failures": 1059,
+   "liquidations": 853,
+   "receiverships": 206,
+   "safeguards": 51,
+   "partial": false
+  },
+  {
+   "month": "2020-09",
+   "failures": 2315,
+   "liquidations": 1792,
+   "receiverships": 523,
+   "safeguards": 42,
+   "partial": false
+  },
+  {
+   "month": "2020-10",
+   "failures": 3148,
+   "liquidations": 2263,
+   "receiverships": 885,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2020-11",
+   "failures": 2596,
+   "liquidations": 1944,
+   "receiverships": 652,
+   "safeguards": 99,
+   "partial": false
+  },
+  {
+   "month": "2020-12",
+   "failures": 2520,
+   "liquidations": 1886,
+   "receiverships": 634,
+   "safeguards": 100,
+   "partial": false
+  },
+  {
+   "month": "2021-01",
+   "failures": 1770,
+   "liquidations": 1363,
+   "receiverships": 407,
+   "safeguards": 57,
+   "partial": false
+  },
+  {
+   "month": "2021-02",
+   "failures": 2271,
+   "liquidations": 1756,
+   "receiverships": 515,
+   "safeguards": 65,
+   "partial": false
+  },
+  {
+   "month": "2021-03",
+   "failures": 2152,
+   "liquidations": 1685,
+   "receiverships": 467,
+   "safeguards": 60,
+   "partial": false
+  },
+  {
+   "month": "2021-04",
+   "failures": 2264,
+   "liquidations": 1716,
+   "receiverships": 548,
+   "safeguards": 69,
+   "partial": false
+  },
+  {
+   "month": "2021-05",
+   "failures": 1834,
+   "liquidations": 1382,
+   "receiverships": 452,
+   "safeguards": 45,
+   "partial": false
+  },
+  {
+   "month": "2021-06",
+   "failures": 2480,
+   "liquidations": 1825,
+   "receiverships": 655,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2021-07",
+   "failures": 2411,
+   "liquidations": 1755,
+   "receiverships": 656,
+   "safeguards": 107,
+   "partial": false
+  },
+  {
+   "month": "2021-08",
+   "failures": 814,
+   "liquidations": 597,
+   "receiverships": 217,
+   "safeguards": 31,
+   "partial": false
+  },
+  {
+   "month": "2021-09",
+   "failures": 2107,
+   "liquidations": 1562,
+   "receiverships": 545,
+   "safeguards": 49,
+   "partial": false
+  },
+  {
+   "month": "2021-10",
+   "failures": 2654,
+   "liquidations": 1960,
+   "receiverships": 694,
+   "safeguards": 72,
+   "partial": false
+  },
+  {
+   "month": "2021-11",
+   "failures": 2424,
+   "liquidations": 1806,
+   "receiverships": 618,
+   "safeguards": 79,
+   "partial": false
+  },
+  {
+   "month": "2021-12",
+   "failures": 3055,
+   "liquidations": 2288,
+   "receiverships": 767,
+   "safeguards": 64,
+   "partial": false
+  },
+  {
+   "month": "2022-01",
+   "failures": 2067,
+   "liquidations": 1587,
+   "receiverships": 480,
+   "safeguards": 55,
+   "partial": false
+  },
+  {
+   "month": "2022-02",
+   "failures": 3046,
+   "liquidations": 2318,
+   "receiverships": 728,
+   "safeguards": 75,
+   "partial": false
+  },
+  {
+   "month": "2022-03",
+   "failures": 3280,
+   "liquidations": 2488,
+   "receiverships": 792,
+   "safeguards": 83,
+   "partial": false
+  },
+  {
+   "month": "2022-04",
+   "failures": 3237,
+   "liquidations": 2431,
+   "receiverships": 806,
+   "safeguards": 114,
+   "partial": false
+  },
+  {
+   "month": "2022-05",
+   "failures": 2798,
+   "liquidations": 2109,
+   "receiverships": 689,
+   "safeguards": 94,
+   "partial": false
+  },
+  {
+   "month": "2022-06",
+   "failures": 3058,
+   "liquidations": 2235,
+   "receiverships": 823,
+   "safeguards": 88,
+   "partial": false
+  },
+  {
+   "month": "2022-07",
+   "failures": 3770,
+   "liquidations": 2722,
+   "receiverships": 1048,
+   "safeguards": 135,
+   "partial": false
+  },
+  {
+   "month": "2022-08",
+   "failures": 1397,
+   "liquidations": 1039,
+   "receiverships": 358,
+   "safeguards": 44,
+   "partial": false
+  },
+  {
+   "month": "2022-09",
+   "failures": 3644,
+   "liquidations": 2785,
+   "receiverships": 859,
+   "safeguards": 80,
+   "partial": false
+  },
+  {
+   "month": "2022-10",
+   "failures": 3931,
+   "liquidations": 2866,
+   "receiverships": 1065,
+   "safeguards": 104,
+   "partial": false
+  },
+  {
+   "month": "2022-11",
+   "failures": 3751,
+   "liquidations": 2755,
+   "receiverships": 996,
+   "safeguards": 118,
+   "partial": false
+  },
+  {
+   "month": "2022-12",
+   "failures": 3963,
+   "liquidations": 2841,
+   "receiverships": 1122,
+   "safeguards": 136,
+   "partial": false
+  },
+  {
+   "month": "2023-01",
+   "failures": 3682,
+   "liquidations": 2844,
+   "receiverships": 838,
+   "safeguards": 91,
+   "partial": false
+  },
+  {
+   "month": "2023-02",
+   "failures": 4152,
+   "liquidations": 3074,
+   "receiverships": 1078,
+   "safeguards": 116,
+   "partial": false
+  },
+  {
+   "month": "2023-03",
+   "failures": 4896,
+   "liquidations": 3706,
+   "receiverships": 1190,
+   "safeguards": 104,
+   "partial": false
+  },
+  {
+   "month": "2023-04",
+   "failures": 4287,
+   "liquidations": 3135,
+   "receiverships": 1152,
+   "safeguards": 117,
+   "partial": false
+  },
+  {
+   "month": "2023-05",
+   "failures": 3740,
+   "liquidations": 2653,
+   "receiverships": 1087,
+   "safeguards": 181,
+   "partial": false
+  },
+  {
+   "month": "2023-06",
+   "failures": 4507,
+   "liquidations": 3192,
+   "receiverships": 1315,
+   "safeguards": 128,
+   "partial": false
+  },
+  {
+   "month": "2023-07",
+   "failures": 4445,
+   "liquidations": 3162,
+   "receiverships": 1283,
+   "safeguards": 161,
+   "partial": false
+  },
+  {
+   "month": "2023-08",
+   "failures": 2024,
+   "liquidations": 1466,
+   "receiverships": 558,
+   "safeguards": 64,
+   "partial": false
+  },
+  {
+   "month": "2023-09",
+   "failures": 4499,
+   "liquidations": 3329,
+   "receiverships": 1170,
+   "safeguards": 96,
+   "partial": false
+  },
+  {
+   "month": "2023-10",
+   "failures": 5139,
+   "liquidations": 3615,
+   "receiverships": 1524,
+   "safeguards": 124,
+   "partial": false
+  },
+  {
+   "month": "2023-11",
+   "failures": 5356,
+   "liquidations": 3723,
+   "receiverships": 1633,
+   "safeguards": 136,
+   "partial": false
+  },
+  {
+   "month": "2023-12",
+   "failures": 5592,
+   "liquidations": 3848,
+   "receiverships": 1744,
+   "safeguards": 173,
+   "partial": false
+  },
+  {
+   "month": "2024-01",
+   "failures": 4036,
+   "liquidations": 2857,
+   "receiverships": 1179,
+   "safeguards": 109,
+   "partial": false
+  },
+  {
+   "month": "2024-02",
+   "failures": 5741,
+   "liquidations": 4047,
+   "receiverships": 1694,
+   "safeguards": 135,
+   "partial": false
+  },
+  {
+   "month": "2024-03",
+   "failures": 6021,
+   "liquidations": 4269,
+   "receiverships": 1752,
+   "safeguards": 138,
+   "partial": false
+  },
+  {
+   "month": "2024-04",
+   "failures": 4834,
+   "liquidations": 3297,
+   "receiverships": 1537,
+   "safeguards": 120,
+   "partial": false
+  },
+  {
+   "month": "2024-05",
+   "failures": 4862,
+   "liquidations": 3332,
+   "receiverships": 1530,
+   "safeguards": 127,
+   "partial": false
+  },
+  {
+   "month": "2024-06",
+   "failures": 5496,
+   "liquidations": 3825,
+   "receiverships": 1671,
+   "safeguards": 172,
+   "partial": false
+  },
+  {
+   "month": "2024-07",
+   "failures": 6038,
+   "liquidations": 4030,
+   "receiverships": 2008,
+   "safeguards": 170,
+   "partial": false
+  },
+  {
+   "month": "2024-08",
+   "failures": 2306,
+   "liquidations": 1699,
+   "receiverships": 607,
+   "safeguards": 74,
+   "partial": false
+  },
+  {
+   "month": "2024-09",
+   "failures": 4704,
+   "liquidations": 3351,
+   "receiverships": 1353,
+   "safeguards": 88,
+   "partial": false
+  },
+  {
+   "month": "2024-10",
+   "failures": 6283,
+   "liquidations": 4422,
+   "receiverships": 1861,
+   "safeguards": 123,
+   "partial": false
+  },
+  {
+   "month": "2024-11",
+   "failures": 5685,
+   "liquidations": 3941,
+   "receiverships": 1744,
+   "safeguards": 196,
+   "partial": false
+  },
+  {
+   "month": "2024-12",
+   "failures": 6067,
+   "liquidations": 4196,
+   "receiverships": 1871,
+   "safeguards": 121,
+   "partial": false
+  },
+  {
+   "month": "2025-01",
+   "failures": 4801,
+   "liquidations": 3360,
+   "receiverships": 1441,
+   "safeguards": 112,
+   "partial": false
+  },
+  {
+   "month": "2025-02",
+   "failures": 5535,
+   "liquidations": 3923,
+   "receiverships": 1612,
+   "safeguards": 127,
+   "partial": false
+  },
+  {
+   "month": "2025-03",
+   "failures": 5881,
+   "liquidations": 4120,
+   "receiverships": 1761,
+   "safeguards": 145,
+   "partial": false
+  },
+  {
+   "month": "2025-04",
+   "failures": 5264,
+   "liquidations": 3692,
+   "receiverships": 1572,
+   "safeguards": 129,
+   "partial": false
+  },
+  {
+   "month": "2025-05",
+   "failures": 5609,
+   "liquidations": 3780,
+   "receiverships": 1829,
+   "safeguards": 117,
+   "partial": false
+  },
+  {
+   "month": "2025-06",
+   "failures": 5093,
+   "liquidations": 3437,
+   "receiverships": 1656,
+   "safeguards": 131,
+   "partial": false
+  },
+  {
+   "month": "2025-07",
+   "failures": 5923,
+   "liquidations": 3975,
+   "receiverships": 1948,
+   "safeguards": 156,
+   "partial": false
+  },
+  {
+   "month": "2025-08",
+   "failures": 2631,
+   "liquidations": 1736,
+   "receiverships": 895,
+   "safeguards": 82,
+   "partial": false
+  },
+  {
+   "month": "2025-09",
+   "failures": 5145,
+   "liquidations": 3610,
+   "receiverships": 1535,
+   "safeguards": 86,
+   "partial": false
+  },
+  {
+   "month": "2025-10",
+   "failures": 6488,
+   "liquidations": 4368,
+   "receiverships": 2120,
+   "safeguards": 143,
+   "partial": false
+  },
+  {
+   "month": "2025-11",
+   "failures": 5437,
+   "liquidations": 3798,
+   "receiverships": 1639,
+   "safeguards": 103,
+   "partial": false
+  },
+  {
+   "month": "2025-12",
+   "failures": 6357,
+   "liquidations": 4328,
+   "receiverships": 2029,
+   "safeguards": 172,
+   "partial": false
+  },
+  {
+   "month": "2026-01",
+   "failures": 4764,
+   "liquidations": 3322,
+   "receiverships": 1442,
+   "safeguards": 104,
+   "partial": false
+  },
+  {
+   "month": "2026-02",
+   "failures": 5610,
+   "liquidations": 3953,
+   "receiverships": 1657,
+   "safeguards": 112,
+   "partial": false
+  },
+  {
+   "month": "2026-03",
+   "failures": 5336,
+   "liquidations": 3597,
+   "receiverships": 1739,
+   "safeguards": 104,
+   "partial": false
+  },
+  {
+   "month": "2026-04",
+   "failures": 6032,
+   "liquidations": 4269,
+   "receiverships": 1763,
+   "safeguards": 112,
+   "partial": false
+  },
+  {
+   "month": "2026-05",
+   "failures": 4797,
+   "liquidations": 3274,
+   "receiverships": 1523,
+   "safeguards": 78,
+   "partial": false
+  },
+  {
+   "month": "2026-06",
+   "failures": 5274,
+   "liquidations": 3575,
+   "receiverships": 1699,
+   "safeguards": 108,
+   "partial": false
+  },
+  {
+   "month": "2026-07",
+   "failures": 5479,
+   "liquidations": 3661,
+   "receiverships": 1818,
+   "safeguards": 167,
+   "partial": false
+  },
+  {
+   "month": "2026-08",
+   "failures": 2056,
+   "liquidations": 1349,
+   "receiverships": 707,
+   "safeguards": 82,
+   "partial": false
+  },
+  {
+   "month": "2026-09",
+   "failures": 4985,
+   "liquidations": 3539,
+   "receiverships": 1446,
+   "safeguards": 75,
+   "partial": false
+  },
+  {
+   "month": "2026-10",
+   "failures": 6669,
+   "liquidations": 4476,
+   "receiverships": 2193,
+   "safeguards": 148,
+   "partial": false
+  },
+  {
+   "month": "2026-11",
+   "failures": 5232,
+   "liquidations": 3581,
+   "receiverships": 1651,
+   "safeguards": 116,
+   "partial": false
+  },
+  {
+   "month": "2026-12",
+   "failures": 228,
+   "liquidations": 157,
+   "receiverships": 71,
+   "safeguards": 3,
+   "partial": true
+  }
+ ]
+}

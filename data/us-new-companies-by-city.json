@@ -1,502 +1,502 @@
 {
- "countedOn": "2026-12-01",
+ "countedOn": "2026-12-02",
  "note": "Domestic LLCs and corporations newly registered, same sources and filters as the us-new-companies Actor. New York is counted by county (its open data has no reliable city of the company); Texas and Oregon are counted up to their publication delay.",
  "states": {
   "NY": {
    "name": "New York",
    "unit": "county",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
-   "new30": 17403,
-   "prev30": 19934,
+   "from": "2026-11-02",
+   "to": "2026-12-01",
+   "new30": 18142,
+   "prev30": 19420,
    "delayDays": 0,
    "cities": [
     {
      "name": "Kings",
      "key": "KINGS",
-     "new30": 2531,
-     "prev30": 2872
+     "new30": 2623,
+     "prev30": 2833
     },
     {
      "name": "Albany",
      "key": "ALBANY",
-     "new30": 2300,
-     "prev30": 2556
+     "new30": 2466,
+     "prev30": 2501
     },
     {
      "name": "New York",
      "key": "NEW YORK",
-     "new30": 1927,
-     "prev30": 2061
+     "new30": 1995,
+     "prev30": 1998
     },
     {
      "name": "Queens",
      "key": "QUEENS",
-     "new30": 1736,
-     "prev30": 2139
+     "new30": 1817,
+     "prev30": 2066
     },
     {
      "name": "Nassau",
      "key": "NASSAU",
-     "new30": 1586,
-     "prev30": 1768
+     "new30": 1629,
+     "prev30": 1713
     },
     {
      "name": "Suffolk",
      "key": "SUFFOLK",
-     "new30": 1261,
-     "prev30": 1723
+     "new30": 1324,
+     "prev30": 1679
     },
     {
      "name": "Westchester",
      "key": "WESTCHESTER",
-     "new30": 789,
-     "prev30": 921
+     "new30": 823,
+     "prev30": 903
     },
     {
      "name": "Bronx",
      "key": "BRONX",
-     "new30": 689,
-     "prev30": 814
+     "new30": 715,
+     "prev30": 791
     },
     {
      "name": "Rockland",
      "key": "ROCKLAND",
-     "new30": 610,
-     "prev30": 672
+     "new30": 639,
+     "prev30": 665
     },
     {
      "name": "Erie",
      "key": "ERIE",
-     "new30": 487,
-     "prev30": 548
+     "new30": 504,
+     "prev30": 532
     },
     {
      "name": "Orange",
      "key": "ORANGE",
-     "new30": 430,
-     "prev30": 442
+     "new30": 441,
+     "prev30": 438
     },
     {
      "name": "Monroe",
      "key": "MONROE",
-     "new30": 414,
-     "prev30": 458
+     "new30": 434,
+     "prev30": 439
     },
     {
      "name": "Richmond",
      "key": "RICHMOND",
-     "new30": 324,
-     "prev30": 390
+     "new30": 335,
+     "prev30": 375
     },
     {
      "name": "Onondaga",
      "key": "ONONDAGA",
-     "new30": 230,
-     "prev30": 309
+     "new30": 234,
+     "prev30": 300
     },
     {
      "name": "Dutchess",
      "key": "DUTCHESS",
-     "new30": 223,
-     "prev30": 240
+     "new30": 227,
+     "prev30": 233
     }
    ]
   },
   "CO": {
    "name": "Colorado",
    "unit": "city",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
-   "new30": 12184,
-   "prev30": 13388,
+   "from": "2026-11-02",
+   "to": "2026-12-01",
+   "new30": 12595,
+   "prev30": 13222,
    "delayDays": 0,
    "cities": [
     {
      "name": "Denver",
      "key": "DENVER",
-     "new30": 3732,
-     "prev30": 3856
+     "new30": 3853,
+     "prev30": 3812
     },
     {
      "name": "Colorado Springs",
      "key": "COLORADO SPRINGS",
-     "new30": 887,
-     "prev30": 1273
+     "new30": 923,
+     "prev30": 1264
     },
     {
      "name": "Aurora",
      "key": "AURORA",
-     "new30": 768,
-     "prev30": 897
+     "new30": 785,
+     "prev30": 884
     },
     {
      "name": "Fort Collins",
      "key": "FORT COLLINS",
-     "new30": 298,
-     "prev30": 337
+     "new30": 304,
+     "prev30": 336
     },
     {
      "name": "Boulder",
      "key": "BOULDER",
-     "new30": 270,
-     "prev30": 262
+     "new30": 281,
+     "prev30": 261
     },
     {
      "name": "Lakewood",
      "key": "LAKEWOOD",
-     "new30": 265,
+     "new30": 275,
      "prev30": 231
     },
     {
      "name": "Littleton",
      "key": "LITTLETON",
-     "new30": 233,
-     "prev30": 293
+     "new30": 239,
+     "prev30": 284
     },
     {
      "name": "Parker",
      "key": "PARKER",
-     "new30": 201,
-     "prev30": 214
-    },
-    {
-     "name": "Arvada",
-     "key": "ARVADA",
-     "new30": 182,
-     "prev30": 192
-    },
-    {
-     "name": "Centennial",
-     "key": "CENTENNIAL",
-     "new30": 180,
-     "prev30": 203
+     "new30": 213,
+     "prev30": 205
     },
     {
      "name": "Englewood",
      "key": "ENGLEWOOD",
-     "new30": 179,
-     "prev30": 186
+     "new30": 189,
+     "prev30": 177
     },
     {
-     "name": "Greeley",
-     "key": "GREELEY",
-     "new30": 159,
-     "prev30": 181
+     "name": "Centennial",
+     "key": "CENTENNIAL",
+     "new30": 186,
+     "prev30": 201
+    },
+    {
+     "name": "Arvada",
+     "key": "ARVADA",
+     "new30": 184,
+     "prev30": 190
     },
     {
      "name": "Loveland",
      "key": "LOVELAND",
-     "new30": 158,
-     "prev30": 164
+     "new30": 168,
+     "prev30": 162
     },
     {
      "name": "Longmont",
      "key": "LONGMONT",
-     "new30": 156,
-     "prev30": 149
+     "new30": 164,
+     "prev30": 146
+    },
+    {
+     "name": "Greeley",
+     "key": "GREELEY",
+     "new30": 161,
+     "prev30": 178
     },
     {
      "name": "Thornton",
      "key": "THORNTON",
-     "new30": 155,
-     "prev30": 197
+     "new30": 160,
+     "prev30": 194
     }
    ]
   },
   "CT": {
    "name": "Connecticut",
    "unit": "city",
-   "from": "2026-11-01",
-   "to": "2026-11-30",
-   "new30": 3619,
-   "prev30": 3978,
+   "from": "2026-11-02",
+   "to": "2026-12-01",
+   "new30": 3798,
+   "prev30": 3896,
    "delayDays": 0,
    "cities": [
     {
      "name": "Glastonbury",
      "key": "GLASTONBURY",
-     "new30": 205,
-     "prev30": 235
+     "new30": 218,
+     "prev30": 229
     },
     {
      "name": "Stamford",
      "key": "STAMFORD",
-     "new30": 191,
-     "prev30": 182
+     "new30": 198,
+     "prev30": 181
     },
     {
      "name": "Bridgeport",
      "key": "BRIDGEPORT",
-     "new30": 155,
-     "prev30": 190
+     "new30": 162,
+     "prev30": 182
     },
     {
      "name": "Waterbury",
      "key": "WATERBURY",
-     "new30": 132,
-     "prev30": 122
+     "new30": 140,
+     "prev30": 121
     },
     {
      "name": "Hartford",
      "key": "HARTFORD",
-     "new30": 129,
-     "prev30": 147
+     "new30": 133,
+     "prev30": 142
     },
     {
      "name": "New Haven",
      "key": "NEW HAVEN",
-     "new30": 113,
-     "prev30": 128
-    },
-    {
-     "name": "Norwalk",
-     "key": "NORWALK",
-     "new30": 90,
-     "prev30": 96
+     "new30": 118,
+     "prev30": 126
     },
     {
      "name": "Danbury",
      "key": "DANBURY",
-     "new30": 87,
-     "prev30": 104
+     "new30": 93,
+     "prev30": 101
+    },
+    {
+     "name": "Norwalk",
+     "key": "NORWALK",
+     "new30": 89,
+     "prev30": 94
     },
     {
      "name": "Fairfield",
      "key": "FAIRFIELD",
-     "new30": 76,
-     "prev30": 89
+     "new30": 85,
+     "prev30": 88
     },
     {
      "name": "Meriden",
      "key": "MERIDEN",
-     "new30": 59,
-     "prev30": 49
+     "new30": 61,
+     "prev30": 48
     },
     {
      "name": "West Hartford",
      "key": "WEST HARTFORD",
-     "new30": 56,
-     "prev30": 91
+     "new30": 60,
+     "prev30": 88
     },
     {
      "name": "Greenwich",
      "key": "GREENWICH",
-     "new30": 54,
-     "prev30": 58
+     "new30": 60,
+     "prev30": 56
     },
     {
      "name": "Milford",
      "key": "MILFORD",
-     "new30": 54,
-     "prev30": 45
+     "new30": 55,
+     "prev30": 41
     },
     {
      "name": "Trumbull",
      "key": "TRUMBULL",
-     "new30": 53,
-     "prev30": 35
+     "new30": 54,
+     "prev30": 33
     }
    ]
   },
   "TX": {
    "name": "Texas",
    "unit": "city",
-   "from": "2026-10-22",
-   "to": "2026-11-20",
-   "new30": 29978,
-   "prev30": 33314,
+   "from": "2026-10-23",
+   "to": "2026-11-21",
+   "new30": 28607,
+   "prev30": 33179,
    "delayDays": 10,
    "cities": [
     {
      "name": "Austin",
      "key": "AUSTIN",
-     "new30": 4806,
-     "prev30": 5170
+     "new30": 4594,
+     "prev30": 5158
     },
     {
      "name": "Houston",
      "key": "HOUSTON",
-     "new30": 3896,
-     "prev30": 4362
+     "new30": 3679,
+     "prev30": 4365
     },
     {
      "name": "Dallas",
      "key": "DALLAS",
-     "new30": 1760,
-     "prev30": 2096
+     "new30": 1671,
+     "prev30": 2093
     },
     {
      "name": "San Antonio",
      "key": "SAN ANTONIO",
-     "new30": 1237,
+     "new30": 1179,
      "prev30": 1348
     },
     {
      "name": "Fort Worth",
      "key": "FORT WORTH",
-     "new30": 672,
-     "prev30": 814
+     "new30": 650,
+     "prev30": 803
     },
     {
      "name": "Katy",
      "key": "KATY",
-     "new30": 493,
-     "prev30": 605
+     "new30": 477,
+     "prev30": 598
     },
     {
      "name": "Frisco",
      "key": "FRISCO",
-     "new30": 407,
-     "prev30": 549
+     "new30": 398,
+     "prev30": 537
     },
     {
      "name": "Spring",
      "key": "SPRING",
-     "new30": 390,
-     "prev30": 429
+     "new30": 375,
+     "prev30": 423
     },
     {
      "name": "El Paso",
      "key": "EL PASO",
-     "new30": 363,
-     "prev30": 410
+     "new30": 346,
+     "prev30": 415
     },
     {
      "name": "Plano",
      "key": "PLANO",
-     "new30": 339,
-     "prev30": 367
+     "new30": 320,
+     "prev30": 373
     },
     {
      "name": "Richmond",
      "key": "RICHMOND",
-     "new30": 320,
-     "prev30": 344
+     "new30": 305,
+     "prev30": 343
     },
     {
      "name": "Arlington",
      "key": "ARLINGTON",
-     "new30": 263,
-     "prev30": 309
+     "new30": 252,
+     "prev30": 304
     },
     {
      "name": "Cypress",
      "key": "CYPRESS",
-     "new30": 253,
-     "prev30": 297
+     "new30": 242,
+     "prev30": 291
     },
     {
      "name": "Irving",
      "key": "IRVING",
-     "new30": 240,
-     "prev30": 299
+     "new30": 229,
+     "prev30": 294
     },
     {
      "name": "Mckinney",
      "key": "MCKINNEY",
-     "new30": 236,
-     "prev30": 306
+     "new30": 224,
+     "prev30": 307
     }
    ]
   },
   "OR": {
    "name": "Oregon",
    "unit": "city",
-   "from": "2026-10-24",
-   "to": "2026-11-22",
-   "new30": 4238,
-   "prev30": 4973,
+   "from": "2026-10-25",
+   "to": "2026-11-23",
+   "new30": 4558,
+   "prev30": 4760,
    "delayDays": 8,
    "cities": [
     {
      "name": "Portland",
      "key": "PORTLAND",
-     "new30": 1234,
-     "prev30": 1422
+     "new30": 1336,
+     "prev30": 1364
     },
     {
      "name": "Bend",
      "key": "BEND",
-     "new30": 221,
-     "prev30": 246
+     "new30": 241,
+     "prev30": 229
     },
     {
      "name": "Eugene",
      "key": "EUGENE",
-     "new30": 195,
-     "prev30": 184
+     "new30": 205,
+     "prev30": 173
     },
     {
      "name": "Salem",
      "key": "SALEM",
-     "new30": 168,
-     "prev30": 247
+     "new30": 186,
+     "prev30": 231
     },
     {
      "name": "Beaverton",
      "key": "BEAVERTON",
-     "new30": 145,
-     "prev30": 180
+     "new30": 154,
+     "prev30": 172
     },
     {
      "name": "Hillsboro",
      "key": "HILLSBORO",
-     "new30": 134,
-     "prev30": 157
+     "new30": 140,
+     "prev30": 151
     },
     {
      "name": "Medford",
      "key": "MEDFORD",
-     "new30": 84,
-     "prev30": 104
+     "new30": 90,
+     "prev30": 98
     },
     {
      "name": "Lake Oswego",
      "key": "LAKE OSWEGO",
-     "new30": 80,
-     "prev30": 89
+     "new30": 81,
+     "prev30": 86
     },
     {
      "name": "Oregon City",
      "key": "OREGON CITY",
-     "new30": 69,
-     "prev30": 80
-    },
-    {
-     "name": "Gresham",
-     "key": "GRESHAM",
-     "new30": 63,
-     "prev30": 100
+     "new30": 75,
+     "prev30": 76
     },
     {
      "name": "Redmond",
      "key": "REDMOND",
-     "new30": 63,
-     "prev30": 59
+     "new30": 69,
+     "prev30": 58
+    },
+    {
+     "name": "Gresham",
+     "key": "GRESHAM",
+     "new30": 68,
+     "prev30": 97
     },
     {
      "name": "Grants Pass",
      "key": "GRANTS PASS",
-     "new30": 58,
-     "prev30": 77
-    },
-    {
-     "name": "Albany",
-     "key": "ALBANY",
-     "new30": 57,
-     "prev30": 49
+     "new30": 62,
+     "prev30": 75
     },
     {
      "name": "Springfield",
      "key": "SPRINGFIELD",
-     "new30": 54,
-     "prev30": 55
+     "new30": 61,
+     "prev30": 54
+    },
+    {
+     "name": "Albany",
+     "key": "ALBANY",
+     "new30": 59,
+     "prev30": 48
     },
     {
      "name": "Tigard",
      "key": "TIGARD",
-     "new30": 52,
+     "new30": 55,
      "prev30": 53
     }
    ]

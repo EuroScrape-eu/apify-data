@@ -1,69 +1,69 @@
 {
  "period": {
-  "dateFrom": "2026-11-02",
-  "dateTo": "2026-12-01"
+  "dateFrom": "2026-11-03",
+  "dateTo": "2026-12-02"
  },
  "cities": {
   "new-york": {
    "label": "New York City",
    "state": "NY",
    "source": "NYC Department of Buildings, DOB NOW: Build – Approved Permits (NYC Open Data)",
-   "permits": 12941,
+   "permits": 12952,
    "byCategory": {
-    "addition_alteration": 5506,
-    "other": 4331,
-    "plumbing": 1615,
-    "mechanical": 1165,
-    "sign": 188,
-    "demolition": 136
+    "addition_alteration": 5517,
+    "other": 4340,
+    "plumbing": 1622,
+    "mechanical": 1145,
+    "sign": 187,
+    "demolition": 141
    },
    "byUseClass": {
-    "unknown": 12941
+    "unknown": 12952
    },
-   "totalEstimatedCost": 3421134655.43,
-   "withEstimatedCost": 10948,
+   "totalEstimatedCost": 3365713739.120002,
+   "withEstimatedCost": 10975,
    "housingUnits": 0,
-   "withContractor": 12939,
+   "withContractor": 12950,
    "topContractors": [
     {
      "name": "Andamio Scaffolding LLC",
-     "permits": 169
+     "permits": 172
     },
     {
      "name": "Spring Scaffolding LLC",
-     "permits": 168
+     "permits": 171
     },
     {
      "name": "Platinum Services NY LLC",
-     "permits": 132
+     "permits": 141
     },
     {
      "name": "Core Scaffold Systems Inc",
-     "permits": 121
-    },
-    {
-     "name": "Titan Services USA Inc",
-     "permits": 94
+     "permits": 125
     },
     {
      "name": "Mc Superstructure Inc",
-     "permits": 91
+     "permits": 94
     },
     {
-     "name": "Phoenix Sutton Str Inc",
-     "permits": 77
+     "name": "Titan Services USA Inc",
+     "permits": 86
+    },
+    {
+     "name": "Momentum Solar",
+     "permits": 78
     },
     {
      "name": "Kings Group NY Corp",
-     "permits": 77
+     "permits": 78
+    },
+    {
+     "name": "Reliable Enterprises Inc",
+     "permits": 74
     },
     {
      "name": "Streamline Consultants NY",
      "permits": 72
-    },
-    {
-     "name": "Momentum Solar",
-     "permits": 71
     }
    ],
    "largest": [
@@ -122,22 +122,22 @@
      "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27Q00713415-S1-PL%27"
     },
     {
-     "cost": 25000000,
-     "category": "addition_alteration",
-     "description": "NB filed to construct a new 23 story with cellar mixed use building of residential and commercial uses.",
-     "zip": "10021",
-     "contractor": "Avdoo & Partners Constru*",
-     "issueDate": "2026-11-13",
-     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M00665110-I1-GC%27"
+     "cost": 26860990,
+     "category": "mechanical",
+     "description": "New Tang Wing. Installation of new mechanical system as per plans.",
+     "zip": "10028",
+     "contractor": "Turner Construction Compa",
+     "issueDate": "2026-11-30",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27M01289549-S2-MS%27"
     },
     {
-     "cost": 24392550,
+     "cost": 25194440,
      "category": "addition_alteration",
-     "description": "Proposed 24 story residential and commercial building. Building #362 and #372 (on single zoning lot) filed under separate applications",
-     "zip": "11217",
-     "contractor": "Developing NY State LLC",
-     "issueDate": "2026-11-27",
-     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27B00781447-I1-GC%27"
+     "description": "Hereby filing tenant improvement and elevator renovation as per plans herewith. No change to use, egress, or occupancy. Related applications B01208456",
+     "zip": "11220",
+     "contractor": "Suffolk Construction Comp",
+     "issueDate": "2026-11-30",
+     "url": "https://data.cityofnewyork.us/Housing-Development/DOB-NOW-Build-Approved-Permits/rbx6-tga4/explore/query/SELECT%20*%20WHERE%20work_permit%20%3D%20%27B01208452-I1-GC%27"
     }
    ]
   },
@@ -145,31 +145,31 @@
    "label": "Chicago",
    "state": "IL",
    "source": "City of Chicago, Building Permits (Chicago Data Portal)",
-   "permits": 2196,
+   "permits": 2254,
    "byCategory": {
-    "addition_alteration": 1392,
-    "electrical": 368,
-    "sign": 152,
-    "new_building": 104,
-    "demolition": 72,
-    "other": 67,
-    "plumbing": 41
+    "addition_alteration": 1390,
+    "electrical": 380,
+    "sign": 203,
+    "new_building": 107,
+    "other": 69,
+    "demolition": 62,
+    "plumbing": 43
    },
    "byUseClass": {
-    "unknown": 2196
+    "unknown": 2254
    },
-   "totalEstimatedCost": 679402496.1,
-   "withEstimatedCost": 1888,
+   "totalEstimatedCost": 683670238.37,
+   "withEstimatedCost": 1958,
    "housingUnits": 0,
-   "withContractor": 1817,
+   "withContractor": 1873,
    "topContractors": [
     {
      "name": "Sunrun Installation Services",
-     "permits": 68
+     "permits": 78
     },
     {
      "name": "Sunrun Installation Services Inc",
-     "permits": 32
+     "permits": 35
     },
     {
      "name": "Frackiel Builders, Incorporated",
@@ -177,7 +177,15 @@
     },
     {
      "name": "Chavez Electric",
-     "permits": 17
+     "permits": 18
+    },
+    {
+     "name": "Current Communications Corp.",
+     "permits": 16
+    },
+    {
+     "name": "City Service Electric Inc.",
+     "permits": 16
     },
     {
      "name": "D.c.l. Electric",
@@ -185,23 +193,15 @@
     },
     {
      "name": "Kdn Signs Inc",
+     "permits": 14
+    },
+    {
+     "name": "Certified Electric LLC",
      "permits": 13
     },
     {
      "name": "Switch Electric, Inc",
      "permits": 13
-    },
-    {
-     "name": "Maron Electric Company",
-     "permits": 12
-    },
-    {
-     "name": "Carlyn Electrical Construction",
-     "permits": 12
-    },
-    {
-     "name": "Current Communications Corp.",
-     "permits": 11
     }
    ],
    "largest": [
@@ -283,35 +283,26 @@
    "label": "Los Angeles",
    "state": "CA",
    "source": "Los Angeles Department of Building and Safety, Building Permits (LA Open Data)",
-   "permits": 4309,
+   "permits": 4057,
    "byCategory": {
-    "addition_alteration": 3293,
-    "new_building": 419,
-    "grading": 235,
-    "pool": 167,
-    "demolition": 109,
+    "addition_alteration": 3088,
+    "new_building": 396,
+    "grading": 223,
+    "pool": 161,
+    "demolition": 103,
     "sign": 86
    },
    "byUseClass": {
-    "residential": 3800,
-    "commercial": 423,
+    "residential": 3573,
+    "commercial": 398,
     "unknown": 86
    },
-   "totalEstimatedCost": 314416794.8499999,
-   "withEstimatedCost": 4057,
+   "totalEstimatedCost": 288992683.8499999,
+   "withEstimatedCost": 3813,
    "housingUnits": 0,
    "withContractor": 0,
    "topContractors": [],
    "largest": [
-    {
-     "cost": 14205000,
-     "category": "new_building",
-     "description": "New 7-story, 59 unit (7 VL = 11%) mixed-use affordable housing apartment with 4 levels of Type IIIA apartments over 2 levels of Type IA apartments ove",
-     "zip": "90069",
-     "contractor": null,
-     "issueDate": "2026-11-02",
-     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=21010-10000-05159"
-    },
     {
      "cost": 11000000,
      "category": "new_building",
@@ -374,6 +365,15 @@
      "contractor": null,
      "issueDate": "2026-11-13",
      "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=25016-10000-31473"
+    },
+    {
+     "cost": 5000000,
+     "category": "new_building",
+     "description": "EPLANNEW 4 STORY 69 UNITS (2 VLI, 57 LI, 9 MI) 100% AFFORDABLE HOUSING APARTMENT , 12.22 A 25 INCENTIVESCalOSHA permit must be obtained before constru",
+     "zip": "90018",
+     "contractor": null,
+     "issueDate": "2026-11-18",
+     "url": "https://www.ladbsservices2.lacity.org/OnlineServices/PermitReport/PcisPermitDetail?id1=24010-10000-04362"
     }
    ]
   },
@@ -381,21 +381,21 @@
    "label": "San Francisco",
    "state": "CA",
    "source": "San Francisco Department of Building Inspection, Building Permits (DataSF)",
-   "permits": 1120,
+   "permits": 1117,
    "byCategory": {
-    "addition_alteration": 1099,
-    "other": 12,
-    "new_building": 4,
-    "demolition": 3,
+    "addition_alteration": 1087,
+    "other": 18,
+    "new_building": 6,
+    "demolition": 4,
     "sign": 2
    },
    "byUseClass": {
-    "residential": 781,
-    "commercial": 332,
+    "residential": 775,
+    "commercial": 335,
     "unknown": 7
    },
-   "totalEstimatedCost": 262139370,
-   "withEstimatedCost": 1120,
+   "totalEstimatedCost": 345483582,
+   "withEstimatedCost": 1117,
    "housingUnits": 171,
    "withContractor": 0,
    "topContractors": [],
@@ -408,6 +408,24 @@
      "contractor": null,
      "issueDate": "2026-11-06",
      "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202010287628"
+    },
+    {
+     "cost": 41100000,
+     "category": "new_building",
+     "description": "to erect 4 stories, 1 basement, type ii-a, philanthoropic facility.",
+     "zip": "94115",
+     "contractor": null,
+     "issueDate": "2026-11-30",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202511240261"
+    },
+    {
+     "cost": 41100000,
+     "category": "new_building",
+     "description": "to erect 4 stories, 1 basement, type ii-a, philanthoropic facility.",
+     "zip": "94115",
+     "contractor": null,
+     "issueDate": "2026-11-30",
+     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202511240261"
     },
     {
      "cost": 30000000,
@@ -453,24 +471,6 @@
      "contractor": null,
      "issueDate": "2026-11-17",
      "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202610099284"
-    },
-    {
-     "cost": 4100000,
-     "category": "addition_alteration",
-     "description": "23/f: ti including office layout,restrooms and break room, structural strengthening at assembly areas. mep included",
-     "zip": "94104",
-     "contractor": null,
-     "issueDate": "2026-11-20",
-     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202610229764"
-    },
-    {
-     "cost": 4100000,
-     "category": "addition_alteration",
-     "description": "21/f: ti including office layout,restrooms and break room, structural strengthening at assembly areas. mep included",
-     "zip": "94104",
-     "contractor": null,
-     "issueDate": "2026-11-20",
-     "url": "https://dbiweb02.sfgov.org/dbipts/default.aspx?page=Permit&PermitNumber=202610229763"
     }
    ]
   },
@@ -478,24 +478,24 @@
    "label": "Austin",
    "state": "TX",
    "source": "City of Austin, Issued Construction Permits (Austin Open Data)",
-   "permits": 4174,
+   "permits": 4176,
    "byCategory": {
-    "electrical": 1377,
-    "plumbing": 1142,
-    "mechanical": 766,
-    "addition_alteration": 451,
-    "new_building": 258,
-    "other": 136,
-    "demolition": 44
+    "electrical": 1348,
+    "plumbing": 1153,
+    "mechanical": 754,
+    "addition_alteration": 455,
+    "new_building": 279,
+    "other": 140,
+    "demolition": 47
    },
    "byUseClass": {
-    "residential": 3188,
-    "commercial": 986
+    "residential": 3169,
+    "commercial": 1007
    },
-   "totalEstimatedCost": 122890194,
-   "withEstimatedCost": 333,
-   "housingUnits": 1481,
-   "withContractor": 3797,
+   "totalEstimatedCost": 105902093,
+   "withEstimatedCost": 340,
+   "housingUnits": 1518,
+   "withContractor": 3804,
    "topContractors": [
     {
      "name": "Base Power",
@@ -503,39 +503,39 @@
     },
     {
      "name": "Ies Residential, Inc.",
-     "permits": 118
+     "permits": 110
     },
     {
      "name": "Strand Brothers Service Experts",
-     "permits": 73
+     "permits": 75
     },
     {
      "name": "Victory Plumbing Company",
      "permits": 48
     },
     {
-     "name": "In Charge Electrical Services, LLC",
-     "permits": 44
+     "name": "Radiant Plumbing & Ac",
+     "permits": 45
     },
     {
      "name": "Protex Plumbing And Mechanical",
      "permits": 41
     },
     {
-     "name": "Radiant Plumbing & Ac",
+     "name": "In Charge Electrical Services, LLC",
      "permits": 41
     },
     {
      "name": "Protex Plumbing & Mechanical, LP",
-     "permits": 40
-    },
-    {
-     "name": "Radiant Plumbing And Air Conditioning",
      "permits": 38
     },
     {
-     "name": "Mill Creek Residential Sfr",
-     "permits": 33
+     "name": "Texas Multifamily Solution, LLC",
+     "permits": 37
+    },
+    {
+     "name": "Radiant Plumbing And Air Conditioning",
+     "permits": 37
     }
    ],
    "largest": [
@@ -547,15 +547,6 @@
      "contractor": "Hensel Phelps Construction Co.",
      "issueDate": "2026-11-17",
      "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13730311"
-    },
-    {
-     "cost": 20000000,
-     "category": "other",
-     "description": "ePlan: Expedited - Accessory Retail Shell **NOT FOR OCCUPANCY (2809 sf.) jack 785-761-6615",
-     "zip": "78702",
-     "contractor": "Carleton Companies",
-     "issueDate": "2026-11-02",
-     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12700699"
     },
     {
      "cost": 6800000,
@@ -578,20 +569,20 @@
     {
      "cost": 4000000,
      "category": "new_building",
-     "description": "ePlan: Expedited Review - New Construction accessory Dumpster Enclosure (270 sf.)",
-     "zip": "78752",
-     "contractor": "Constructinople LLC",
-     "issueDate": "2026-11-12",
-     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12569431"
-    },
-    {
-     "cost": 4000000,
-     "category": "new_building",
      "description": "ePlan: Expedited Review - New Construction Indoor Entertainment / (Live) Theater 1 story W/ mezzanine 26260 SF.",
      "zip": "78752",
      "contractor": "Constructinople LLC",
      "issueDate": "2026-11-12",
      "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12569430"
+    },
+    {
+     "cost": 4000000,
+     "category": "new_building",
+     "description": "ePlan: Expedited Review - New Construction accessory Dumpster Enclosure (270 sf.)",
+     "zip": "78752",
+     "contractor": "Constructinople LLC",
+     "issueDate": "2026-11-12",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=12569431"
     },
     {
      "cost": 3500000,
@@ -601,6 +592,15 @@
      "contractor": "Blackburn Construction, Inc.",
      "issueDate": "2026-11-06",
      "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13177848"
+    },
+    {
+     "cost": 2500000,
+     "category": "new_building",
+     "description": "Ground up construction of a quick serve restaurant with attached corral outdoor patio seating area and drive thru lanes. Concurrent Review: SP-2025-02",
+     "zip": "78759",
+     "contractor": "Embree Construction Group",
+     "issueDate": "2026-11-30",
+     "url": "https://abc.austintexas.gov/web/permit/public-search-other?t_detail=1&t_selected_folderrsn=13811378"
     },
     {
      "cost": 2400000,
@@ -617,20 +617,20 @@
    "label": "Seattle",
    "state": "WA",
    "source": "Seattle Department of Construction and Inspections, Building Permits (Seattle Open Data)",
-   "permits": 392,
+   "permits": 412,
    "byCategory": {
-    "addition_alteration": 247,
-    "new_building": 75,
-    "other": 45,
-    "demolition": 25
+    "addition_alteration": 264,
+    "new_building": 78,
+    "other": 44,
+    "demolition": 26
    },
    "byUseClass": {
-    "residential": 290,
-    "commercial": 102
+    "residential": 302,
+    "commercial": 110
    },
-   "totalEstimatedCost": 258055655.40000004,
-   "withEstimatedCost": 390,
-   "housingUnits": 154,
+   "totalEstimatedCost": 261195878.4,
+   "withEstimatedCost": 410,
+   "housingUnits": 159,
    "withContractor": 0,
    "topContractors": [],
    "largest": [
@@ -689,6 +689,15 @@
      "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7160694-BK"
     },
     {
+     "cost": 3789960,
+     "category": "addition_alteration",
+     "description": "Change use from office to Institution per land use code. Construct tenant improvements for learning center (Emerald Learning Center) at second floor o",
+     "zip": "98105",
+     "contractor": null,
+     "issueDate": "2026-11-30",
+     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7145474-CN"
+    },
+    {
      "cost": 2711178,
      "category": "new_building",
      "description": "Establish use as office and warehouse (storage) per land use code. Construct new commercial building (Building A) occupy per plan.",
@@ -696,18 +705,9 @@
      "contractor": null,
      "issueDate": "2026-11-19",
      "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7136526-CN"
-    },
-    {
-     "cost": 2165180,
-     "category": "other",
-     "description": "Construct grading drainage infrastructure and repaving of a commercial lot per plans",
-     "zip": "98108",
-     "contractor": null,
-     "issueDate": "2026-11-02",
-     "url": "https://services.seattle.gov/portal/customize/LinkToRecord.aspx?altId=7152723-GR"
     }
    ]
   }
  },
- "countedOn": "2026-12-01"
+ "countedOn": "2026-12-02"
 }

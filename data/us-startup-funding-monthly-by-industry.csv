@@ -1,0 +1,4761 @@
+month,industry_group,raises,amount_sold_usd
+2014-01,Agriculture,13,24907322
+2014-01,Airlines and Airports,1,90000
+2014-01,Biotechnology,62,195274184
+2014-01,Business Services,24,24942561
+2014-01,Commercial,54,161819242
+2014-01,Commercial Banking,13,66118505
+2014-01,Computers,23,42336435
+2014-01,Construction,3,4758869
+2014-01,Energy Conservation,3,4138719
+2014-01,Environmental Services,2,15172382
+2014-01,Health Insurance,1,30000005
+2014-01,Hospitals and Physicians,3,790003
+2014-01,Insurance,20,4507721797
+2014-01,Investing,42,743784741
+2014-01,Lodging and Conventions,7,15146514
+2014-01,Manufacturing,42,147611166
+2014-01,Oil and Gas,52,51788318
+2014-01,Other,315,2193556988
+2014-01,Other Banking and Financial Services,33,130767449
+2014-01,Other Energy,25,50175564
+2014-01,Other Health Care,90,446255258
+2014-01,Other Real Estate,84,312196194
+2014-01,Other Technology,287,2678380856
+2014-01,Pharmaceuticals,33,839844370
+2014-01,REITS and Finance,163,410953751
+2014-01,Residential,34,87818750
+2014-01,Restaurants,24,10116935
+2014-01,Retailing,33,107066660
+2014-01,Telecommunications,14,60985192
+2014-01,Tourism and Travel Services,2,52001
+2014-02,Agriculture,10,24589514
+2014-02,Airlines and Airports,1,0
+2014-02,Biotechnology,55,386433120
+2014-02,Business Services,14,174493491
+2014-02,Commercial,56,319362725
+2014-02,Commercial Banking,8,12294008
+2014-02,Computers,12,23215011
+2014-02,Construction,5,4272710
+2014-02,Energy Conservation,4,10394916
+2014-02,Environmental Services,6,8315553
+2014-02,Health Insurance,2,12944000
+2014-02,Hospitals and Physicians,5,845000
+2014-02,Insurance,16,363308644
+2014-02,Investing,40,342129140
+2014-02,Investment Banking,1,250000
+2014-02,Lodging and Conventions,2,4800000
+2014-02,Manufacturing,30,70493474
+2014-02,Oil and Gas,71,3116751710
+2014-02,Other,230,3140213493
+2014-02,Other Banking and Financial Services,28,312549926
+2014-02,Other Energy,21,98699875
+2014-02,Other Health Care,61,646062380
+2014-02,Other Real Estate,66,404940598
+2014-02,Other Technology,246,1835488112
+2014-02,Other Travel,2,2628121
+2014-02,Pharmaceuticals,34,542968659
+2014-02,REITS and Finance,68,49777608
+2014-02,Residential,38,105347574
+2014-02,Restaurants,15,23195907
+2014-02,Retailing,26,412757851
+2014-02,Telecommunications,10,68832425
+2014-03,Agriculture,5,3743011
+2014-03,Airlines and Airports,1,0
+2014-03,Biotechnology,57,378098147
+2014-03,Business Services,18,157159554
+2014-03,Coal Mining,1,18682470
+2014-03,Commercial,55,133642385
+2014-03,Commercial Banking,16,146667108
+2014-03,Computers,13,74386296
+2014-03,Construction,5,16737417
+2014-03,Electric Utilities,4,15315157
+2014-03,Energy Conservation,5,45239893
+2014-03,Environmental Services,3,13683942
+2014-03,Hospitals and Physicians,8,6445005
+2014-03,Insurance,9,923855184
+2014-03,Investing,37,225907496
+2014-03,Investment Banking,2,1057228
+2014-03,Lodging and Conventions,3,4779468
+2014-03,Manufacturing,40,94930841
+2014-03,Oil and Gas,55,128615777
+2014-03,Other,301,1948305167
+2014-03,Other Banking and Financial Services,37,264015636
+2014-03,Other Energy,29,74704850
+2014-03,Other Health Care,81,301055681
+2014-03,Other Real Estate,65,610070426
+2014-03,Other Technology,301,1956266028
+2014-03,Other Travel,1,25000
+2014-03,Pharmaceuticals,27,155347577
+2014-03,REITS and Finance,23,161459139
+2014-03,Residential,46,126495335
+2014-03,Restaurants,17,9463425
+2014-03,Retailing,18,46509908
+2014-03,Telecommunications,11,499806947
+2014-03,Tourism and Travel Services,3,2958139
+2014-04,Agriculture,15,144262797
+2014-04,Airlines and Airports,1,0
+2014-04,Biotechnology,79,495220257
+2014-04,Business Services,38,62714265
+2014-04,Commercial,58,158247498
+2014-04,Commercial Banking,19,108900590
+2014-04,Computers,22,535138455
+2014-04,Construction,5,12762960
+2014-04,Electric Utilities,2,64800000
+2014-04,Energy Conservation,2,300000
+2014-04,Environmental Services,1,2000000
+2014-04,Health Insurance,2,600130
+2014-04,Hospitals and Physicians,7,3147982
+2014-04,Insurance,11,1433230458
+2014-04,Investing,42,146312838
+2014-04,Investment Banking,1,50000
+2014-04,Lodging and Conventions,4,7125000
+2014-04,Manufacturing,44,95882243
+2014-04,Oil and Gas,82,652320889
+2014-04,Other,357,2535107537
+2014-04,Other Banking and Financial Services,33,318634296
+2014-04,Other Energy,26,179144126
+2014-04,Other Health Care,104,530616664
+2014-04,Other Real Estate,61,637117683
+2014-04,Other Technology,337,2504832358
+2014-04,Other Travel,2,875000
+2014-04,Pharmaceuticals,22,264133806
+2014-04,REITS and Finance,21,280993088
+2014-04,Residential,38,153144763
+2014-04,Restaurants,23,28122234
+2014-04,Retailing,28,293700618
+2014-04,Telecommunications,12,92658895
+2014-04,Tourism and Travel Services,3,16674995
+2014-05,Agriculture,9,10485000
+2014-05,Airlines and Airports,1,0
+2014-05,Biotechnology,59,438283751
+2014-05,Business Services,15,17920196
+2014-05,Commercial,44,1302067507
+2014-05,Commercial Banking,12,118900639
+2014-05,Computers,24,53715084
+2014-05,Energy Conservation,5,6305205
+2014-05,Environmental Services,6,13120576
+2014-05,Health Insurance,3,82029996
+2014-05,Hospitals and Physicians,9,45069876
+2014-05,Insurance,4,5506573
+2014-05,Investing,35,605644007
+2014-05,Investment Banking,3,10470000
+2014-05,Lodging and Conventions,5,15725000
+2014-05,Manufacturing,38,54148954
+2014-05,Oil and Gas,48,129907466
+2014-05,Other,301,2496344323
+2014-05,Other Banking and Financial Services,27,630214390
+2014-05,Other Energy,27,223610578
+2014-05,Other Health Care,65,322120927
+2014-05,Other Real Estate,57,424342124
+2014-05,Other Technology,313,1885162915
+2014-05,Other Travel,2,1772377
+2014-05,Pharmaceuticals,21,107721866
+2014-05,REITS and Finance,23,418518784
+2014-05,Residential,73,225890840
+2014-05,Restaurants,19,29497635
+2014-05,Retailing,32,687143414
+2014-05,Telecommunications,8,7994168
+2014-06,Agriculture,6,1506118
+2014-06,Airlines and Airports,3,800000
+2014-06,Biotechnology,53,348866260
+2014-06,Business Services,28,166165795
+2014-06,Commercial,61,217473875
+2014-06,Commercial Banking,13,50883822
+2014-06,Computers,17,63945343
+2014-06,Construction,7,1478355
+2014-06,Electric Utilities,3,3297000
+2014-06,Energy Conservation,5,28675772
+2014-06,Environmental Services,4,10088065
+2014-06,Health Insurance,1,0
+2014-06,Hospitals and Physicians,10,33500000
+2014-06,Insurance,22,355598293
+2014-06,Investing,28,38878333
+2014-06,Investment Banking,1,0
+2014-06,Lodging and Conventions,5,9467500
+2014-06,Manufacturing,35,195761003
+2014-06,Oil and Gas,71,1142073069
+2014-06,Other,269,1849633195
+2014-06,Other Banking and Financial Services,23,191474716
+2014-06,Other Energy,26,137504831
+2014-06,Other Health Care,82,529957723
+2014-06,Other Real Estate,69,160765481
+2014-06,Other Technology,297,1334268113
+2014-06,Other Travel,3,8856053
+2014-06,Pharmaceuticals,26,111962350
+2014-06,REITS and Finance,17,78740283
+2014-06,Residential,40,292648990
+2014-06,Restaurants,19,21111732
+2014-06,Retailing,32,185829028
+2014-06,Telecommunications,19,69475232
+2014-06,Tourism and Travel Services,1,207563
+2014-07,Agriculture,9,11020600
+2014-07,Airlines and Airports,3,2600100
+2014-07,Biotechnology,56,267823442
+2014-07,Business Services,34,152487472
+2014-07,Commercial,62,462653720
+2014-07,Commercial Banking,20,103665582
+2014-07,Computers,21,71465447
+2014-07,Construction,3,1590000
+2014-07,Energy Conservation,3,270000
+2014-07,Environmental Services,2,31763705
+2014-07,Hospitals and Physicians,4,30000
+2014-07,Insurance,14,95106676
+2014-07,Investing,37,246867449
+2014-07,Investment Banking,1,1290000
+2014-07,Lodging and Conventions,8,4265000
+2014-07,Manufacturing,41,102087236
+2014-07,Oil and Gas,73,1972611281
+2014-07,Other,311,3517170421
+2014-07,Other Banking and Financial Services,30,35155910
+2014-07,Other Energy,31,162264474
+2014-07,Other Health Care,112,650085752
+2014-07,Other Real Estate,75,579493761
+2014-07,Other Technology,344,5249449038
+2014-07,Other Travel,3,2853500
+2014-07,Pharmaceuticals,27,177919655
+2014-07,REITS and Finance,25,674419290
+2014-07,Residential,53,105701751
+2014-07,Restaurants,25,23266575
+2014-07,Retailing,27,58219550
+2014-07,Telecommunications,12,209379306
+2014-08,Agriculture,18,52041707
+2014-08,Biotechnology,55,401897642
+2014-08,Business Services,21,262150166
+2014-08,Coal Mining,1,20035704
+2014-08,Commercial,69,172570322
+2014-08,Commercial Banking,15,162922076
+2014-08,Computers,17,95718264
+2014-08,Construction,6,4035000
+2014-08,Energy Conservation,2,2985000
+2014-08,Environmental Services,1,10000000
+2014-08,Health Insurance,1,85000000
+2014-08,Hospitals and Physicians,4,2775999
+2014-08,Insurance,13,218120555
+2014-08,Investing,37,243410073
+2014-08,Investment Banking,1,1370448
+2014-08,Lodging and Conventions,3,4031050
+2014-08,Manufacturing,36,576141742
+2014-08,Oil and Gas,73,2847152376
+2014-08,Other,335,1563200560
+2014-08,Other Banking and Financial Services,31,102164666
+2014-08,Other Energy,21,143417104
+2014-08,Other Health Care,65,744783703
+2014-08,Other Real Estate,48,55808330
+2014-08,Other Technology,309,2410930047
+2014-08,Other Travel,3,4700000
+2014-08,Pharmaceuticals,16,133465279
+2014-08,REITS and Finance,30,73737207
+2014-08,Residential,55,162111599
+2014-08,Restaurants,30,24879763
+2014-08,Retailing,33,106609704
+2014-08,Telecommunications,19,33895545
+2014-09,Agriculture,15,36553469
+2014-09,Airlines and Airports,1,0
+2014-09,Biotechnology,35,112293220
+2014-09,Business Services,22,42278353
+2014-09,Commercial,83,428018095
+2014-09,Commercial Banking,13,47497885
+2014-09,Computers,11,60022883
+2014-09,Construction,3,24265949
+2014-09,Electric Utilities,3,200400000
+2014-09,Energy Conservation,2,23117726
+2014-09,Environmental Services,4,120007332
+2014-09,Health Insurance,4,2497514
+2014-09,Hospitals and Physicians,4,11836739
+2014-09,Insurance,6,281540027
+2014-09,Investing,35,234983733
+2014-09,Lodging and Conventions,1,175000
+2014-09,Manufacturing,33,145113606
+2014-09,Oil and Gas,51,198251767
+2014-09,Other,276,1142111173
+2014-09,Other Banking and Financial Services,20,165014256
+2014-09,Other Energy,13,239158359
+2014-09,Other Health Care,75,929672893
+2014-09,Other Real Estate,59,273504392
+2014-09,Other Technology,314,1541398346
+2014-09,Other Travel,1,0
+2014-09,Pharmaceuticals,20,268020803
+2014-09,REITS and Finance,15,22669090
+2014-09,Residential,59,211385943
+2014-09,Restaurants,29,29265864
+2014-09,Retailing,19,108996887
+2014-09,Telecommunications,9,241556504
+2014-09,Tourism and Travel Services,2,20250273
+2014-10,Agriculture,10,50891700
+2014-10,Biotechnology,60,356057464
+2014-10,Business Services,26,90198500
+2014-10,Commercial,90,285289250
+2014-10,Commercial Banking,11,32157263
+2014-10,Computers,21,90511721
+2014-10,Construction,6,6140000
+2014-10,Electric Utilities,1,0
+2014-10,Energy Conservation,2,1474626
+2014-10,Environmental Services,5,15739311
+2014-10,Hospitals and Physicians,6,2664401
+2014-10,Insurance,11,130171734
+2014-10,Investing,45,229490786
+2014-10,Investment Banking,3,4986463
+2014-10,Lodging and Conventions,4,3372500
+2014-10,Manufacturing,52,533256990
+2014-10,Oil and Gas,74,1038875462
+2014-10,Other,311,2164078261
+2014-10,Other Banking and Financial Services,31,409011854
+2014-10,Other Energy,23,141517904
+2014-10,Other Health Care,107,376908344
+2014-10,Other Real Estate,70,167738919
+2014-10,Other Technology,298,14911925773
+2014-10,Other Travel,1,699720
+2014-10,Pharmaceuticals,26,84276196
+2014-10,REITS and Finance,36,233583348
+2014-10,Residential,55,147827215
+2014-10,Restaurants,20,57166019
+2014-10,Retailing,23,36993248
+2014-10,Telecommunications,21,87082764
+2014-10,Tourism and Travel Services,2,625000
+2014-11,Agriculture,10,15023000
+2014-11,Airlines and Airports,1,1000000
+2014-11,Biotechnology,46,339820608
+2014-11,Business Services,21,39273980
+2014-11,Coal Mining,1,900000
+2014-11,Commercial,68,323547743
+2014-11,Commercial Banking,7,90509087
+2014-11,Computers,17,14575231
+2014-11,Construction,3,26314570
+2014-11,Energy Conservation,3,1198000
+2014-11,Environmental Services,3,1775000
+2014-11,Health Insurance,2,5004480
+2014-11,Hospitals and Physicians,3,2088229
+2014-11,Insurance,9,125332664
+2014-11,Investing,43,171134106
+2014-11,Investment Banking,1,0
+2014-11,Lodging and Conventions,2,5000000
+2014-11,Manufacturing,32,172376634
+2014-11,Oil and Gas,53,919394301
+2014-11,Other,277,1074964186
+2014-11,Other Banking and Financial Services,25,1354377864
+2014-11,Other Energy,14,30366078
+2014-11,Other Health Care,78,213467810
+2014-11,Other Real Estate,60,162916947
+2014-11,Other Technology,313,2554711429
+2014-11,Other Travel,4,683216972
+2014-11,Pharmaceuticals,20,98614742
+2014-11,REITS and Finance,36,39948700
+2014-11,Residential,44,222101526
+2014-11,Restaurants,13,24235879
+2014-11,Retailing,33,94731923
+2014-11,Telecommunications,11,25524160
+2014-11,Tourism and Travel Services,2,425000
+2014-12,Agriculture,8,16270889
+2014-12,Airlines and Airports,5,0
+2014-12,Biotechnology,44,286413796
+2014-12,Business Services,29,73441244
+2014-12,Commercial,96,444534735
+2014-12,Commercial Banking,12,32959792
+2014-12,Computers,20,243999062
+2014-12,Construction,3,890000
+2014-12,Electric Utilities,1,0
+2014-12,Energy Conservation,3,9000000
+2014-12,Environmental Services,5,3352170
+2014-12,Health Insurance,1,50000000
+2014-12,Hospitals and Physicians,6,3817200
+2014-12,Insurance,9,115555436
+2014-12,Investing,61,266946988
+2014-12,Investment Banking,2,80000
+2014-12,Lodging and Conventions,5,4565000
+2014-12,Manufacturing,46,86023025
+2014-12,Oil and Gas,42,1292745339
+2014-12,Other,294,2925363824
+2014-12,Other Banking and Financial Services,34,749506582
+2014-12,Other Energy,33,302346529
+2014-12,Other Health Care,100,767869180
+2014-12,Other Real Estate,98,769475346
+2014-12,Other Technology,322,2198947657
+2014-12,Other Travel,1,100000
+2014-12,Pharmaceuticals,26,504132826
+2014-12,REITS and Finance,88,76030936
+2014-12,Residential,57,275763869
+2014-12,Restaurants,24,53059043
+2014-12,Retailing,13,325054286
+2014-12,Telecommunications,15,173394601
+2014-12,Tourism and Travel Services,1,404556
+2015-01,Agriculture,7,52151000
+2015-01,Biotechnology,62,619495819
+2015-01,Business Services,18,155192323
+2015-01,Coal Mining,1,216900000
+2015-01,Commercial,76,226933921
+2015-01,Commercial Banking,21,353557149
+2015-01,Computers,24,96801103
+2015-01,Construction,1,300000
+2015-01,Electric Utilities,1,0
+2015-01,Energy Conservation,2,4810000
+2015-01,Environmental Services,3,4400000
+2015-01,Health Insurance,1,5148642
+2015-01,Hospitals and Physicians,4,1973750
+2015-01,Insurance,26,118983567
+2015-01,Investing,40,437719822
+2015-01,Investment Banking,2,15000000
+2015-01,Lodging and Conventions,8,14219899
+2015-01,Manufacturing,38,246520494
+2015-01,Oil and Gas,46,473466617
+2015-01,Other,286,1746682004
+2015-01,Other Banking and Financial Services,26,310886357
+2015-01,Other Energy,19,28003523
+2015-01,Other Health Care,71,862945983
+2015-01,Other Real Estate,96,394935989
+2015-01,Other Technology,246,2570006460
+2015-01,Other Travel,1,28227868
+2015-01,Pharmaceuticals,27,697950009
+2015-01,REITS and Finance,125,290151609
+2015-01,Residential,66,397023027
+2015-01,Restaurants,15,57453637
+2015-01,Retailing,30,243342476
+2015-01,Telecommunications,15,386367878
+2015-01,Tourism and Travel Services,1,0
+2015-02,Agriculture,11,11323722
+2015-02,Airlines and Airports,2,0
+2015-02,Biotechnology,46,258480544
+2015-02,Business Services,18,81612505
+2015-02,Coal Mining,1,216900000
+2015-02,Commercial,71,314923587
+2015-02,Commercial Banking,12,107081746
+2015-02,Computers,27,99646894
+2015-02,Construction,3,13104000
+2015-02,Electric Utilities,1,0
+2015-02,Energy Conservation,2,2125001
+2015-02,Environmental Services,6,5821682
+2015-02,Health Insurance,2,1904000
+2015-02,Hospitals and Physicians,2,163800
+2015-02,Insurance,13,18729760
+2015-02,Investing,37,342403570
+2015-02,Investment Banking,6,0
+2015-02,Lodging and Conventions,1,0
+2015-02,Manufacturing,44,70622966
+2015-02,Oil and Gas,41,484248494
+2015-02,Other,250,904320468
+2015-02,Other Banking and Financial Services,41,748740717
+2015-02,Other Energy,23,63982384
+2015-02,Other Health Care,65,807904872
+2015-02,Other Real Estate,55,341137127
+2015-02,Other Technology,283,1394079179
+2015-02,Other Travel,4,15766500
+2015-02,Pharmaceuticals,21,133269092
+2015-02,REITS and Finance,71,39678500
+2015-02,Residential,67,208408083
+2015-02,Restaurants,13,6158425
+2015-02,Retailing,19,24495644
+2015-02,Telecommunications,13,19141072
+2015-03,Agriculture,11,12738632
+2015-03,Airlines and Airports,1,1600000
+2015-03,Biotechnology,72,767592702
+2015-03,Business Services,24,52640388
+2015-03,Coal Mining,1,3650000
+2015-03,Commercial,81,224263603
+2015-03,Commercial Banking,15,189130720
+2015-03,Computers,22,54800789
+2015-03,Construction,7,3070000
+2015-03,Electric Utilities,1,200000
+2015-03,Energy Conservation,2,100000
+2015-03,Environmental Services,2,512000
+2015-03,Hospitals and Physicians,8,1566596
+2015-03,Insurance,19,138305898
+2015-03,Investing,36,313978311
+2015-03,Investment Banking,1,50000
+2015-03,Lodging and Conventions,4,803571
+2015-03,Manufacturing,47,191376568
+2015-03,Oil and Gas,40,336805140
+2015-03,Other,309,3975964883
+2015-03,Other Banking and Financial Services,33,164082364
+2015-03,Other Energy,19,107434307
+2015-03,Other Health Care,83,533581316
+2015-03,Other Real Estate,66,2069234674
+2015-03,Other Technology,318,2061795647
+2015-03,Other Travel,3,3830863
+2015-03,Pharmaceuticals,26,104412168
+2015-03,REITS and Finance,27,205371937
+2015-03,Residential,68,179758289
+2015-03,Restaurants,30,209536646
+2015-03,Retailing,29,60736101
+2015-03,Telecommunications,12,47828843
+2015-03,Tourism and Travel Services,3,70000
+2015-04,Agriculture,12,36626354
+2015-04,Biotechnology,48,427345199
+2015-04,Business Services,32,290590516
+2015-04,Commercial,73,240599008
+2015-04,Commercial Banking,9,63400065
+2015-04,Computers,16,44777786
+2015-04,Construction,7,40001178
+2015-04,Energy Conservation,3,17382464
+2015-04,Environmental Services,1,10000000
+2015-04,Health Insurance,2,139916297
+2015-04,Hospitals and Physicians,7,19064788
+2015-04,Insurance,11,14607651
+2015-04,Investing,40,521662585
+2015-04,Investment Banking,5,31180351
+2015-04,Lodging and Conventions,4,5415000
+2015-04,Manufacturing,35,83497205
+2015-04,Oil and Gas,36,56160541
+2015-04,Other,337,1669667281
+2015-04,Other Banking and Financial Services,28,312011742
+2015-04,Other Energy,19,66787660
+2015-04,Other Health Care,84,1307233050
+2015-04,Other Real Estate,46,400567916
+2015-04,Other Technology,349,2605571367
+2015-04,Other Travel,1,50000
+2015-04,Pharmaceuticals,19,138851342
+2015-04,REITS and Finance,22,204250269
+2015-04,Residential,54,343876416
+2015-04,Restaurants,24,70329344
+2015-04,Retailing,26,64521187
+2015-04,Telecommunications,14,305561592
+2015-04,Tourism and Travel Services,3,1007198
+2015-05,Agriculture,16,46607813
+2015-05,Biotechnology,51,494103982
+2015-05,Business Services,15,550579348
+2015-05,Coal Mining,1,200000
+2015-05,Commercial,93,642951157
+2015-05,Commercial Banking,10,157938813
+2015-05,Computers,28,274342789
+2015-05,Construction,3,1625000
+2015-05,Electric Utilities,2,5000000
+2015-05,Energy Conservation,4,1047800
+2015-05,Environmental Services,4,16853294
+2015-05,Hospitals and Physicians,9,25726197
+2015-05,Insurance,11,12432618
+2015-05,Investing,33,257633723
+2015-05,Investment Banking,1,47500
+2015-05,Lodging and Conventions,9,14639739
+2015-05,Manufacturing,38,334006725
+2015-05,Oil and Gas,46,482752030
+2015-05,Other,277,1609444588
+2015-05,Other Banking and Financial Services,24,60850304
+2015-05,Other Energy,14,139505932
+2015-05,Other Health Care,96,596045044
+2015-05,Other Real Estate,65,321528188
+2015-05,Other Technology,339,6571606639
+2015-05,Other Travel,4,5003800
+2015-05,Pharmaceuticals,25,102792381
+2015-05,REITS and Finance,22,123445537
+2015-05,Residential,70,249086198
+2015-05,Restaurants,18,43997158
+2015-05,Retailing,40,553964460
+2015-05,Telecommunications,10,63715753
+2015-05,Tourism and Travel Services,1,0
+2015-06,Agriculture,6,21342033
+2015-06,Airlines and Airports,1,0
+2015-06,Biotechnology,64,616237737
+2015-06,Business Services,18,769834037
+2015-06,Coal Mining,1,181164
+2015-06,Commercial,81,492017042
+2015-06,Commercial Banking,15,135047860
+2015-06,Computers,29,96860078
+2015-06,Construction,4,63852000
+2015-06,Energy Conservation,2,1065356
+2015-06,Environmental Services,3,23818031
+2015-06,Health Insurance,2,0
+2015-06,Hospitals and Physicians,5,4972089
+2015-06,Insurance,3,394807
+2015-06,Investing,43,529591065
+2015-06,Investment Banking,1,0
+2015-06,Lodging and Conventions,1,1000000
+2015-06,Manufacturing,31,446834904
+2015-06,Oil and Gas,47,708977306
+2015-06,Other,307,2944541048
+2015-06,Other Banking and Financial Services,41,389921352
+2015-06,Other Energy,17,469231755
+2015-06,Other Health Care,89,342600666
+2015-06,Other Real Estate,70,312409517
+2015-06,Other Technology,376,3153626231
+2015-06,Other Travel,4,97194955
+2015-06,Pharmaceuticals,29,318559995
+2015-06,REITS and Finance,30,345759062
+2015-06,Residential,57,173982305
+2015-06,Restaurants,32,26019533
+2015-06,Retailing,20,57895970
+2015-06,Telecommunications,6,249587200
+2015-06,Tourism and Travel Services,1,100000
+2015-07,Agriculture,12,1314311012
+2015-07,Airlines and Airports,1,500000
+2015-07,Biotechnology,60,1321504248
+2015-07,Business Services,20,87797912
+2015-07,Coal Mining,1,1150000
+2015-07,Commercial,96,960434932
+2015-07,Commercial Banking,20,187589835
+2015-07,Computers,17,63743365
+2015-07,Construction,10,2490000
+2015-07,Electric Utilities,1,350000
+2015-07,Energy Conservation,3,1363219
+2015-07,Environmental Services,7,2638200
+2015-07,Hospitals and Physicians,3,3141300
+2015-07,Insurance,16,18749540
+2015-07,Investing,30,112519928
+2015-07,Investment Banking,1,149991
+2015-07,Lodging and Conventions,3,5265000
+2015-07,Manufacturing,31,71180276
+2015-07,Oil and Gas,43,1150685410
+2015-07,Other,321,2364305322
+2015-07,Other Banking and Financial Services,25,202242402
+2015-07,Other Energy,20,79395197
+2015-07,Other Health Care,115,838269373
+2015-07,Other Real Estate,68,431262781
+2015-07,Other Technology,367,4360360206
+2015-07,Other Travel,4,6675857
+2015-07,Pharmaceuticals,23,342163275
+2015-07,REITS and Finance,24,173644543
+2015-07,Residential,72,210501739
+2015-07,Restaurants,33,677728850
+2015-07,Retailing,28,146709840
+2015-07,Telecommunications,9,520323993
+2015-07,Tourism and Travel Services,2,1042245
+2015-08,Agriculture,13,252667678
+2015-08,Airlines and Airports,1,4550005
+2015-08,Biotechnology,66,390684363
+2015-08,Business Services,15,142763081
+2015-08,Commercial,68,276308899
+2015-08,Commercial Banking,11,1536994178
+2015-08,Computers,27,132372692
+2015-08,Construction,7,44700000
+2015-08,Electric Utilities,1,1000000
+2015-08,Energy Conservation,2,1178593
+2015-08,Hospitals and Physicians,6,5706750
+2015-08,Insurance,16,215712562
+2015-08,Investing,46,136897477
+2015-08,Investment Banking,3,3893655
+2015-08,Lodging and Conventions,6,9800000
+2015-08,Manufacturing,42,525316912
+2015-08,Oil and Gas,40,1628648454
+2015-08,Other,252,3593681454
+2015-08,Other Banking and Financial Services,31,393182655
+2015-08,Other Energy,21,281193813
+2015-08,Other Health Care,91,692249038
+2015-08,Other Real Estate,67,374958028
+2015-08,Other Technology,323,2115008632
+2015-08,Other Travel,3,85539575
+2015-08,Pharmaceuticals,27,350652475
+2015-08,REITS and Finance,13,37905844
+2015-08,Residential,55,58668275
+2015-08,Restaurants,24,27497678
+2015-08,Retailing,30,38833041
+2015-08,Telecommunications,13,1004913276
+2015-09,Agriculture,13,44599584
+2015-09,Biotechnology,53,796791561
+2015-09,Business Services,19,26966195
+2015-09,Coal Mining,1,20690000
+2015-09,Commercial,86,206692504
+2015-09,Commercial Banking,14,104593537
+2015-09,Computers,19,29767915
+2015-09,Construction,8,4400000
+2015-09,Electric Utilities,1,3760000
+2015-09,Energy Conservation,2,1180451
+2015-09,Environmental Services,3,1543332
+2015-09,Hospitals and Physicians,9,12376437
+2015-09,Insurance,3,2769888
+2015-09,Investing,34,156656733
+2015-09,Investment Banking,2,100000
+2015-09,Lodging and Conventions,3,600200
+2015-09,Manufacturing,35,162924748
+2015-09,Oil and Gas,44,570476432
+2015-09,Other,290,2943517385
+2015-09,Other Banking and Financial Services,23,172205538
+2015-09,Other Energy,20,52895277
+2015-09,Other Health Care,95,522725167
+2015-09,Other Real Estate,69,293183162
+2015-09,Other Technology,299,1581972793
+2015-09,Other Travel,3,2325051
+2015-09,Pharmaceuticals,14,287265206
+2015-09,REITS and Finance,36,76667126
+2015-09,Residential,58,389468196
+2015-09,Restaurants,20,61893509
+2015-09,Retailing,27,87893576
+2015-09,Telecommunications,9,7893877
+2015-09,Tourism and Travel Services,3,6450506
+2015-10,Agriculture,8,7400276
+2015-10,Airlines and Airports,2,0
+2015-10,Biotechnology,56,376127947
+2015-10,Business Services,14,15430957
+2015-10,Coal Mining,1,419650000
+2015-10,Commercial,142,233110248
+2015-10,Commercial Banking,13,126310568
+2015-10,Computers,24,180849549
+2015-10,Construction,3,3861600
+2015-10,Energy Conservation,1,265000
+2015-10,Hospitals and Physicians,2,1365517
+2015-10,Insurance,5,41724001
+2015-10,Investing,38,495838432
+2015-10,Lodging and Conventions,5,8768000
+2015-10,Manufacturing,33,203845304
+2015-10,Oil and Gas,38,1141289098
+2015-10,Other,276,1919171148
+2015-10,Other Banking and Financial Services,27,1173520786
+2015-10,Other Energy,12,23025668
+2015-10,Other Health Care,103,436411782
+2015-10,Other Real Estate,95,860707209
+2015-10,Other Technology,341,3808629377
+2015-10,Other Travel,5,71379996
+2015-10,Pharmaceuticals,24,93960220
+2015-10,REITS and Finance,23,930442853
+2015-10,Residential,65,141565453
+2015-10,Restaurants,16,9355000
+2015-10,Retailing,28,63837060
+2015-10,Telecommunications,17,63691818
+2015-10,Tourism and Travel Services,1,1514100
+2015-11,Agriculture,4,2935500
+2015-11,Biotechnology,58,271128389
+2015-11,Business Services,18,59038918
+2015-11,Coal Mining,1,5250000
+2015-11,Commercial,73,213505009
+2015-11,Commercial Banking,8,67577958
+2015-11,Computers,11,12887698
+2015-11,Construction,3,6670521
+2015-11,Energy Conservation,1,1000000
+2015-11,Environmental Services,4,3297000
+2015-11,Health Insurance,1,15849225
+2015-11,Hospitals and Physicians,7,6616555
+2015-11,Insurance,17,14618147424
+2015-11,Investing,31,86638266
+2015-11,Investment Banking,2,125000
+2015-11,Lodging and Conventions,2,19250000
+2015-11,Manufacturing,29,228817862
+2015-11,Oil and Gas,51,343135946
+2015-11,Other,229,2650819510
+2015-11,Other Banking and Financial Services,33,589727919
+2015-11,Other Energy,10,122959894
+2015-11,Other Health Care,84,640060144
+2015-11,Other Real Estate,73,157781086
+2015-11,Other Technology,266,1863184056
+2015-11,Pharmaceuticals,17,105545793
+2015-11,REITS and Finance,23,89860203
+2015-11,Residential,60,102233236
+2015-11,Restaurants,21,46830544
+2015-11,Retailing,30,557814059
+2015-11,Telecommunications,11,33895482
+2015-11,Tourism and Travel Services,1,0
+2015-12,Agriculture,7,14727447
+2015-12,Biotechnology,77,580818535
+2015-12,Business Services,13,30948684
+2015-12,Commercial,97,743570568
+2015-12,Commercial Banking,25,271393756
+2015-12,Computers,15,11444687
+2015-12,Construction,4,620100
+2015-12,Energy Conservation,2,5755900
+2015-12,Environmental Services,2,2328999
+2015-12,Health Insurance,2,2900000
+2015-12,Hospitals and Physicians,3,6420600
+2015-12,Insurance,14,1894832632
+2015-12,Investing,48,348680714
+2015-12,Investment Banking,2,4000000
+2015-12,Lodging and Conventions,1,1158089
+2015-12,Manufacturing,33,18059138
+2015-12,Oil and Gas,92,1675866106
+2015-12,Other,282,2268767533
+2015-12,Other Banking and Financial Services,33,1778464321
+2015-12,Other Energy,20,162047646
+2015-12,Other Health Care,92,321488243
+2015-12,Other Real Estate,104,1005565153
+2015-12,Other Technology,369,3327555080
+2015-12,Other Travel,2,922760
+2015-12,Pharmaceuticals,26,156053025
+2015-12,REITS and Finance,92,113327761
+2015-12,Residential,58,155281176
+2015-12,Restaurants,23,32241826
+2015-12,Retailing,21,36535219
+2015-12,Telecommunications,14,44110943
+2015-12,Tourism and Travel Services,1,191499
+2016-01,Agriculture,10,9260260
+2016-01,Airlines and Airports,1,36000
+2016-01,Biotechnology,64,533487268
+2016-01,Business Services,19,37973471
+2016-01,Commercial,105,271432139
+2016-01,Commercial Banking,11,82828165
+2016-01,Computers,14,38136177
+2016-01,Construction,3,7670000
+2016-01,Energy Conservation,4,4160000
+2016-01,Environmental Services,1,500000
+2016-01,Health Insurance,2,47999997
+2016-01,Hospitals and Physicians,5,13884400
+2016-01,Insurance,16,125399893
+2016-01,Investing,35,249704149
+2016-01,Investment Banking,1,0
+2016-01,Lodging and Conventions,1,0
+2016-01,Manufacturing,29,473810991
+2016-01,Oil and Gas,28,283203058
+2016-01,Other,263,1998652128
+2016-01,Other Banking and Financial Services,32,148766308
+2016-01,Other Energy,21,94468509
+2016-01,Other Health Care,95,1294733669
+2016-01,Other Real Estate,109,873943095
+2016-01,Other Technology,321,1874441130
+2016-01,Other Travel,1,2500
+2016-01,Pharmaceuticals,28,993341721
+2016-01,REITS and Finance,139,169287830
+2016-01,Residential,60,372956319
+2016-01,Restaurants,26,48518884
+2016-01,Retailing,25,101849464
+2016-01,Telecommunications,9,26660000
+2016-01,Tourism and Travel Services,1,500000
+2016-02,Agriculture,6,2512150
+2016-02,Airlines and Airports,2,107500
+2016-02,Biotechnology,52,220155127
+2016-02,Business Services,12,14844116
+2016-02,Commercial,85,370632507
+2016-02,Commercial Banking,10,63119442
+2016-02,Computers,12,121461112
+2016-02,Electric Utilities,1,0
+2016-02,Energy Conservation,4,20328822
+2016-02,Environmental Services,1,0
+2016-02,Health Insurance,1,69500000
+2016-02,Hospitals and Physicians,6,23476107
+2016-02,Insurance,12,139925683
+2016-02,Investing,25,441670648
+2016-02,Lodging and Conventions,2,7337300
+2016-02,Manufacturing,30,69452205
+2016-02,Oil and Gas,30,18845481
+2016-02,Other,245,938605178
+2016-02,Other Banking and Financial Services,27,339542732
+2016-02,Other Energy,13,36574635
+2016-02,Other Health Care,76,377481416
+2016-02,Other Real Estate,67,504354885
+2016-02,Other Technology,318,1135989016
+2016-02,Other Travel,4,347737370
+2016-02,Pharmaceuticals,29,351557878
+2016-02,REITS and Finance,165,69034614
+2016-02,Residential,48,138896761
+2016-02,Restaurants,26,13038000
+2016-02,Retailing,24,105006908
+2016-02,Telecommunications,7,114358528
+2016-02,Tourism and Travel Services,2,0
+2016-03,Agriculture,12,10004511
+2016-03,Biotechnology,49,342031230
+2016-03,Business Services,21,93731044
+2016-03,Commercial,97,391918557
+2016-03,Commercial Banking,7,70091248
+2016-03,Computers,14,23967040
+2016-03,Construction,8,49575000
+2016-03,Electric Utilities,3,57503857
+2016-03,Energy Conservation,3,3414997
+2016-03,Environmental Services,4,1310098
+2016-03,Hospitals and Physicians,3,1697500
+2016-03,Insurance,18,21726996
+2016-03,Investing,45,495752648
+2016-03,Lodging and Conventions,7,17770000
+2016-03,Manufacturing,45,327841484
+2016-03,Oil and Gas,50,1964007114
+2016-03,Other,307,1426522549
+2016-03,Other Banking and Financial Services,31,190628911
+2016-03,Other Energy,12,34266618
+2016-03,Other Health Care,108,431045506
+2016-03,Other Real Estate,66,217219657
+2016-03,Other Technology,330,1046988765
+2016-03,Other Travel,2,10199989
+2016-03,Pharmaceuticals,25,417610998
+2016-03,REITS and Finance,13,196130992
+2016-03,Residential,69,174719002
+2016-03,Restaurants,23,134383681
+2016-03,Retailing,28,30164108
+2016-03,Telecommunications,15,255340108
+2016-03,Tourism and Travel Services,2,3304998
+2016-04,Agriculture,7,859000
+2016-04,Biotechnology,66,235673694
+2016-04,Business Services,18,19216098
+2016-04,Coal Mining,1,9000000
+2016-04,Commercial,94,201732127
+2016-04,Commercial Banking,11,146914383
+2016-04,Computers,14,38911561
+2016-04,Construction,9,16522221
+2016-04,Electric Utilities,1,775000
+2016-04,Energy Conservation,4,4406698
+2016-04,Environmental Services,3,5600000
+2016-04,Health Insurance,3,284837315
+2016-04,Hospitals and Physicians,6,2449200
+2016-04,Insurance,16,61518628
+2016-04,Investing,54,290321698
+2016-04,Investment Banking,3,2468700
+2016-04,Lodging and Conventions,3,1620000
+2016-04,Manufacturing,30,101317125
+2016-04,Oil and Gas,36,434182678
+2016-04,Other,291,1783945402
+2016-04,Other Banking and Financial Services,35,284292586
+2016-04,Other Energy,21,151800928
+2016-04,Other Health Care,98,291325098
+2016-04,Other Real Estate,54,259869269
+2016-04,Other Technology,335,2814397853
+2016-04,Other Travel,2,560000
+2016-04,Pharmaceuticals,25,181657925
+2016-04,REITS and Finance,16,143531258
+2016-04,Residential,62,377424143
+2016-04,Restaurants,20,5365520
+2016-04,Retailing,29,46302912
+2016-04,Telecommunications,8,13650509
+2016-05,Agriculture,8,33445791
+2016-05,Biotechnology,73,419113251
+2016-05,Business Services,20,18688491
+2016-05,Coal Mining,2,1000000
+2016-05,Commercial,99,275001620
+2016-05,Commercial Banking,8,30528889
+2016-05,Computers,20,660637512
+2016-05,Construction,5,289914
+2016-05,Electric Utilities,4,1375000
+2016-05,Energy Conservation,2,1687913
+2016-05,Environmental Services,2,100000
+2016-05,Health Insurance,2,0
+2016-05,Hospitals and Physicians,6,25079019
+2016-05,Insurance,7,11377899
+2016-05,Investing,36,108919109
+2016-05,Investment Banking,1,0
+2016-05,Lodging and Conventions,4,10805000
+2016-05,Manufacturing,40,126622302
+2016-05,Oil and Gas,37,1196617223
+2016-05,Other,274,1369562449
+2016-05,Other Banking and Financial Services,26,61015870
+2016-05,Other Energy,19,12636544
+2016-05,Other Health Care,86,214308125
+2016-05,Other Real Estate,53,1170170598
+2016-05,Other Technology,310,1260320524
+2016-05,Other Travel,2,125012
+2016-05,Pharmaceuticals,23,3937307536
+2016-05,REITS and Finance,7,16914000
+2016-05,Residential,61,235309606
+2016-05,Restaurants,24,18963870
+2016-05,Retailing,21,33580171
+2016-05,Telecommunications,10,38120057
+2016-05,Tourism and Travel Services,3,376000
+2016-06,Agriculture,10,61886985
+2016-06,Biotechnology,74,485467369
+2016-06,Business Services,25,77919582
+2016-06,Commercial,104,371726949
+2016-06,Commercial Banking,8,47992120
+2016-06,Computers,19,19343760
+2016-06,Construction,5,2149000
+2016-06,Energy Conservation,3,400500
+2016-06,Environmental Services,3,685000
+2016-06,Hospitals and Physicians,14,60863219
+2016-06,Insurance,9,111836460
+2016-06,Investing,33,124102209
+2016-06,Investment Banking,3,287000
+2016-06,Lodging and Conventions,4,14070000
+2016-06,Manufacturing,25,171944275
+2016-06,Oil and Gas,32,804953151
+2016-06,Other,326,8128002564
+2016-06,Other Banking and Financial Services,39,106074660
+2016-06,Other Energy,15,24266838
+2016-06,Other Health Care,85,310152206
+2016-06,Other Real Estate,60,223320001
+2016-06,Other Technology,334,1637666459
+2016-06,Other Travel,4,121888774
+2016-06,Pharmaceuticals,22,67831175
+2016-06,REITS and Finance,26,66624740
+2016-06,Residential,106,227666759
+2016-06,Restaurants,27,38963205
+2016-06,Retailing,29,50262912
+2016-06,Telecommunications,9,28017413
+2016-06,Tourism and Travel Services,1,8372999
+2016-07,Agriculture,5,653350
+2016-07,Biotechnology,59,372976437
+2016-07,Business Services,19,107090578
+2016-07,Coal Mining,1,0
+2016-07,Commercial,102,268980361
+2016-07,Commercial Banking,22,113248987
+2016-07,Computers,18,62472001
+2016-07,Construction,2,700000
+2016-07,Electric Utilities,2,3000000
+2016-07,Environmental Services,2,1715250
+2016-07,Hospitals and Physicians,2,50000
+2016-07,Insurance,10,879430094
+2016-07,Investing,40,569332346
+2016-07,Investment Banking,1,3695046
+2016-07,Lodging and Conventions,6,26228000
+2016-07,Manufacturing,34,50263585
+2016-07,Oil and Gas,36,146480533
+2016-07,Other,258,2404484882
+2016-07,Other Banking and Financial Services,25,431012498
+2016-07,Other Energy,21,84733895
+2016-07,Other Health Care,86,684668265
+2016-07,Other Real Estate,52,376578353
+2016-07,Other Technology,291,1071342142
+2016-07,Other Travel,3,276750
+2016-07,Pharmaceuticals,27,120411025
+2016-07,REITS and Finance,22,121470858
+2016-07,Residential,56,73066837
+2016-07,Restaurants,32,51617220
+2016-07,Retailing,29,233806558
+2016-07,Telecommunications,10,48129544
+2016-07,Tourism and Travel Services,3,4450646
+2016-08,Agriculture,14,45756542
+2016-08,Biotechnology,58,654895697
+2016-08,Business Services,15,57787972
+2016-08,Commercial,103,341407472
+2016-08,Commercial Banking,10,185065506
+2016-08,Computers,20,19101620
+2016-08,Construction,4,37194138
+2016-08,Electric Utilities,2,49482820
+2016-08,Environmental Services,3,155750
+2016-08,Hospitals and Physicians,2,4430250
+2016-08,Insurance,9,36001028
+2016-08,Investing,41,302912018
+2016-08,Investment Banking,2,3150000
+2016-08,Lodging and Conventions,3,800000
+2016-08,Manufacturing,29,195294655
+2016-08,Oil and Gas,48,950883747
+2016-08,Other,333,2319068035
+2016-08,Other Banking and Financial Services,37,359321564
+2016-08,Other Energy,31,94707366
+2016-08,Other Health Care,102,489727199
+2016-08,Other Real Estate,52,339622151
+2016-08,Other Technology,349,1398287122
+2016-08,Pharmaceuticals,17,192507247
+2016-08,REITS and Finance,16,409729750
+2016-08,Residential,67,205342387
+2016-08,Restaurants,17,30829168
+2016-08,Retailing,27,93168115
+2016-08,Telecommunications,14,508330549
+2016-09,Agriculture,15,19604212
+2016-09,Biotechnology,65,485554428
+2016-09,Business Services,15,40156800
+2016-09,Commercial,89,316178505
+2016-09,Commercial Banking,4,67989380
+2016-09,Computers,14,67904839
+2016-09,Construction,7,23146620
+2016-09,Electric Utilities,1,0
+2016-09,Energy Conservation,1,0
+2016-09,Environmental Services,2,1975000
+2016-09,Hospitals and Physicians,9,7567371
+2016-09,Insurance,10,15185067
+2016-09,Investing,34,160733711
+2016-09,Lodging and Conventions,3,5736606
+2016-09,Manufacturing,23,65076061
+2016-09,Oil and Gas,32,451135587
+2016-09,Other,292,3171325511
+2016-09,Other Banking and Financial Services,19,150345056
+2016-09,Other Energy,9,28618432
+2016-09,Other Health Care,89,452233884
+2016-09,Other Real Estate,66,213765512
+2016-09,Other Technology,278,2278336993
+2016-09,Other Travel,2,2663375
+2016-09,Pharmaceuticals,26,206101843
+2016-09,REITS and Finance,16,623882934
+2016-09,Residential,68,158676824
+2016-09,Restaurants,22,91368975
+2016-09,Retailing,22,53241491
+2016-09,Telecommunications,9,61134274
+2016-09,Tourism and Travel Services,4,741875
+2016-10,Agriculture,12,100826969
+2016-10,Airlines and Airports,1,2511363
+2016-10,Biotechnology,42,244400046
+2016-10,Business Services,14,25985652
+2016-10,Commercial,93,263915937
+2016-10,Commercial Banking,6,115848569
+2016-10,Computers,21,56211291
+2016-10,Construction,6,127199751
+2016-10,Electric Utilities,1,600000
+2016-10,Energy Conservation,3,11713957
+2016-10,Environmental Services,2,210000
+2016-10,Health Insurance,4,61710219
+2016-10,Hospitals and Physicians,5,5287000
+2016-10,Insurance,20,14881921618
+2016-10,Investing,56,154521999
+2016-10,Investment Banking,3,1292308
+2016-10,Lodging and Conventions,7,12512500
+2016-10,Manufacturing,45,31763632
+2016-10,Oil and Gas,43,1539560971
+2016-10,Other,279,2485642858
+2016-10,Other Banking and Financial Services,32,301292427
+2016-10,Other Energy,13,35399967
+2016-10,Other Health Care,95,479868933
+2016-10,Other Real Estate,57,166010769
+2016-10,Other Technology,296,1471566046
+2016-10,Other Travel,2,5000000
+2016-10,Pharmaceuticals,25,276906860
+2016-10,REITS and Finance,25,202036026
+2016-10,Residential,116,802273662
+2016-10,Restaurants,20,10966347
+2016-10,Retailing,30,89160042
+2016-10,Telecommunications,13,70670570
+2016-10,Tourism and Travel Services,5,5706374
+2016-11,Agriculture,14,30826340
+2016-11,Biotechnology,45,261305972
+2016-11,Business Services,20,83948673
+2016-11,Coal Mining,1,21650000
+2016-11,Commercial,112,265574441
+2016-11,Commercial Banking,7,31227847
+2016-11,Computers,14,74940559
+2016-11,Construction,9,47624955
+2016-11,Energy Conservation,2,1479988
+2016-11,Environmental Services,3,15972962
+2016-11,Health Insurance,3,1655000
+2016-11,Hospitals and Physicians,6,138334000
+2016-11,Insurance,14,771855745
+2016-11,Investing,30,161134223
+2016-11,Investment Banking,2,75000
+2016-11,Lodging and Conventions,5,2756000
+2016-11,Manufacturing,29,147093911
+2016-11,Oil and Gas,33,833436958
+2016-11,Other,262,1522658765
+2016-11,Other Banking and Financial Services,29,142758953
+2016-11,Other Energy,14,26475812
+2016-11,Other Health Care,89,1665141809
+2016-11,Other Real Estate,76,650818495
+2016-11,Other Technology,299,1601262361
+2016-11,Other Travel,1,3561353
+2016-11,Pharmaceuticals,24,129739818
+2016-11,REITS and Finance,88,113362259
+2016-11,Residential,69,600778010
+2016-11,Restaurants,20,96694932
+2016-11,Retailing,24,109519700
+2016-11,Telecommunications,7,32945902
+2016-12,Agriculture,6,5914823
+2016-12,Airlines and Airports,1,0
+2016-12,Biotechnology,59,434382019
+2016-12,Business Services,14,164038044
+2016-12,Commercial,117,500338259
+2016-12,Commercial Banking,15,208296183
+2016-12,Computers,18,95179553
+2016-12,Construction,5,3882500
+2016-12,Electric Utilities,2,504999998
+2016-12,Energy Conservation,4,132144
+2016-12,Environmental Services,2,97500
+2016-12,Hospitals and Physicians,9,11319198
+2016-12,Insurance,18,1200864998
+2016-12,Investing,33,70730054
+2016-12,Lodging and Conventions,5,22405000
+2016-12,Manufacturing,24,1297837357
+2016-12,Oil and Gas,34,218452292
+2016-12,Other,269,4298262868
+2016-12,Other Banking and Financial Services,15,133129837
+2016-12,Other Energy,21,145583849
+2016-12,Other Health Care,80,827173630
+2016-12,Other Real Estate,130,966857570
+2016-12,Other Technology,317,1669241681
+2016-12,Pharmaceuticals,26,166955736
+2016-12,REITS and Finance,87,90490831
+2016-12,Residential,56,744216876
+2016-12,Restaurants,23,57522436
+2016-12,Retailing,18,23430959
+2016-12,Telecommunications,13,64794194
+2016-12,Tourism and Travel Services,2,2485000
+2017-01,Agriculture,5,29469984
+2017-01,Airlines and Airports,1,0
+2017-01,Biotechnology,60,598348156
+2017-01,Business Services,20,63141013
+2017-01,Commercial,128,549574393
+2017-01,Commercial Banking,8,100800052
+2017-01,Computers,10,31100315
+2017-01,Construction,4,2725000
+2017-01,Electric Utilities,1,1116441
+2017-01,Hospitals and Physicians,3,0
+2017-01,Insurance,23,229254037
+2017-01,Investing,44,226504879
+2017-01,Investment Banking,3,100000
+2017-01,Lodging and Conventions,7,56250493
+2017-01,Manufacturing,44,146760560
+2017-01,Oil and Gas,38,1486416725
+2017-01,Other,302,3005774313
+2017-01,Other Banking and Financial Services,34,361962589
+2017-01,Other Energy,9,20615817
+2017-01,Other Health Care,94,407014244
+2017-01,Other Real Estate,101,549478507
+2017-01,Other Technology,317,1313753211
+2017-01,Other Travel,4,15499495
+2017-01,Pharmaceuticals,22,230570536
+2017-01,REITS and Finance,292,256431866
+2017-01,Residential,66,248755251
+2017-01,Restaurants,19,23852961
+2017-01,Retailing,21,100108566
+2017-01,Telecommunications,12,125990087
+2017-01,Tourism and Travel Services,1,460000
+2017-02,Agriculture,11,8041234
+2017-02,Biotechnology,50,529622933
+2017-02,Business Services,11,11551079
+2017-02,Commercial,100,297631314
+2017-02,Commercial Banking,7,71454917
+2017-02,Computers,11,33798723
+2017-02,Construction,3,15000
+2017-02,Electric Utilities,1,0
+2017-02,Environmental Services,3,20000
+2017-02,Health Insurance,2,0
+2017-02,Hospitals and Physicians,5,1109491
+2017-02,Insurance,13,2254718177
+2017-02,Investing,28,68096661
+2017-02,Lodging and Conventions,1,2702000
+2017-02,Manufacturing,28,28031091
+2017-02,Oil and Gas,27,287803960
+2017-02,Other,242,1895723573
+2017-02,Other Banking and Financial Services,33,576239806
+2017-02,Other Energy,10,16227623
+2017-02,Other Health Care,84,584694347
+2017-02,Other Real Estate,58,222819042
+2017-02,Other Technology,259,1342389774
+2017-02,Other Travel,5,40096238
+2017-02,Pharmaceuticals,13,51162470
+2017-02,REITS and Finance,155,195398714
+2017-02,Residential,42,199261019
+2017-02,Restaurants,16,4473000
+2017-02,Retailing,29,1122497139
+2017-02,Telecommunications,11,396406932
+2017-03,Agriculture,17,26777787
+2017-03,Airlines and Airports,4,10262995
+2017-03,Biotechnology,81,1423163579
+2017-03,Business Services,20,83885859
+2017-03,Commercial,101,418309455
+2017-03,Commercial Banking,11,80515099
+2017-03,Computers,17,58135729
+2017-03,Construction,8,4903782
+2017-03,Energy Conservation,2,766000
+2017-03,Environmental Services,4,7530906
+2017-03,Hospitals and Physicians,7,9997600
+2017-03,Insurance,14,27834845
+2017-03,Investing,41,645617965
+2017-03,Investment Banking,3,10003069534
+2017-03,Lodging and Conventions,7,2482297
+2017-03,Manufacturing,41,216620462
+2017-03,Oil and Gas,43,2006253745
+2017-03,Other,362,2230195731
+2017-03,Other Banking and Financial Services,47,606951050
+2017-03,Other Energy,14,33015548
+2017-03,Other Health Care,111,557569786
+2017-03,Other Real Estate,69,470973844
+2017-03,Other Technology,331,1573169414
+2017-03,Other Travel,2,38999003
+2017-03,Pharmaceuticals,24,197615294
+2017-03,REITS and Finance,29,170272869
+2017-03,Residential,94,191776807
+2017-03,Restaurants,33,59591693
+2017-03,Retailing,28,86460764
+2017-03,Telecommunications,13,18568045
+2017-03,Tourism and Travel Services,3,16758
+2017-04,Agriculture,7,18327276
+2017-04,Biotechnology,53,283705672
+2017-04,Business Services,24,254337276
+2017-04,Coal Mining,2,806500000
+2017-04,Commercial,99,342968640
+2017-04,Commercial Banking,9,43791296
+2017-04,Computers,13,153083848
+2017-04,Construction,1,1000000
+2017-04,Electric Utilities,3,1800000000
+2017-04,Energy Conservation,1,0
+2017-04,Environmental Services,3,100000
+2017-04,Hospitals and Physicians,3,2470000
+2017-04,Insurance,11,39113534
+2017-04,Investing,45,217591417
+2017-04,Investment Banking,2,50000
+2017-04,Lodging and Conventions,7,14734000
+2017-04,Manufacturing,32,28811593
+2017-04,Oil and Gas,42,875056659
+2017-04,Other,307,4300188597
+2017-04,Other Banking and Financial Services,31,298601690
+2017-04,Other Energy,14,30186654
+2017-04,Other Health Care,93,556772894
+2017-04,Other Real Estate,73,390303956
+2017-04,Other Technology,274,1653410695
+2017-04,Other Travel,1,600000
+2017-04,Pharmaceuticals,20,37699976
+2017-04,REITS and Finance,17,329285178
+2017-04,Residential,60,339128655
+2017-04,Restaurants,22,17957442
+2017-04,Retailing,21,28255596
+2017-04,Telecommunications,8,54865055
+2017-04,Tourism and Travel Services,3,1550000
+2017-05,Agriculture,19,310083303
+2017-05,Airlines and Airports,3,6137960
+2017-05,Biotechnology,75,986895123
+2017-05,Business Services,11,6856390
+2017-05,Commercial,120,985666076
+2017-05,Commercial Banking,9,49560638
+2017-05,Computers,10,78626066
+2017-05,Construction,8,25122050
+2017-05,Energy Conservation,3,3125872
+2017-05,Environmental Services,2,219000
+2017-05,Hospitals and Physicians,4,3112500
+2017-05,Insurance,9,86121198
+2017-05,Investing,45,157083352
+2017-05,Investment Banking,2,25000
+2017-05,Lodging and Conventions,6,22040666
+2017-05,Manufacturing,32,219204952
+2017-05,Oil and Gas,30,404731135
+2017-05,Other,308,2116806068
+2017-05,Other Banking and Financial Services,25,68793981
+2017-05,Other Energy,17,38457308
+2017-05,Other Health Care,100,603377034
+2017-05,Other Real Estate,77,946229721
+2017-05,Other Technology,328,1692414458
+2017-05,Other Travel,2,2506693
+2017-05,Pharmaceuticals,18,140540115
+2017-05,REITS and Finance,15,19766437
+2017-05,Residential,81,421437332
+2017-05,Restaurants,19,148194169
+2017-05,Retailing,29,46195353
+2017-05,Telecommunications,4,21179303
+2017-05,Tourism and Travel Services,1,25000
+2017-06,Agriculture,13,74911399
+2017-06,Biotechnology,61,500298628
+2017-06,Business Services,23,362304680
+2017-06,Commercial,127,460035444
+2017-06,Commercial Banking,14,216250685
+2017-06,Computers,30,94391984
+2017-06,Construction,8,6270000
+2017-06,Energy Conservation,3,9149805
+2017-06,Environmental Services,2,58954914
+2017-06,Health Insurance,3,3144932
+2017-06,Hospitals and Physicians,6,703712
+2017-06,Insurance,22,107335882
+2017-06,Investing,42,121626320
+2017-06,Investment Banking,1,299997
+2017-06,Lodging and Conventions,2,7052218
+2017-06,Manufacturing,34,956488807
+2017-06,Oil and Gas,25,119667492
+2017-06,Other,306,1806886816
+2017-06,Other Banking and Financial Services,24,63789152
+2017-06,Other Energy,21,41575684
+2017-06,Other Health Care,87,492645975
+2017-06,Other Real Estate,64,221805825
+2017-06,Other Technology,334,1700337449
+2017-06,Other Travel,5,2804000
+2017-06,Pharmaceuticals,14,69524556
+2017-06,REITS and Finance,10,313612204
+2017-06,Residential,84,256509721
+2017-06,Restaurants,35,34109809
+2017-06,Retailing,32,148945769
+2017-06,Telecommunications,15,193685319
+2017-06,Tourism and Travel Services,2,2973692
+2017-07,Agriculture,15,1469542124
+2017-07,Airlines and Airports,1,0
+2017-07,Biotechnology,64,437875045
+2017-07,Business Services,10,34678724
+2017-07,Commercial,130,495899839
+2017-07,Commercial Banking,11,608973077
+2017-07,Computers,14,36319853
+2017-07,Construction,2,5900000
+2017-07,Environmental Services,3,12714239
+2017-07,Health Insurance,1,2500000
+2017-07,Hospitals and Physicians,6,221992635
+2017-07,Insurance,9,19177224
+2017-07,Investing,31,226938889
+2017-07,Investment Banking,1,15000000
+2017-07,Lodging and Conventions,3,7715000
+2017-07,Manufacturing,27,119658702
+2017-07,Oil and Gas,34,5477851976
+2017-07,Other,266,1526100055
+2017-07,Other Banking and Financial Services,27,224802335
+2017-07,Other Energy,23,110086994
+2017-07,Other Health Care,80,506648656
+2017-07,Other Real Estate,76,218606047
+2017-07,Other Technology,287,1393215997
+2017-07,Other Travel,3,2722240
+2017-07,Pharmaceuticals,19,225535901
+2017-07,REITS and Finance,21,157117983
+2017-07,Residential,63,223335581
+2017-07,Restaurants,20,20974961
+2017-07,Retailing,27,148674434
+2017-07,Telecommunications,10,14793119
+2017-07,Tourism and Travel Services,3,12718259
+2017-08,Agriculture,11,9699268
+2017-08,Biotechnology,74,892480788
+2017-08,Business Services,18,26698798
+2017-08,Coal Mining,2,7823871
+2017-08,Commercial,133,417070812
+2017-08,Commercial Banking,8,55450250
+2017-08,Computers,18,255856208
+2017-08,Construction,5,3500000
+2017-08,Environmental Services,4,7628412
+2017-08,Hospitals and Physicians,4,44392124
+2017-08,Insurance,12,31198676
+2017-08,Investing,37,153165410
+2017-08,Investment Banking,2,807058
+2017-08,Lodging and Conventions,5,11910000
+2017-08,Manufacturing,29,108903733
+2017-08,Oil and Gas,30,339243929
+2017-08,Other,336,2157172471
+2017-08,Other Banking and Financial Services,32,421835074
+2017-08,Other Energy,16,16894362
+2017-08,Other Health Care,104,978009199
+2017-08,Other Real Estate,118,743681279
+2017-08,Other Technology,344,2152769170
+2017-08,Other Travel,3,1650000
+2017-08,Pharmaceuticals,25,308000272
+2017-08,REITS and Finance,20,1473773729
+2017-08,Residential,75,210620340
+2017-08,Restaurants,17,21557809
+2017-08,Retailing,25,103405818
+2017-08,Telecommunications,7,9356162
+2017-08,Tourism and Travel Services,5,3123662
+2017-09,Agriculture,9,20866484
+2017-09,Biotechnology,54,332878799
+2017-09,Business Services,25,77637855
+2017-09,Commercial,102,456921643
+2017-09,Commercial Banking,16,98110278
+2017-09,Computers,13,50668417
+2017-09,Construction,4,1570000
+2017-09,Electric Utilities,1,2500000
+2017-09,Energy Conservation,1,185000
+2017-09,Environmental Services,2,1995000
+2017-09,Hospitals and Physicians,8,2921370
+2017-09,Insurance,16,1707355134
+2017-09,Investing,34,350516425
+2017-09,Investment Banking,1,350000
+2017-09,Lodging and Conventions,2,950000
+2017-09,Manufacturing,41,288171218
+2017-09,Oil and Gas,32,424397030
+2017-09,Other,294,1238441744
+2017-09,Other Banking and Financial Services,26,749668078
+2017-09,Other Energy,16,294144099
+2017-09,Other Health Care,76,1158495740
+2017-09,Other Real Estate,64,365705337
+2017-09,Other Technology,319,1751805625
+2017-09,Other Travel,1,0
+2017-09,Pharmaceuticals,22,107693596
+2017-09,REITS and Finance,16,56688269
+2017-09,Residential,57,85604900
+2017-09,Restaurants,14,3950000
+2017-09,Retailing,22,70734327
+2017-09,Telecommunications,6,6729479
+2017-09,Tourism and Travel Services,2,2270000
+2017-10,Agriculture,8,14050105
+2017-10,Airlines and Airports,1,0
+2017-10,Biotechnology,53,425501972
+2017-10,Business Services,16,587903163
+2017-10,Commercial,104,418665378
+2017-10,Commercial Banking,20,221376895
+2017-10,Computers,13,23585279
+2017-10,Construction,6,13091890
+2017-10,Electric Utilities,1,150000000
+2017-10,Energy Conservation,2,1608000
+2017-10,Environmental Services,2,306000
+2017-10,Health Insurance,2,202000000
+2017-10,Hospitals and Physicians,7,66790872
+2017-10,Insurance,15,177099577
+2017-10,Investing,46,170092258
+2017-10,Investment Banking,5,33950000
+2017-10,Lodging and Conventions,5,11149000
+2017-10,Manufacturing,33,171384398
+2017-10,Oil and Gas,33,291441548
+2017-10,Other,312,3047365446
+2017-10,Other Banking and Financial Services,33,230267209
+2017-10,Other Energy,19,152895038
+2017-10,Other Health Care,99,366240675
+2017-10,Other Real Estate,81,866042018
+2017-10,Other Technology,330,3078177831
+2017-10,Other Travel,3,120545758
+2017-10,Pharmaceuticals,29,551243145
+2017-10,REITS and Finance,43,507220121
+2017-10,Residential,73,328113598
+2017-10,Restaurants,15,17629134
+2017-10,Retailing,27,213002062
+2017-10,Telecommunications,15,108167710
+2017-10,Tourism and Travel Services,1,0
+2017-11,Agriculture,14,72336650
+2017-11,Biotechnology,67,309848701
+2017-11,Business Services,17,18256038
+2017-11,Commercial,101,371223157
+2017-11,Commercial Banking,5,149636250
+2017-11,Computers,14,41055740
+2017-11,Construction,3,61056948
+2017-11,Electric Utilities,2,4816867
+2017-11,Energy Conservation,3,0
+2017-11,Environmental Services,3,3233046
+2017-11,Health Insurance,2,3750000
+2017-11,Hospitals and Physicians,7,7635100
+2017-11,Insurance,10,17827898
+2017-11,Investing,47,221773624
+2017-11,Investment Banking,3,46421412
+2017-11,Lodging and Conventions,4,19975000
+2017-11,Manufacturing,36,845156452
+2017-11,Oil and Gas,27,1017539736
+2017-11,Other,276,2074590966
+2017-11,Other Banking and Financial Services,33,194667636
+2017-11,Other Energy,16,59140749
+2017-11,Other Health Care,79,569585175
+2017-11,Other Real Estate,75,192138112
+2017-11,Other Technology,289,1641220896
+2017-11,Other Travel,2,1450000
+2017-11,Pharmaceuticals,22,233051764
+2017-11,REITS and Finance,77,146858929
+2017-11,Residential,78,243078847
+2017-11,Restaurants,17,35632454
+2017-11,Retailing,25,98298718
+2017-11,Telecommunications,12,573110451
+2017-11,Tourism and Travel Services,3,260000
+2017-12,Agriculture,9,48093526
+2017-12,Biotechnology,53,410894158
+2017-12,Business Services,16,31935194
+2017-12,Commercial,135,718937273
+2017-12,Commercial Banking,8,92264601
+2017-12,Computers,21,117982815
+2017-12,Construction,5,5548305
+2017-12,Electric Utilities,2,26225000
+2017-12,Environmental Services,5,20650187
+2017-12,Health Insurance,1,0
+2017-12,Hospitals and Physicians,6,8198043
+2017-12,Insurance,29,16924064791
+2017-12,Investing,29,53072581
+2017-12,Investment Banking,1,0
+2017-12,Lodging and Conventions,4,6896065
+2017-12,Manufacturing,30,783334030
+2017-12,Oil and Gas,20,1279384932
+2017-12,Other,312,2832572833
+2017-12,Other Banking and Financial Services,36,398530201
+2017-12,Other Energy,16,103810504
+2017-12,Other Health Care,99,825366425
+2017-12,Other Real Estate,128,1003580901
+2017-12,Other Technology,338,1487935309
+2017-12,Other Travel,3,73000
+2017-12,Pharmaceuticals,26,202913899
+2017-12,REITS and Finance,71,103971439
+2017-12,Residential,57,254385937
+2017-12,Restaurants,9,185007984
+2017-12,Retailing,16,163461797
+2017-12,Telecommunications,6,31384000
+2018-01,Agriculture,12,19777273
+2018-01,Biotechnology,67,819969875
+2018-01,Business Services,28,202336270
+2018-01,Commercial,112,660229274
+2018-01,Commercial Banking,9,76080393
+2018-01,Computers,20,66438890
+2018-01,Construction,3,35692000
+2018-01,Energy Conservation,2,920000
+2018-01,Health Insurance,1,500000
+2018-01,Hospitals and Physicians,10,41556155
+2018-01,Insurance,26,4087647844
+2018-01,Investing,35,482038135
+2018-01,Investment Banking,2,825000
+2018-01,Lodging and Conventions,3,0
+2018-01,Manufacturing,35,201508437
+2018-01,Oil and Gas,38,978585726
+2018-01,Other,368,2148182221
+2018-01,Other Banking and Financial Services,30,187246197
+2018-01,Other Energy,25,166792598
+2018-01,Other Health Care,86,1225876105
+2018-01,Other Real Estate,132,640743254
+2018-01,Other Technology,298,1649760010
+2018-01,Other Travel,2,2315000
+2018-01,Pharmaceuticals,28,333635463
+2018-01,REITS and Finance,206,1672973806
+2018-01,Residential,77,870343694
+2018-01,Restaurants,23,25224271
+2018-01,Retailing,25,67427941
+2018-01,Telecommunications,8,18406565
+2018-01,Tourism and Travel Services,3,450000
+2018-02,Agriculture,4,4835000
+2018-02,Biotechnology,58,599204881
+2018-02,Business Services,30,50999357
+2018-02,Commercial,94,386373413
+2018-02,Commercial Banking,7,92229000
+2018-02,Computers,10,14838239
+2018-02,Construction,4,1347240
+2018-02,Electric Utilities,3,50100000
+2018-02,Energy Conservation,1,0
+2018-02,Environmental Services,3,479500
+2018-02,Hospitals and Physicians,3,3225000
+2018-02,Insurance,26,15095957
+2018-02,Investing,27,64570044
+2018-02,Investment Banking,1,5000010
+2018-02,Lodging and Conventions,5,18160000
+2018-02,Manufacturing,28,37322125
+2018-02,Oil and Gas,33,549511852
+2018-02,Other,326,3332344267
+2018-02,Other Banking and Financial Services,25,191564820
+2018-02,Other Energy,12,967120017
+2018-02,Other Health Care,91,1459494603
+2018-02,Other Real Estate,76,397106685
+2018-02,Other Technology,345,2212483674
+2018-02,Other Travel,3,452500
+2018-02,Pharmaceuticals,24,189091021
+2018-02,REITS and Finance,113,318661101
+2018-02,Residential,55,159916090
+2018-02,Restaurants,19,79140979
+2018-02,Retailing,23,283229237
+2018-02,Telecommunications,7,86847999
+2018-02,Tourism and Travel Services,2,4851628
+2018-03,Agriculture,15,3525733
+2018-03,Biotechnology,70,937772396
+2018-03,Business Services,16,49839793
+2018-03,Commercial,86,429629691
+2018-03,Commercial Banking,14,166916305
+2018-03,Computers,17,143219314
+2018-03,Construction,4,14286324
+2018-03,Environmental Services,4,3440001
+2018-03,Hospitals and Physicians,4,4799800
+2018-03,Insurance,10,203477084
+2018-03,Investing,47,412386919
+2018-03,Investment Banking,3,1500000
+2018-03,Lodging and Conventions,7,6740000
+2018-03,Manufacturing,34,134857916
+2018-03,Oil and Gas,30,198103709
+2018-03,Other,352,2344462013
+2018-03,Other Banking and Financial Services,28,158406211
+2018-03,Other Energy,13,31719978
+2018-03,Other Health Care,88,645147204
+2018-03,Other Real Estate,89,593342160
+2018-03,Other Technology,371,2948063927
+2018-03,Other Travel,4,17908772
+2018-03,Pharmaceuticals,23,200311016
+2018-03,REITS and Finance,66,80538790
+2018-03,Residential,83,334890162
+2018-03,Restaurants,32,38546956
+2018-03,Retailing,24,111843943
+2018-03,Telecommunications,9,21936634
+2018-03,Tourism and Travel Services,3,387060
+2018-04,Agriculture,14,29830023
+2018-04,Biotechnology,68,1071132329
+2018-04,Business Services,22,23205481
+2018-04,Commercial,119,689676918
+2018-04,Commercial Banking,4,25345986
+2018-04,Computers,12,28750147
+2018-04,Construction,7,1862802
+2018-04,Electric Utilities,19,3000000
+2018-04,Energy Conservation,2,2708297
+2018-04,Health Insurance,1,1174944
+2018-04,Hospitals and Physicians,7,4052239
+2018-04,Insurance,9,189514768
+2018-04,Investing,54,164917545
+2018-04,Investment Banking,2,195000
+2018-04,Lodging and Conventions,3,99600
+2018-04,Manufacturing,53,2187837459
+2018-04,Oil and Gas,38,1859064773
+2018-04,Other,372,3417295785
+2018-04,Other Banking and Financial Services,27,305616494
+2018-04,Other Energy,21,145425735
+2018-04,Other Health Care,104,106019183282
+2018-04,Other Real Estate,64,2564194535
+2018-04,Other Technology,356,2229671580
+2018-04,Other Travel,2,260000
+2018-04,Pharmaceuticals,24,1042969742
+2018-04,REITS and Finance,7,81926386
+2018-04,Residential,47,177349052
+2018-04,Restaurants,22,83729312
+2018-04,Retailing,28,488290971
+2018-04,Telecommunications,8,14837307
+2018-05,Agriculture,10,18548037
+2018-05,Airlines and Airports,1,750000
+2018-05,Biotechnology,78,1216783996
+2018-05,Business Services,22,26653266
+2018-05,Commercial,136,315773527
+2018-05,Commercial Banking,8,137793385
+2018-05,Computers,13,75779913
+2018-05,Construction,7,3950000
+2018-05,Electric Utilities,1,0
+2018-05,Energy Conservation,1,7650302
+2018-05,Environmental Services,2,8591632
+2018-05,Health Insurance,1,5400000
+2018-05,Hospitals and Physicians,6,112409201
+2018-05,Insurance,9,38797098
+2018-05,Investing,41,122962291
+2018-05,Lodging and Conventions,2,4402449
+2018-05,Manufacturing,32,380325012
+2018-05,Oil and Gas,37,118334660
+2018-05,Other,361,3431476452
+2018-05,Other Banking and Financial Services,32,63549084
+2018-05,Other Energy,13,69255586
+2018-05,Other Health Care,96,462157060
+2018-05,Other Real Estate,66,628621522
+2018-05,Other Technology,374,2446127699
+2018-05,Pharmaceuticals,21,250287666
+2018-05,REITS and Finance,30,13079620
+2018-05,Residential,93,455682465
+2018-05,Restaurants,22,264203455
+2018-05,Retailing,35,241756343
+2018-05,Telecommunications,9,225557669
+2018-05,Tourism and Travel Services,1,635000
+2018-06,Agriculture,12,31353110
+2018-06,Biotechnology,53,762361265
+2018-06,Business Services,16,14130901
+2018-06,Commercial,96,353900588
+2018-06,Commercial Banking,10,203205264
+2018-06,Computers,11,49256531
+2018-06,Construction,7,1518380734
+2018-06,Electric Utilities,1,0
+2018-06,Environmental Services,3,1209840
+2018-06,Health Insurance,1,0
+2018-06,Hospitals and Physicians,3,8649999
+2018-06,Insurance,9,1306989279
+2018-06,Investing,33,206888364
+2018-06,Investment Banking,1,49996
+2018-06,Lodging and Conventions,5,12165001
+2018-06,Manufacturing,25,175971368
+2018-06,Oil and Gas,43,326368145
+2018-06,Other,337,3898970611
+2018-06,Other Banking and Financial Services,21,177498539
+2018-06,Other Energy,20,237960701
+2018-06,Other Health Care,74,558974476
+2018-06,Other Real Estate,84,545001142
+2018-06,Other Technology,348,2108860870
+2018-06,Pharmaceuticals,20,139759316
+2018-06,REITS and Finance,21,34706368
+2018-06,Residential,55,126882721
+2018-06,Restaurants,18,7800688
+2018-06,Retailing,33,617036963
+2018-06,Telecommunications,15,477292273
+2018-06,Tourism and Travel Services,1,1540000
+2018-07,Agriculture,21,146781804
+2018-07,Biotechnology,66,413829726
+2018-07,Business Services,23,56895772
+2018-07,Coal Mining,1,500000
+2018-07,Commercial,146,428844888
+2018-07,Commercial Banking,14,113949282
+2018-07,Computers,10,48387604
+2018-07,Construction,5,4013882479
+2018-07,Electric Utilities,1,3825000
+2018-07,Environmental Services,3,1719588
+2018-07,Hospitals and Physicians,5,127911252
+2018-07,Insurance,21,57890154
+2018-07,Investing,50,304987233
+2018-07,Investment Banking,1,0
+2018-07,Lodging and Conventions,1,16847120
+2018-07,Manufacturing,36,525229126
+2018-07,Oil and Gas,36,1970457235
+2018-07,Other,315,1985739717
+2018-07,Other Banking and Financial Services,39,365626210
+2018-07,Other Energy,23,76532697
+2018-07,Other Health Care,114,1140596673
+2018-07,Other Real Estate,88,274675642
+2018-07,Other Technology,368,2358888148
+2018-07,Other Travel,2,130000
+2018-07,Pharmaceuticals,18,213120029
+2018-07,REITS and Finance,37,131830674
+2018-07,Residential,77,179328227
+2018-07,Restaurants,15,19402649
+2018-07,Retailing,32,62514547
+2018-07,Telecommunications,5,175325475
+2018-07,Tourism and Travel Services,4,3312439
+2018-08,Agriculture,20,60919347
+2018-08,Biotechnology,76,767041144
+2018-08,Business Services,19,23316205
+2018-08,Commercial,147,508881349
+2018-08,Commercial Banking,12,149985745
+2018-08,Computers,14,43314243
+2018-08,Construction,5,3863228
+2018-08,Electric Utilities,2,32288510
+2018-08,Energy Conservation,3,4696762
+2018-08,Environmental Services,1,176000
+2018-08,Health Insurance,1,2700000
+2018-08,Hospitals and Physicians,5,100869360
+2018-08,Insurance,8,12712814
+2018-08,Investing,45,202531058
+2018-08,Investment Banking,1,0
+2018-08,Lodging and Conventions,3,7350000
+2018-08,Manufacturing,33,127170812
+2018-08,Oil and Gas,34,606636533
+2018-08,Other,355,5008190992
+2018-08,Other Banking and Financial Services,31,455462592
+2018-08,Other Energy,23,220871478
+2018-08,Other Health Care,94,673605984
+2018-08,Other Real Estate,86,1124374882
+2018-08,Other Technology,377,4058145756
+2018-08,Other Travel,2,3195876
+2018-08,Pharmaceuticals,21,184420443
+2018-08,REITS and Finance,24,222647813
+2018-08,Residential,89,767017736
+2018-08,Restaurants,21,38428342
+2018-08,Retailing,32,79004250
+2018-08,Telecommunications,8,14201747
+2018-08,Tourism and Travel Services,2,750000
+2018-09,Agriculture,12,58354549
+2018-09,Biotechnology,48,765113903
+2018-09,Business Services,18,25651060
+2018-09,Commercial,136,712019807
+2018-09,Commercial Banking,12,140014098
+2018-09,Computers,10,128699044
+2018-09,Construction,3,25001985000
+2018-09,Electric Utilities,2,91948617
+2018-09,Energy Conservation,1,0
+2018-09,Environmental Services,1,25000
+2018-09,Hospitals and Physicians,5,220115800
+2018-09,Insurance,11,172096177
+2018-09,Investing,43,766521519
+2018-09,Lodging and Conventions,5,28014433
+2018-09,Manufacturing,28,138942300
+2018-09,Oil and Gas,23,29928070
+2018-09,Other,302,3305701550
+2018-09,Other Banking and Financial Services,21,49782492
+2018-09,Other Energy,13,139651773
+2018-09,Other Health Care,87,756854643
+2018-09,Other Real Estate,77,704198076
+2018-09,Other Technology,287,1472076454
+2018-09,Other Travel,1,9141645
+2018-09,Pharmaceuticals,20,368069406
+2018-09,REITS and Finance,9,236865967
+2018-09,Residential,71,178993680
+2018-09,Restaurants,18,12851146
+2018-09,Retailing,17,46676429
+2018-09,Telecommunications,10,24425320
+2018-09,Tourism and Travel Services,3,472640
+2018-10,Agriculture,17,373954823
+2018-10,Biotechnology,65,666235917
+2018-10,Business Services,10,35370100
+2018-10,Commercial,162,805334538
+2018-10,Commercial Banking,13,164786239
+2018-10,Computers,15,76262704
+2018-10,Construction,7,12155220
+2018-10,Electric Utilities,1,5000000
+2018-10,Energy Conservation,3,6071364
+2018-10,Environmental Services,1,4964016
+2018-10,Hospitals and Physicians,4,443900
+2018-10,Insurance,6,10981743
+2018-10,Investing,47,96322872
+2018-10,Investment Banking,2,100010000
+2018-10,Lodging and Conventions,3,16789320
+2018-10,Manufacturing,35,43548283
+2018-10,Oil and Gas,35,266245417
+2018-10,Other,359,3500366363
+2018-10,Other Banking and Financial Services,24,353864608
+2018-10,Other Energy,20,87922419
+2018-10,Other Health Care,102,786243422
+2018-10,Other Real Estate,97,1630503206
+2018-10,Other Technology,345,2383199043
+2018-10,Other Travel,3,91664994
+2018-10,Pharmaceuticals,27,1059365769
+2018-10,REITS and Finance,32,146593690
+2018-10,Residential,66,255820276
+2018-10,Restaurants,24,18266466
+2018-10,Retailing,27,83829322
+2018-10,Telecommunications,8,188145921
+2018-10,Tourism and Travel Services,2,2000017
+2018-11,Agriculture,11,17932000
+2018-11,Biotechnology,49,731078213
+2018-11,Business Services,17,60359802
+2018-11,Coal Mining,1,0
+2018-11,Commercial,117,373173276
+2018-11,Commercial Banking,9,108873915
+2018-11,Computers,9,191334426
+2018-11,Construction,6,92445680
+2018-11,Energy Conservation,2,500000
+2018-11,Environmental Services,3,2921552
+2018-11,Health Insurance,2,213279448
+2018-11,Hospitals and Physicians,5,38996902
+2018-11,Insurance,11,349117777
+2018-11,Investing,39,406048752
+2018-11,Lodging and Conventions,3,14130000
+2018-11,Manufacturing,30,257892320
+2018-11,Oil and Gas,24,444549517
+2018-11,Other,343,2047860059
+2018-11,Other Banking and Financial Services,27,138078537
+2018-11,Other Energy,13,18937516
+2018-11,Other Health Care,78,377868984
+2018-11,Other Real Estate,95,379128523
+2018-11,Other Technology,334,3160595760
+2018-11,Other Travel,1,0
+2018-11,Pharmaceuticals,28,270571934
+2018-11,REITS and Finance,45,254822148
+2018-11,Residential,66,459110883
+2018-11,Restaurants,22,11263096
+2018-11,Retailing,31,89445712
+2018-11,Telecommunications,10,35005137
+2018-12,Agriculture,16,84132736
+2018-12,Biotechnology,53,330740722
+2018-12,Business Services,9,28427465
+2018-12,Coal Mining,1,1000000
+2018-12,Commercial,138,484833585
+2018-12,Commercial Banking,16,176745723
+2018-12,Computers,14,17126331
+2018-12,Construction,2,5400000
+2018-12,Electric Utilities,1,800000
+2018-12,Environmental Services,1,195473
+2018-12,Health Insurance,4,3400000
+2018-12,Hospitals and Physicians,3,3500500
+2018-12,Insurance,30,4672768931
+2018-12,Investing,46,332072834
+2018-12,Lodging and Conventions,6,5141750
+2018-12,Manufacturing,33,102902040
+2018-12,Oil and Gas,21,37211444
+2018-12,Other,313,2843079845
+2018-12,Other Banking and Financial Services,27,400297948
+2018-12,Other Energy,25,86353516
+2018-12,Other Health Care,81,313345272
+2018-12,Other Real Estate,139,850086623
+2018-12,Other Technology,336,3863145193
+2018-12,Other Travel,3,4471456
+2018-12,Pharmaceuticals,12,97198295
+2018-12,REITS and Finance,104,96774097
+2018-12,Residential,58,130111913
+2018-12,Restaurants,8,284578013
+2018-12,Retailing,32,131616162
+2018-12,Telecommunications,7,6908868
+2018-12,Tourism and Travel Services,1,1000
+2019-01,Agriculture,9,153073789
+2019-01,Biotechnology,58,538581432
+2019-01,Business Services,22,57227665
+2019-01,Commercial,168,385483473
+2019-01,Commercial Banking,11,112494930
+2019-01,Computers,11,11162933
+2019-01,Construction,4,3870000
+2019-01,Electric Utilities,1,920080
+2019-01,Energy Conservation,1,690357
+2019-01,Environmental Services,2,2670288
+2019-01,Hospitals and Physicians,4,4124700
+2019-01,Insurance,13,53690100
+2019-01,Investing,36,73602482
+2019-01,Investment Banking,2,935500
+2019-01,Lodging and Conventions,5,3850999
+2019-01,Manufacturing,35,167326408
+2019-01,Oil and Gas,41,199561512
+2019-01,Other,347,4039648722
+2019-01,Other Banking and Financial Services,26,413910235
+2019-01,Other Energy,10,40377842
+2019-01,Other Health Care,103,1221581255
+2019-01,Other Real Estate,174,1429007567
+2019-01,Other Technology,322,2776584469
+2019-01,Other Travel,7,1844551
+2019-01,Pharmaceuticals,20,110170509
+2019-01,REITS and Finance,235,142046786
+2019-01,Residential,87,465883677
+2019-01,Restaurants,20,23417601
+2019-01,Retailing,31,72875060
+2019-01,Telecommunications,6,7003540
+2019-01,Tourism and Travel Services,1,600000
+2019-02,Agriculture,14,33978233
+2019-02,Biotechnology,48,252019135
+2019-02,Business Services,12,33221186
+2019-02,Commercial,126,480590680
+2019-02,Commercial Banking,12,68707907
+2019-02,Computers,4,25825000
+2019-02,Construction,5,2485000
+2019-02,Electric Utilities,1,4702500
+2019-02,Energy Conservation,2,1023000
+2019-02,Environmental Services,1,0
+2019-02,Health Insurance,1,1000000
+2019-02,Hospitals and Physicians,10,84976961
+2019-02,Insurance,11,306305491
+2019-02,Investing,32,242464855
+2019-02,Investment Banking,1,50000
+2019-02,Lodging and Conventions,3,1875000
+2019-02,Manufacturing,26,57591217
+2019-02,Oil and Gas,26,57630886
+2019-02,Other,271,3547838560
+2019-02,Other Banking and Financial Services,20,352258495
+2019-02,Other Energy,16,74838889
+2019-02,Other Health Care,89,691339032
+2019-02,Other Real Estate,78,199929378
+2019-02,Other Technology,272,1788475479
+2019-02,Other Travel,2,175000
+2019-02,Pharmaceuticals,14,191859438
+2019-02,REITS and Finance,99,463847594
+2019-02,Residential,59,338219734
+2019-02,Restaurants,14,219648926
+2019-02,Retailing,21,32393461
+2019-02,Telecommunications,8,59383193
+2019-02,Tourism and Travel Services,1,0
+2019-03,Agriculture,16,56152888
+2019-03,Airlines and Airports,1,50000
+2019-03,Biotechnology,49,283534467
+2019-03,Business Services,21,24599980
+2019-03,Commercial,147,479803646
+2019-03,Commercial Banking,10,144197754
+2019-03,Computers,12,50410714
+2019-03,Construction,5,7400000
+2019-03,Electric Utilities,3,6235581258
+2019-03,Energy Conservation,5,2695201
+2019-03,Environmental Services,2,4640552
+2019-03,Health Insurance,2,4545000
+2019-03,Hospitals and Physicians,3,12008668
+2019-03,Insurance,9,5922093140
+2019-03,Investing,32,133759887
+2019-03,Investment Banking,2,0
+2019-03,Lodging and Conventions,5,31455000
+2019-03,Manufacturing,42,244625975
+2019-03,Oil and Gas,32,791993039
+2019-03,Other,308,1827828597
+2019-03,Other Banking and Financial Services,28,91002839
+2019-03,Other Energy,21,44302648
+2019-03,Other Health Care,82,512292239
+2019-03,Other Real Estate,91,529342701
+2019-03,Other Technology,341,2408702200
+2019-03,Other Travel,2,3354778
+2019-03,Pharmaceuticals,26,395774877
+2019-03,REITS and Finance,16,83923005
+2019-03,Residential,68,604254890
+2019-03,Restaurants,15,8806409
+2019-03,Retailing,25,85278180
+2019-03,Telecommunications,9,54851895
+2019-03,Tourism and Travel Services,2,200000
+2019-04,Agriculture,28,31833750
+2019-04,Biotechnology,50,489780392
+2019-04,Business Services,21,17281771
+2019-04,Coal Mining,1,8650000
+2019-04,Commercial,133,455460914
+2019-04,Commercial Banking,14,202654632
+2019-04,Computers,11,45610827
+2019-04,Construction,8,17579703
+2019-04,Electric Utilities,2,13800000
+2019-04,Environmental Services,2,79500000
+2019-04,Hospitals and Physicians,12,4117661
+2019-04,Insurance,10,45777225
+2019-04,Investing,54,191567119
+2019-04,Investment Banking,2,100000
+2019-04,Lodging and Conventions,2,3100000
+2019-04,Manufacturing,29,115770956
+2019-04,Oil and Gas,29,500933915
+2019-04,Other,352,2863891428
+2019-04,Other Banking and Financial Services,29,287371435
+2019-04,Other Energy,23,118087018
+2019-04,Other Health Care,85,666186708
+2019-04,Other Real Estate,90,418121463
+2019-04,Other Technology,400,3896728030
+2019-04,Other Travel,3,2909405
+2019-04,Pharmaceuticals,16,276972213
+2019-04,REITS and Finance,21,103235906
+2019-04,Residential,73,205540304
+2019-04,Restaurants,18,10651323
+2019-04,Retailing,38,190629013
+2019-04,Telecommunications,8,28194389
+2019-04,Tourism and Travel Services,2,10993496
+2019-05,Agriculture,26,43948642
+2019-05,Biotechnology,61,908623162
+2019-05,Business Services,16,1151997168
+2019-05,Coal Mining,1,2500000
+2019-05,Commercial,131,1094466163
+2019-05,Commercial Banking,5,84785530
+2019-05,Computers,9,258947221
+2019-05,Construction,8,16134082
+2019-05,Energy Conservation,1,14000
+2019-05,Environmental Services,4,3046967
+2019-05,Health Insurance,1,900000
+2019-05,Hospitals and Physicians,6,46190000
+2019-05,Insurance,10,60876291
+2019-05,Investing,51,190695387
+2019-05,Investment Banking,2,53000000
+2019-05,Lodging and Conventions,5,390000
+2019-05,Manufacturing,32,467049330
+2019-05,Oil and Gas,29,182329040
+2019-05,Other,355,2806596482
+2019-05,Other Banking and Financial Services,39,676642868
+2019-05,Other Energy,22,733168001
+2019-05,Other Health Care,123,2028452971
+2019-05,Other Real Estate,125,967261172
+2019-05,Other Technology,350,3715335310
+2019-05,Other Travel,3,6505000
+2019-05,Pharmaceuticals,29,1010037524
+2019-05,REITS and Finance,19,41325068
+2019-05,Residential,86,377114372
+2019-05,Restaurants,26,29311972
+2019-05,Retailing,31,183812128
+2019-05,Telecommunications,6,89370021
+2019-05,Tourism and Travel Services,2,596604
+2019-06,Agriculture,16,82842933
+2019-06,Biotechnology,67,580508983
+2019-06,Business Services,17,53756984
+2019-06,Commercial,119,430303869
+2019-06,Commercial Banking,8,172118964
+2019-06,Computers,19,67881629
+2019-06,Construction,8,10076904
+2019-06,Electric Utilities,1,641110
+2019-06,Environmental Services,4,1800044
+2019-06,Health Insurance,1,245000
+2019-06,Hospitals and Physicians,7,2845000
+2019-06,Insurance,20,190815772
+2019-06,Investing,56,166817627
+2019-06,Investment Banking,1,0
+2019-06,Lodging and Conventions,4,9235000
+2019-06,Manufacturing,26,56650852
+2019-06,Oil and Gas,26,111674099
+2019-06,Other,314,1628055197
+2019-06,Other Banking and Financial Services,29,634374135
+2019-06,Other Energy,14,68452837
+2019-06,Other Health Care,98,471218994
+2019-06,Other Real Estate,104,614307807
+2019-06,Other Technology,301,2180555295
+2019-06,Other Travel,1,75000
+2019-06,Pharmaceuticals,16,26468327
+2019-06,REITS and Finance,21,15826817
+2019-06,Residential,88,435992077
+2019-06,Restaurants,13,6184375
+2019-06,Retailing,23,36666092
+2019-06,Telecommunications,5,3740638
+2019-07,Agriculture,20,103636269
+2019-07,Biotechnology,69,695594087
+2019-07,Business Services,14,7712500
+2019-07,Coal Mining,1,0
+2019-07,Commercial,161,380794798
+2019-07,Commercial Banking,13,115825289
+2019-07,Computers,16,238470982
+2019-07,Construction,6,30214890
+2019-07,Energy Conservation,3,8423035
+2019-07,Environmental Services,1,1000000
+2019-07,Hospitals and Physicians,6,3265000
+2019-07,Insurance,12,17608980511
+2019-07,Investing,42,271380937
+2019-07,Investment Banking,1,400000
+2019-07,Lodging and Conventions,1,209999853
+2019-07,Manufacturing,37,68977704
+2019-07,Oil and Gas,26,837174167
+2019-07,Other,378,3028147687
+2019-07,Other Banking and Financial Services,25,1571596255
+2019-07,Other Energy,13,58400404
+2019-07,Other Health Care,91,921618752
+2019-07,Other Real Estate,87,314504641
+2019-07,Other Technology,320,2526643657
+2019-07,Other Travel,1,1199256
+2019-07,Pharmaceuticals,23,227128104
+2019-07,REITS and Finance,43,78506250
+2019-07,Residential,90,651747722
+2019-07,Restaurants,25,42834759
+2019-07,Retailing,35,275612112
+2019-07,Telecommunications,3,8711785
+2019-08,Agriculture,9,1755008
+2019-08,Airlines and Airports,1,295000
+2019-08,Biotechnology,64,638928101
+2019-08,Business Services,8,11482351
+2019-08,Commercial,139,636720973
+2019-08,Commercial Banking,13,82403913
+2019-08,Computers,5,13249999
+2019-08,Construction,9,7355000
+2019-08,Electric Utilities,2,2935000
+2019-08,Energy Conservation,2,7554000
+2019-08,Environmental Services,2,1260000
+2019-08,Health Insurance,2,200000
+2019-08,Hospitals and Physicians,4,5087172
+2019-08,Insurance,8,120932558
+2019-08,Investing,41,171771859
+2019-08,Investment Banking,1,2688105
+2019-08,Lodging and Conventions,2,3042000
+2019-08,Manufacturing,37,242119789
+2019-08,Oil and Gas,27,9303791
+2019-08,Other,365,2284925181
+2019-08,Other Banking and Financial Services,33,458193893
+2019-08,Other Energy,23,552352041
+2019-08,Other Health Care,95,878607870
+2019-08,Other Real Estate,91,887809682
+2019-08,Other Technology,345,2374436201
+2019-08,Other Travel,1,128444569
+2019-08,Pharmaceuticals,22,380579453
+2019-08,REITS and Finance,10,189135492
+2019-08,Residential,82,287843048
+2019-08,Restaurants,24,70673755
+2019-08,Retailing,29,75631426
+2019-08,Telecommunications,5,41739152
+2019-08,Tourism and Travel Services,2,957423
+2019-09,Agriculture,22,150856040
+2019-09,Airlines and Airports,2,7850000
+2019-09,Biotechnology,58,337703142
+2019-09,Business Services,21,22655350
+2019-09,Coal Mining,1,1500000
+2019-09,Commercial,144,445333497
+2019-09,Commercial Banking,4,82442000
+2019-09,Computers,7,18680810
+2019-09,Construction,3,785000
+2019-09,Electric Utilities,1,0
+2019-09,Energy Conservation,3,8000000
+2019-09,Hospitals and Physicians,10,570722500
+2019-09,Insurance,13,486193582
+2019-09,Investing,42,137598567
+2019-09,Lodging and Conventions,5,3750500
+2019-09,Manufacturing,29,93456919
+2019-09,Oil and Gas,24,259969391
+2019-09,Other,291,6932308780
+2019-09,Other Banking and Financial Services,19,1090060601
+2019-09,Other Energy,19,14474302
+2019-09,Other Health Care,93,733307379
+2019-09,Other Real Estate,105,776919650
+2019-09,Other Technology,308,2333129555
+2019-09,Other Travel,2,2360000
+2019-09,Pharmaceuticals,17,73325887
+2019-09,REITS and Finance,26,140209470
+2019-09,Residential,82,702186300
+2019-09,Restaurants,17,20795055
+2019-09,Retailing,29,218344600
+2019-09,Telecommunications,6,59453212
+2019-10,Agriculture,17,58130268
+2019-10,Airlines and Airports,1,0
+2019-10,Biotechnology,79,750265232
+2019-10,Business Services,13,195014976
+2019-10,Commercial,196,1520313369
+2019-10,Commercial Banking,10,127395650
+2019-10,Computers,7,72543488
+2019-10,Construction,6,48984142
+2019-10,Environmental Services,1,3000000
+2019-10,Hospitals and Physicians,3,360000
+2019-10,Insurance,17,58354280
+2019-10,Investing,49,152624703
+2019-10,Investment Banking,1,0
+2019-10,Lodging and Conventions,2,1500000
+2019-10,Manufacturing,29,135543619
+2019-10,Oil and Gas,29,84766884
+2019-10,Other,341,2457167482
+2019-10,Other Banking and Financial Services,29,334475432
+2019-10,Other Energy,16,41222346
+2019-10,Other Health Care,92,846078057
+2019-10,Other Real Estate,101,1662943850
+2019-10,Other Technology,320,3405782667
+2019-10,Other Travel,1,10838470
+2019-10,Pharmaceuticals,28,216494759
+2019-10,REITS and Finance,28,39938630
+2019-10,Residential,99,395380046
+2019-10,Restaurants,22,27407673
+2019-10,Retailing,27,45736430
+2019-10,Telecommunications,8,95676592
+2019-10,Tourism and Travel Services,3,35000
+2019-11,Agriculture,16,89172887
+2019-11,Biotechnology,65,551216434
+2019-11,Business Services,12,92611668
+2019-11,Commercial,128,320037317
+2019-11,Commercial Banking,13,193255551
+2019-11,Computers,6,5568000
+2019-11,Construction,6,20585349
+2019-11,Energy Conservation,1,1999998
+2019-11,Environmental Services,3,686965
+2019-11,Health Insurance,1,250000
+2019-11,Hospitals and Physicians,6,1739928
+2019-11,Insurance,9,102580736
+2019-11,Investing,37,181564366
+2019-11,Investment Banking,5,1259990
+2019-11,Lodging and Conventions,2,3387500
+2019-11,Manufacturing,31,61571265
+2019-11,Oil and Gas,24,1645061044
+2019-11,Other,315,2868594665
+2019-11,Other Banking and Financial Services,25,77691394
+2019-11,Other Energy,10,17085997
+2019-11,Other Health Care,101,643220561
+2019-11,Other Real Estate,114,578808803
+2019-11,Other Technology,304,2611085656
+2019-11,Other Travel,1,1000000
+2019-11,Pharmaceuticals,21,290189810
+2019-11,REITS and Finance,35,521355375
+2019-11,Residential,86,746212191
+2019-11,Restaurants,16,9746280
+2019-11,Retailing,20,39792550
+2019-11,Telecommunications,3,42868624
+2019-11,Tourism and Travel Services,1,0
+2019-12,Agriculture,14,145971050
+2019-12,Airlines and Airports,1,2591000
+2019-12,Biotechnology,58,673607453
+2019-12,Business Services,18,51907392
+2019-12,Commercial,145,570168164
+2019-12,Commercial Banking,12,185326116
+2019-12,Computers,8,25459887
+2019-12,Construction,5,25584415
+2019-12,Energy Conservation,1,500000
+2019-12,Environmental Services,1,17174530
+2019-12,Health Insurance,1,423799970
+2019-12,Hospitals and Physicians,2,0
+2019-12,Insurance,9,2108028619
+2019-12,Investing,40,250791919
+2019-12,Lodging and Conventions,3,8422750
+2019-12,Manufacturing,30,81511329
+2019-12,Oil and Gas,18,676119495
+2019-12,Other,325,1550855963
+2019-12,Other Banking and Financial Services,25,130321486
+2019-12,Other Energy,20,143539943
+2019-12,Other Health Care,87,521934736
+2019-12,Other Real Estate,123,1341189414
+2019-12,Other Technology,298,2556633857
+2019-12,Pharmaceuticals,14,256612167
+2019-12,REITS and Finance,78,40236200
+2019-12,Residential,83,204132828
+2019-12,Restaurants,20,68572521
+2019-12,Retailing,37,271985233
+2019-12,Telecommunications,2,185959273
+2019-12,Tourism and Travel Services,3,2300715
+2020-01,Agriculture,12,45948093
+2020-01,Airlines and Airports,1,87731000
+2020-01,Biotechnology,62,612865055
+2020-01,Business Services,18,158656489
+2020-01,Commercial,199,1075632699
+2020-01,Commercial Banking,6,109390335
+2020-01,Computers,14,20888129
+2020-01,Construction,7,47456574
+2020-01,Electric Utilities,1,100000
+2020-01,Energy Conservation,2,845000
+2020-01,Environmental Services,1,1935661
+2020-01,Hospitals and Physicians,4,46409995
+2020-01,Insurance,19,73694082
+2020-01,Investing,45,292778631
+2020-01,Investment Banking,2,3950000
+2020-01,Lodging and Conventions,4,7915818
+2020-01,Manufacturing,33,82360859
+2020-01,Oil and Gas,26,138603080
+2020-01,Other,362,2956396572
+2020-01,Other Banking and Financial Services,31,2304323097
+2020-01,Other Energy,18,775109648
+2020-01,Other Health Care,81,644074224
+2020-01,Other Real Estate,140,742421125
+2020-01,Other Technology,288,1467601832
+2020-01,Other Travel,3,22770300
+2020-01,Pharmaceuticals,29,298384926
+2020-01,REITS and Finance,300,132932592
+2020-01,Residential,90,424855732
+2020-01,Restaurants,12,14070507
+2020-01,Retailing,30,140882772
+2020-01,Telecommunications,3,5308288
+2020-02,Agriculture,11,59725960
+2020-02,Biotechnology,44,737499760
+2020-02,Business Services,13,20404540
+2020-02,Commercial,137,521667072
+2020-02,Commercial Banking,5,20510010
+2020-02,Computers,11,252937446
+2020-02,Construction,4,38497080
+2020-02,Energy Conservation,2,900
+2020-02,Environmental Services,7,8885799
+2020-02,Health Insurance,1,21074889
+2020-02,Hospitals and Physicians,2,14478616
+2020-02,Insurance,10,123024861
+2020-02,Investing,37,281155617
+2020-02,Investment Banking,3,874995
+2020-02,Manufacturing,30,195766798
+2020-02,Oil and Gas,11,51922536
+2020-02,Other,312,2324710642
+2020-02,Other Banking and Financial Services,12,161558158
+2020-02,Other Energy,11,59705632
+2020-02,Other Health Care,92,618626432
+2020-02,Other Real Estate,103,451534263
+2020-02,Other Technology,279,2218241825
+2020-02,Other Travel,2,20714246
+2020-02,Pharmaceuticals,15,30327173
+2020-02,REITS and Finance,106,463453505
+2020-02,Residential,70,1241400032
+2020-02,Restaurants,11,84861447
+2020-02,Retailing,20,83121818
+2020-02,Telecommunications,5,29731403
+2020-03,Agriculture,13,33246129
+2020-03,Airlines and Airports,1,230000
+2020-03,Biotechnology,58,547501527
+2020-03,Business Services,15,108440824
+2020-03,Commercial,146,765260917
+2020-03,Commercial Banking,12,139892666
+2020-03,Computers,10,16806239
+2020-03,Construction,4,11100118
+2020-03,Energy Conservation,1,290000
+2020-03,Health Insurance,1,10000
+2020-03,Hospitals and Physicians,4,84358204
+2020-03,Insurance,11,942070189
+2020-03,Investing,47,324945049
+2020-03,Investment Banking,1,0
+2020-03,Manufacturing,23,682616703
+2020-03,Oil and Gas,13,4878750
+2020-03,Other,324,2510936226
+2020-03,Other Banking and Financial Services,23,481114704
+2020-03,Other Energy,20,47358606
+2020-03,Other Health Care,77,474873536
+2020-03,Other Real Estate,79,1012570066
+2020-03,Other Technology,310,1809946654
+2020-03,Other Travel,1,2527200
+2020-03,Pharmaceuticals,23,724562838
+2020-03,REITS and Finance,46,425987814
+2020-03,Residential,74,408320168
+2020-03,Restaurants,12,10869923
+2020-03,Retailing,25,11805420
+2020-03,Telecommunications,6,22281318
+2020-03,Tourism and Travel Services,3,144330
+2020-04,Agriculture,14,30748728
+2020-04,Airlines and Airports,1,4000000
+2020-04,Biotechnology,58,839738732
+2020-04,Business Services,16,137672692
+2020-04,Commercial,67,352750518
+2020-04,Commercial Banking,6,60045560
+2020-04,Computers,5,10090989
+2020-04,Construction,1,3893391
+2020-04,Electric Utilities,1,250000
+2020-04,Energy Conservation,1,6686556
+2020-04,Health Insurance,2,30001205
+2020-04,Hospitals and Physicians,9,5529265
+2020-04,Insurance,10,57331535
+2020-04,Investing,35,63471830
+2020-04,Lodging and Conventions,2,1350000
+2020-04,Manufacturing,26,188417060
+2020-04,Oil and Gas,10,15434000
+2020-04,Other,265,2306963232
+2020-04,Other Banking and Financial Services,30,179832122
+2020-04,Other Energy,12,20980782
+2020-04,Other Health Care,82,963814799
+2020-04,Other Real Estate,53,279236841
+2020-04,Other Technology,303,2536578742
+2020-04,Pharmaceuticals,21,98434691
+2020-04,REITS and Finance,9,36768675
+2020-04,Residential,65,557919517
+2020-04,Restaurants,13,42010487
+2020-04,Retailing,11,9471760
+2020-04,Telecommunications,7,19532502
+2020-04,Tourism and Travel Services,2,2623638
+2020-05,Agriculture,20,130922511
+2020-05,Airlines and Airports,1,525000
+2020-05,Biotechnology,74,1179045084
+2020-05,Business Services,9,3148300
+2020-05,Coal Mining,1,20000
+2020-05,Commercial,66,122428929
+2020-05,Commercial Banking,8,94092580
+2020-05,Computers,10,344039486
+2020-05,Construction,2,0
+2020-05,Health Insurance,1,110000000
+2020-05,Hospitals and Physicians,4,16225830
+2020-05,Insurance,15,115048404
+2020-05,Investing,37,169032343
+2020-05,Manufacturing,24,11137679
+2020-05,Oil and Gas,20,64691177
+2020-05,Other,275,3104757490
+2020-05,Other Banking and Financial Services,24,1210978391
+2020-05,Other Energy,9,299266193
+2020-05,Other Health Care,99,585416672
+2020-05,Other Real Estate,44,213792382
+2020-05,Other Technology,282,1977740243
+2020-05,Other Travel,3,14269831
+2020-05,Pharmaceuticals,26,153157496
+2020-05,REITS and Finance,8,14895000
+2020-05,Residential,34,352000967
+2020-05,Restaurants,4,2525000
+2020-05,Retailing,21,25628436
+2020-05,Telecommunications,9,46371342
+2020-05,Tourism and Travel Services,4,4841576
+2020-06,Agriculture,15,54010158
+2020-06,Airlines and Airports,1,3724333
+2020-06,Biotechnology,70,1827162040
+2020-06,Business Services,13,592755647
+2020-06,Commercial,85,268744073
+2020-06,Commercial Banking,13,375443258
+2020-06,Computers,8,4519388
+2020-06,Construction,6,10166000
+2020-06,Electric Utilities,1,0
+2020-06,Energy Conservation,1,0
+2020-06,Hospitals and Physicians,5,75000
+2020-06,Insurance,14,85862862
+2020-06,Investing,41,112661019
+2020-06,Investment Banking,5,1350000
+2020-06,Lodging and Conventions,1,20000000
+2020-06,Manufacturing,27,233857747
+2020-06,Oil and Gas,11,228713246
+2020-06,Other,297,1070760680
+2020-06,Other Banking and Financial Services,31,107592843
+2020-06,Other Energy,18,36358696
+2020-06,Other Health Care,63,650696125
+2020-06,Other Real Estate,69,567794587
+2020-06,Other Technology,284,2103642451
+2020-06,Other Travel,1,150000
+2020-06,Pharmaceuticals,22,167070428
+2020-06,REITS and Finance,7,134713155
+2020-06,Residential,51,127627178
+2020-06,Restaurants,9,28414904
+2020-06,Retailing,20,436461844
+2020-06,Telecommunications,7,83107588
+2020-06,Tourism and Travel Services,1,24006
+2020-07,Agriculture,14,16434765
+2020-07,Biotechnology,65,1019002002
+2020-07,Business Services,9,8554000
+2020-07,Coal Mining,1,133225
+2020-07,Commercial,106,336774247
+2020-07,Commercial Banking,23,378538008
+2020-07,Computers,8,70565278
+2020-07,Construction,11,21284500
+2020-07,Energy Conservation,2,8074725
+2020-07,Environmental Services,1,500000
+2020-07,Health Insurance,1,250000
+2020-07,Hospitals and Physicians,5,225155637
+2020-07,Insurance,7,119965277
+2020-07,Investing,49,220984188
+2020-07,Lodging and Conventions,2,2600000
+2020-07,Manufacturing,31,116347026
+2020-07,Oil and Gas,32,21018296
+2020-07,Other,291,1681910149
+2020-07,Other Banking and Financial Services,29,353004440
+2020-07,Other Energy,20,128679694
+2020-07,Other Health Care,87,2551982220
+2020-07,Other Real Estate,69,256555577
+2020-07,Other Technology,288,3765461042
+2020-07,Pharmaceuticals,30,473252468
+2020-07,REITS and Finance,15,112225672
+2020-07,Residential,68,191427204
+2020-07,Restaurants,5,5255500
+2020-07,Retailing,15,71946433
+2020-07,Telecommunications,4,16562449
+2020-08,Agriculture,9,17524265
+2020-08,Biotechnology,77,1190720693
+2020-08,Business Services,19,158000732
+2020-08,Commercial,104,254101281
+2020-08,Commercial Banking,16,215615000
+2020-08,Computers,12,37968599
+2020-08,Construction,5,4933400
+2020-08,Energy Conservation,1,570000
+2020-08,Environmental Services,2,3859993
+2020-08,Hospitals and Physicians,3,117145938
+2020-08,Insurance,5,57809818
+2020-08,Investing,48,453490030
+2020-08,Investment Banking,3,408500
+2020-08,Lodging and Conventions,6,20457441
+2020-08,Manufacturing,30,49373163
+2020-08,Oil and Gas,22,592504983
+2020-08,Other,321,2522294276
+2020-08,Other Banking and Financial Services,28,874372308
+2020-08,Other Energy,14,67717630
+2020-08,Other Health Care,86,719425583
+2020-08,Other Real Estate,87,920616460
+2020-08,Other Technology,312,4621336667
+2020-08,Pharmaceuticals,27,293367329
+2020-08,REITS and Finance,23,542527261
+2020-08,Residential,57,141268512
+2020-08,Restaurants,7,6030998
+2020-08,Retailing,17,66313825
+2020-08,Telecommunications,7,5086036
+2020-08,Tourism and Travel Services,2,7500000
+2020-09,Agriculture,14,19679597
+2020-09,Airlines and Airports,1,83291759
+2020-09,Biotechnology,67,1302757868
+2020-09,Business Services,6,71029952
+2020-09,Coal Mining,3,185645000
+2020-09,Commercial,127,548890307
+2020-09,Commercial Banking,15,254901619
+2020-09,Computers,8,30368238
+2020-09,Construction,1,0
+2020-09,Energy Conservation,2,75130
+2020-09,Environmental Services,2,85000
+2020-09,Health Insurance,2,513824903
+2020-09,Hospitals and Physicians,1,30435519
+2020-09,Insurance,7,330226875
+2020-09,Investing,42,132209293
+2020-09,Investment Banking,1,400000
+2020-09,Lodging and Conventions,3,6130508
+2020-09,Manufacturing,22,63271908
+2020-09,Oil and Gas,26,32207368
+2020-09,Other,284,1623856321
+2020-09,Other Banking and Financial Services,26,230493215
+2020-09,Other Energy,11,16561787
+2020-09,Other Health Care,70,519151455
+2020-09,Other Real Estate,86,392577893
+2020-09,Other Technology,301,2944043673
+2020-09,Other Travel,1,142000
+2020-09,Pharmaceuticals,16,253433407
+2020-09,REITS and Finance,21,111978353
+2020-09,Residential,83,269321046
+2020-09,Restaurants,4,3220156
+2020-09,Retailing,26,51508488
+2020-09,Telecommunications,5,7493000
+2020-09,Tourism and Travel Services,1,1308316
+2020-10,Agriculture,14,108652761
+2020-10,Biotechnology,63,879567208
+2020-10,Business Services,29,24479920
+2020-10,Coal Mining,1,0
+2020-10,Commercial,148,595078235
+2020-10,Commercial Banking,37,743453279
+2020-10,Computers,5,172229652
+2020-10,Construction,8,4243000
+2020-10,Energy Conservation,2,5209989
+2020-10,Environmental Services,1,200000
+2020-10,Hospitals and Physicians,6,4141966
+2020-10,Insurance,18,295542478
+2020-10,Investing,56,131446962
+2020-10,Lodging and Conventions,4,1900000
+2020-10,Manufacturing,29,424704471
+2020-10,Oil and Gas,21,15698057871
+2020-10,Other,281,1997475264
+2020-10,Other Banking and Financial Services,34,464514710
+2020-10,Other Energy,22,361489255
+2020-10,Other Health Care,87,479292245
+2020-10,Other Real Estate,105,1708382074
+2020-10,Other Technology,344,8553765241
+2020-10,Pharmaceuticals,16,462157499
+2020-10,REITS and Finance,23,67340500
+2020-10,Residential,91,329249966
+2020-10,Restaurants,11,38627884
+2020-10,Retailing,19,134613626
+2020-10,Telecommunications,7,123481119
+2020-10,Tourism and Travel Services,3,8080000
+2020-11,Agriculture,10,18156301
+2020-11,Biotechnology,63,989429414
+2020-11,Business Services,16,56547686
+2020-11,Commercial,131,391068205
+2020-11,Commercial Banking,19,432813210
+2020-11,Computers,5,9550003
+2020-11,Construction,6,29453475
+2020-11,Environmental Services,5,1699600
+2020-11,Hospitals and Physicians,1,0
+2020-11,Insurance,12,137627038
+2020-11,Investing,60,457698713
+2020-11,Lodging and Conventions,4,7868000
+2020-11,Manufacturing,31,182867310
+2020-11,Oil and Gas,15,6856134605
+2020-11,Other,312,1397759537
+2020-11,Other Banking and Financial Services,45,485524456
+2020-11,Other Energy,18,63080385
+2020-11,Other Health Care,106,863741891
+2020-11,Other Real Estate,94,608870570
+2020-11,Other Technology,280,5779969233
+2020-11,Other Travel,1,5249997
+2020-11,Pharmaceuticals,28,570863632
+2020-11,REITS and Finance,30,43069000
+2020-11,Residential,77,274734002
+2020-11,Restaurants,12,17814999
+2020-11,Retailing,21,58334796
+2020-11,Telecommunications,7,57921884
+2020-12,Agriculture,18,12759062780
+2020-12,Biotechnology,82,1196825012
+2020-12,Business Services,24,543072068
+2020-12,Coal Mining,2,2500000
+2020-12,Commercial,195,869388122
+2020-12,Commercial Banking,21,398065000
+2020-12,Computers,9,11035858
+2020-12,Construction,5,56492346
+2020-12,Electric Utilities,1,11835000
+2020-12,Energy Conservation,2,78110
+2020-12,Environmental Services,3,405193
+2020-12,Hospitals and Physicians,4,17773939
+2020-12,Insurance,29,3823837823
+2020-12,Investing,74,665029854
+2020-12,Investment Banking,2,67200
+2020-12,Lodging and Conventions,4,45364992
+2020-12,Manufacturing,31,166118787
+2020-12,Oil and Gas,24,9943467581
+2020-12,Other,381,6694696910
+2020-12,Other Banking and Financial Services,35,234653344
+2020-12,Other Energy,26,310888967
+2020-12,Other Health Care,99,915553412
+2020-12,Other Real Estate,166,1224027118
+2020-12,Other Technology,346,5799882789
+2020-12,Other Travel,1,1025000
+2020-12,Pharmaceuticals,19,228748228
+2020-12,REITS and Finance,137,550532592
+2020-12,Residential,108,585957263
+2020-12,Restaurants,15,4502354
+2020-12,Retailing,29,85811207
+2020-12,Telecommunications,13,53571050
+2020-12,Tourism and Travel Services,3,5826652
+2021-01,Agriculture,12,9869139042
+2021-01,Biotechnology,63,2104129364
+2021-01,Business Services,19,83742881
+2021-01,Coal Mining,2,238961
+2021-01,Commercial,167,586969494
+2021-01,Commercial Banking,18,411215854
+2021-01,Computers,15,812391279
+2021-01,Construction,7,129612665
+2021-01,Electric Utilities,1,250000
+2021-01,Energy Conservation,2,3775000
+2021-01,Environmental Services,2,350000
+2021-01,Hospitals and Physicians,3,19280000
+2021-01,Insurance,18,208968330
+2021-01,Investing,64,398397348
+2021-01,Investment Banking,1,7500000
+2021-01,Lodging and Conventions,3,60715934
+2021-01,Manufacturing,23,70526164
+2021-01,Oil and Gas,27,25611299862
+2021-01,Other,362,4200866833
+2021-01,Other Banking and Financial Services,45,883114322
+2021-01,Other Energy,24,31609083
+2021-01,Other Health Care,97,906809681
+2021-01,Other Real Estate,124,557539281
+2021-01,Other Technology,299,2930480485
+2021-01,Other Travel,2,445284998
+2021-01,Pharmaceuticals,31,1037590371
+2021-01,REITS and Finance,191,661666760
+2021-01,Residential,74,340367512
+2021-01,Restaurants,13,25995787
+2021-01,Retailing,21,272208552
+2021-01,Telecommunications,5,4439205
+2021-02,Agriculture,15,49870225
+2021-02,Airlines and Airports,1,1231018
+2021-02,Biotechnology,89,1484534813
+2021-02,Business Services,16,912628186
+2021-02,Commercial,125,699947691
+2021-02,Commercial Banking,12,176753736
+2021-02,Computers,11,355513438
+2021-02,Construction,3,33700000
+2021-02,Energy Conservation,8,18019512
+2021-02,Environmental Services,2,27650000
+2021-02,Hospitals and Physicians,7,8801560
+2021-02,Insurance,12,1950810336
+2021-02,Investing,71,425047324
+2021-02,Investment Banking,2,170000
+2021-02,Lodging and Conventions,2,1875375
+2021-02,Manufacturing,25,199980733
+2021-02,Oil and Gas,16,16064828
+2021-02,Other,345,4178414002
+2021-02,Other Banking and Financial Services,34,420843908
+2021-02,Other Energy,21,221155521
+2021-02,Other Health Care,104,504207819
+2021-02,Other Real Estate,107,954081990
+2021-02,Other Technology,323,23688428675
+2021-02,Other Travel,1,0
+2021-02,Pharmaceuticals,31,783523959
+2021-02,REITS and Finance,113,62382000
+2021-02,Residential,66,427403199
+2021-02,Restaurants,11,6591006
+2021-02,Retailing,22,1329792225
+2021-02,Telecommunications,7,34288000
+2021-03,Agriculture,19,14824604847
+2021-03,Airlines and Airports,1,0
+2021-03,Biotechnology,90,3306092544
+2021-03,Business Services,23,243165409
+2021-03,Commercial,165,557462010
+2021-03,Commercial Banking,17,373980795
+2021-03,Computers,12,148969624
+2021-03,Construction,9,41513760
+2021-03,Electric Utilities,2,8976842680
+2021-03,Environmental Services,5,4583000
+2021-03,Health Insurance,1,125000
+2021-03,Hospitals and Physicians,4,882526
+2021-03,Insurance,11,336738312
+2021-03,Investing,70,234536772
+2021-03,Lodging and Conventions,5,8852899
+2021-03,Manufacturing,42,719154704
+2021-03,Oil and Gas,22,10671549447
+2021-03,Other,432,5896009119
+2021-03,Other Banking and Financial Services,33,279296853
+2021-03,Other Energy,14,34745472
+2021-03,Other Health Care,129,2287856511
+2021-03,Other Real Estate,136,931838535
+2021-03,Other Technology,422,5149155912
+2021-03,Other Travel,9,23162500
+2021-03,Pharmaceuticals,21,471484218
+2021-03,REITS and Finance,33,195813998
+2021-03,Residential,86,343242691
+2021-03,Restaurants,24,50394817
+2021-03,Retailing,41,109765281
+2021-03,Telecommunications,5,43574165
+2021-03,Tourism and Travel Services,3,1595320
+2021-04,Agriculture,14,133859094
+2021-04,Biotechnology,68,2319663394
+2021-04,Business Services,22,1094667585
+2021-04,Commercial,154,490513601
+2021-04,Commercial Banking,26,804160338
+2021-04,Computers,17,625214367
+2021-04,Construction,6,16699253
+2021-04,Electric Utilities,2,5833275941
+2021-04,Energy Conservation,3,2319126
+2021-04,Environmental Services,2,30650000
+2021-04,Health Insurance,2,12149992
+2021-04,Hospitals and Physicians,4,2399056
+2021-04,Insurance,21,1217123907
+2021-04,Investing,74,354647814
+2021-04,Investment Banking,1,6350378
+2021-04,Lodging and Conventions,3,79750000
+2021-04,Manufacturing,30,155939772
+2021-04,Oil and Gas,24,183872841
+2021-04,Other,441,5859371549
+2021-04,Other Banking and Financial Services,35,373475793
+2021-04,Other Energy,26,279432956
+2021-04,Other Health Care,96,905249081
+2021-04,Other Real Estate,90,538218626
+2021-04,Other Technology,418,6667937709
+2021-04,Other Travel,1,100000
+2021-04,Pharmaceuticals,21,158623829
+2021-04,REITS and Finance,25,46271334
+2021-04,Residential,122,847645719
+2021-04,Restaurants,16,27358774
+2021-04,Retailing,32,121051835
+2021-04,Telecommunications,7,54562909
+2021-05,Agriculture,22,295273530
+2021-05,Airlines and Airports,2,10600000
+2021-05,Biotechnology,54,818113196
+2021-05,Business Services,9,53632902
+2021-05,Commercial,173,844255508
+2021-05,Commercial Banking,19,365830490
+2021-05,Computers,6,16820425
+2021-05,Construction,18,2187715
+2021-05,Energy Conservation,3,34825241
+2021-05,Environmental Services,2,5865000
+2021-05,Health Insurance,1,10445000
+2021-05,Hospitals and Physicians,2,890267206
+2021-05,Insurance,7,306103764
+2021-05,Investing,68,285326066
+2021-05,Lodging and Conventions,7,14785000
+2021-05,Manufacturing,30,312280232
+2021-05,Oil and Gas,25,27949331
+2021-05,Other,401,5637612068
+2021-05,Other Banking and Financial Services,35,174596456
+2021-05,Other Energy,27,1121992819
+2021-05,Other Health Care,89,1191921822
+2021-05,Other Real Estate,93,678938722
+2021-05,Other Technology,391,6248876451
+2021-05,Pharmaceuticals,17,240581614
+2021-05,REITS and Finance,43,159874183
+2021-05,Residential,115,501079583
+2021-05,Restaurants,12,25807379
+2021-05,Retailing,39,116093210
+2021-05,Telecommunications,8,18741974
+2021-06,Agriculture,17,148601949
+2021-06,Biotechnology,65,1239741494
+2021-06,Business Services,18,858453862
+2021-06,Commercial,184,545774942
+2021-06,Commercial Banking,23,404257335
+2021-06,Computers,5,32565389
+2021-06,Construction,8,56653642
+2021-06,Electric Utilities,2,12703444429
+2021-06,Energy Conservation,3,7580000
+2021-06,Environmental Services,1,949211
+2021-06,Health Insurance,1,2130518
+2021-06,Hospitals and Physicians,3,22052002
+2021-06,Insurance,10,105322741
+2021-06,Investing,95,15842216613
+2021-06,Investment Banking,2,8987149
+2021-06,Lodging and Conventions,8,15500000
+2021-06,Manufacturing,26,239705014
+2021-06,Oil and Gas,31,266664650
+2021-06,Other,443,5045473532
+2021-06,Other Banking and Financial Services,40,456358355
+2021-06,Other Energy,15,40051514
+2021-06,Other Health Care,81,2092698262
+2021-06,Other Real Estate,130,884299942
+2021-06,Other Technology,430,8163381890
+2021-06,Other Travel,2,24936371
+2021-06,Pharmaceuticals,20,243128627
+2021-06,REITS and Finance,9,27141358
+2021-06,Residential,113,684249381
+2021-06,Restaurants,10,27245000
+2021-06,Retailing,23,121332105
+2021-06,Telecommunications,8,31222344
+2021-06,Tourism and Travel Services,2,1023000
+2021-07,Agriculture,12,12904785239
+2021-07,Airlines and Airports,1,30500000
+2021-07,Biotechnology,66,1041269993
+2021-07,Business Services,22,307565900
+2021-07,Commercial,170,845938365
+2021-07,Commercial Banking,23,446593469
+2021-07,Computers,13,222044319
+2021-07,Construction,9,32943819
+2021-07,Electric Utilities,1,6853730528
+2021-07,Energy Conservation,1,7514660
+2021-07,Environmental Services,4,214421846
+2021-07,Health Insurance,1,7324495
+2021-07,Hospitals and Physicians,6,141833442
+2021-07,Insurance,7,73426526
+2021-07,Investing,61,307132691
+2021-07,Investment Banking,3,6000000
+2021-07,Lodging and Conventions,3,1275000
+2021-07,Manufacturing,28,87103779
+2021-07,Oil and Gas,30,14870700094
+2021-07,Other,387,4205466438
+2021-07,Other Banking and Financial Services,49,502331879
+2021-07,Other Energy,23,126681260
+2021-07,Other Health Care,98,1196491005
+2021-07,Other Real Estate,117,1094163922
+2021-07,Other Technology,441,6880865201
+2021-07,Pharmaceuticals,16,66827312
+2021-07,REITS and Finance,31,399291000
+2021-07,Residential,136,779964703
+2021-07,Restaurants,9,28624510
+2021-07,Retailing,17,83993973
+2021-07,Telecommunications,7,30566145
+2021-08,Agriculture,16,62683035
+2021-08,Airlines and Airports,2,198630538
+2021-08,Biotechnology,66,1441008357
+2021-08,Business Services,26,50926743
+2021-08,Coal Mining,1,500000
+2021-08,Commercial,187,700934241
+2021-08,Commercial Banking,17,276475211
+2021-08,Computers,13,889198876
+2021-08,Construction,9,15163145
+2021-08,Electric Utilities,1,0
+2021-08,Energy Conservation,1,250000
+2021-08,Environmental Services,2,450000
+2021-08,Hospitals and Physicians,4,4744039
+2021-08,Insurance,18,282280254
+2021-08,Investing,66,295415856
+2021-08,Investment Banking,3,13895200
+2021-08,Lodging and Conventions,2,16185000
+2021-08,Manufacturing,37,516008615
+2021-08,Oil and Gas,26,16223138
+2021-08,Other,404,9595634844
+2021-08,Other Banking and Financial Services,35,505793849
+2021-08,Other Energy,24,516103765
+2021-08,Other Health Care,107,558605541
+2021-08,Other Real Estate,101,1002732127
+2021-08,Other Technology,402,6906529217
+2021-08,Pharmaceuticals,19,342170325
+2021-08,REITS and Finance,17,464866318
+2021-08,Residential,130,716483880
+2021-08,Restaurants,16,126852500
+2021-08,Retailing,17,170623680
+2021-08,Telecommunications,10,98443879
+2021-08,Tourism and Travel Services,2,80000
+2021-09,Agriculture,11,803611184
+2021-09,Airlines and Airports,1,3000000
+2021-09,Biotechnology,52,1558540274
+2021-09,Business Services,23,180671886
+2021-09,Coal Mining,2,3366000
+2021-09,Commercial,159,700066690
+2021-09,Commercial Banking,17,301760524
+2021-09,Computers,14,83420326
+2021-09,Construction,5,12640000
+2021-09,Electric Utilities,1,9000000000
+2021-09,Energy Conservation,2,23300414
+2021-09,Environmental Services,3,6355328
+2021-09,Health Insurance,1,100000000
+2021-09,Hospitals and Physicians,5,1735300
+2021-09,Insurance,15,153176662
+2021-09,Investing,43,162822535
+2021-09,Investment Banking,1,720000
+2021-09,Lodging and Conventions,2,2460000
+2021-09,Manufacturing,26,128047657
+2021-09,Oil and Gas,23,117869680
+2021-09,Other,344,5534040295
+2021-09,Other Banking and Financial Services,52,1313180022
+2021-09,Other Energy,28,209839347
+2021-09,Other Health Care,100,2974904380
+2021-09,Other Real Estate,102,600278731
+2021-09,Other Technology,396,8771998319
+2021-09,Other Travel,1,2650000
+2021-09,Pharmaceuticals,21,155873606
+2021-09,REITS and Finance,10,195798970
+2021-09,Residential,121,586641656
+2021-09,Restaurants,7,18613400
+2021-09,Retailing,35,926193600
+2021-09,Telecommunications,10,44389335
+2021-10,Agriculture,17,33177057
+2021-10,Airlines and Airports,2,26995000
+2021-10,Biotechnology,75,1314520779
+2021-10,Business Services,13,13262021
+2021-10,Commercial,221,1139427809
+2021-10,Commercial Banking,18,330800000
+2021-10,Computers,13,41850011
+2021-10,Construction,6,1827163
+2021-10,Electric Utilities,1,10000
+2021-10,Energy Conservation,4,2516000
+2021-10,Environmental Services,3,177945846
+2021-10,Health Insurance,1,260000
+2021-10,Hospitals and Physicians,3,18371348
+2021-10,Insurance,17,252358520
+2021-10,Investing,53,1893155592
+2021-10,Lodging and Conventions,3,0
+2021-10,Manufacturing,18,49047432
+2021-10,Oil and Gas,24,53475626
+2021-10,Other,418,7118219090
+2021-10,Other Banking and Financial Services,43,615054563
+2021-10,Other Energy,18,62918143
+2021-10,Other Health Care,106,2088545515
+2021-10,Other Real Estate,117,2270139886
+2021-10,Other Technology,378,5502057784
+2021-10,Other Travel,4,67601481
+2021-10,Pharmaceuticals,19,447980683
+2021-10,REITS and Finance,54,113455080
+2021-10,Residential,131,863198933
+2021-10,Restaurants,6,26155000
+2021-10,Retailing,30,67550004
+2021-10,Telecommunications,8,39137419
+2021-10,Tourism and Travel Services,2,5201873
+2021-11,Agriculture,7,43379567
+2021-11,Airlines and Airports,1,4500000
+2021-11,Biotechnology,77,1169651057
+2021-11,Business Services,19,80405996
+2021-11,Coal Mining,1,2600000
+2021-11,Commercial,195,1118031404
+2021-11,Commercial Banking,21,317535284
+2021-11,Computers,12,1236211285
+2021-11,Construction,8,23401812
+2021-11,Electric Utilities,1,1900000
+2021-11,Energy Conservation,2,848000
+2021-11,Hospitals and Physicians,7,4103000
+2021-11,Insurance,7,81082106
+2021-11,Investing,53,1318334514
+2021-11,Investment Banking,2,0
+2021-11,Lodging and Conventions,5,17625000
+2021-11,Manufacturing,33,90028074
+2021-11,Oil and Gas,20,82090862
+2021-11,Other,415,6638249635
+2021-11,Other Banking and Financial Services,25,228097413
+2021-11,Other Energy,17,501362075
+2021-11,Other Health Care,100,2437114921
+2021-11,Other Real Estate,129,967868310
+2021-11,Other Technology,377,8060844029
+2021-11,Other Travel,3,6402445
+2021-11,Pharmaceuticals,20,271204723
+2021-11,REITS and Finance,49,87181392
+2021-11,Residential,131,592821141
+2021-11,Restaurants,13,96575599
+2021-11,Retailing,23,408384774
+2021-11,Telecommunications,4,6880889
+2021-11,Tourism and Travel Services,1,610000
+2021-12,Agriculture,13,62867353
+2021-12,Biotechnology,58,825437634
+2021-12,Business Services,23,70842497
+2021-12,Coal Mining,2,7551000
+2021-12,Commercial,226,1331561803
+2021-12,Commercial Banking,31,1105324630
+2021-12,Computers,8,157244832
+2021-12,Construction,2,17650000
+2021-12,Energy Conservation,3,68437002
+2021-12,Hospitals and Physicians,3,1629740
+2021-12,Insurance,25,2330462756
+2021-12,Investing,77,542098165
+2021-12,Lodging and Conventions,5,10300000
+2021-12,Manufacturing,33,178887677
+2021-12,Oil and Gas,31,130233345
+2021-12,Other,492,6807275070
+2021-12,Other Banking and Financial Services,52,2652101910
+2021-12,Other Energy,27,2953650213
+2021-12,Other Health Care,78,442771466
+2021-12,Other Real Estate,167,2705476150
+2021-12,Other Technology,457,7083446037
+2021-12,Other Travel,1,2000000
+2021-12,Pharmaceuticals,18,318625616
+2021-12,REITS and Finance,143,661391272
+2021-12,Residential,166,1154018488
+2021-12,Restaurants,12,33546190
+2021-12,Retailing,25,106647750
+2021-12,Telecommunications,3,14489698
+2021-12,Tourism and Travel Services,3,72848000
+2022-01,Agriculture,13,140249917
+2022-01,Biotechnology,72,1364162571
+2022-01,Business Services,16,131636471
+2022-01,Coal Mining,5,11175000
+2022-01,Commercial,196,1065355483
+2022-01,Commercial Banking,23,469056985
+2022-01,Computers,13,87057313
+2022-01,Construction,9,124309972
+2022-01,Electric Utilities,2,2003500000
+2022-01,Energy Conservation,2,1740000
+2022-01,Environmental Services,2,8250000
+2022-01,Hospitals and Physicians,5,25437404
+2022-01,Insurance,10,151218740
+2022-01,Investing,68,459540255
+2022-01,Investment Banking,1,100000
+2022-01,Lodging and Conventions,4,52631871
+2022-01,Manufacturing,29,406027970
+2022-01,Oil and Gas,20,44259300
+2022-01,Other,451,6921410582
+2022-01,Other Banking and Financial Services,41,659055943
+2022-01,Other Energy,24,146805996
+2022-01,Other Health Care,87,1247461398
+2022-01,Other Real Estate,183,1630578477
+2022-01,Other Technology,380,5847309797
+2022-01,Other Travel,2,106465
+2022-01,Pharmaceuticals,20,156309495
+2022-01,REITS and Finance,264,592298551
+2022-01,Residential,136,823660136
+2022-01,Restaurants,12,16247716
+2022-01,Retailing,21,103234436
+2022-01,Telecommunications,7,146546297
+2022-01,Tourism and Travel Services,3,1870000
+2022-02,Agriculture,6,192001449
+2022-02,Airlines and Airports,1,848500
+2022-02,Biotechnology,45,724351314
+2022-02,Business Services,12,210969575
+2022-02,Commercial,178,834188174
+2022-02,Commercial Banking,11,196478828
+2022-02,Computers,8,85478968
+2022-02,Construction,4,5490000
+2022-02,Electric Utilities,2,16039972250
+2022-02,Energy Conservation,4,10645384
+2022-02,Environmental Services,2,8326841
+2022-02,Health Insurance,2,10413833
+2022-02,Hospitals and Physicians,2,12381200
+2022-02,Insurance,15,65943200
+2022-02,Investing,73,587217209
+2022-02,Investment Banking,2,12742737
+2022-02,Lodging and Conventions,6,103612165
+2022-02,Manufacturing,25,103013274
+2022-02,Oil and Gas,20,115671460
+2022-02,Other,390,6044663168
+2022-02,Other Banking and Financial Services,57,638803875
+2022-02,Other Energy,19,154147482
+2022-02,Other Health Care,62,474508949
+2022-02,Other Real Estate,107,641640498
+2022-02,Other Technology,307,5609543451
+2022-02,Other Travel,1,0
+2022-02,Pharmaceuticals,15,87984824
+2022-02,REITS and Finance,332,457464748
+2022-02,Residential,123,703397139
+2022-02,Restaurants,11,31887260
+2022-02,Retailing,22,69280496
+2022-02,Telecommunications,6,11220000
+2022-02,Tourism and Travel Services,1,360000
+2022-03,Agriculture,15,14042822956
+2022-03,Airlines and Airports,1,7200000
+2022-03,Biotechnology,66,730402888
+2022-03,Business Services,22,49038561
+2022-03,Coal Mining,1,3000000
+2022-03,Commercial,224,2557893968
+2022-03,Commercial Banking,29,580139360
+2022-03,Computers,10,87570971
+2022-03,Construction,7,63740043
+2022-03,Energy Conservation,3,3780000
+2022-03,Hospitals and Physicians,3,1059434
+2022-03,Insurance,11,1664582462
+2022-03,Investing,67,499210679
+2022-03,Investment Banking,4,130000
+2022-03,Lodging and Conventions,1,1000000
+2022-03,Manufacturing,36,75637679
+2022-03,Oil and Gas,36,21060050018
+2022-03,Other,506,6483159584
+2022-03,Other Banking and Financial Services,126,1559748107
+2022-03,Other Energy,22,127407494
+2022-03,Other Health Care,104,1245240554
+2022-03,Other Real Estate,136,722982532
+2022-03,Other Technology,495,6324014022
+2022-03,Pharmaceuticals,12,56246515
+2022-03,REITS and Finance,54,480191936
+2022-03,Residential,138,762028001
+2022-03,Restaurants,21,295510527
+2022-03,Retailing,38,153592585
+2022-03,Telecommunications,11,365471981
+2022-03,Tourism and Travel Services,1,3000000
+2022-04,Agriculture,17,223596220
+2022-04,Airlines and Airports,1,5755000
+2022-04,Biotechnology,58,947243175
+2022-04,Business Services,28,112049374
+2022-04,Commercial,225,899679372
+2022-04,Commercial Banking,16,434010780
+2022-04,Computers,9,37777395
+2022-04,Construction,6,20190001
+2022-04,Electric Utilities,4,13200311
+2022-04,Energy Conservation,2,2530000
+2022-04,Environmental Services,1,4700000
+2022-04,Hospitals and Physicians,3,1050000
+2022-04,Insurance,11,42656500
+2022-04,Investing,45,311430352
+2022-04,Investment Banking,2,249988
+2022-04,Lodging and Conventions,7,20224495
+2022-04,Manufacturing,29,44739707
+2022-04,Oil and Gas,22,23999297
+2022-04,Other,411,5264340599
+2022-04,Other Banking and Financial Services,99,1109563282
+2022-04,Other Energy,16,99345871
+2022-04,Other Health Care,82,3064017182
+2022-04,Other Real Estate,110,764249930
+2022-04,Other Technology,388,5548343956
+2022-04,Other Travel,4,10795500
+2022-04,Pharmaceuticals,17,121810046
+2022-04,REITS and Finance,18,155218772
+2022-04,Residential,131,659200459
+2022-04,Restaurants,14,50772224
+2022-04,Retailing,21,104356478
+2022-04,Telecommunications,4,43436426
+2022-04,Tourism and Travel Services,1,1500000
+2022-05,Agriculture,10,41937513
+2022-05,Biotechnology,57,957121424
+2022-05,Business Services,25,75269071
+2022-05,Coal Mining,1,250000
+2022-05,Commercial,224,758447297
+2022-05,Commercial Banking,12,218860180
+2022-05,Computers,7,29721149
+2022-05,Construction,8,258948969
+2022-05,Electric Utilities,2,10000000000
+2022-05,Energy Conservation,5,83352525
+2022-05,Health Insurance,2,70950000
+2022-05,Hospitals and Physicians,5,605150968
+2022-05,Insurance,15,48979608
+2022-05,Investing,47,408556892
+2022-05,Investment Banking,1,50000000
+2022-05,Lodging and Conventions,3,4750000
+2022-05,Manufacturing,28,134295471
+2022-05,Oil and Gas,28,15038233998
+2022-05,Other,409,4929291279
+2022-05,Other Banking and Financial Services,43,556311828
+2022-05,Other Energy,21,119663538
+2022-05,Other Health Care,74,462065624
+2022-05,Other Real Estate,120,1231348503
+2022-05,Other Technology,369,4602249235
+2022-05,Other Travel,2,13319230
+2022-05,Pharmaceuticals,15,152287281
+2022-05,REITS and Finance,14,135231740
+2022-05,Residential,152,867474722
+2022-05,Restaurants,15,12104781
+2022-05,Retailing,29,105646161
+2022-05,Telecommunications,3,14999992
+2022-05,Tourism and Travel Services,3,500000
+2022-06,Agriculture,17,127051700
+2022-06,Airlines and Airports,1,3212000
+2022-06,Biotechnology,53,711956433
+2022-06,Business Services,15,21850445
+2022-06,Commercial,188,1211617944
+2022-06,Commercial Banking,18,997354702
+2022-06,Computers,10,25919394
+2022-06,Construction,12,27404325
+2022-06,Energy Conservation,3,4855952
+2022-06,Environmental Services,3,1214070
+2022-06,Hospitals and Physicians,4,360000
+2022-06,Insurance,11,85392535
+2022-06,Investing,58,276484640
+2022-06,Lodging and Conventions,2,5560000
+2022-06,Manufacturing,26,34808346
+2022-06,Oil and Gas,34,148631681
+2022-06,Other,387,3850678523
+2022-06,Other Banking and Financial Services,56,1251318550
+2022-06,Other Energy,18,549989054
+2022-06,Other Health Care,69,281629632
+2022-06,Other Real Estate,134,986011973
+2022-06,Other Technology,329,5241234101
+2022-06,Pharmaceuticals,12,163981678
+2022-06,REITS and Finance,15,140885687
+2022-06,Residential,121,755852351
+2022-06,Restaurants,8,6645000
+2022-06,Retailing,17,51460739
+2022-06,Telecommunications,10,40105560
+2022-07,Agriculture,15,63452934
+2022-07,Airlines and Airports,1,3633375
+2022-07,Biotechnology,62,1313871405
+2022-07,Business Services,14,20521732
+2022-07,Commercial,193,1267655938
+2022-07,Commercial Banking,13,205725852
+2022-07,Computers,10,58139073
+2022-07,Construction,6,48937978
+2022-07,Electric Utilities,1,24984594
+2022-07,Energy Conservation,2,1582500
+2022-07,Environmental Services,2,2455000
+2022-07,Health Insurance,1,8100000
+2022-07,Hospitals and Physicians,2,246000
+2022-07,Insurance,12,281375174
+2022-07,Investing,53,233555830
+2022-07,Investment Banking,2,30547440
+2022-07,Lodging and Conventions,1,520000
+2022-07,Manufacturing,22,152314298
+2022-07,Oil and Gas,41,41196671
+2022-07,Other,395,3021326203
+2022-07,Other Banking and Financial Services,43,877275846
+2022-07,Other Energy,27,83714356
+2022-07,Other Health Care,65,282950074
+2022-07,Other Real Estate,123,1259858125
+2022-07,Other Technology,325,7465133100
+2022-07,Other Travel,1,0
+2022-07,Pharmaceuticals,11,56878036
+2022-07,REITS and Finance,21,252052697
+2022-07,Residential,126,931147516
+2022-07,Restaurants,13,36088839
+2022-07,Retailing,20,573584294
+2022-07,Telecommunications,2,32860834
+2022-07,Tourism and Travel Services,3,4790208
+2022-08,Agriculture,8,45267183
+2022-08,Biotechnology,68,689281760
+2022-08,Business Services,18,42665366
+2022-08,Commercial,244,1105851375
+2022-08,Commercial Banking,14,460142563
+2022-08,Computers,10,48692144
+2022-08,Construction,7,3255000
+2022-08,Electric Utilities,1,0
+2022-08,Energy Conservation,1,700000
+2022-08,Environmental Services,1,4000000
+2022-08,Health Insurance,1,100000
+2022-08,Hospitals and Physicians,4,123813200
+2022-08,Insurance,24,213782648
+2022-08,Investing,44,424679203
+2022-08,Investment Banking,4,2353420
+2022-08,Lodging and Conventions,3,14161000
+2022-08,Manufacturing,41,236352902
+2022-08,Oil and Gas,29,93986532
+2022-08,Other,355,4214144810
+2022-08,Other Banking and Financial Services,33,1266882291
+2022-08,Other Energy,35,708978562
+2022-08,Other Health Care,93,474428154
+2022-08,Other Real Estate,127,1930128397
+2022-08,Other Technology,383,3080802922
+2022-08,Other Travel,3,10025800
+2022-08,Pharmaceuticals,18,265923690
+2022-08,REITS and Finance,15,86104831
+2022-08,Residential,120,690932507
+2022-08,Restaurants,7,2182263
+2022-08,Retailing,22,732407367
+2022-08,Telecommunications,14,186947379
+2022-09,Agriculture,9,18972530
+2022-09,Biotechnology,59,950536282
+2022-09,Business Services,18,52251921
+2022-09,Coal Mining,1,5000000
+2022-09,Commercial,178,829207686
+2022-09,Commercial Banking,12,270331339
+2022-09,Computers,10,49611774
+2022-09,Construction,2,500000
+2022-09,Energy Conservation,3,99020225
+2022-09,Environmental Services,3,16107607
+2022-09,Hospitals and Physicians,3,1150000
+2022-09,Insurance,15,63793173
+2022-09,Investing,75,1017299557
+2022-09,Investment Banking,2,9999984
+2022-09,Lodging and Conventions,1,1550000
+2022-09,Manufacturing,23,142236809
+2022-09,Oil and Gas,33,13842875
+2022-09,Other,374,1633462510
+2022-09,Other Banking and Financial Services,22,560863433
+2022-09,Other Energy,20,75612347
+2022-09,Other Health Care,82,635071018
+2022-09,Other Real Estate,102,784751607
+2022-09,Other Technology,326,2451080372
+2022-09,Other Travel,2,51320500
+2022-09,Pharmaceuticals,19,82077449
+2022-09,REITS and Finance,20,67220697
+2022-09,Residential,112,658369290
+2022-09,Restaurants,10,21342731
+2022-09,Retailing,24,22014241
+2022-09,Telecommunications,6,24110229
+2022-10,Agriculture,14,57981977
+2022-10,Biotechnology,66,1276510964
+2022-10,Business Services,15,22471046
+2022-10,Coal Mining,1,0
+2022-10,Commercial,187,1200638753
+2022-10,Commercial Banking,10,156883509
+2022-10,Computers,8,104180894
+2022-10,Construction,4,23344530
+2022-10,Energy Conservation,4,2834000
+2022-10,Environmental Services,4,2000
+2022-10,Hospitals and Physicians,2,4499999
+2022-10,Insurance,16,421204699
+2022-10,Investing,47,144626298
+2022-10,Investment Banking,3,1181500
+2022-10,Lodging and Conventions,3,2461000
+2022-10,Manufacturing,21,340340725
+2022-10,Oil and Gas,24,6097346
+2022-10,Other,327,11766965483
+2022-10,Other Banking and Financial Services,28,224819107
+2022-10,Other Energy,13,74302976
+2022-10,Other Health Care,79,308125717
+2022-10,Other Real Estate,116,1864558147
+2022-10,Other Technology,331,2444120887
+2022-10,Other Travel,2,16000000
+2022-10,Pharmaceuticals,20,169787963
+2022-10,REITS and Finance,47,426662243
+2022-10,Residential,91,746974493
+2022-10,Restaurants,9,4490616
+2022-10,Retailing,7,12064019
+2022-10,Telecommunications,9,19818865
+2022-10,Tourism and Travel Services,2,88000000
+2022-11,Agriculture,4,17621305
+2022-11,Biotechnology,68,898337962
+2022-11,Business Services,16,28451450
+2022-11,Coal Mining,1,7015000
+2022-11,Commercial,202,772785083
+2022-11,Commercial Banking,8,83931982
+2022-11,Computers,6,22188453
+2022-11,Construction,8,25461322
+2022-11,Electric Utilities,2,7002672409
+2022-11,Energy Conservation,2,425000
+2022-11,Environmental Services,3,52485000
+2022-11,Hospitals and Physicians,4,6116227
+2022-11,Insurance,12,265383557
+2022-11,Investing,61,316841037
+2022-11,Investment Banking,3,2430870
+2022-11,Lodging and Conventions,5,18419997
+2022-11,Manufacturing,20,1883444894
+2022-11,Oil and Gas,28,49517017
+2022-11,Other,351,7966263822
+2022-11,Other Banking and Financial Services,38,2811122916
+2022-11,Other Energy,21,168593739
+2022-11,Other Health Care,74,1168251404
+2022-11,Other Real Estate,132,1376146997
+2022-11,Other Technology,318,2700264911
+2022-11,Other Travel,1,3481440
+2022-11,Pharmaceuticals,14,355608640
+2022-11,REITS and Finance,40,89032750
+2022-11,Residential,122,847999572
+2022-11,Restaurants,10,5442614
+2022-11,Retailing,23,94135271
+2022-11,Telecommunications,6,46905000
+2022-11,Tourism and Travel Services,1,2485000
+2022-12,Agriculture,9,12091248842
+2022-12,Airlines and Airports,6,14840875
+2022-12,Biotechnology,62,698913622
+2022-12,Business Services,10,7779354
+2022-12,Coal Mining,2,8702000
+2022-12,Commercial,154,465106046
+2022-12,Commercial Banking,15,198642208
+2022-12,Computers,3,15190000
+2022-12,Construction,5,11087166
+2022-12,Electric Utilities,2,3000000000
+2022-12,Energy Conservation,5,208134973
+2022-12,Environmental Services,1,0
+2022-12,Health Insurance,1,4000000
+2022-12,Hospitals and Physicians,3,1594025
+2022-12,Insurance,18,3380376868
+2022-12,Investing,39,144205448
+2022-12,Investment Banking,1,0
+2022-12,Lodging and Conventions,2,4646700
+2022-12,Manufacturing,29,75518748
+2022-12,Oil and Gas,23,15063838149
+2022-12,Other,349,2991709560
+2022-12,Other Banking and Financial Services,28,327395327
+2022-12,Other Energy,17,91631360
+2022-12,Other Health Care,88,386969995
+2022-12,Other Real Estate,139,1510927747
+2022-12,Other Technology,333,2646882570
+2022-12,Pharmaceuticals,18,586376147
+2022-12,REITS and Finance,148,22832000
+2022-12,Residential,102,768842351
+2022-12,Restaurants,20,14907500
+2022-12,Retailing,25,2439533221
+2022-12,Telecommunications,7,2970676
+2022-12,Tourism and Travel Services,2,4758254
+2023-01,Agriculture,12,24420259
+2023-01,Airlines and Airports,2,4700000
+2023-01,Biotechnology,56,959462060
+2023-01,Business Services,18,715195062
+2023-01,Coal Mining,3,19934714
+2023-01,Commercial,134,661171626
+2023-01,Commercial Banking,10,91251634
+2023-01,Computers,3,14799998
+2023-01,Construction,4,6636410
+2023-01,Energy Conservation,5,18401981
+2023-01,Environmental Services,4,26735787
+2023-01,Hospitals and Physicians,5,6575794495
+2023-01,Insurance,19,1190386601
+2023-01,Investing,36,75848709
+2023-01,Lodging and Conventions,3,425000
+2023-01,Manufacturing,30,91539316
+2023-01,Oil and Gas,34,77309903
+2023-01,Other,355,1809414485
+2023-01,Other Banking and Financial Services,32,188328799
+2023-01,Other Energy,17,2451970965
+2023-01,Other Health Care,88,763204362
+2023-01,Other Real Estate,105,676281385
+2023-01,Other Technology,311,3013099817
+2023-01,Other Travel,2,9015000
+2023-01,Pharmaceuticals,10,84866909
+2023-01,REITS and Finance,365,73450882
+2023-01,Residential,113,828905738
+2023-01,Restaurants,20,48612833
+2023-01,Retailing,24,155713068
+2023-01,Telecommunications,8,6078913
+2023-01,Tourism and Travel Services,2,3925000
+2023-02,Agriculture,7,5652044
+2023-02,Biotechnology,36,471853574
+2023-02,Business Services,13,28129395
+2023-02,Coal Mining,1,299996
+2023-02,Commercial,112,238484475
+2023-02,Commercial Banking,5,17939435
+2023-02,Computers,8,26120506
+2023-02,Construction,7,407347985
+2023-02,Electric Utilities,2,90000
+2023-02,Energy Conservation,3,30014936
+2023-02,Health Insurance,1,0
+2023-02,Hospitals and Physicians,3,90000000
+2023-02,Insurance,16,129289053
+2023-02,Investing,38,232142843
+2023-02,Investment Banking,5,4480775
+2023-02,Lodging and Conventions,8,34606074
+2023-02,Manufacturing,21,37656340
+2023-02,Oil and Gas,20,13930148
+2023-02,Other,292,10797743283
+2023-02,Other Banking and Financial Services,25,640613239
+2023-02,Other Energy,12,31655197
+2023-02,Other Health Care,79,733691073
+2023-02,Other Real Estate,79,1519667934
+2023-02,Other Technology,256,2539810695
+2023-02,Other Travel,1,825000
+2023-02,Pharmaceuticals,16,71410628
+2023-02,REITS and Finance,103,93740783
+2023-02,Residential,79,396700075
+2023-02,Restaurants,11,40058419
+2023-02,Retailing,18,70042991
+2023-02,Telecommunications,10,31111821
+2023-02,Tourism and Travel Services,2,300003
+2023-03,Agriculture,12,11062237219
+2023-03,Airlines and Airports,1,9001407
+2023-03,Biotechnology,59,855862136
+2023-03,Business Services,28,47625104
+2023-03,Commercial,159,748201440
+2023-03,Commercial Banking,7,352409800
+2023-03,Computers,9,66592863
+2023-03,Construction,12,40093136
+2023-03,Electric Utilities,2,9026800000
+2023-03,Energy Conservation,1,510000
+2023-03,Environmental Services,2,600000
+2023-03,Health Insurance,1,2717737
+2023-03,Hospitals and Physicians,4,130898819
+2023-03,Insurance,15,94500867
+2023-03,Investing,60,464375740
+2023-03,Investment Banking,2,0
+2023-03,Lodging and Conventions,3,0
+2023-03,Manufacturing,37,94137269
+2023-03,Oil and Gas,24,4157558940
+2023-03,Other,391,8211374831
+2023-03,Other Banking and Financial Services,36,439864458
+2023-03,Other Energy,17,72318424
+2023-03,Other Health Care,101,519113159
+2023-03,Other Real Estate,115,432786604
+2023-03,Other Technology,341,5043397346
+2023-03,Pharmaceuticals,22,187804702
+2023-03,REITS and Finance,22,341695009
+2023-03,Residential,98,276695626
+2023-03,Restaurants,14,70760197
+2023-03,Retailing,38,420729244
+2023-03,Telecommunications,6,63928613
+2023-04,Agriculture,10,24595847
+2023-04,Biotechnology,83,604141370
+2023-04,Business Services,21,18754471
+2023-04,Commercial,130,721360728
+2023-04,Commercial Banking,7,105348440
+2023-04,Computers,3,10112245
+2023-04,Construction,9,48040001
+2023-04,Energy Conservation,4,151061190
+2023-04,Health Insurance,2,114999990
+2023-04,Hospitals and Physicians,3,2517874
+2023-04,Insurance,2,2265112
+2023-04,Investing,43,358837045
+2023-04,Investment Banking,2,25000
+2023-04,Lodging and Conventions,2,3000000
+2023-04,Manufacturing,20,43340758
+2023-04,Oil and Gas,33,94758909
+2023-04,Other,358,5777550516
+2023-04,Other Banking and Financial Services,28,1050357275
+2023-04,Other Energy,22,156013210
+2023-04,Other Health Care,93,1202765653
+2023-04,Other Real Estate,96,621976821
+2023-04,Other Technology,306,3033206961
+2023-04,Other Travel,4,17500000
+2023-04,Pharmaceuticals,13,94133594
+2023-04,REITS and Finance,35,170057926
+2023-04,Residential,86,477394170
+2023-04,Restaurants,10,17493879
+2023-04,Retailing,20,64902026
+2023-04,Telecommunications,6,33788026
+2023-04,Tourism and Travel Services,1,1321000
+2023-05,Agriculture,6,2633901
+2023-05,Airlines and Airports,3,200000
+2023-05,Biotechnology,59,663017778
+2023-05,Business Services,17,1462577086
+2023-05,Commercial,159,564521304
+2023-05,Commercial Banking,6,34243121
+2023-05,Computers,6,27823380
+2023-05,Construction,8,25575047
+2023-05,Energy Conservation,5,10867452
+2023-05,Environmental Services,3,7479159
+2023-05,Hospitals and Physicians,4,707612196
+2023-05,Insurance,19,495788868
+2023-05,Investing,39,209375304
+2023-05,Investment Banking,2,1635219
+2023-05,Lodging and Conventions,2,3483277
+2023-05,Manufacturing,27,445558374
+2023-05,Oil and Gas,19,25453205
+2023-05,Other,359,1834886637
+2023-05,Other Banking and Financial Services,28,241058619
+2023-05,Other Energy,26,193913115
+2023-05,Other Health Care,95,609764964
+2023-05,Other Real Estate,84,534753163
+2023-05,Other Technology,325,2127452841
+2023-05,Other Travel,2,1775000
+2023-05,Pharmaceuticals,13,167753220
+2023-05,REITS and Finance,11,16971844
+2023-05,Residential,94,551627915
+2023-05,Restaurants,18,79230231
+2023-05,Retailing,17,58644565
+2023-05,Telecommunications,6,54804802
+2023-06,Agriculture,10,22210171
+2023-06,Biotechnology,59,786747012
+2023-06,Business Services,13,131006547
+2023-06,Commercial,164,607345114
+2023-06,Commercial Banking,5,37982801
+2023-06,Computers,10,11958123
+2023-06,Construction,9,24645475
+2023-06,Energy Conservation,2,22174514
+2023-06,Environmental Services,1,2562345
+2023-06,Health Insurance,1,0
+2023-06,Hospitals and Physicians,2,10000000
+2023-06,Insurance,16,90646440
+2023-06,Investing,46,254728111
+2023-06,Investment Banking,1,900000
+2023-06,Lodging and Conventions,4,0
+2023-06,Manufacturing,32,224050927
+2023-06,Oil and Gas,25,44471040
+2023-06,Other,361,1029643153
+2023-06,Other Banking and Financial Services,18,44139439
+2023-06,Other Energy,16,46446357
+2023-06,Other Health Care,95,760946042
+2023-06,Other Real Estate,115,688203605
+2023-06,Other Technology,325,2693109329
+2023-06,Other Travel,2,5837371
+2023-06,Pharmaceuticals,14,169405879
+2023-06,REITS and Finance,18,35797768
+2023-06,Residential,105,470049813
+2023-06,Restaurants,6,64830750
+2023-06,Retailing,16,72926452
+2023-06,Telecommunications,8,59850094
+2023-06,Tourism and Travel Services,2,500000
+2023-07,Agriculture,6,20569866
+2023-07,Biotechnology,53,832745242
+2023-07,Business Services,13,714535716
+2023-07,Commercial,131,384927896
+2023-07,Commercial Banking,8,28241496
+2023-07,Computers,6,7856002
+2023-07,Construction,5,22018102
+2023-07,Electric Utilities,1,622500
+2023-07,Energy Conservation,1,10000000
+2023-07,Environmental Services,2,1519800
+2023-07,Health Insurance,1,500000
+2023-07,Hospitals and Physicians,2,363025
+2023-07,Insurance,7,174128976
+2023-07,Investing,29,104191208
+2023-07,Investment Banking,2,25000000
+2023-07,Lodging and Conventions,3,300000
+2023-07,Manufacturing,19,74712202
+2023-07,Oil and Gas,27,103119465
+2023-07,Other,340,2532173846
+2023-07,Other Banking and Financial Services,27,115166709
+2023-07,Other Energy,11,89198836
+2023-07,Other Health Care,83,426897199
+2023-07,Other Real Estate,87,942057296
+2023-07,Other Technology,308,3056505503
+2023-07,Other Travel,1,2000000
+2023-07,Pharmaceuticals,11,97146503
+2023-07,REITS and Finance,20,447069025
+2023-07,Residential,82,376182343
+2023-07,Restaurants,11,30813700
+2023-07,Retailing,13,69074811
+2023-07,Telecommunications,6,36953885
+2023-07,Tourism and Travel Services,1,0
+2023-08,Agriculture,11,3634178
+2023-08,Airlines and Airports,1,250000
+2023-08,Biotechnology,74,1950300219
+2023-08,Business Services,13,12924153
+2023-08,Commercial,144,422773602
+2023-08,Commercial Banking,7,45859986
+2023-08,Computers,11,197577998
+2023-08,Construction,7,12462078
+2023-08,Energy Conservation,4,16309796
+2023-08,Environmental Services,2,15203950
+2023-08,Hospitals and Physicians,2,579000
+2023-08,Insurance,9,17337240
+2023-08,Investing,43,127979928
+2023-08,Investment Banking,3,2928423
+2023-08,Lodging and Conventions,1,1000000
+2023-08,Manufacturing,32,479656145
+2023-08,Oil and Gas,29,23912853
+2023-08,Other,319,1043812349
+2023-08,Other Banking and Financial Services,42,208615865
+2023-08,Other Energy,17,388697021
+2023-08,Other Health Care,91,586648063
+2023-08,Other Real Estate,125,629820133
+2023-08,Other Technology,306,1679701676
+2023-08,Other Travel,3,80738800
+2023-08,Pharmaceuticals,25,336651315
+2023-08,REITS and Finance,18,343391925
+2023-08,Residential,90,613963071
+2023-08,Restaurants,7,26328517
+2023-08,Retailing,23,69517338
+2023-08,Telecommunications,6,33250341
+2023-08,Tourism and Travel Services,1,0
+2023-09,Agriculture,9,110947550
+2023-09,Airlines and Airports,2,545000
+2023-09,Biotechnology,61,869088376
+2023-09,Business Services,18,852562125
+2023-09,Coal Mining,1,1000000
+2023-09,Commercial,141,601944657
+2023-09,Commercial Banking,7,200836574
+2023-09,Computers,6,2516280
+2023-09,Construction,6,6400000
+2023-09,Energy Conservation,1,12621000
+2023-09,Environmental Services,1,11267374
+2023-09,Health Insurance,1,24999981
+2023-09,Hospitals and Physicians,2,0
+2023-09,Insurance,16,1670889511
+2023-09,Investing,41,158673504
+2023-09,Lodging and Conventions,2,14700000
+2023-09,Manufacturing,18,216105304
+2023-09,Oil and Gas,21,13483608
+2023-09,Other,256,853989604
+2023-09,Other Banking and Financial Services,79,183051612
+2023-09,Other Energy,21,87897754
+2023-09,Other Health Care,65,474190308
+2023-09,Other Real Estate,88,859829118
+2023-09,Other Technology,249,2778704573
+2023-09,Other Travel,2,14188200
+2023-09,Pharmaceuticals,13,443081819
+2023-09,REITS and Finance,17,455419614
+2023-09,Residential,99,401670466
+2023-09,Restaurants,16,14400553
+2023-09,Retailing,15,571734110
+2023-09,Telecommunications,3,3619478
+2023-09,Tourism and Travel Services,6,3221000
+2023-10,Agriculture,8,18201925
+2023-10,Biotechnology,58,986242415
+2023-10,Business Services,16,85838532
+2023-10,Commercial,135,471230733
+2023-10,Commercial Banking,9,30430202
+2023-10,Computers,10,233347781
+2023-10,Construction,15,28252857
+2023-10,Energy Conservation,1,20000
+2023-10,Environmental Services,3,2347044
+2023-10,Health Insurance,1,210000
+2023-10,Hospitals and Physicians,3,3680000
+2023-10,Insurance,12,117662811
+2023-10,Investing,45,211085718
+2023-10,Investment Banking,3,66816413
+2023-10,Lodging and Conventions,2,2877553
+2023-10,Manufacturing,39,890818573
+2023-10,Oil and Gas,34,165185320
+2023-10,Other,340,2255856352
+2023-10,Other Banking and Financial Services,65,252682498
+2023-10,Other Energy,18,108484480
+2023-10,Other Health Care,70,1017587985
+2023-10,Other Real Estate,99,1237593667
+2023-10,Other Technology,274,3238244033
+2023-10,Other Travel,1,5259017
+2023-10,Pharmaceuticals,15,37082088
+2023-10,REITS and Finance,23,68532400
+2023-10,Residential,67,406608966
+2023-10,Restaurants,17,44993006
+2023-10,Retailing,16,29883917
+2023-10,Telecommunications,4,6655000
+2023-10,Tourism and Travel Services,2,350000
+2023-11,Agriculture,7,11184124
+2023-11,Biotechnology,62,1197434527
+2023-11,Business Services,15,40305636
+2023-11,Coal Mining,1,2500000
+2023-11,Commercial,119,396175417
+2023-11,Commercial Banking,2,15000000
+2023-11,Computers,8,2011765
+2023-11,Construction,7,57657608
+2023-11,Electric Utilities,1,100000
+2023-11,Energy Conservation,1,10000
+2023-11,Environmental Services,1,5326463
+2023-11,Hospitals and Physicians,6,18889687
+2023-11,Insurance,13,414940458
+2023-11,Investing,43,81078092
+2023-11,Investment Banking,2,1562193
+2023-11,Manufacturing,22,30265924
+2023-11,Oil and Gas,20,78773024
+2023-11,Other,275,2831483552
+2023-11,Other Banking and Financial Services,34,101317890
+2023-11,Other Energy,10,42580616
+2023-11,Other Health Care,71,573054788
+2023-11,Other Real Estate,101,611197467
+2023-11,Other Technology,289,1550642465
+2023-11,Other Travel,1,500000
+2023-11,Pharmaceuticals,15,19225581
+2023-11,REITS and Finance,56,35305000
+2023-11,Residential,88,309486628
+2023-11,Restaurants,14,20844750
+2023-11,Retailing,15,78346253
+2023-11,Telecommunications,5,33176175
+2023-11,Tourism and Travel Services,1,1000000
+2023-12,Agriculture,14,71226328
+2023-12,Biotechnology,69,923119051
+2023-12,Business Services,16,19951396
+2023-12,Commercial,133,399762268
+2023-12,Commercial Banking,7,32896852
+2023-12,Computers,7,30492233
+2023-12,Construction,5,18843686
+2023-12,Electric Utilities,2,30535000
+2023-12,Energy Conservation,4,3458864
+2023-12,Environmental Services,1,75000
+2023-12,Health Insurance,2,13170782
+2023-12,Hospitals and Physicians,2,8024585
+2023-12,Insurance,22,3194961529
+2023-12,Investing,38,80573248
+2023-12,Lodging and Conventions,1,0
+2023-12,Manufacturing,29,177184587
+2023-12,Oil and Gas,25,22837137
+2023-12,Other,309,4231964001
+2023-12,Other Banking and Financial Services,29,142097967
+2023-12,Other Energy,18,100155908
+2023-12,Other Health Care,82,592614989
+2023-12,Other Real Estate,100,670251953
+2023-12,Other Technology,300,3529949822
+2023-12,Other Travel,5,10494271
+2023-12,Pharmaceuticals,10,75314481
+2023-12,REITS and Finance,86,52440333
+2023-12,Residential,75,390185055
+2023-12,Restaurants,7,4768671
+2023-12,Retailing,21,41683602
+2023-12,Telecommunications,5,40846301
+2023-12,Tourism and Travel Services,1,50000
+2024-01,Agriculture,15,15574365
+2024-01,Airlines and Airports,1,20000000
+2024-01,Biotechnology,63,930401293
+2024-01,Business Services,15,10822341
+2024-01,Coal Mining,3,1320000
+2024-01,Commercial,142,469349451
+2024-01,Commercial Banking,9,388698754
+2024-01,Computers,10,57749040
+2024-01,Construction,8,168759187
+2024-01,Energy Conservation,5,84675048
+2024-01,Environmental Services,3,4852780
+2024-01,Hospitals and Physicians,7,108966081
+2024-01,Insurance,12,1273536401
+2024-01,Investing,55,154145252
+2024-01,Investment Banking,1,25000000
+2024-01,Lodging and Conventions,2,3005000
+2024-01,Manufacturing,20,68621608
+2024-01,Oil and Gas,30,232278689
+2024-01,Other,331,1335888450
+2024-01,Other Banking and Financial Services,42,189682581
+2024-01,Other Energy,20,231968384
+2024-01,Other Health Care,87,613654255
+2024-01,Other Real Estate,117,790974946
+2024-01,Other Technology,275,1538152159
+2024-01,Other Travel,2,2811673779
+2024-01,Pharmaceuticals,15,211668678
+2024-01,REITS and Finance,226,38077486
+2024-01,Residential,82,278907395
+2024-01,Restaurants,6,54595991
+2024-01,Retailing,23,87805070
+2024-01,Telecommunications,1,125000
+2024-01,Tourism and Travel Services,4,1331594
+2024-02,Agriculture,8,27602013
+2024-02,Biotechnology,53,1205111051
+2024-02,Business Services,9,10299136
+2024-02,Commercial,147,547119536
+2024-02,Commercial Banking,9,84009701
+2024-02,Computers,3,5231450
+2024-02,Construction,3,1110000
+2024-02,Energy Conservation,1,26749996
+2024-02,Environmental Services,1,10000
+2024-02,Insurance,8,17374256
+2024-02,Investing,57,179290309
+2024-02,Investment Banking,2,1464885
+2024-02,Lodging and Conventions,2,450000
+2024-02,Manufacturing,28,151817420
+2024-02,Oil and Gas,15,14033840
+2024-02,Other,298,5915369083
+2024-02,Other Banking and Financial Services,33,238122122
+2024-02,Other Energy,12,452760651
+2024-02,Other Health Care,72,707342307
+2024-02,Other Real Estate,114,1339916591
+2024-02,Other Technology,278,1583122475
+2024-02,Pharmaceuticals,11,70206727
+2024-02,REITS and Finance,68,56675692
+2024-02,Residential,51,205252068
+2024-02,Restaurants,13,20211000
+2024-02,Retailing,13,98693280
+2024-02,Telecommunications,2,1005000
+2024-02,Tourism and Travel Services,1,0
+2024-03,Agriculture,7,91832782
+2024-03,Airlines and Airports,1,5000000
+2024-03,Biotechnology,72,2452361914
+2024-03,Business Services,19,118564587
+2024-03,Commercial,139,817278264
+2024-03,Commercial Banking,5,181416558
+2024-03,Computers,7,28446822
+2024-03,Construction,6,16676848
+2024-03,Electric Utilities,1,25395000
+2024-03,Energy Conservation,4,5600666
+2024-03,Hospitals and Physicians,3,7430989
+2024-03,Insurance,11,65677117
+2024-03,Investing,67,167660193
+2024-03,Manufacturing,27,75735968
+2024-03,Oil and Gas,11,372882822
+2024-03,Other,344,2610423745
+2024-03,Other Banking and Financial Services,42,621530201
+2024-03,Other Energy,11,226875167
+2024-03,Other Health Care,65,1099721737
+2024-03,Other Real Estate,133,889551753
+2024-03,Other Technology,293,2582536374
+2024-03,Other Travel,2,13859194
+2024-03,Pharmaceuticals,16,219449770
+2024-03,REITS and Finance,22,75843900
+2024-03,Residential,81,196557222
+2024-03,Restaurants,11,14818249
+2024-03,Retailing,23,238036848
+2024-03,Telecommunications,3,19883977
+2024-03,Tourism and Travel Services,1,672500
+2024-04,Agriculture,16,8598342
+2024-04,Biotechnology,53,700650788
+2024-04,Business Services,21,14472000
+2024-04,Commercial,124,431952056
+2024-04,Commercial Banking,6,207623540
+2024-04,Computers,6,9418404
+2024-04,Construction,10,60000000
+2024-04,Electric Utilities,1,465000
+2024-04,Energy Conservation,3,6570000
+2024-04,Environmental Services,3,96759979
+2024-04,Health Insurance,2,2872725
+2024-04,Hospitals and Physicians,5,5377120
+2024-04,Insurance,17,1408651273
+2024-04,Investing,44,160471587
+2024-04,Investment Banking,2,203125000
+2024-04,Lodging and Conventions,5,49750000
+2024-04,Manufacturing,26,111095754
+2024-04,Oil and Gas,32,73372054
+2024-04,Other,350,2480892367
+2024-04,Other Banking and Financial Services,39,91813465
+2024-04,Other Energy,16,548958312
+2024-04,Other Health Care,84,1187518644
+2024-04,Other Real Estate,120,433339372
+2024-04,Other Technology,279,3588371131
+2024-04,Pharmaceuticals,17,385255348
+2024-04,REITS and Finance,18,14538085
+2024-04,Residential,91,339809091
+2024-04,Restaurants,14,54885907
+2024-04,Retailing,20,114715084
+2024-04,Telecommunications,3,8375476
+2024-04,Tourism and Travel Services,1,500000
+2024-05,Agriculture,13,4936801
+2024-05,Biotechnology,56,1704126697
+2024-05,Business Services,24,1453283395
+2024-05,Commercial,155,465467585
+2024-05,Commercial Banking,9,41667609
+2024-05,Computers,8,152509760
+2024-05,Construction,8,62847500
+2024-05,Energy Conservation,1,10354018
+2024-05,Environmental Services,2,4000000
+2024-05,Hospitals and Physicians,3,3350000
+2024-05,Insurance,13,115373535
+2024-05,Investing,65,254080906
+2024-05,Investment Banking,5,10283881
+2024-05,Lodging and Conventions,2,1300000
+2024-05,Manufacturing,27,372772084
+2024-05,Oil and Gas,27,25222637
+2024-05,Other,385,2125233681
+2024-05,Other Banking and Financial Services,44,255438833
+2024-05,Other Energy,24,182904446
+2024-05,Other Health Care,63,357201892
+2024-05,Other Real Estate,119,416714555
+2024-05,Other Technology,304,9094113624
+2024-05,Other Travel,4,3060000
+2024-05,Pharmaceuticals,15,208813529
+2024-05,REITS and Finance,25,104258194
+2024-05,Residential,79,340124675
+2024-05,Restaurants,16,172272000
+2024-05,Retailing,16,9826596
+2024-05,Telecommunications,7,2556432
+2024-05,Tourism and Travel Services,1,250000
+2024-06,Agriculture,6,7062000
+2024-06,Biotechnology,38,527670239
+2024-06,Business Services,15,8610185
+2024-06,Commercial,152,433461441
+2024-06,Commercial Banking,9,147946344
+2024-06,Computers,7,12862482
+2024-06,Construction,8,58905000
+2024-06,Energy Conservation,2,20428877
+2024-06,Environmental Services,1,100000
+2024-06,Health Insurance,1,600000
+2024-06,Hospitals and Physicians,1,0
+2024-06,Insurance,13,206216959
+2024-06,Investing,35,1116818557
+2024-06,Investment Banking,2,7750118
+2024-06,Lodging and Conventions,3,19680000
+2024-06,Manufacturing,25,89282883
+2024-06,Oil and Gas,29,121403362
+2024-06,Other,301,2617772006
+2024-06,Other Banking and Financial Services,30,96983541
+2024-06,Other Energy,14,361307890
+2024-06,Other Health Care,68,700772594
+2024-06,Other Real Estate,94,548418929
+2024-06,Other Technology,259,3109864201
+2024-06,Pharmaceuticals,16,627954407
+2024-06,REITS and Finance,18,140217500
+2024-06,Residential,81,254938840
+2024-06,Restaurants,16,12098975
+2024-06,Retailing,20,139938032
+2024-06,Telecommunications,4,6666529
+2024-06,Tourism and Travel Services,1,419500
+2024-07,Agriculture,7,19985553
+2024-07,Biotechnology,59,1075479554
+2024-07,Business Services,21,24973222
+2024-07,Commercial,175,949400386
+2024-07,Commercial Banking,11,57160326
+2024-07,Computers,9,301668913
+2024-07,Construction,5,9785000
+2024-07,Electric Utilities,2,0
+2024-07,Energy Conservation,4,7348370
+2024-07,Environmental Services,1,1900000
+2024-07,Hospitals and Physicians,2,3005000
+2024-07,Insurance,26,204366922
+2024-07,Investing,89,242691703
+2024-07,Investment Banking,6,25348095
+2024-07,Lodging and Conventions,2,1600000
+2024-07,Manufacturing,14,48117655
+2024-07,Oil and Gas,24,250223910
+2024-07,Other,333,1869441651
+2024-07,Other Banking and Financial Services,28,281877762
+2024-07,Other Energy,16,270395772
+2024-07,Other Health Care,83,665169499
+2024-07,Other Real Estate,129,2740666327
+2024-07,Other Technology,287,3145460619
+2024-07,Pharmaceuticals,15,433312501
+2024-07,REITS and Finance,24,12522933
+2024-07,Residential,73,787953778
+2024-07,Restaurants,9,45135945
+2024-07,Retailing,18,61448405
+2024-07,Tourism and Travel Services,1,8413606
+2024-08,Agriculture,14,83058908
+2024-08,Biotechnology,59,752160687
+2024-08,Business Services,17,230739594
+2024-08,Commercial,160,427471493
+2024-08,Commercial Banking,11,240959871
+2024-08,Computers,10,19758150
+2024-08,Construction,11,95457516
+2024-08,Electric Utilities,1,115000
+2024-08,Environmental Services,5,39870027
+2024-08,Health Insurance,1,10000
+2024-08,Hospitals and Physicians,1,100000
+2024-08,Insurance,16,845479618
+2024-08,Investing,44,742047096
+2024-08,Investment Banking,4,4338953
+2024-08,Lodging and Conventions,3,11905500
+2024-08,Manufacturing,24,31874474
+2024-08,Oil and Gas,28,23166523
+2024-08,Other,358,2129839469
+2024-08,Other Banking and Financial Services,23,357498573
+2024-08,Other Energy,15,231859488
+2024-08,Other Health Care,64,499031107
+2024-08,Other Real Estate,108,214131000
+2024-08,Other Technology,261,2090372860
+2024-08,Other Travel,2,60000
+2024-08,Pharmaceuticals,14,219438577
+2024-08,REITS and Finance,21,33867416
+2024-08,Residential,75,276197235
+2024-08,Restaurants,15,26107993
+2024-08,Retailing,19,156937581
+2024-08,Telecommunications,4,51124967
+2024-08,Tourism and Travel Services,3,66227
+2024-09,Agriculture,6,8827726
+2024-09,Biotechnology,40,840287168
+2024-09,Business Services,27,62964169
+2024-09,Commercial,167,730720897
+2024-09,Commercial Banking,7,103416160
+2024-09,Computers,7,8648607
+2024-09,Construction,8,9650000
+2024-09,Energy Conservation,1,250000
+2024-09,Environmental Services,2,620000
+2024-09,Hospitals and Physicians,1,0
+2024-09,Insurance,5,25243907
+2024-09,Investing,47,423598740
+2024-09,Investment Banking,3,2484000
+2024-09,Manufacturing,25,34050440
+2024-09,Oil and Gas,20,66323750
+2024-09,Other,316,7256869128
+2024-09,Other Banking and Financial Services,20,206281081
+2024-09,Other Energy,14,61984515
+2024-09,Other Health Care,70,1047919375
+2024-09,Other Real Estate,115,331963087
+2024-09,Other Technology,264,1800508642
+2024-09,Pharmaceuticals,8,150590928
+2024-09,REITS and Finance,24,20733434
+2024-09,Residential,79,361714955
+2024-09,Restaurants,15,250746270
+2024-09,Retailing,20,36739273
+2024-09,Telecommunications,4,4738843
+2024-10,Agriculture,9,11890000
+2024-10,Biotechnology,65,1535724519
+2024-10,Business Services,32,120088747
+2024-10,Commercial,185,560206759
+2024-10,Commercial Banking,12,178997302
+2024-10,Computers,11,6034777
+2024-10,Construction,7,7774737
+2024-10,Energy Conservation,1,30499998
+2024-10,Environmental Services,3,2270800
+2024-10,Health Insurance,1,721504
+2024-10,Hospitals and Physicians,2,10937540
+2024-10,Insurance,8,797085584
+2024-10,Investing,85,515019534
+2024-10,Investment Banking,3,2294441
+2024-10,Lodging and Conventions,4,10257720
+2024-10,Manufacturing,28,646464742
+2024-10,Oil and Gas,23,264828491
+2024-10,Other,337,2596721590
+2024-10,Other Banking and Financial Services,22,247409080
+2024-10,Other Energy,15,106142083
+2024-10,Other Health Care,58,362475614
+2024-10,Other Real Estate,126,623659272
+2024-10,Other Technology,303,2937932894
+2024-10,Other Travel,1,13002552
+2024-10,Pharmaceuticals,11,97335654
+2024-10,REITS and Finance,27,71791608
+2024-10,Residential,79,526804725
+2024-10,Restaurants,10,4725000
+2024-10,Retailing,18,87797605
+2024-10,Telecommunications,12,13387238
+2024-11,Agriculture,5,429341795
+2024-11,Biotechnology,53,740672673
+2024-11,Business Services,25,548737769
+2024-11,Commercial,125,1572167390
+2024-11,Commercial Banking,4,190413000
+2024-11,Computers,10,35887902
+2024-11,Construction,4,254805833
+2024-11,Electric Utilities,1,52297256
+2024-11,Energy Conservation,1,125000
+2024-11,Environmental Services,4,16090317
+2024-11,Hospitals and Physicians,2,1548612
+2024-11,Insurance,13,1328122215
+2024-11,Investing,54,675851196
+2024-11,Investment Banking,1,352000
+2024-11,Lodging and Conventions,4,600000
+2024-11,Manufacturing,19,84728927
+2024-11,Oil and Gas,22,48621889
+2024-11,Other,285,3459106408
+2024-11,Other Banking and Financial Services,20,149132136
+2024-11,Other Energy,20,190246118
+2024-11,Other Health Care,59,264801274
+2024-11,Other Real Estate,106,632802721
+2024-11,Other Technology,224,2460126400
+2024-11,Pharmaceuticals,12,97659415
+2024-11,REITS and Finance,46,43386357
+2024-11,Residential,79,516398735
+2024-11,Restaurants,6,3310500
+2024-11,Retailing,24,45541749
+2024-11,Telecommunications,5,12808963
+2024-12,Agriculture,11,41436074
+2024-12,Biotechnology,51,471751968
+2024-12,Business Services,22,64690875
+2024-12,Commercial,157,495343176
+2024-12,Commercial Banking,12,288424873
+2024-12,Computers,10,83201827
+2024-12,Construction,3,1490000
+2024-12,Electric Utilities,2,150100000
+2024-12,Energy Conservation,6,8955000
+2024-12,Environmental Services,2,135500
+2024-12,Hospitals and Physicians,4,1991638
+2024-12,Insurance,15,4363479792
+2024-12,Investing,53,245408027
+2024-12,Lodging and Conventions,2,7120000
+2024-12,Manufacturing,30,78461113
+2024-12,Oil and Gas,24,170629159
+2024-12,Other,362,5073806743
+2024-12,Other Banking and Financial Services,28,280475538
+2024-12,Other Energy,25,340042287
+2024-12,Other Health Care,59,450973405
+2024-12,Other Real Estate,130,1117209993
+2024-12,Other Technology,257,8303130819
+2024-12,Other Travel,1,4500000
+2024-12,Pharmaceuticals,19,407238422
+2024-12,REITS and Finance,135,190805649
+2024-12,Residential,67,505033613
+2024-12,Restaurants,11,872290251
+2024-12,Retailing,21,235471664
+2024-12,Telecommunications,3,84380833
+2025-01,Agriculture,6,22475000
+2025-01,Airlines and Airports,1,8152291
+2025-01,Biotechnology,47,619109553
+2025-01,Business Services,20,314827948
+2025-01,Commercial,134,385152193
+2025-01,Commercial Banking,7,42352629
+2025-01,Computers,6,15266665
+2025-01,Construction,12,308929618
+2025-01,Environmental Services,3,880263
+2025-01,Health Insurance,1,5492644
+2025-01,Hospitals and Physicians,4,9302756
+2025-01,Insurance,12,1017577056
+2025-01,Investing,55,194052893
+2025-01,Investment Banking,6,9779783
+2025-01,Lodging and Conventions,2,2775000
+2025-01,Manufacturing,20,85315052
+2025-01,Oil and Gas,26,334416800
+2025-01,Other,376,6114921331
+2025-01,Other Banking and Financial Services,29,243668324
+2025-01,Other Energy,18,14993960
+2025-01,Other Health Care,81,1133070642
+2025-01,Other Real Estate,118,1200115418
+2025-01,Other Technology,323,13454902346
+2025-01,Pharmaceuticals,15,549221048
+2025-01,REITS and Finance,195,514052350
+2025-01,Residential,97,489470586
+2025-01,Restaurants,15,14826100
+2025-01,Retailing,21,50305511
+2025-01,Telecommunications,9,45810307
+2025-01,Tourism and Travel Services,4,1534817
+2025-02,Agriculture,8,113316615
+2025-02,Biotechnology,56,1315305699
+2025-02,Business Services,31,37578086
+2025-02,Commercial,133,679597062
+2025-02,Commercial Banking,1,0
+2025-02,Computers,7,25996434
+2025-02,Construction,4,1900000
+2025-02,Electric Utilities,2,250000
+2025-02,Energy Conservation,1,4708978
+2025-02,Environmental Services,2,15102284
+2025-02,Health Insurance,1,0
+2025-02,Hospitals and Physicians,3,4056600
+2025-02,Insurance,10,404462393
+2025-02,Investing,42,829501004
+2025-02,Investment Banking,2,10293135
+2025-02,Manufacturing,17,2690542057
+2025-02,Oil and Gas,20,60138508
+2025-02,Other,314,11066109623
+2025-02,Other Banking and Financial Services,23,94191149
+2025-02,Other Energy,8,14154515
+2025-02,Other Health Care,68,464815785
+2025-02,Other Real Estate,110,621200409
+2025-02,Other Technology,263,2342428778
+2025-02,Pharmaceuticals,15,78459277
+2025-02,REITS and Finance,60,60045745
+2025-02,Residential,59,110820985
+2025-02,Restaurants,8,11896100
+2025-02,Retailing,7,5929545
+2025-02,Telecommunications,5,14005274
+2025-03,Agriculture,6,134292322
+2025-03,Biotechnology,57,758785188
+2025-03,Business Services,19,15789123
+2025-03,Commercial,131,433279051
+2025-03,Commercial Banking,6,95080812
+2025-03,Computers,7,37395288
+2025-03,Construction,8,31397578
+2025-03,Energy Conservation,1,1000
+2025-03,Hospitals and Physicians,3,1100000
+2025-03,Insurance,17,196688883
+2025-03,Investing,54,830818582
+2025-03,Investment Banking,2,3203000
+2025-03,Lodging and Conventions,5,9993000
+2025-03,Manufacturing,22,59512887
+2025-03,Oil and Gas,24,46356064
+2025-03,Other,319,2611229134
+2025-03,Other Banking and Financial Services,20,212809036
+2025-03,Other Energy,15,86922965
+2025-03,Other Health Care,70,408168555
+2025-03,Other Real Estate,126,530351741
+2025-03,Other Technology,287,2215605985
+2025-03,Other Travel,1,3311456
+2025-03,Pharmaceuticals,9,68312939
+2025-03,REITS and Finance,13,24469971
+2025-03,Residential,71,481140845
+2025-03,Restaurants,14,17626738
+2025-03,Retailing,12,25176666
+2025-03,Telecommunications,9,33451814
+2025-03,Tourism and Travel Services,1,0
+2025-04,Agriculture,8,34143681
+2025-04,Biotechnology,44,469750739
+2025-04,Business Services,20,217756646
+2025-04,Commercial,73,364610933
+2025-04,Commercial Banking,5,58467178
+2025-04,Computers,4,1488964
+2025-04,Construction,7,3306750
+2025-04,Energy Conservation,1,12271551
+2025-04,Environmental Services,3,6972180
+2025-04,Hospitals and Physicians,4,34199876
+2025-04,Insurance,27,162601743
+2025-04,Investing,47,773374158
+2025-04,Investment Banking,5,24141569
+2025-04,Lodging and Conventions,3,0
+2025-04,Manufacturing,12,68910491
+2025-04,Oil and Gas,17,38766498
+2025-04,Other,288,1772675900
+2025-04,Other Banking and Financial Services,31,237774685
+2025-04,Other Energy,10,67325142
+2025-04,Other Health Care,71,1695854284
+2025-04,Other Real Estate,65,362428828
+2025-04,Other Technology,255,6302806472
+2025-04,Pharmaceuticals,10,336048986
+2025-04,REITS and Finance,8,12320000
+2025-04,Residential,61,162709329
+2025-04,Restaurants,7,198842182
+2025-04,Retailing,20,37383756
+2025-04,Telecommunications,4,6475781
+2025-04,Tourism and Travel Services,1,0
+2025-05,Agriculture,8,10278048
+2025-05,Biotechnology,57,1219516945
+2025-05,Business Services,29,350273845
+2025-05,Commercial,163,384000679
+2025-05,Commercial Banking,13,97668527
+2025-05,Computers,9,44029358
+2025-05,Construction,5,6150000
+2025-05,Energy Conservation,2,61823651
+2025-05,Health Insurance,1,5479927
+2025-05,Hospitals and Physicians,3,5532600
+2025-05,Insurance,10,92109230
+2025-05,Investing,52,509488926
+2025-05,Investment Banking,1,1000623
+2025-05,Lodging and Conventions,4,30944000
+2025-05,Manufacturing,32,71038212
+2025-05,Oil and Gas,30,115788447
+2025-05,Other,351,1601811610
+2025-05,Other Banking and Financial Services,38,387241243
+2025-05,Other Energy,12,165526755
+2025-05,Other Health Care,77,243572200
+2025-05,Other Real Estate,112,757601293
+2025-05,Other Technology,302,5889764150
+2025-05,Pharmaceuticals,13,42405443
+2025-05,REITS and Finance,16,1020783633
+2025-05,Residential,57,234304427
+2025-05,Restaurants,9,26489093
+2025-05,Retailing,14,30696377
+2025-05,Telecommunications,5,291765745
+2025-05,Tourism and Travel Services,1,0
+2025-06,Agriculture,9,40570237
+2025-06,Biotechnology,45,972263360
+2025-06,Business Services,31,44833670
+2025-06,Commercial,162,670243235
+2025-06,Commercial Banking,10,216822400
+2025-06,Computers,13,25595056
+2025-06,Construction,9,2116641
+2025-06,Energy Conservation,2,90000
+2025-06,Environmental Services,2,550000
+2025-06,Health Insurance,1,144152711
+2025-06,Hospitals and Physicians,3,711945558
+2025-06,Insurance,20,1221629122
+2025-06,Investing,47,1326040514
+2025-06,Investment Banking,3,4805000
+2025-06,Lodging and Conventions,2,4951243
+2025-06,Manufacturing,26,75109504
+2025-06,Oil and Gas,15,118836585
+2025-06,Other,335,2382993743
+2025-06,Other Banking and Financial Services,27,263925164
+2025-06,Other Energy,12,635021998
+2025-06,Other Health Care,52,300007997
+2025-06,Other Real Estate,100,1851330645
+2025-06,Other Technology,258,4087967471
+2025-06,Other Travel,1,37500
+2025-06,Pharmaceuticals,17,104823248
+2025-06,REITS and Finance,23,346842274
+2025-06,Residential,79,329589273
+2025-06,Restaurants,7,6375015
+2025-06,Retailing,9,43755809
+2025-06,Telecommunications,4,11793864
+2025-06,Tourism and Travel Services,1,74316
+2025-07,Agriculture,7,91066372
+2025-07,Biotechnology,46,489926991
+2025-07,Business Services,25,37392556
+2025-07,Commercial,179,767669784
+2025-07,Commercial Banking,10,313643110
+2025-07,Computers,8,72961609
+2025-07,Construction,10,364870166
+2025-07,Energy Conservation,1,300000
+2025-07,Environmental Services,1,1363548
+2025-07,Health Insurance,1,0
+2025-07,Hospitals and Physicians,1,51500000
+2025-07,Insurance,13,1032324847
+2025-07,Investing,56,341338131
+2025-07,Investment Banking,2,1778084
+2025-07,Lodging and Conventions,3,4537500
+2025-07,Manufacturing,23,169865053
+2025-07,Oil and Gas,23,527408090
+2025-07,Other,336,2478675949
+2025-07,Other Banking and Financial Services,35,146356117
+2025-07,Other Energy,19,480934991
+2025-07,Other Health Care,61,437801022
+2025-07,Other Real Estate,139,1004980469
+2025-07,Other Technology,307,5593626419
+2025-07,Other Travel,2,791333
+2025-07,Pharmaceuticals,11,193525563
+2025-07,REITS and Finance,18,338196802
+2025-07,Residential,68,584714324
+2025-07,Restaurants,13,8949120
+2025-07,Retailing,15,24398067
+2025-07,Telecommunications,8,50013021
+2025-07,Tourism and Travel Services,6,30764429
+2025-08,Agriculture,10,26175173
+2025-08,Biotechnology,54,1034752328
+2025-08,Business Services,35,110384876
+2025-08,Commercial,149,853894434
+2025-08,Commercial Banking,12,298076000
+2025-08,Computers,15,601123527
+2025-08,Construction,6,8740000
+2025-08,Electric Utilities,1,0
+2025-08,Environmental Services,1,50000
+2025-08,Health Insurance,1,18275489
+2025-08,Hospitals and Physicians,1,15000000
+2025-08,Insurance,5,1253262528
+2025-08,Investing,75,1366925139
+2025-08,Investment Banking,1,110000
+2025-08,Lodging and Conventions,3,0
+2025-08,Manufacturing,17,99729857
+2025-08,Oil and Gas,22,240141756
+2025-08,Other,378,2995568298
+2025-08,Other Banking and Financial Services,31,111931385
+2025-08,Other Energy,17,56184359
+2025-08,Other Health Care,74,503384367
+2025-08,Other Real Estate,123,741955949
+2025-08,Other Technology,284,10892876540
+2025-08,Other Travel,1,10962319
+2025-08,Pharmaceuticals,7,39506971
+2025-08,REITS and Finance,20,357949621
+2025-08,Residential,111,491727955
+2025-08,Restaurants,4,10753688
+2025-08,Retailing,17,201206045
+2025-08,Telecommunications,6,8350477
+2025-08,Tourism and Travel Services,1,3333
+2025-09,Agriculture,10,14696000
+2025-09,Biotechnology,50,637037732
+2025-09,Business Services,24,111218759
+2025-09,Commercial,164,849558563
+2025-09,Commercial Banking,11,410050000
+2025-09,Computers,12,4107330
+2025-09,Construction,6,9050000
+2025-09,Electric Utilities,1,95000
+2025-09,Environmental Services,1,1539500
+2025-09,Hospitals and Physicians,3,5400000
+2025-09,Insurance,34,792782853
+2025-09,Investing,88,944020794
+2025-09,Investment Banking,3,137453000
+2025-09,Lodging and Conventions,1,0
+2025-09,Manufacturing,18,51294228
+2025-09,Oil and Gas,31,390859709
+2025-09,Other,326,4200001887
+2025-09,Other Banking and Financial Services,51,359223846
+2025-09,Other Energy,22,250438587
+2025-09,Other Health Care,54,549575674
+2025-09,Other Real Estate,148,607877246
+2025-09,Other Technology,309,4872360150
+2025-09,Other Travel,3,54654843
+2025-09,Pharmaceuticals,9,152900802
+2025-09,REITS and Finance,14,63334787
+2025-09,Residential,71,643552912
+2025-09,Restaurants,8,1200478493
+2025-09,Retailing,9,22621539
+2025-09,Telecommunications,9,24069028
+2025-09,Tourism and Travel Services,1,7000000
+2025-10,Agriculture,11,160229854
+2025-10,Airlines and Airports,1,1017537
+2025-10,Biotechnology,57,578597006
+2025-10,Business Services,36,190381857
+2025-10,Commercial,153,894230330
+2025-10,Commercial Banking,13,198412647
+2025-10,Computers,16,36756660
+2025-10,Construction,12,46668461
+2025-10,Environmental Services,1,1737798
+2025-10,Hospitals and Physicians,2,12721160
+2025-10,Insurance,10,55007660
+2025-10,Investing,71,924020658
+2025-10,Investment Banking,4,11713653
+2025-10,Lodging and Conventions,7,29979707
+2025-10,Manufacturing,36,149056672
+2025-10,Oil and Gas,37,30378708
+2025-10,Other,381,3728843222
+2025-10,Other Banking and Financial Services,44,225460391
+2025-10,Other Energy,16,348651210
+2025-10,Other Health Care,67,1444788231
+2025-10,Other Real Estate,118,293344815
+2025-10,Other Technology,305,3167331202
+2025-10,Other Travel,2,6800000
+2025-10,Pharmaceuticals,10,257004261
+2025-10,REITS and Finance,40,136172856
+2025-10,Residential,113,635752788
+2025-10,Restaurants,11,47870244
+2025-10,Retailing,15,50105862
+2025-10,Telecommunications,10,14339161
+2025-10,Tourism and Travel Services,4,77573493
+2025-11,Agriculture,21,45999480
+2025-11,Airlines and Airports,1,83726850
+2025-11,Biotechnology,51,1096326707
+2025-11,Business Services,20,73221511
+2025-11,Commercial,129,815429919
+2025-11,Commercial Banking,12,385767030
+2025-11,Computers,8,34378501
+2025-11,Construction,4,29846100
+2025-11,Insurance,9,308308638
+2025-11,Investing,73,1221996634
+2025-11,Investment Banking,4,3162000
+2025-11,Lodging and Conventions,1,1900000
+2025-11,Manufacturing,9,32715135
+2025-11,Oil and Gas,18,23172000
+2025-11,Other,297,1665635968
+2025-11,Other Banking and Financial Services,38,150485052
+2025-11,Other Energy,13,262870051
+2025-11,Other Health Care,60,291303310
+2025-11,Other Real Estate,106,871762999
+2025-11,Other Technology,253,3332002362
+2025-11,Other Travel,1,16599979
+2025-11,Pharmaceuticals,11,987998669
+2025-11,REITS and Finance,43,98589752
+2025-11,Residential,71,275932581
+2025-11,Restaurants,14,518299958
+2025-11,Retailing,12,46389834
+2025-11,Telecommunications,4,8497013
+2025-11,Tourism and Travel Services,2,1110000
+2025-12,Agriculture,6,13200000
+2025-12,Airlines and Airports,1,829880247
+2025-12,Biotechnology,56,658667475
+2025-12,Business Services,26,290204746
+2025-12,Commercial,150,510019299
+2025-12,Commercial Banking,17,595057876
+2025-12,Computers,12,69151120
+2025-12,Construction,7,29107765
+2025-12,Electric Utilities,1,750000
+2025-12,Energy Conservation,2,3800004
+2025-12,Environmental Services,1,20000314
+2025-12,Health Insurance,1,152549994
+2025-12,Hospitals and Physicians,3,3967502
+2025-12,Insurance,19,6251587022
+2025-12,Investing,81,977660998
+2025-12,Investment Banking,2,3380000
+2025-12,Lodging and Conventions,2,6425000
+2025-12,Manufacturing,27,125090884
+2025-12,Oil and Gas,22,765648639
+2025-12,Other,341,1777173004
+2025-12,Other Banking and Financial Services,45,285483056
+2025-12,Other Energy,33,1054972345
+2025-12,Other Health Care,62,540221021
+2025-12,Other Real Estate,135,1446178686
+2025-12,Other Technology,270,10739768535
+2025-12,Pharmaceuticals,15,364283487
+2025-12,REITS and Finance,117,42695368
+2025-12,Residential,60,463242905
+2025-12,Restaurants,10,18160363
+2025-12,Retailing,9,42139650
+2025-12,Telecommunications,7,261130630
+2026-01,Agriculture,3,7900000
+2026-01,Biotechnology,32,519335578
+2026-01,Business Services,22,63157210
+2026-01,Commercial,166,495268536
+2026-01,Commercial Banking,9,105987863
+2026-01,Computers,13,8792918
+2026-01,Construction,9,81990584
+2026-01,Energy Conservation,1,100000
+2026-01,Environmental Services,3,252148123
+2026-01,Hospitals and Physicians,4,4332224
+2026-01,Insurance,12,1356088768
+2026-01,Investing,73,837777517
+2026-01,Investment Banking,2,2931996
+2026-01,Lodging and Conventions,1,0
+2026-01,Manufacturing,25,99481170
+2026-01,Oil and Gas,22,173726981
+2026-01,Other,353,2345491521
+2026-01,Other Banking and Financial Services,44,230522149
+2026-01,Other Energy,13,176340306
+2026-01,Other Health Care,41,376357649
+2026-01,Other Real Estate,142,1898359485
+2026-01,Other Technology,265,20121415428
+2026-01,Pharmaceuticals,9,79752697
+2026-01,REITS and Finance,296,104048546
+2026-01,Residential,82,730259424
+2026-01,Restaurants,15,340992342
+2026-01,Retailing,11,19570499
+2026-01,Telecommunications,2,36399506
+2026-01,Tourism and Travel Services,2,167000
+2026-02,Agriculture,3,3488055
+2026-02,Airlines and Airports,1,60600000
+2026-02,Biotechnology,44,283910632
+2026-02,Business Services,15,42376633
+2026-02,Commercial,121,488544768
+2026-02,Commercial Banking,15,316643350
+2026-02,Computers,14,27454133
+2026-02,Construction,3,223033000
+2026-02,Environmental Services,2,316775
+2026-02,Insurance,14,1777439803
+2026-02,Investing,50,207412186
+2026-02,Investment Banking,5,3532601
+2026-02,Lodging and Conventions,2,15225000
+2026-02,Manufacturing,21,291694507
+2026-02,Oil and Gas,24,88510879
+2026-02,Other,261,947960067
+2026-02,Other Banking and Financial Services,35,94483738
+2026-02,Other Energy,26,357780440
+2026-02,Other Health Care,59,163301978
+2026-02,Other Real Estate,117,566956828
+2026-02,Other Technology,243,5684824814
+2026-02,Other Travel,1,4794280
+2026-02,Pharmaceuticals,14,159634302
+2026-02,REITS and Finance,114,61715464
+2026-02,Residential,55,219581161
+2026-02,Restaurants,10,8969975
+2026-02,Retailing,12,10661266
+2026-02,Telecommunications,7,20638125
+2026-03,Agriculture,9,18094500
+2026-03,Biotechnology,60,1251839188
+2026-03,Business Services,27,238523540
+2026-03,Coal Mining,1,507055000
+2026-03,Commercial,158,667237164
+2026-03,Commercial Banking,13,237842600
+2026-03,Computers,10,14313373
+2026-03,Construction,8,19920000
+2026-03,Energy Conservation,2,42874521
+2026-03,Environmental Services,1,500000
+2026-03,Insurance,31,8338405369
+2026-03,Investing,65,460745815
+2026-03,Investment Banking,2,1647000
+2026-03,Lodging and Conventions,2,535000
+2026-03,Manufacturing,36,275611950
+2026-03,Oil and Gas,22,576872850
+2026-03,Other,368,4938916033
+2026-03,Other Banking and Financial Services,41,298113879
+2026-03,Other Energy,19,87841169
+2026-03,Other Health Care,72,349634258
+2026-03,Other Real Estate,137,496003259
+2026-03,Other Technology,306,3994539937
+2026-03,Other Travel,1,200000
+2026-03,Pharmaceuticals,12,167540311
+2026-03,REITS and Finance,14,319509843
+2026-03,Residential,106,391653486
+2026-03,Restaurants,16,58577495
+2026-03,Retailing,17,53134706
+2026-03,Telecommunications,3,129960625
+2026-03,Tourism and Travel Services,1,50000
+2026-04,Agriculture,13,41322648
+2026-04,Airlines and Airports,2,900000
+2026-04,Biotechnology,60,470808770
+2026-04,Business Services,28,121474510
+2026-04,Commercial,178,1027775843
+2026-04,Commercial Banking,26,748772400
+2026-04,Computers,20,49062506
+2026-04,Construction,5,13731051
+2026-04,Electric Utilities,1,37920
+2026-04,Energy Conservation,2,24748726
+2026-04,Environmental Services,4,15141785
+2026-04,Hospitals and Physicians,3,6430000
+2026-04,Insurance,15,203280598
+2026-04,Investing,75,432315318
+2026-04,Investment Banking,8,53702321
+2026-04,Lodging and Conventions,1,0
+2026-04,Manufacturing,31,119680606
+2026-04,Oil and Gas,35,157404101
+2026-04,Other,409,13541221450
+2026-04,Other Banking and Financial Services,50,1545736321
+2026-04,Other Energy,22,645401740
+2026-04,Other Health Care,84,678870396
+2026-04,Other Real Estate,129,879394271
+2026-04,Other Technology,315,4328832173
+2026-04,Other Travel,1,15915000
+2026-04,Pharmaceuticals,12,112137311
+2026-04,REITS and Finance,14,97984840
+2026-04,Residential,98,437923093
+2026-04,Restaurants,23,38826476
+2026-04,Retailing,23,59883051
+2026-04,Telecommunications,8,5437950
+2026-04,Tourism and Travel Services,1,300000
+2026-05,Agriculture,14,2764800
+2026-05,Biotechnology,54,359754177
+2026-05,Business Services,20,152138479
+2026-05,Commercial,143,566476614
+2026-05,Commercial Banking,10,263119139
+2026-05,Computers,23,20708601
+2026-05,Construction,2,760000
+2026-05,Hospitals and Physicians,7,16154675
+2026-05,Insurance,8,62765044
+2026-05,Investing,67,977106124
+2026-05,Investment Banking,6,1437678
+2026-05,Lodging and Conventions,3,101248066
+2026-05,Manufacturing,28,527456675
+2026-05,Oil and Gas,29,159846619
+2026-05,Other,318,3408620080
+2026-05,Other Banking and Financial Services,54,1329789102
+2026-05,Other Energy,22,644543112
+2026-05,Other Health Care,68,411916200
+2026-05,Other Real Estate,120,418948669
+2026-05,Other Technology,270,5128696320
+2026-05,Other Travel,2,13125000
+2026-05,Pharmaceuticals,13,69340046
+2026-05,REITS and Finance,22,81348908
+2026-05,Residential,67,297281795
+2026-05,Restaurants,10,10653075
+2026-05,Retailing,19,10420087
+2026-05,Telecommunications,1,60000
+2026-05,Tourism and Travel Services,1,100000
+2026-06,Agriculture,12,35338997
+2026-06,Airlines and Airports,1,27150000
+2026-06,Biotechnology,70,871800711
+2026-06,Business Services,24,377555498
+2026-06,Commercial,126,596648955
+2026-06,Commercial Banking,15,258599948
+2026-06,Computers,16,37323933
+2026-06,Construction,3,2510320
+2026-06,Health Insurance,1,49999999
+2026-06,Hospitals and Physicians,3,2490898
+2026-06,Insurance,14,1217212878
+2026-06,Investing,54,606270124
+2026-06,Investment Banking,1,0
+2026-06,Lodging and Conventions,4,3619680
+2026-06,Manufacturing,22,95064305
+2026-06,Oil and Gas,26,70211065
+2026-06,Other,310,2227813561
+2026-06,Other Banking and Financial Services,40,1073209987
+2026-06,Other Energy,19,436759681
+2026-06,Other Health Care,83,280195779
+2026-06,Other Real Estate,112,1653276133
+2026-06,Other Technology,343,6456636145
+2026-06,Other Travel,2,7965451
+2026-06,Pharmaceuticals,7,6246718
+2026-06,REITS and Finance,14,186798675
+2026-06,Residential,110,800580771
+2026-06,Restaurants,9,62597500
+2026-06,Retailing,24,2505368745
+2026-06,Telecommunications,3,20592154
+2026-06,Tourism and Travel Services,1,30000
+2026-07,Agriculture,5,56397496
+2026-07,Biotechnology,50,636894402
+2026-07,Business Services,16,39049136
+2026-07,Commercial,129,471451139
+2026-07,Commercial Banking,16,563441373
+2026-07,Computers,17,32412278
+2026-07,Construction,8,32000000
+2026-07,Energy Conservation,2,9794975
+2026-07,Hospitals and Physicians,2,85000
+2026-07,Insurance,5,8689187
+2026-07,Investing,61,522291851
+2026-07,Investment Banking,6,1825544
+2026-07,Lodging and Conventions,4,1850000
+2026-07,Manufacturing,43,104079422
+2026-07,Oil and Gas,22,176554792
+2026-07,Other,330,3671781084
+2026-07,Other Banking and Financial Services,29,615264959
+2026-07,Other Energy,32,769038820
+2026-07,Other Health Care,77,487359454
+2026-07,Other Real Estate,138,754136663
+2026-07,Other Technology,321,4571169164
+2026-07,Other Travel,1,1500062
+2026-07,Pharmaceuticals,11,145026467
+2026-07,REITS and Finance,34,245704614
+2026-07,Residential,80,253834781
+2026-07,Restaurants,20,404876051
+2026-07,Retailing,23,121784201
+2026-07,Telecommunications,4,76020128
+2026-08,Agriculture,7,46969849
+2026-08,Biotechnology,70,1173662390
+2026-08,Business Services,19,127854414
+2026-08,Commercial,115,392337783
+2026-08,Commercial Banking,10,319667770
+2026-08,Computers,22,30243448
+2026-08,Construction,7,268294068
+2026-08,Environmental Services,4,1225387
+2026-08,Hospitals and Physicians,2,424500
+2026-08,Insurance,15,67106933
+2026-08,Investing,41,228029855
+2026-08,Investment Banking,2,1300000
+2026-08,Lodging and Conventions,3,11146950
+2026-08,Manufacturing,27,158874259
+2026-08,Oil and Gas,23,915143983
+2026-08,Other,332,2094000046
+2026-08,Other Banking and Financial Services,41,2229716659
+2026-08,Other Energy,26,778730111
+2026-08,Other Health Care,62,326281211
+2026-08,Other Real Estate,96,1061452966
+2026-08,Other Technology,310,12189000635
+2026-08,Other Travel,1,3941316
+2026-08,Pharmaceuticals,15,45413625
+2026-08,REITS and Finance,13,37293994
+2026-08,Residential,52,269723118
+2026-08,Restaurants,9,17298483
+2026-08,Retailing,16,52322589
+2026-08,Telecommunications,5,423256401
+2026-09,Agriculture,2,2975374
+2026-09,Biotechnology,59,652019277
+2026-09,Business Services,18,59189016
+2026-09,Commercial,136,437954571
+2026-09,Commercial Banking,12,215849530
+2026-09,Computers,21,18302503
+2026-09,Construction,5,19300000
+2026-09,Electric Utilities,1,12336480
+2026-09,Energy Conservation,1,299184
+2026-09,Health Insurance,1,5396386
+2026-09,Hospitals and Physicians,1,2950000
+2026-09,Insurance,17,1767402649
+2026-09,Investing,60,1078801647
+2026-09,Investment Banking,11,55187195
+2026-09,Lodging and Conventions,4,6050000
+2026-09,Manufacturing,32,200926898
+2026-09,Oil and Gas,27,110065637
+2026-09,Other,296,8047442769
+2026-09,Other Banking and Financial Services,46,947833976
+2026-09,Other Energy,28,244518852
+2026-09,Other Health Care,78,675493126
+2026-09,Other Real Estate,117,518626520
+2026-09,Other Technology,340,7343504612
+2026-09,Other Travel,1,1000000
+2026-09,Pharmaceuticals,10,71762490
+2026-09,REITS and Finance,19,70558000
+2026-09,Residential,77,662505708
+2026-09,Restaurants,12,8130000
+2026-09,Retailing,14,12984831
+2026-09,Telecommunications,5,4431999
+2026-10,Agriculture,6,1471491
+2026-10,Biotechnology,56,760606250
+2026-10,Business Services,38,2512051308
+2026-10,Commercial,134,633204795
+2026-10,Commercial Banking,18,361706554
+2026-10,Computers,12,37043489
+2026-10,Construction,12,531504386
+2026-10,Energy Conservation,4,132208033
+2026-10,Health Insurance,2,96239168
+2026-10,Hospitals and Physicians,4,5008600
+2026-10,Insurance,14,4117728780
+2026-10,Investing,48,521177288
+2026-10,Investment Banking,6,17100055
+2026-10,Lodging and Conventions,4,8305000
+2026-10,Manufacturing,36,354464623
+2026-10,Oil and Gas,38,299494159
+2026-10,Other,335,2815568842
+2026-10,Other Banking and Financial Services,39,203252398
+2026-10,Other Energy,29,2775182548
+2026-10,Other Health Care,70,308323620
+2026-10,Other Real Estate,135,474496287
+2026-10,Other Technology,343,5355096262
+2026-10,Other Travel,2,65000
+2026-10,Pharmaceuticals,8,8622159
+2026-10,REITS and Finance,18,37849207
+2026-10,Residential,81,235630869
+2026-10,Restaurants,14,41177625
+2026-10,Retailing,15,11707298
+2026-10,Telecommunications,5,1975000
+2026-11,Agriculture,3,5657267
+2026-11,Biotechnology,90,935075165
+2026-11,Business Services,15,4417031453
+2026-11,Commercial,117,720617193
+2026-11,Commercial Banking,13,458245127
+2026-11,Computers,11,9542229
+2026-11,Construction,4,3600000
+2026-11,Electric Utilities,1,0
+2026-11,Environmental Services,1,1215000
+2026-11,Hospitals and Physicians,3,4788295
+2026-11,Insurance,6,9115307
+2026-11,Investing,48,1572372396
+2026-11,Investment Banking,6,2720000
+2026-11,Lodging and Conventions,4,7195000
+2026-11,Manufacturing,36,76102423
+2026-11,Oil and Gas,19,539985659
+2026-11,Other,283,3055235033
+2026-11,Other Banking and Financial Services,32,744830493
+2026-11,Other Energy,18,73881707
+2026-11,Other Health Care,68,215703844
+2026-11,Other Real Estate,107,3590501801
+2026-11,Other Technology,304,5696385773
+2026-11,Other Travel,1,0
+2026-11,Pharmaceuticals,12,172685774
+2026-11,REITS and Finance,62,9099694
+2026-11,Residential,73,272880345
+2026-11,Restaurants,9,5299000
+2026-11,Retailing,24,72008618
+2026-11,Telecommunications,3,5526887
+2026-11,Tourism and Travel Services,1,0

@@ -1,28 +1,28 @@
 ---
 lang: en
 ---
-# French company births and liquidations per day in the BODACC (12 November to 30 November 2026)
+# French company births and liquidations per day in the BODACC (13 November to 2 December 2026)
 
-The number of notices published each day in the BODACC, the French official bulletin of commercial notices, counted on 1 December 2026 through its open-data API. Updated every day. New businesses are the notices of the "Créations" category; liquidations and receiverships are the court judgments that open them; struck off are the "Radiations". The BODACC does not appear every day: days without an issue are not listed.
+The number of notices published each day in the BODACC, the French official bulletin of commercial notices, counted on 2 December 2026 through its open-data API. Updated every day. New businesses are the notices of the "Créations" category; liquidations and receiverships are the first notices of the court judgments that open them (corrections, cancellations and extensions to other companies are not counted); struck off are the "Radiations". The BODACC does not appear every day: days without an issue are not listed.
 
 | Day | New businesses | Liquidations opened | Receiverships opened | Struck off |
 |---|---|---|---|---|
-| Mon 30 November | 2,945 | 154 | 77 | 2,105 |
-| Sun 29 November | 2,091 | 194 | 94 | 8,128 |
-| Fri 27 November | 2,554 | 434 | 122 | 1,587 |
-| Thu 26 November | 1,925 | 208 | 80 | 1,295 |
-| Wed 25 November | 3,729 | 609 | 253 | 2,429 |
-| Tue 24 November | 2,671 | 49 | 29 | 2,330 |
-| Sun 22 November | 2,664 | 163 | 41 | 1,190 |
-| Fri 20 November | 2,664 | 326 | 139 | 3,240 |
-| Thu 19 November | 1,078 | 134 | 62 | 1,633 |
-| Wed 18 November | 3,066 | 123 | 69 | 677 |
-| Tue 17 November | 4,704 | 113 | 46 | 2,587 |
-| Sun 15 November | 1,098 | 246 | 104 | 567 |
-| Fri 13 November | 4,326 | 478 | 199 | 2,635 |
-| Thu 12 November | 1,347 | 139 | 27 | 572 |
+| Wed 2 December | 3,207 | 157 | 71 | 2,278 |
+| Mon 30 November | 2,945 | 122 | 73 | 2,105 |
+| Sun 29 November | 2,091 | 151 | 84 | 8,128 |
+| Fri 27 November | 2,554 | 351 | 114 | 1,587 |
+| Thu 26 November | 1,925 | 147 | 70 | 1,295 |
+| Wed 25 November | 3,729 | 469 | 244 | 2,429 |
+| Tue 24 November | 2,671 | 37 | 27 | 2,330 |
+| Sun 22 November | 2,664 | 131 | 39 | 1,190 |
+| Fri 20 November | 2,664 | 253 | 138 | 3,240 |
+| Thu 19 November | 1,078 | 109 | 54 | 1,633 |
+| Wed 18 November | 3,066 | 110 | 67 | 677 |
+| Tue 17 November | 4,704 | 69 | 41 | 2,587 |
+| Sun 15 November | 1,098 | 225 | 100 | 567 |
+| Fri 13 November | 4,326 | 397 | 189 | 2,635 |
 
-Over these 14 publication days: 36,862 new businesses, 3,370 liquidations and 1,342 receiverships opened, 30,975 businesses struck off.
+Over these 14 publication days: 38,722 new businesses, 2,728 liquidations and 1,311 receiverships opened, 32,681 businesses struck off.
 
 ## Get the companies behind the numbers
 

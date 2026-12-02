@@ -1,10 +1,11 @@
 {
- "countedOn": "2026-12-01",
+ "countedOn": "2026-12-02",
  "period": {
-  "from": "2026-11-12",
-  "to": "2026-11-30"
+  "from": "2026-11-13",
+  "to": "2026-12-02"
  },
- "note": "BODACC notices per publication day: creations (familleavis=creation), liquidation and receivership opening judgments (familleavis=collective), strike-offs (familleavis=radiation). Days without an issue are absent.",
+ "note": "BODACC notices per publication day: creations (familleavis=creation); liquidations and receiverships: first notice (typeavis=annonce) of the judgment opening a judicial liquidation or a receivership (exact nature), corrections, cancellations and extensions not counted; strike-offs (familleavis=radiation). Days without an issue are absent.",
+ "method": "exact opening notices, 2026-12-01",
  "categories": [
   {
    "code": "creations",
@@ -29,173 +30,311 @@
   "https://apify.com/euroscrape/no-website-leads"
  ],
  "perDay": {
+  "2026-09-22": {
+   "creations": 4430,
+   "liquidations": 204,
+   "receiverships": 117,
+   "strikeoffs": 3160
+  },
+  "2026-09-23": {
+   "creations": 3834,
+   "liquidations": 88,
+   "receiverships": 48,
+   "strikeoffs": 1931
+  },
+  "2026-09-24": {
+   "creations": 1046,
+   "liquidations": 84,
+   "receiverships": 46,
+   "strikeoffs": 397
+  },
+  "2026-09-25": {
+   "creations": 2007,
+   "liquidations": 434,
+   "receiverships": 212,
+   "strikeoffs": 1210
+  },
+  "2026-09-27": {
+   "creations": 1924,
+   "liquidations": 203,
+   "receiverships": 103,
+   "strikeoffs": 1841
+  },
+  "2026-09-29": {
+   "creations": 4906,
+   "liquidations": 151,
+   "receiverships": 43,
+   "strikeoffs": 13056
+  },
+  "2026-09-30": {
+   "creations": 2087,
+   "liquidations": 121,
+   "receiverships": 57,
+   "strikeoffs": 14843
+  },
+  "2026-10-01": {
+   "creations": 1783,
+   "liquidations": 85,
+   "receiverships": 47,
+   "strikeoffs": 402
+  },
+  "2026-10-02": {
+   "creations": 2515,
+   "liquidations": 384,
+   "receiverships": 151,
+   "strikeoffs": 1932
+  },
+  "2026-10-04": {
+   "creations": 2397,
+   "liquidations": 85,
+   "receiverships": 21,
+   "strikeoffs": 2036
+  },
+  "2026-10-06": {
+   "creations": 5265,
+   "liquidations": 255,
+   "receiverships": 145,
+   "strikeoffs": 4814
+  },
+  "2026-10-07": {
+   "creations": 1634,
+   "liquidations": 53,
+   "receiverships": 17,
+   "strikeoffs": 605
+  },
+  "2026-10-08": {
+   "creations": 2617,
+   "liquidations": 195,
+   "receiverships": 86,
+   "strikeoffs": 1963
+  },
+  "2026-10-09": {
+   "creations": 2192,
+   "liquidations": 402,
+   "receiverships": 172,
+   "strikeoffs": 1566
+  },
+  "2026-10-11": {
+   "creations": 2193,
+   "liquidations": 128,
+   "receiverships": 67,
+   "strikeoffs": 1535
+  },
+  "2026-10-13": {
+   "creations": 4751,
+   "liquidations": 195,
+   "receiverships": 114,
+   "strikeoffs": 3102
+  },
+  "2026-10-14": {
+   "creations": 1415,
+   "liquidations": 79,
+   "receiverships": 36,
+   "strikeoffs": 500
+  },
+  "2026-10-15": {
+   "creations": 2512,
+   "liquidations": 145,
+   "receiverships": 93,
+   "strikeoffs": 1538
+  },
+  "2026-10-16": {
+   "creations": 2251,
+   "liquidations": 422,
+   "receiverships": 241,
+   "strikeoffs": 1950
+  },
+  "2026-10-18": {
+   "creations": 2178,
+   "liquidations": 169,
+   "receiverships": 75,
+   "strikeoffs": 1416
+  },
+  "2026-10-20": {
+   "creations": 6813,
+   "liquidations": 196,
+   "receiverships": 88,
+   "strikeoffs": 3104
+  },
+  "2026-10-21": {
+   "creations": 986,
+   "liquidations": 134,
+   "receiverships": 44,
+   "strikeoffs": 393
+  },
   "2026-10-22": {
    "creations": 3807,
-   "liquidations": 178,
-   "receiverships": 120,
+   "liquidations": 135,
+   "receiverships": 103,
    "strikeoffs": 1339
   },
   "2026-10-23": {
    "creations": 1297,
-   "liquidations": 479,
-   "receiverships": 240,
+   "liquidations": 396,
+   "receiverships": 227,
    "strikeoffs": 1203
   },
   "2026-10-25": {
    "creations": 2181,
-   "liquidations": 186,
-   "receiverships": 71,
+   "liquidations": 153,
+   "receiverships": 68,
    "strikeoffs": 1358
   },
   "2026-10-27": {
    "creations": 4665,
-   "liquidations": 188,
-   "receiverships": 55,
+   "liquidations": 129,
+   "receiverships": 51,
    "strikeoffs": 3369
   },
   "2026-10-28": {
    "creations": 1214,
-   "liquidations": 92,
-   "receiverships": 32,
+   "liquidations": 73,
+   "receiverships": 31,
    "strikeoffs": 773
   },
   "2026-10-29": {
    "creations": 1788,
-   "liquidations": 76,
-   "receiverships": 41,
+   "liquidations": 43,
+   "receiverships": 34,
    "strikeoffs": 1387
   },
   "2026-10-30": {
    "creations": 2517,
-   "liquidations": 431,
-   "receiverships": 187,
+   "liquidations": 359,
+   "receiverships": 183,
    "strikeoffs": 1024
   },
   "2026-10-31": {
    "creations": 3533,
-   "liquidations": 305,
-   "receiverships": 106,
+   "liquidations": 261,
+   "receiverships": 99,
    "strikeoffs": 2269
   },
   "2026-11-02": {
    "creations": 3108,
-   "liquidations": 153,
-   "receiverships": 70,
+   "liquidations": 120,
+   "receiverships": 66,
    "strikeoffs": 2346
   },
   "2026-11-04": {
    "creations": 1011,
-   "liquidations": 61,
+   "liquidations": 33,
    "receiverships": 9,
    "strikeoffs": 804
   },
   "2026-11-05": {
    "creations": 3145,
-   "liquidations": 193,
-   "receiverships": 45,
+   "liquidations": 149,
+   "receiverships": 42,
    "strikeoffs": 2057
   },
   "2026-11-06": {
    "creations": 1988,
-   "liquidations": 478,
-   "receiverships": 168,
+   "liquidations": 384,
+   "receiverships": 165,
    "strikeoffs": 1241
   },
   "2026-11-08": {
    "creations": 2199,
-   "liquidations": 53,
-   "receiverships": 14,
+   "liquidations": 41,
+   "receiverships": 12,
    "strikeoffs": 1308
   },
   "2026-11-10": {
    "creations": 4455,
-   "liquidations": 257,
-   "receiverships": 106,
+   "liquidations": 171,
+   "receiverships": 95,
    "strikeoffs": 2643
   },
   "2026-11-12": {
    "creations": 1347,
-   "liquidations": 139,
-   "receiverships": 27,
+   "liquidations": 112,
+   "receiverships": 22,
    "strikeoffs": 572
   },
   "2026-11-13": {
    "creations": 4326,
-   "liquidations": 478,
-   "receiverships": 199,
+   "liquidations": 397,
+   "receiverships": 189,
    "strikeoffs": 2635
   },
   "2026-11-15": {
    "creations": 1098,
-   "liquidations": 246,
-   "receiverships": 104,
+   "liquidations": 225,
+   "receiverships": 100,
    "strikeoffs": 567
   },
   "2026-11-17": {
    "creations": 4704,
-   "liquidations": 113,
-   "receiverships": 46,
+   "liquidations": 69,
+   "receiverships": 41,
    "strikeoffs": 2587
   },
   "2026-11-18": {
    "creations": 3066,
-   "liquidations": 123,
-   "receiverships": 69,
+   "liquidations": 110,
+   "receiverships": 67,
    "strikeoffs": 677
   },
   "2026-11-19": {
    "creations": 1078,
-   "liquidations": 134,
-   "receiverships": 62,
+   "liquidations": 109,
+   "receiverships": 54,
    "strikeoffs": 1633
   },
   "2026-11-20": {
    "creations": 2664,
-   "liquidations": 326,
-   "receiverships": 139,
+   "liquidations": 253,
+   "receiverships": 138,
    "strikeoffs": 3240
   },
   "2026-11-22": {
    "creations": 2664,
-   "liquidations": 163,
-   "receiverships": 41,
+   "liquidations": 131,
+   "receiverships": 39,
    "strikeoffs": 1190
   },
   "2026-11-24": {
    "creations": 2671,
-   "liquidations": 49,
-   "receiverships": 29,
+   "liquidations": 37,
+   "receiverships": 27,
    "strikeoffs": 2330
   },
   "2026-11-25": {
    "creations": 3729,
-   "liquidations": 609,
-   "receiverships": 253,
+   "liquidations": 469,
+   "receiverships": 244,
    "strikeoffs": 2429
   },
   "2026-11-26": {
    "creations": 1925,
-   "liquidations": 208,
-   "receiverships": 80,
+   "liquidations": 147,
+   "receiverships": 70,
    "strikeoffs": 1295
   },
   "2026-11-27": {
    "creations": 2554,
-   "liquidations": 434,
-   "receiverships": 122,
+   "liquidations": 351,
+   "receiverships": 114,
    "strikeoffs": 1587
   },
   "2026-11-29": {
    "creations": 2091,
-   "liquidations": 194,
-   "receiverships": 94,
+   "liquidations": 151,
+   "receiverships": 84,
    "strikeoffs": 8128
   },
   "2026-11-30": {
    "creations": 2945,
-   "liquidations": 154,
-   "receiverships": 77,
+   "liquidations": 122,
+   "receiverships": 73,
    "strikeoffs": 2105
+  },
+  "2026-12-02": {
+   "creations": 3207,
+   "liquidations": 157,
+   "receiverships": 71,
+   "strikeoffs": 2278
   }
  }
 }

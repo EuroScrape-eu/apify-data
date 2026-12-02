@@ -4,7 +4,7 @@
   'use strict';
   function neutre(s) { return /^[=+@\t\r]/.test(s) || /^-(?!\d+([.,]\d+)?$)/.test(s) ? "'" + s : s; }  // 30/11/2026 : une cellule « =… » venue d'une API ne devient pas une formule dans Excel
   var FR = document.documentElement.lang === 'fr', MAX = 100;
-  function t(en, fr) { return FR ? fr : en; }
+  function t(en, fr) { if (FR) return fr; var d = window.ES_I18N; return d && Object.prototype.hasOwnProperty.call(d, en) ? d[en] : en; }
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function attendre(ms) { return new Promise(function (ok) { setTimeout(ok, ms); }); }
@@ -53,7 +53,7 @@
         var ok = lignes.filter(function (l) { return l.s[0] === 'ok'; }).length, ko = lignes.filter(function (l) { return l.s[0] === 'ko'; }).length;
         var h = '<div class="resultat"><p class="grand"><strong>' + fini + '</strong>/' + liste.length + t(' checked', ' contrôlés') + '</p>' +
           '<p class="quoi">' + ok + t(' valid · ', ' valides · ') + ko + t(' invalid · ', ' invalides · ') + (fini - ok - ko) + t(' not checked', ' non vérifiés') + '</p>' +
-          (trop ? '<p class="petit">' + t('Only the first ' + MAX + ' numbers were checked.', 'Seuls les ' + MAX + ' premiers numéros ont été contrôlés.') + '</p>' : '') +
+          (trop ? '<p class="petit">' + t('Only the first {n} numbers were checked.', 'Seuls les {n} premiers numéros ont été contrôlés.').replace('{n}', MAX) + '</p>' : '') +
           (fini === liste.length ? '<p><button type="button" class="copier" id="vat-csv">' + t('Download CSV', 'Télécharger le CSV') + '</button></p>' +
             '<p class="petit">' + t('A whole customer or supplier file, thousands of numbers in one run, on a schedule: ', 'Un fichier entier de clients ou de fournisseurs, des milliers de numéros en un passage, à date fixe : ') +
             '<a href="https://apify.com/euroscrape/vat-validator" rel="noopener">EU VAT Validator</a>' + t(' ($2 per 1,000 numbers).', ' (2 $ les 1 000 numéros).') + '</p>' : '') +

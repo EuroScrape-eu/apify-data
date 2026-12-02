@@ -1,9 +1,15 @@
 {
  "electricity-cheapest-hours": [
   {
+   "date": "2026-12-02",
+   "title": "Day-ahead electricity prices for 2 December 2026: Sweden Malmö cheapest (201.26 €/MWh), Hungary most expensive (319.03 €/MWh)",
+   "text": "Average day-ahead price in 15 European bidding zones for delivery on 2 December 2026: from 201.26 €/MWh in Sweden Malmö to 319.03 €/MWh in Hungary. In Sweden Malmö, the cheapest 3-hour window starts at 00:00 CET (123.13 €/MWh on average). No zone has an hour at a negative price.",
+   "publie": "2026-12-01"
+  },
+  {
    "date": "2026-12-01",
-   "title": "Day-ahead electricity prices for 1 December 2026: Finland cheapest (86.66 €/MWh), Slovakia most expensive (252.27 €/MWh)",
-   "text": "Average day-ahead price in 28 European bidding zones for delivery on 1 December 2026: from 86.66 €/MWh in Finland to 252.27 €/MWh in Slovakia. In Finland, the cheapest 3-hour window starts at 01:30 CET (43.28 €/MWh on average). No zone has an hour at a negative price.",
+   "title": "Day-ahead electricity prices for 1 December 2026: Sweden Malmö cheapest (148.38 €/MWh), Hungary most expensive (250.45 €/MWh)",
+   "text": "Average day-ahead price in 15 European bidding zones for delivery on 1 December 2026: from 148.38 €/MWh in Sweden Malmö to 250.45 €/MWh in Hungary. In Sweden Malmö, the cheapest 3-hour window starts at 01:00 CET (102.57 €/MWh on average). No zone has an hour at a negative price.",
    "publie": "2026-11-30"
   },
   {
@@ -117,9 +123,15 @@
  ],
  "prix-carburants-villes": [
   {
+   "date": "2026-12-02",
+   "title": "Fuel prices in 20 French cities on 2 December 2026: cheapest diesel 1.901 €/L near Bordeaux",
+   "text": "Within 10 km of 20 French cities on 2 December 2026: the cheapest diesel is 1.901 €/L near Bordeaux and the cheapest E10 is 1.790 €/L near Bordeaux. The median diesel price goes from 1.953 €/L (Nantes) to 2.164 €/L (Paris).",
+   "publie": "2026-12-02"
+  },
+  {
    "date": "2026-12-01",
    "title": "Fuel prices in 20 French cities on 1 December 2026: cheapest diesel 1.901 €/L near Bordeaux",
-   "text": "Within 10 km of 20 French cities on 1 December 2026: the cheapest diesel is 1.901 €/L near Bordeaux and the cheapest E10 is 1.787 €/L near Bordeaux. The median diesel price goes from 1.959 €/L (Nantes) to 2.164 €/L (Paris).",
+   "text": "Within 10 km of 20 French cities on 1 December 2026: the cheapest diesel is 1.901 €/L near Bordeaux and the cheapest E10 is 1.787 €/L near Bordeaux. The median diesel price goes from 1.953 €/L (Nantes) to 2.164 €/L (Paris).",
    "publie": "2026-12-01"
   },
   {
@@ -239,184 +251,184 @@
  ],
  "us-new-business-filings-per-day": [
   {
+   "date": "2026-11-30",
+   "publie": "2026-12-01",
+   "title": "New business filings on 30 November 2026: New York 889, Colorado 723, Connecticut 114",
+   "text": "New business entities registered on 30 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 889, Colorado 723, Connecticut 114 (1,726 in total)."
+  },
+  {
    "date": "2026-11-29",
    "publie": "2026-11-30",
-   "title": "New business filings on 29 November 2026: New York 155, Colorado 241, Connecticut 37",
-   "text": "New business entities registered on 29 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 155, Colorado 241, Connecticut 37 (433 in total)."
+   "title": "New business filings on 29 November 2026: New York 155, Colorado 241, Connecticut 55",
+   "text": "New business entities registered on 29 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 155, Colorado 241, Connecticut 55 (451 in total)."
   },
   {
    "date": "2026-11-28",
    "publie": "2026-11-29",
-   "title": "New business filings on 28 November 2026: New York 148, Colorado 202, Connecticut 28",
-   "text": "New business entities registered on 28 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 148, Colorado 202, Connecticut 28 (378 in total)."
+   "title": "New business filings on 28 November 2026: New York 149, Colorado 202, Connecticut 60",
+   "text": "New business entities registered on 28 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 149, Colorado 202, Connecticut 60 (411 in total)."
   },
   {
    "date": "2026-11-27",
    "publie": "2026-11-28",
-   "title": "New business filings on 27 November 2026: New York 280, Colorado 330, Connecticut 49",
-   "text": "New business entities registered on 27 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 280, Colorado 330, Connecticut 49 (659 in total)."
+   "title": "New business filings on 27 November 2026: New York 291, Colorado 330, Connecticut 93",
+   "text": "New business entities registered on 27 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 291, Colorado 330, Connecticut 93 (714 in total)."
   },
   {
    "date": "2026-11-26",
    "publie": "2026-11-27",
-   "title": "New business filings on 26 November 2026: New York 166, Colorado 283, Connecticut 30",
-   "text": "New business entities registered on 26 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 166, Colorado 283, Connecticut 30 (479 in total)."
+   "title": "New business filings on 26 November 2026: New York 166, Colorado 283, Connecticut 49",
+   "text": "New business entities registered on 26 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 166, Colorado 283, Connecticut 49 (498 in total)."
   },
   {
    "date": "2026-11-25",
    "publie": "2026-11-26",
-   "title": "New business filings on 25 November 2026: New York 768, Colorado 568, Connecticut 137",
-   "text": "New business entities registered on 25 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 768, Colorado 568, Connecticut 137 (1,473 in total)."
+   "title": "New business filings on 25 November 2026: New York 779, Colorado 568, Connecticut 197",
+   "text": "New business entities registered on 25 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 779, Colorado 568, Connecticut 197 (1,544 in total)."
   },
   {
    "date": "2026-11-24",
    "publie": "2026-11-25",
-   "title": "New business filings on 24 November 2026: New York 882, Colorado 611, Connecticut 190",
-   "text": "New business entities registered on 24 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 882, Colorado 611, Connecticut 190 (1,683 in total)."
+   "title": "New business filings on 24 November 2026: New York 889, Colorado 611, Connecticut 189",
+   "text": "New business entities registered on 24 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 889, Colorado 611, Connecticut 189 (1,689 in total)."
   },
   {
    "date": "2026-11-23",
    "publie": "2026-11-24",
-   "title": "New business filings on 23 November 2026: New York 1,033, Colorado 661, Connecticut 241",
-   "text": "New business entities registered on 23 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 1,033, Colorado 661, Connecticut 241 (1,935 in total)."
+   "title": "New business filings on 23 November 2026: New York 1,036, Colorado 661, Connecticut 241",
+   "text": "New business entities registered on 23 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 1,036, Colorado 661, Connecticut 241 (1,938 in total)."
   },
   {
    "date": "2026-11-22",
    "publie": "2026-11-23",
    "title": "New business filings on 22 November 2026: New York 153, Colorado 227, Connecticut 60",
-   "text": "New business entities registered on 22 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 153, Colorado 227, Connecticut 60 (440 in total)."
+   "text": "New business entities registered on 22 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 153, Colorado 227, Connecticut 60 (440 in total)."
   },
   {
    "date": "2026-11-21",
    "publie": "2026-11-22",
    "title": "New business filings on 21 November 2026: New York 130, Colorado 210, Connecticut 62",
-   "text": "New business entities registered on 21 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 130, Colorado 210, Connecticut 62 (402 in total)."
+   "text": "New business entities registered on 21 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 130, Colorado 210, Connecticut 62 (402 in total)."
   },
   {
    "date": "2026-11-20",
    "publie": "2026-11-21",
-   "title": "New business filings on 20 November 2026: New York 774, Colorado 498, Connecticut 192",
-   "text": "New business entities registered on 20 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 774, Colorado 498, Connecticut 192 (1,464 in total)."
+   "title": "New business filings on 20 November 2026: New York 789, Colorado 498, Connecticut 192",
+   "text": "New business entities registered on 20 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 789, Colorado 498, Connecticut 192 (1,479 in total)."
   },
   {
    "date": "2026-11-19",
    "publie": "2026-11-20",
-   "title": "New business filings on 19 November 2026: New York 908, Colorado 631, Connecticut 206",
-   "text": "New business entities registered on 19 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 908, Colorado 631, Connecticut 206 (1,745 in total)."
+   "title": "New business filings on 19 November 2026: New York 924, Colorado 631, Connecticut 206",
+   "text": "New business entities registered on 19 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 924, Colorado 631, Connecticut 206 (1,761 in total)."
   },
   {
    "date": "2026-11-18",
    "publie": "2026-11-19",
-   "title": "New business filings on 18 November 2026: New York 1,050, Colorado 614, Connecticut 206",
-   "text": "New business entities registered on 18 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 1,050, Colorado 614, Connecticut 206 (1,870 in total)."
+   "title": "New business filings on 18 November 2026: New York 1,061, Colorado 614, Connecticut 206",
+   "text": "New business entities registered on 18 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 1,061, Colorado 614, Connecticut 206 (1,881 in total)."
   },
   {
    "date": "2026-11-17",
    "publie": "2026-11-18",
-   "title": "New business filings on 17 November 2026: New York 960, Colorado 703, Connecticut 242",
-   "text": "New business entities registered on 17 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 960, Colorado 703, Connecticut 242 (1,905 in total)."
+   "title": "New business filings on 17 November 2026: New York 960, Colorado 703, Connecticut 241",
+   "text": "New business entities registered on 17 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 960, Colorado 703, Connecticut 241 (1,904 in total)."
   },
   {
    "date": "2026-11-16",
    "publie": "2026-11-17",
    "title": "New business filings on 16 November 2026: New York 1,118, Colorado 757, Connecticut 235",
-   "text": "New business entities registered on 16 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 1,118, Colorado 757, Connecticut 235 (2,110 in total)."
+   "text": "New business entities registered on 16 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 1,118, Colorado 757, Connecticut 235 (2,110 in total)."
   },
   {
    "date": "2026-11-15",
    "publie": "2026-11-16",
    "title": "New business filings on 15 November 2026: New York 173, Colorado 97, Connecticut 64",
-   "text": "New business entities registered on 15 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 173, Colorado 97, Connecticut 64 (334 in total)."
+   "text": "New business entities registered on 15 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 173, Colorado 97, Connecticut 64 (334 in total)."
   },
   {
    "date": "2026-11-14",
    "publie": "2026-11-15",
    "title": "New business filings on 14 November 2026: New York 166, Colorado 211, Connecticut 77",
-   "text": "New business entities registered on 14 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 166, Colorado 211, Connecticut 77 (454 in total)."
+   "text": "New business entities registered on 14 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 166, Colorado 211, Connecticut 77 (454 in total)."
   },
   {
    "date": "2026-11-13",
    "publie": "2026-11-14",
    "title": "New business filings on 13 November 2026: New York 890, Colorado 535, Connecticut 187",
-   "text": "New business entities registered on 13 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 890, Colorado 535, Connecticut 187 (1,612 in total)."
+   "text": "New business entities registered on 13 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 890, Colorado 535, Connecticut 187 (1,612 in total)."
   },
   {
    "date": "2026-11-12",
    "publie": "2026-11-13",
    "title": "New business filings on 12 November 2026: New York 916, Colorado 581, Connecticut 210",
-   "text": "New business entities registered on 12 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 916, Colorado 581, Connecticut 210 (1,707 in total)."
+   "text": "New business entities registered on 12 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 916, Colorado 581, Connecticut 210 (1,707 in total)."
   },
   {
    "date": "2026-11-11",
    "publie": "2026-11-12",
    "title": "New business filings on 11 November 2026: New York 751, Colorado 598, Connecticut 175",
-   "text": "New business entities registered on 11 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 751, Colorado 598, Connecticut 175 (1,524 in total)."
+   "text": "New business entities registered on 11 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 751, Colorado 598, Connecticut 175 (1,524 in total)."
   },
   {
    "date": "2026-11-10",
    "publie": "2026-11-11",
    "title": "New business filings on 10 November 2026: New York 996, Colorado 593, Connecticut 255",
-   "text": "New business entities registered on 10 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 996, Colorado 593, Connecticut 255 (1,844 in total)."
+   "text": "New business entities registered on 10 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 996, Colorado 593, Connecticut 255 (1,844 in total)."
   },
   {
    "date": "2026-11-09",
    "publie": "2026-11-10",
    "title": "New business filings on 9 November 2026: New York 1,032, Colorado 622, Connecticut 263",
-   "text": "New business entities registered on 9 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 1,032, Colorado 622, Connecticut 263 (1,917 in total)."
+   "text": "New business entities registered on 9 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 1,032, Colorado 622, Connecticut 263 (1,917 in total)."
   },
   {
    "date": "2026-11-08",
    "publie": "2026-11-09",
    "title": "New business filings on 8 November 2026: New York 139, Colorado 202, Connecticut 69",
-   "text": "New business entities registered on 8 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 139, Colorado 202, Connecticut 69 (410 in total)."
+   "text": "New business entities registered on 8 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 139, Colorado 202, Connecticut 69 (410 in total)."
   },
   {
    "date": "2026-11-07",
    "publie": "2026-11-08",
    "title": "New business filings on 7 November 2026: New York 153, Colorado 222, Connecticut 81",
-   "text": "New business entities registered on 7 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 153, Colorado 222, Connecticut 81 (456 in total)."
+   "text": "New business entities registered on 7 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 153, Colorado 222, Connecticut 81 (456 in total)."
   },
   {
    "date": "2026-11-06",
    "publie": "2026-11-07",
    "title": "New business filings on 6 November 2026: New York 835, Colorado 538, Connecticut 185",
-   "text": "New business entities registered on 6 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 835, Colorado 538, Connecticut 185 (1,558 in total)."
+   "text": "New business entities registered on 6 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 835, Colorado 538, Connecticut 185 (1,558 in total)."
   },
   {
    "date": "2026-11-05",
    "publie": "2026-11-06",
    "title": "New business filings on 5 November 2026: New York 919, Colorado 569, Connecticut 212",
-   "text": "New business entities registered on 5 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 919, Colorado 569, Connecticut 212 (1,700 in total)."
+   "text": "New business entities registered on 5 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 919, Colorado 569, Connecticut 212 (1,700 in total)."
   },
   {
    "date": "2026-11-04",
    "publie": "2026-11-05",
    "title": "New business filings on 4 November 2026: New York 951, Colorado 614, Connecticut 214",
-   "text": "New business entities registered on 4 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 951, Colorado 614, Connecticut 214 (1,779 in total)."
+   "text": "New business entities registered on 4 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 951, Colorado 614, Connecticut 214 (1,779 in total)."
   },
   {
    "date": "2026-11-03",
    "publie": "2026-11-04",
    "title": "New business filings on 3 November 2026: New York 1,003, Colorado 677, Connecticut 212",
-   "text": "New business entities registered on 3 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 1,003, Colorado 677, Connecticut 212 (1,892 in total)."
+   "text": "New business entities registered on 3 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 1,003, Colorado 677, Connecticut 212 (1,892 in total)."
   },
   {
    "date": "2026-11-02",
    "publie": "2026-11-03",
    "title": "New business filings on 2 November 2026: New York 1,043, Colorado 638, Connecticut 232",
-   "text": "New business entities registered on 2 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 1,043, Colorado 638, Connecticut 232 (1,913 in total)."
+   "text": "New business entities registered on 2 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 1,043, Colorado 638, Connecticut 232 (1,913 in total)."
   },
   {
    "date": "2026-11-01",
    "publie": "2026-11-02",
    "title": "New business filings on 1 November 2026: New York 169, Colorado 260, Connecticut 66",
-   "text": "New business entities registered on 1 November 2026, as published in each state’s open-data portal on 1 December 2026: New York 169, Colorado 260, Connecticut 66 (495 in total)."
-  },
-  {
-   "date": "2026-10-31",
-   "publie": "2026-11-01",
-   "title": "New business filings on 31 October 2026: New York 148, Colorado 213, Connecticut 68",
-   "text": "New business entities registered on 31 October 2026, as published in each state’s open-data portal on 1 December 2026: New York 148, Colorado 213, Connecticut 68 (429 in total)."
+   "text": "New business entities registered on 1 November 2026, as published in each state’s open-data portal on 2 December 2026: New York 169, Colorado 260, Connecticut 66 (495 in total)."
   }
  ]
 }

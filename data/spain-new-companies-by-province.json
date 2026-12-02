@@ -1,5 +1,5 @@
 {
- "countedOn": "2026-12-01",
+ "countedOn": "2026-12-02",
  "note": "Incorporations (constituciones) published in the BORME, section A, counted by publication day and province with the EuroScrape spain-companies Actor run locally. n: incorporations; sl: of which sociedades limitadas. No names kept.",
  "source": "https://www.boe.es/diario_borme/",
  "perDay": {
@@ -3690,55 +3690,63 @@
    }
   },
   "2026-12-01": {
-   "BARCELONA": {
-    "n": 75,
-    "sl": 75
+   "SEVILLA": {
+    "n": 50,
+    "sl": 50
    },
-   "LAS PALMAS": {
-    "n": 14,
-    "sl": 14
+   "BADAJOZ": {
+    "n": 4,
+    "sl": 4
    },
-   "ILLES BALEARS": {
-    "n": 25,
-    "sl": 25
+   "CÓRDOBA": {
+    "n": 15,
+    "sl": 15
    },
    "ZARAGOZA": {
     "n": 14,
     "sl": 14
    },
+   "VALENCIA/VALÈNCIA": {
+    "n": 37,
+    "sl": 37
+   },
+   "BARCELONA": {
+    "n": 75,
+    "sl": 75
+   },
    "MÁLAGA": {
     "n": 51,
     "sl": 51
-   },
-   "LEÓN": {
-    "n": 4,
-    "sl": 4
-   },
-   "SEVILLA": {
-    "n": 50,
-    "sl": 50
-   },
-   "A CORUÑA": {
-    "n": 18,
-    "sl": 18
    },
    "MADRID": {
     "n": 121,
     "sl": 120
    },
+   "LLEIDA": {
+    "n": 5,
+    "sl": 5
+   },
+   "TARRAGONA": {
+    "n": 4,
+    "sl": 4
+   },
+   "ILLES BALEARS": {
+    "n": 25,
+    "sl": 25
+   },
+   "A CORUÑA": {
+    "n": 18,
+    "sl": 18
+   },
+   "ASTURIAS": {
+    "n": 7,
+    "sl": 7
+   },
    "ALICANTE/ALACANT": {
     "n": 31,
     "sl": 30
    },
-   "GIRONA": {
-    "n": 7,
-    "sl": 7
-   },
-   "TOLEDO": {
-    "n": 13,
-    "sl": 13
-   },
-   "ASTURIAS": {
+   "CÁDIZ": {
     "n": 7,
     "sl": 7
    },
@@ -3746,47 +3754,51 @@
     "n": 30,
     "sl": 30
    },
-   "ALMERÍA": {
-    "n": 13,
-    "sl": 13
+   "PONTEVEDRA": {
+    "n": 6,
+    "sl": 6
    },
    "MURCIA": {
     "n": 10,
     "sl": 10
    },
-   "VALENCIA/VALÈNCIA": {
-    "n": 37,
-    "sl": 37
+   "TOLEDO": {
+    "n": 13,
+    "sl": 13
+   },
+   "ALMERÍA": {
+    "n": 13,
+    "sl": 13
+   },
+   "LEÓN": {
+    "n": 4,
+    "sl": 4
+   },
+   "SEGOVIA": {
+    "n": 4,
+    "sl": 4
+   },
+   "LAS PALMAS": {
+    "n": 14,
+    "sl": 14
+   },
+   "ALBACETE": {
+    "n": 7,
+    "sl": 5
    },
    "ARABA/ÁLAVA": {
     "n": 6,
     "sl": 6
    },
-   "LLEIDA": {
-    "n": 5,
-    "sl": 5
-   },
-   "CÁDIZ": {
-    "n": 7,
-    "sl": 7
-   },
-   "CÓRDOBA": {
-    "n": 15,
-    "sl": 15
-   },
-   "PONTEVEDRA": {
-    "n": 6,
-    "sl": 6
-   },
-   "LA RIOJA": {
-    "n": 2,
-    "sl": 2
-   },
    "NAVARRA": {
     "n": 6,
     "sl": 6
    },
-   "BADAJOZ": {
+   "GIRONA": {
+    "n": 7,
+    "sl": 7
+   },
+   "VALLADOLID": {
     "n": 4,
     "sl": 4
    },
@@ -3794,21 +3806,143 @@
     "n": 4,
     "sl": 4
    },
-   "ALBACETE": {
-    "n": 7,
-    "sl": 5
+   "LA RIOJA": {
+    "n": 2,
+    "sl": 2
+   }
+  },
+  "2026-12-02": {
+   "BARCELONA": {
+    "n": 93,
+    "sl": 93
    },
-   "SEGOVIA": {
+   "NAVARRA": {
+    "n": 8,
+    "sl": 8
+   },
+   "MADRID": {
+    "n": 116,
+    "sl": 115
+   },
+   "GIRONA": {
+    "n": 13,
+    "sl": 13
+   },
+   "VALENCIA/VALÈNCIA": {
+    "n": 34,
+    "sl": 34
+   },
+   "CÁDIZ": {
+    "n": 10,
+    "sl": 10
+   },
+   "HUELVA": {
     "n": 4,
     "sl": 4
+   },
+   "TERUEL": {
+    "n": 8,
+    "sl": 8
+   },
+   "CASTELLÓN/CASTELLÓ": {
+    "n": 11,
+    "sl": 11
+   },
+   "ALMERÍA": {
+    "n": 14,
+    "sl": 14
+   },
+   "LLEIDA": {
+    "n": 8,
+    "sl": 8
+   },
+   "CÓRDOBA": {
+    "n": 5,
+    "sl": 5
+   },
+   "ALICANTE/ALACANT": {
+    "n": 29,
+    "sl": 29
+   },
+   "LAS PALMAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "MÁLAGA": {
+    "n": 41,
+    "sl": 41
+   },
+   "ILLES BALEARS": {
+    "n": 22,
+    "sl": 22
+   },
+   "GRANADA": {
+    "n": 19,
+    "sl": 19
+   },
+   "PONTEVEDRA": {
+    "n": 9,
+    "sl": 9
+   },
+   "ALBACETE": {
+    "n": 4,
+    "sl": 4
+   },
+   "ZARAGOZA": {
+    "n": 10,
+    "sl": 10
+   },
+   "LA RIOJA": {
+    "n": 1,
+    "sl": 1
+   },
+   "BURGOS": {
+    "n": 12,
+    "sl": 12
+   },
+   "TARRAGONA": {
+    "n": 10,
+    "sl": 10
+   },
+   "ASTURIAS": {
+    "n": 6,
+    "sl": 6
+   },
+   "LUGO": {
+    "n": 2,
+    "sl": 2
+   },
+   "MURCIA": {
+    "n": 6,
+    "sl": 6
+   },
+   "HUESCA": {
+    "n": 3,
+    "sl": 3
+   },
+   "A CORUÑA": {
+    "n": 4,
+    "sl": 4
+   },
+   "BADAJOZ": {
+    "n": 5,
+    "sl": 5
+   },
+   "PALENCIA": {
+    "n": 3,
+    "sl": 3
    },
    "VALLADOLID": {
     "n": 4,
     "sl": 4
    },
-   "TARRAGONA": {
-    "n": 4,
-    "sl": 4
+   "LEÓN": {
+    "n": 1,
+    "sl": 1
+   },
+   "CEUTA": {
+    "n": 1,
+    "sl": 1
    }
   }
  }

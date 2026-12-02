@@ -1,28 +1,28 @@
 ---
 lang: en
 ---
-# New business filings per day in New York, Colorado and Connecticut (17 November to 30 November 2026)
+# New business filings per day in New York, Colorado and Connecticut (18 November to 1 December 2026)
 
-The number of new business entities registered each day in New York, Colorado and Connecticut, counted on 1 December 2026 in each state's open-data portal. Updated every day. The last few days still rise while the states publish late filings, so every count is the figure as published on the day of counting. Weekends are always far below working days.
+The number of new business entities registered each day in New York, Colorado and Connecticut, counted on 2 December 2026 in each state's open-data portal. Updated every day. The last few days still rise while the states publish late filings, so every count is the figure as published on the day of counting. Weekends are always far below working days.
 
 | Day | New York | Colorado | Connecticut | Total |
 |---|---|---|---|---|
-| Mon 30 November | — | 1 | — | — |
-| Sun 29 November | 155 | 241 | 37 | 433 |
-| Sat 28 November | 148 | 202 | 28 | 378 |
-| Fri 27 November | 280 | 330 | 49 | 659 |
-| Thu 26 November | 166 | 283 | 30 | 479 |
-| Wed 25 November | 768 | 568 | 137 | 1,473 |
-| Tue 24 November | 882 | 611 | 190 | 1,683 |
-| Mon 23 November | 1,033 | 661 | 241 | 1,935 |
+| Tue 1 December | — | — | 1 | — |
+| Mon 30 November | 889 | 723 | 114 | 1,726 |
+| Sun 29 November | 155 | 241 | 55 | 451 |
+| Sat 28 November | 149 | 202 | 60 | 411 |
+| Fri 27 November | 291 | 330 | 93 | 714 |
+| Thu 26 November | 166 | 283 | 49 | 498 |
+| Wed 25 November | 779 | 568 | 197 | 1,544 |
+| Tue 24 November | 889 | 611 | 189 | 1,689 |
+| Mon 23 November | 1,036 | 661 | 241 | 1,938 |
 | Sun 22 November | 153 | 227 | 60 | 440 |
 | Sat 21 November | 130 | 210 | 62 | 402 |
-| Fri 20 November | 774 | 498 | 192 | 1,464 |
-| Thu 19 November | 908 | 631 | 206 | 1,745 |
-| Wed 18 November | 1,050 | 614 | 206 | 1,870 |
-| Tue 17 November | 960 | 703 | 242 | 1,905 |
+| Fri 20 November | 789 | 498 | 192 | 1,479 |
+| Thu 19 November | 924 | 631 | 206 | 1,761 |
+| Wed 18 November | 1,061 | 614 | 206 | 1,881 |
 
-Average per working day over these 14 days: New York 758, Colorado 490, Connecticut 166.
+Average per working day over these 14 days: New York 758, Colorado 547, Connecticut 149.
 
 ## Get the companies behind the numbers
 
