@@ -10,7 +10,7 @@
   var DIX_PLUS = '11,12,21,22,31,32,41,42,51,52,53';
   var registre = null;
 
-  function t(en, fr) { return FR ? fr : en; }
+  function t(en, fr) { if (FR) return fr; var d = window.ES_I18N; return d && Object.prototype.hasOwnProperty.call(d, en) ? d[en] : en; }
   function $(id) { return document.getElementById(id); }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -312,11 +312,36 @@
     var cle = (12 + 3 * (parseInt(siren, 10) % 97)) % 97;
     return (cle < 10 ? '0' : '') + cle;
   }
+  // 02/12/2026 : SIRET : Luhn sur les 14 chiffres, sauf les établissements de La Poste (hors siège) : somme des 14 chiffres multiple de 5
+  function siretOk(s) {
+    if (s.slice(0, 9) === '356000000' && s !== '35600000000048') {
+      var n = 0;
+      for (var i = 0; i < 14; i++) n += s.charCodeAt(i) - 48;
+      return n % 5 === 0;
+    }
+    return luhn(s);
+  }
   function tva() {
     var boite = $('tva');
     if (!boite) return;
     var champ = $('tva-num'), sortie = $('tva-res'), bouton = $('tva-go');
     function erreur(texte) { sortie.innerHTML = '<div class="resultat"><p class="erreur">' + esc(texte) + '</p></div>'; }
+    // 02/12/2026 : numéro de TVA de Monaco (FR + clé + 9 chiffres commençant par 000) : pas un SIREN, donc ni Luhn ni fiche au registre
+    function monaco(cle, chiffres) {
+      var numero = 'FR' + (/^\d{2}$/.test(cle) ? cleTva(chiffres) : cle) + chiffres;
+      var h = '<div class="resultat"><p class="quoi">' + t('Monaco VAT number', 'Numéro de TVA de Monaco') + '</p>';
+      h += '<p class="ligne"><span class="tva">' + esc(numero) + '</span><button type="button" class="copier" data-copie="' + esc(numero) + '">' + t('Copy', 'Copier') + '</button></p>';
+      if (!/^\d{2}$/.test(cle)) h += '<p>' + t('The number you typed has a key with letters: it cannot be checked here. Check it in VIES.',
+        'Le numéro saisi a une clé avec des lettres : elle ne se contrôle pas ici. Vérifiez-le dans VIES.') + '</p>';
+      else if (cle === cleTva(chiffres)) h += '<p>✓ ' + t('The key of the number you typed is correct.', 'La clé du numéro saisi est correcte.') + '</p>';
+      else h += '<p class="erreur">' + t('The key of the number you typed (', 'La clé du numéro saisi (') + esc(cle) +
+        t(') does not match its 9 digits. The expected number is shown above.', ') ne correspond pas à ses 9 chiffres. Le numéro attendu est affiché ci-dessus.') + '</p>';
+      h += '<p class="petit">' + t('Companies based in Monaco have French VAT numbers whose 9 digits start with 000. These digits are not a SIREN, so there is no record in the French company register. Confirm the number in ',
+        'Les entreprises installées à Monaco ont un numéro de TVA français dont les 9 chiffres commencent par 000. Ces chiffres ne sont pas un SIREN : il n’y a donc pas de fiche au registre des entreprises français. Confirmez le numéro dans ') +
+        '<a href="https://ec.europa.eu/taxation_customs/vies/" rel="noopener">VIES</a>' + t(', the European Commission’s register.', ', le registre de la Commission européenne.') + '</p></div>';
+      sortie.innerHTML = h;
+      brancherCopie(sortie);
+    }
     function lancer() {
       var brut = champ.value.toUpperCase().replace(/[\s.\-_]/g, '');
       var siren = null, siret = null, cleDonnee = null;
@@ -325,20 +350,21 @@
       else if (/^FR[0-9A-Z]{2}\d{9}$/.test(brut)) { cleDonnee = brut.slice(2, 4); siren = brut.slice(4); }
       else return erreur(t('Type a SIREN (9 digits), a SIRET (14 digits) or a French VAT number (FR + 11 characters).',
         'Saisissez un SIREN (9 chiffres), un SIRET (14 chiffres) ou un numéro de TVA français (FR + 11 caractères).'));
+      if (cleDonnee && siren.slice(0, 3) === '000') return monaco(cleDonnee, siren);
       if (!luhn(siren)) return erreur(t('This is not a valid SIREN: the check digit does not match (Luhn formula). Check for a typing error.',
         'Ce n’est pas un SIREN valide : le chiffre de contrôle ne correspond pas (formule de Luhn). Vérifiez la saisie.'));
-      var numero = 'FR' + cleTva(siren) + siren;
+      var numero = cleDonnee && !/^\d{2}$/.test(cleDonnee) ? brut : 'FR' + cleTva(siren) + siren;  // clé à lettres : on garde le numéro saisi
       var h = '<div class="resultat">';
       h += '<p class="quoi">' + t('Intra-community VAT number for SIREN ', 'Numéro de TVA intracommunautaire du SIREN ') + esc(siren.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3')) + '</p>';
       h += '<p class="ligne"><span class="tva">' + esc(numero) + '</span><button type="button" class="copier" data-copie="' + esc(numero) + '">' + t('Copy', 'Copier') + '</button></p>';
       if (cleDonnee) {
-        if (!/^\d{2}$/.test(cleDonnee)) h += '<p>' + t('The number you typed has a key with letters (old format): it cannot be recomputed from the SIREN. Check it in VIES.',
-          'Le numéro saisi a une clé avec des lettres (ancien format) : elle ne se recalcule pas à partir du SIREN. Vérifiez-le dans VIES.') + '</p>';
+        if (!/^\d{2}$/.test(cleDonnee)) h += '<p>' + t('The number you typed has a key with letters: it cannot be checked here. Check it in VIES.',
+          'Le numéro saisi a une clé avec des lettres : elle ne se contrôle pas ici. Vérifiez-le dans VIES.') + '</p>';
         else if (cleDonnee === cleTva(siren)) h += '<p>✓ ' + t('The key of the number you typed matches its SIREN.', 'La clé du numéro saisi correspond bien à son SIREN.') + '</p>';
         else h += '<p class="erreur">' + t('The key of the number you typed (', 'La clé du numéro saisi (') + esc(cleDonnee) +
           t(') does not match this SIREN. The expected number is shown above.', ') ne correspond pas à ce SIREN. Le numéro attendu est affiché ci-dessus.') + '</p>';
       }
-      if (siret && !luhn(siret) && siren !== '356000000') h += '<p class="erreur">' + t('The SIREN part is valid, but the full SIRET fails its check digit.',
+      if (siret && !siretOk(siret)) h += '<p class="erreur">' + t('The SIREN part is valid, but the full SIRET fails its check digit.',
         'La partie SIREN est valide, mais le SIRET complet échoue au contrôle.') + '</p>';
       h += '<p class="petit">' + t('This is the number the company has if it is registered for VAT. Small businesses under the VAT exemption scheme often have none in use: confirm in ',
         'C’est le numéro que porte l’entreprise si elle est assujettie à la TVA. Les petites entreprises en franchise en base n’en utilisent souvent pas : confirmez dans ') +
@@ -349,6 +375,7 @@
       bouton.disabled = true;
       Promise.all([charger(), appel({ q: siren, per_page: 1 })]).then(function (r) {
         var d = r[0], e = (r[1].results || []).filter(function (x) { return x.siren === siren; })[0];
+        if (e && !e.etat_administratif && !(e.nom_complet || e.nom_raison_sociale)) e = null;  // 01/12/2026 : fiche vide renvoyée par le registre (ex. 123456789) : introuvable, pas « cessée »
         var z = $('tva-fiche');
         if (!z) return;
         if (!e) {
@@ -372,6 +399,15 @@
         lignes.forEach(function (l) { f += '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; });
         f += '</dl><p class="petit">' + t('Source: API Recherche d’entreprises (DINUM), read live. ', 'Source : API Recherche d’entreprises (DINUM), lue en direct. ') +
           '<a href="https://annuaire-entreprises.data.gouv.fr/entreprise/' + esc(siren) + '" rel="noopener">' + t('Full record in the official directory', 'Fiche complète dans l’annuaire officiel') + ' ↗</a></p>';
+        // 01/12/2026 : la suite, sous le résultat : toute une liste de SIREN dans French Companies (lien suivi, offre lue dans le code)
+        var suite = boite.getAttribute('data-suite'), offre = boite.getAttribute('data-offre');
+        if (suite) {
+          f += '<div class="suite-robot"><p><strong>' + t('A whole list of SIRENs?', 'Toute une liste de SIREN ?') + '</strong> ' +
+            t('Paste them into French Companies: VAT number, directors, headcount and address of every company, in one run, as a spreadsheet.',
+              'Collez-les dans le robot French Companies : numéro de TVA, dirigeants, effectif et adresse de chaque entreprise, en un seul passage, dans un tableur.') +
+            (offre ? t(' The first {n} companies are free, once per Apify account.', ' Les {n} premières entreprises sont offertes, une fois par compte Apify.').replace('{n}', offre) : '') +
+            '</p><p><a class="lien-fort" href="' + esc(suite) + '">' + t('Try it with my list →', 'Essayer avec ma liste →') + '</a></p></div>';
+        }
         z.innerHTML = f;
       }).catch(function (err) {
         var z = $('tva-fiche');

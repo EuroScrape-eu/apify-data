@@ -1,0 +1,9551 @@
+{
+ "title": "US startup and private company funding per month (SEC Form D)",
+ "countedOn": "2026-12-02",
+ "definition": "New Form D notices filed with the SEC in the month (amendments excluded), pooled investment funds excluded. A Form D is the notice a company files after its first sale of securities in an exempt private offering (Regulation D or section 4(a)(5)): startups, growth companies, real estate and other private issuers.",
+ "source": "U.S. Securities and Exchange Commission: Form D data sets (Division of Economic and Risk Analysis), and EDGAR Form D filings for months not yet in the data sets",
+ "sourceUrl": "https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets",
+ "license": "Source data: U.S. SEC, public domain. Compilation: CC BY 4.0, EuroScrape (euroscrape.com).",
+ "secDataSetsTo": "2026-09",
+ "preliminaryMonths": [
+  "2026-10",
+  "2026-11"
+ ],
+ "latest": {
+  "month": "2026-11",
+  "newRaises": 1374,
+  "usRaises": 1318,
+  "amountSold": 22677301483,
+  "medianSold": 1250000,
+  "raises10m": 197,
+  "young": 1092,
+  "newFunds": 1832,
+  "preliminary": true,
+  "previousMonth": "2026-10",
+  "previousMonthRaises": 1526,
+  "changeFromPreviousMonth": -10.0,
+  "yearAgoMonth": "2025-11",
+  "yearAgoRaises": 1285,
+  "change": 6.9,
+  "rolling12From": "2025-12",
+  "rolling12": 17808,
+  "rolling12YearAgo": 16964,
+  "rolling12Change": 5.0,
+  "rolling12AmountSold": 262394760050,
+  "yearToDate": 16268,
+  "yearToDateYearAgo": 15442,
+  "yearToDateChange": 5.3,
+  "rankAllMonths": 109,
+  "monthsCounted": 155,
+  "rankSameMonth": 6,
+  "sameMonthYears": 13
+ },
+ "years": [
+  {
+   "year": 2014,
+   "newRaises": 16349,
+   "usRaises": 15461,
+   "amountSold": 139631180303,
+   "raises10m": 1740,
+   "young": 11931,
+   "newFunds": 5842,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2015,
+   "newRaises": 16570,
+   "usRaises": 15747,
+   "amountSold": 155344616240,
+   "raises10m": 1965,
+   "young": 12491,
+   "newFunds": 6449,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2016,
+   "newRaises": 16475,
+   "usRaises": 15523,
+   "amountSold": 131985037830,
+   "raises10m": 1765,
+   "young": 12495,
+   "newFunds": 6626,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2017,
+   "newRaises": 17108,
+   "usRaises": 16129,
+   "amountSold": 157281878261,
+   "raises10m": 1976,
+   "young": 12897,
+   "newFunds": 7486,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2018,
+   "newRaises": 18168,
+   "usRaises": 17004,
+   "amountSold": 291921530947,
+   "raises10m": 2245,
+   "young": 13803,
+   "newFunds": 9098,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2019,
+   "newRaises": 18092,
+   "usRaises": 16910,
+   "amountSold": 173415621626,
+   "raises10m": 2295,
+   "young": 13876,
+   "newFunds": 9416,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2020,
+   "newRaises": 16785,
+   "usRaises": 15448,
+   "amountSold": 200027316500,
+   "raises10m": 2385,
+   "young": 12415,
+   "newFunds": 11341,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2021,
+   "newRaises": 21566,
+   "usRaises": 19965,
+   "amountSold": 444555138995,
+   "raises10m": 4094,
+   "young": 16692,
+   "newFunds": 20928,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2022,
+   "newRaises": 21095,
+   "usRaises": 19867,
+   "amountSold": 342836855841,
+   "raises10m": 3557,
+   "young": 16782,
+   "newFunds": 20743,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2023,
+   "newRaises": 17374,
+   "usRaises": 16295,
+   "amountSold": 184739460854,
+   "raises10m": 2290,
+   "young": 13228,
+   "newFunds": 14497,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2024,
+   "newRaises": 17020,
+   "usRaises": 15911,
+   "amountSold": 168366746278,
+   "raises10m": 2329,
+   "young": 12830,
+   "newFunds": 15703,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2025,
+   "newRaises": 16982,
+   "usRaises": 15804,
+   "amountSold": 210895317204,
+   "raises10m": 2512,
+   "young": 12542,
+   "newFunds": 17735,
+   "months": 12,
+   "preliminaryMonths": 0,
+   "complete": true
+  },
+  {
+   "year": 2026,
+   "newRaises": 16268,
+   "usRaises": 15312,
+   "amountSold": 234053162115,
+   "raises10m": 2355,
+   "young": 12483,
+   "newFunds": 21489,
+   "months": 11,
+   "preliminaryMonths": 2,
+   "complete": false
+  }
+ ],
+ "statesLast12": [
+  {
+   "state": "CA",
+   "raises": 2483,
+   "amountSold": 76584057181,
+   "raisesYearBefore": 2253
+  },
+  {
+   "state": "TX",
+   "raises": 1752,
+   "amountSold": 19590350223,
+   "raisesYearBefore": 1776
+  },
+  {
+   "state": "NY",
+   "raises": 1656,
+   "amountSold": 48048779186,
+   "raisesYearBefore": 1600
+  },
+  {
+   "state": "FL",
+   "raises": 1152,
+   "amountSold": 8326661363,
+   "raisesYearBefore": 1009
+  },
+  {
+   "state": "CO",
+   "raises": 707,
+   "amountSold": 13346315435,
+   "raisesYearBefore": 795
+  },
+  {
+   "state": "DE",
+   "raises": 611,
+   "amountSold": 5752785454,
+   "raisesYearBefore": 504
+  },
+  {
+   "state": "MA",
+   "raises": 581,
+   "amountSold": 7202764750,
+   "raisesYearBefore": 605
+  },
+  {
+   "state": "IL",
+   "raises": 576,
+   "amountSold": 16861848979,
+   "raisesYearBefore": 488
+  },
+  {
+   "state": "GA",
+   "raises": 474,
+   "amountSold": 4972047895,
+   "raisesYearBefore": 441
+  },
+  {
+   "state": "WA",
+   "raises": 448,
+   "amountSold": 2627035987,
+   "raisesYearBefore": 431
+  },
+  {
+   "state": "PA",
+   "raises": 392,
+   "amountSold": 2357916636,
+   "raisesYearBefore": 364
+  },
+  {
+   "state": "NC",
+   "raises": 389,
+   "amountSold": 2395471408,
+   "raisesYearBefore": 403
+  },
+  {
+   "state": "OH",
+   "raises": 347,
+   "amountSold": 2295498566,
+   "raisesYearBefore": 334
+  },
+  {
+   "state": "VA",
+   "raises": 344,
+   "amountSold": 2133140535,
+   "raisesYearBefore": 296
+  },
+  {
+   "state": "UT",
+   "raises": 327,
+   "amountSold": 1595282773,
+   "raisesYearBefore": 266
+  },
+  {
+   "state": "AZ",
+   "raises": 325,
+   "amountSold": 1166894890,
+   "raisesYearBefore": 368
+  },
+  {
+   "state": "NJ",
+   "raises": 307,
+   "amountSold": 2033947059,
+   "raisesYearBefore": 262
+  },
+  {
+   "state": "NV",
+   "raises": 282,
+   "amountSold": 1454170399,
+   "raisesYearBefore": 210
+  },
+  {
+   "state": "MD",
+   "raises": 277,
+   "amountSold": 2874782122,
+   "raisesYearBefore": 248
+  },
+  {
+   "state": "MN",
+   "raises": 271,
+   "amountSold": 1122000563,
+   "raisesYearBefore": 276
+  },
+  {
+   "state": "WY",
+   "raises": 222,
+   "amountSold": 2732392151,
+   "raisesYearBefore": 140
+  },
+  {
+   "state": "MI",
+   "raises": 221,
+   "amountSold": 1209438230,
+   "raisesYearBefore": 210
+  },
+  {
+   "state": "IN",
+   "raises": 218,
+   "amountSold": 5085535671,
+   "raisesYearBefore": 172
+  },
+  {
+   "state": "TN",
+   "raises": 216,
+   "amountSold": 1502007697,
+   "raisesYearBefore": 225
+  },
+  {
+   "state": "VT",
+   "raises": 206,
+   "amountSold": 113929805,
+   "raisesYearBefore": 169
+  },
+  {
+   "state": "MO",
+   "raises": 151,
+   "amountSold": 3071534060,
+   "raisesYearBefore": 155
+  },
+  {
+   "state": "WI",
+   "raises": 149,
+   "amountSold": 529839883,
+   "raisesYearBefore": 148
+  },
+  {
+   "state": "CT",
+   "raises": 149,
+   "amountSold": 1833989938,
+   "raisesYearBefore": 156
+  },
+  {
+   "state": "OR",
+   "raises": 146,
+   "amountSold": 1155756666,
+   "raisesYearBefore": 180
+  },
+  {
+   "state": "SC",
+   "raises": 137,
+   "amountSold": 455813350,
+   "raisesYearBefore": 129
+  },
+  {
+   "state": "AL",
+   "raises": 124,
+   "amountSold": 633075396,
+   "raisesYearBefore": 127
+  },
+  {
+   "state": "AR",
+   "raises": 113,
+   "amountSold": 2831075038,
+   "raisesYearBefore": 82
+  },
+  {
+   "state": "DC",
+   "raises": 107,
+   "amountSold": 1024530737,
+   "raisesYearBefore": 109
+  },
+  {
+   "state": "OK",
+   "raises": 103,
+   "amountSold": 721132489,
+   "raisesYearBefore": 84
+  },
+  {
+   "state": "IA",
+   "raises": 91,
+   "amountSold": 693738093,
+   "raisesYearBefore": 77
+  },
+  {
+   "state": "KY",
+   "raises": 87,
+   "amountSold": 511575111,
+   "raisesYearBefore": 93
+  },
+  {
+   "state": "ID",
+   "raises": 81,
+   "amountSold": 234319729,
+   "raisesYearBefore": 90
+  },
+  {
+   "state": "KS",
+   "raises": 76,
+   "amountSold": 599893235,
+   "raisesYearBefore": 68
+  },
+  {
+   "state": "LA",
+   "raises": 63,
+   "amountSold": 459935813,
+   "raisesYearBefore": 48
+  },
+  {
+   "state": "NE",
+   "raises": 59,
+   "amountSold": 401979598,
+   "raisesYearBefore": 67
+  },
+  {
+   "state": "NH",
+   "raises": 45,
+   "amountSold": 297669259,
+   "raisesYearBefore": 52
+  },
+  {
+   "state": "ME",
+   "raises": 43,
+   "amountSold": 146718664,
+   "raisesYearBefore": 44
+  },
+  {
+   "state": "SD",
+   "raises": 36,
+   "amountSold": 75199522,
+   "raisesYearBefore": 28
+  },
+  {
+   "state": "MS",
+   "raises": 35,
+   "amountSold": 163824914,
+   "raisesYearBefore": 31
+  },
+  {
+   "state": "MT",
+   "raises": 33,
+   "amountSold": 429166908,
+   "raisesYearBefore": 51
+  },
+  {
+   "state": "ND",
+   "raises": 31,
+   "amountSold": 54462370,
+   "raisesYearBefore": 32
+  },
+  {
+   "state": "NM",
+   "raises": 27,
+   "amountSold": 121959235,
+   "raisesYearBefore": 21
+  },
+  {
+   "state": "RI",
+   "raises": 26,
+   "amountSold": 67759819,
+   "raisesYearBefore": 21
+  },
+  {
+   "state": "HI",
+   "raises": 24,
+   "amountSold": 530729114,
+   "raisesYearBefore": 18
+  },
+  {
+   "state": "AK",
+   "raises": 14,
+   "amountSold": 79944602,
+   "raisesYearBefore": 9
+  },
+  {
+   "state": "WV",
+   "raises": 10,
+   "amountSold": 406509205,
+   "raisesYearBefore": 11
+  }
+ ],
+ "industriesLast12": [
+  {
+   "industry": "Other",
+   "raises": 3936,
+   "amountSold": 48871223490,
+   "raisesYearBefore": 4063
+  },
+  {
+   "industry": "Other Technology",
+   "raises": 3630,
+   "amountSold": 91609869798,
+   "raisesYearBefore": 3403
+  },
+  {
+   "industry": "Commercial",
+   "raises": 1673,
+   "amountSold": 7007536660,
+   "raisesYearBefore": 1727
+  },
+  {
+   "industry": "Other Real Estate",
+   "raises": 1485,
+   "amountSold": 13758331568,
+   "raisesYearBefore": 1395
+  },
+  {
+   "industry": "Residential",
+   "raises": 941,
+   "amountSold": 5035097456,
+   "raisesYearBefore": 925
+  },
+  {
+   "industry": "Other Health Care",
+   "raises": 824,
+   "amountSold": 4813658536,
+   "raisesYearBefore": 794
+  },
+  {
+   "industry": "REITS and Finance",
+   "raises": 737,
+   "amountSold": 1294607153,
+   "raisesYearBefore": 585
+  },
+  {
+   "industry": "Investing",
+   "raises": 723,
+   "amountSold": 8421961119,
+   "raisesYearBefore": 713
+  },
+  {
+   "industry": "Biotechnology",
+   "raises": 701,
+   "amountSold": 8574374015,
+   "raisesYearBefore": 615
+  },
+  {
+   "industry": "Other Banking and Financial Services",
+   "raises": 496,
+   "amountSold": 9598236717,
+   "raisesYearBefore": 395
+  },
+  {
+   "industry": "Manufacturing",
+   "raises": 364,
+   "amountSold": 2428527722,
+   "raisesYearBefore": 262
+  },
+  {
+   "industry": "Oil and Gas",
+   "raises": 309,
+   "amountSold": 4033465364,
+   "raisesYearBefore": 287
+  },
+  {
+   "industry": "Other Energy",
+   "raises": 287,
+   "amountSold": 8044990831,
+   "raisesYearBefore": 187
+  },
+  {
+   "industry": "Business Services",
+   "raises": 268,
+   "amountSold": 8440605943,
+   "raisesYearBefore": 312
+  },
+  {
+   "industry": "Retailing",
+   "raises": 207,
+   "amountSold": 2971985541,
+   "raisesYearBefore": 172
+  },
+  {
+   "industry": "Computers",
+   "raises": 191,
+   "amountSold": 354350531,
+   "raisesYearBefore": 115
+  },
+  {
+   "industry": "Commercial Banking",
+   "raises": 174,
+   "amountSold": 4444933530,
+   "raisesYearBefore": 112
+  },
+  {
+   "industry": "Insurance",
+   "raises": 170,
+   "amountSold": 25176822338,
+   "raisesYearBefore": 182
+  },
+  {
+   "industry": "Restaurants",
+   "raises": 157,
+   "amountSold": 1015558385,
+   "raisesYearBefore": 121
+  },
+  {
+   "industry": "Pharmaceuticals",
+   "raises": 138,
+   "amountSold": 1402445387,
+   "raisesYearBefore": 146
+  },
+  {
+   "industry": "Agriculture",
+   "raises": 83,
+   "amountSold": 235580477,
+   "raisesYearBefore": 115
+  },
+  {
+   "industry": "Construction",
+   "raises": 73,
+   "amountSold": 1225751174,
+   "raisesYearBefore": 86
+  },
+  {
+   "industry": "Investment Banking",
+   "raises": 57,
+   "amountSold": 144764390,
+   "raisesYearBefore": 33
+  },
+  {
+   "industry": "Telecommunications",
+   "raises": 53,
+   "amountSold": 985429405,
+   "raisesYearBefore": 76
+  },
+  {
+   "industry": "Lodging and Conventions",
+   "raises": 34,
+   "amountSold": 161599696,
+   "raisesYearBefore": 33
+  },
+  {
+   "industry": "Hospitals and Physicians",
+   "raises": 32,
+   "amountSold": 46631694,
+   "raisesYearBefore": 31
+  },
+  {
+   "industry": "Environmental Services",
+   "raises": 16,
+   "amountSold": 290547384,
+   "raisesYearBefore": 16
+  },
+  {
+   "industry": "Energy Conservation",
+   "raises": 14,
+   "amountSold": 213825443,
+   "raisesYearBefore": 14
+  },
+  {
+   "industry": "Other Travel",
+   "raises": 13,
+   "amountSold": 48506109,
+   "raisesYearBefore": 12
+  },
+  {
+   "industry": "Tourism and Travel Services",
+   "raises": 7,
+   "amountSold": 647000,
+   "raisesYearBefore": 22
+  },
+  {
+   "industry": "Airlines and Airports",
+   "raises": 5,
+   "amountSold": 918530247,
+   "raisesYearBefore": 3
+  },
+  {
+   "industry": "Health Insurance",
+   "raises": 5,
+   "amountSold": 304185547,
+   "raisesYearBefore": 6
+  },
+  {
+   "industry": "Electric Utilities",
+   "raises": 4,
+   "amountSold": 13124400,
+   "raisesYearBefore": 6
+  },
+  {
+   "industry": "Coal Mining",
+   "raises": 1,
+   "amountSold": 507055000,
+   "raisesYearBefore": 0
+  }
+ ],
+ "months": [
+  {
+   "month": "2014-01",
+   "newRaises": 1502,
+   "usRaises": 1416,
+   "amountSold": 13364570731,
+   "p25Sold": 125000,
+   "medianSold": 695000,
+   "p75Sold": 2828000,
+   "raises10m": 127,
+   "young": 1084,
+   "newFunds": 551,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     315
+    ],
+    [
+     "Other Technology",
+     287
+    ],
+    [
+     "REITS and Finance",
+     163
+    ],
+    [
+     "Other Health Care",
+     90
+    ],
+    [
+     "Other Real Estate",
+     84
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     292
+    ],
+    [
+     "NY",
+     171
+    ],
+    [
+     "TX",
+     124
+    ],
+    [
+     "MA",
+     76
+    ],
+    [
+     "FL",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2014-02",
+   "newRaises": 1183,
+   "usRaises": 1126,
+   "amountSold": 12518355545,
+   "p25Sold": 200000,
+   "medianSold": 950000,
+   "p75Sold": 3500000,
+   "raises10m": 135,
+   "young": 880,
+   "newFunds": 432,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     246
+    ],
+    [
+     "Other",
+     230
+    ],
+    [
+     "Oil and Gas",
+     71
+    ],
+    [
+     "REITS and Finance",
+     68
+    ],
+    [
+     "Other Real Estate",
+     66
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     257
+    ],
+    [
+     "NY",
+     118
+    ],
+    [
+     "TX",
+     104
+    ],
+    [
+     "FL",
+     53
+    ],
+    [
+     "MA",
+     53
+    ]
+   ]
+  },
+  {
+   "month": "2014-03",
+   "newRaises": 1297,
+   "usRaises": 1205,
+   "amountSold": 8545429637,
+   "p25Sold": 226520,
+   "medianSold": 1028500,
+   "p75Sold": 3899582,
+   "raises10m": 136,
+   "young": 927,
+   "newFunds": 567,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     301
+    ],
+    [
+     "Other Technology",
+     301
+    ],
+    [
+     "Other Health Care",
+     81
+    ],
+    [
+     "Other Real Estate",
+     65
+    ],
+    [
+     "Biotechnology",
+     57
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     258
+    ],
+    [
+     "NY",
+     120
+    ],
+    [
+     "TX",
+     120
+    ],
+    [
+     "FL",
+     56
+    ],
+    [
+     "CO",
+     50
+    ]
+   ]
+  },
+  {
+   "month": "2014-04",
+   "newRaises": 1502,
+   "usRaises": 1402,
+   "amountSold": 11758772425,
+   "p25Sold": 217500,
+   "medianSold": 1000000,
+   "p75Sold": 4491408,
+   "raises10m": 176,
+   "young": 1034,
+   "newFunds": 469,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     357
+    ],
+    [
+     "Other Technology",
+     337
+    ],
+    [
+     "Other Health Care",
+     104
+    ],
+    [
+     "Oil and Gas",
+     82
+    ],
+    [
+     "Biotechnology",
+     79
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     292
+    ],
+    [
+     "NY",
+     125
+    ],
+    [
+     "TX",
+     122
+    ],
+    [
+     "FL",
+     70
+    ],
+    [
+     "MA",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2014-05",
+   "newRaises": 1288,
+   "usRaises": 1212,
+   "amountSold": 10369634171,
+   "p25Sold": 221000,
+   "medianSold": 1000000,
+   "p75Sold": 3953000,
+   "raises10m": 148,
+   "young": 944,
+   "newFunds": 456,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     313
+    ],
+    [
+     "Other",
+     301
+    ],
+    [
+     "Residential",
+     73
+    ],
+    [
+     "Other Health Care",
+     65
+    ],
+    [
+     "Biotechnology",
+     59
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     289
+    ],
+    [
+     "NY",
+     128
+    ],
+    [
+     "TX",
+     125
+    ],
+    [
+     "MA",
+     66
+    ],
+    [
+     "CO",
+     53
+    ]
+   ]
+  },
+  {
+   "month": "2014-06",
+   "newRaises": 1296,
+   "usRaises": 1235,
+   "amountSold": 7640893893,
+   "p25Sold": 200000,
+   "medianSold": 948284,
+   "p75Sold": 4030884,
+   "raises10m": 137,
+   "young": 941,
+   "newFunds": 490,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     297
+    ],
+    [
+     "Other",
+     269
+    ],
+    [
+     "Other Health Care",
+     82
+    ],
+    [
+     "Oil and Gas",
+     71
+    ],
+    [
+     "Other Real Estate",
+     69
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     247
+    ],
+    [
+     "NY",
+     144
+    ],
+    [
+     "TX",
+     117
+    ],
+    [
+     "MA",
+     62
+    ],
+    [
+     "CO",
+     60
+    ]
+   ]
+  },
+  {
+   "month": "2014-07",
+   "newRaises": 1466,
+   "usRaises": 1379,
+   "amountSold": 14972976693,
+   "p25Sold": 200000,
+   "medianSold": 1000000,
+   "p75Sold": 4017162,
+   "raises10m": 148,
+   "young": 1041,
+   "newFunds": 538,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     344
+    ],
+    [
+     "Other",
+     311
+    ],
+    [
+     "Other Health Care",
+     112
+    ],
+    [
+     "Other Real Estate",
+     75
+    ],
+    [
+     "Oil and Gas",
+     73
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     277
+    ],
+    [
+     "NY",
+     135
+    ],
+    [
+     "TX",
+     126
+    ],
+    [
+     "MA",
+     77
+    ],
+    [
+     "WA",
+     67
+    ]
+   ]
+  },
+  {
+   "month": "2014-08",
+   "newRaises": 1368,
+   "usRaises": 1306,
+   "amountSold": 10722061631,
+   "p25Sold": 225000,
+   "medianSold": 999975,
+   "p75Sold": 4034538,
+   "raises10m": 144,
+   "young": 1003,
+   "newFunds": 415,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     335
+    ],
+    [
+     "Other Technology",
+     309
+    ],
+    [
+     "Oil and Gas",
+     73
+    ],
+    [
+     "Commercial",
+     69
+    ],
+    [
+     "Other Health Care",
+     65
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     258
+    ],
+    [
+     "NY",
+     177
+    ],
+    [
+     "TX",
+     115
+    ],
+    [
+     "FL",
+     69
+    ],
+    [
+     "MA",
+     59
+    ]
+   ]
+  },
+  {
+   "month": "2014-09",
+   "newRaises": 1237,
+   "usRaises": 1171,
+   "amountSold": 7161858081,
+   "p25Sold": 202480,
+   "medianSold": 1000000,
+   "p75Sold": 4175000,
+   "raises10m": 137,
+   "young": 904,
+   "newFunds": 416,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     314
+    ],
+    [
+     "Other",
+     276
+    ],
+    [
+     "Commercial",
+     83
+    ],
+    [
+     "Other Health Care",
+     75
+    ],
+    [
+     "Other Real Estate",
+     59
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     281
+    ],
+    [
+     "NY",
+     131
+    ],
+    [
+     "TX",
+     112
+    ],
+    [
+     "FL",
+     56
+    ],
+    [
+     "MA",
+     50
+    ]
+   ]
+  },
+  {
+   "month": "2014-10",
+   "newRaises": 1451,
+   "usRaises": 1379,
+   "amountSold": 21690712736,
+   "p25Sold": 229545,
+   "medianSold": 1000000,
+   "p75Sold": 4265000,
+   "raises10m": 151,
+   "young": 1055,
+   "newFunds": 517,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     311
+    ],
+    [
+     "Other Technology",
+     298
+    ],
+    [
+     "Other Health Care",
+     107
+    ],
+    [
+     "Commercial",
+     90
+    ],
+    [
+     "Oil and Gas",
+     74
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     303
+    ],
+    [
+     "TX",
+     149
+    ],
+    [
+     "NY",
+     132
+    ],
+    [
+     "MA",
+     64
+    ],
+    [
+     "FL",
+     58
+    ]
+   ]
+  },
+  {
+   "month": "2014-11",
+   "newRaises": 1255,
+   "usRaises": 1194,
+   "amountSold": 8833870849,
+   "p25Sold": 200000,
+   "medianSold": 891938,
+   "p75Sold": 3650625,
+   "raises10m": 126,
+   "young": 968,
+   "newFunds": 417,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     313
+    ],
+    [
+     "Other",
+     277
+    ],
+    [
+     "Other Health Care",
+     78
+    ],
+    [
+     "Commercial",
+     68
+    ],
+    [
+     "Other Real Estate",
+     60
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     277
+    ],
+    [
+     "NY",
+     123
+    ],
+    [
+     "TX",
+     117
+    ],
+    [
+     "FL",
+     58
+    ],
+    [
+     "CO",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2014-12",
+   "newRaises": 1504,
+   "usRaises": 1436,
+   "amountSold": 12052043911,
+   "p25Sold": 208750,
+   "medianSold": 1004689,
+   "p75Sold": 4178125,
+   "raises10m": 175,
+   "young": 1150,
+   "newFunds": 574,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     322
+    ],
+    [
+     "Other",
+     294
+    ],
+    [
+     "Other Health Care",
+     100
+    ],
+    [
+     "Other Real Estate",
+     98
+    ],
+    [
+     "Commercial",
+     96
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     295
+    ],
+    [
+     "TX",
+     154
+    ],
+    [
+     "NY",
+     153
+    ],
+    [
+     "MA",
+     89
+    ],
+    [
+     "FL",
+     59
+    ]
+   ]
+  },
+  {
+   "month": "2015-01",
+   "newRaises": 1405,
+   "usRaises": 1332,
+   "amountSold": 11057550926,
+   "p25Sold": 148981,
+   "medianSold": 1047500,
+   "p75Sold": 4986033,
+   "raises10m": 182,
+   "young": 1024,
+   "newFunds": 539,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     286
+    ],
+    [
+     "Other Technology",
+     246
+    ],
+    [
+     "REITS and Finance",
+     125
+    ],
+    [
+     "Other Real Estate",
+     96
+    ],
+    [
+     "Commercial",
+     76
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     281
+    ],
+    [
+     "NY",
+     151
+    ],
+    [
+     "TX",
+     110
+    ],
+    [
+     "MA",
+     87
+    ],
+    [
+     "FL",
+     62
+    ]
+   ]
+  },
+  {
+   "month": "2015-02",
+   "newRaises": 1271,
+   "usRaises": 1204,
+   "amountSold": 6736174334,
+   "p25Sold": 150000,
+   "medianSold": 873614,
+   "p75Sold": 3887483,
+   "raises10m": 137,
+   "young": 929,
+   "newFunds": 461,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     283
+    ],
+    [
+     "Other",
+     250
+    ],
+    [
+     "Commercial",
+     71
+    ],
+    [
+     "REITS and Finance",
+     71
+    ],
+    [
+     "Residential",
+     67
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     264
+    ],
+    [
+     "NY",
+     133
+    ],
+    [
+     "TX",
+     103
+    ],
+    [
+     "MA",
+     67
+    ],
+    [
+     "IL",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2015-03",
+   "newRaises": 1420,
+   "usRaises": 1353,
+   "amountSold": 12016822956,
+   "p25Sold": 250000,
+   "medianSold": 1000000,
+   "p75Sold": 4055498,
+   "raises10m": 161,
+   "young": 1039,
+   "newFunds": 678,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     318
+    ],
+    [
+     "Other",
+     309
+    ],
+    [
+     "Other Health Care",
+     83
+    ],
+    [
+     "Commercial",
+     81
+    ],
+    [
+     "Biotechnology",
+     72
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     286
+    ],
+    [
+     "NY",
+     149
+    ],
+    [
+     "TX",
+     121
+    ],
+    [
+     "MA",
+     76
+    ],
+    [
+     "FL",
+     62
+    ]
+   ]
+  },
+  {
+   "month": "2015-04",
+   "newRaises": 1367,
+   "usRaises": 1298,
+   "amountSold": 9532513352,
+   "p25Sold": 200000,
+   "medianSold": 981400,
+   "p75Sold": 4200297,
+   "raises10m": 166,
+   "young": 1020,
+   "newFunds": 540,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     349
+    ],
+    [
+     "Other",
+     337
+    ],
+    [
+     "Other Health Care",
+     84
+    ],
+    [
+     "Commercial",
+     73
+    ],
+    [
+     "Residential",
+     54
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     294
+    ],
+    [
+     "NY",
+     150
+    ],
+    [
+     "TX",
+     118
+    ],
+    [
+     "MA",
+     71
+    ],
+    [
+     "FL",
+     61
+    ]
+   ]
+  },
+  {
+   "month": "2015-05",
+   "newRaises": 1379,
+   "usRaises": 1307,
+   "amountSold": 13759474510,
+   "p25Sold": 270000,
+   "medianSold": 1150000,
+   "p75Sold": 4222462,
+   "raises10m": 151,
+   "young": 1035,
+   "newFunds": 497,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     339
+    ],
+    [
+     "Other",
+     277
+    ],
+    [
+     "Other Health Care",
+     96
+    ],
+    [
+     "Commercial",
+     93
+    ],
+    [
+     "Residential",
+     70
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     323
+    ],
+    [
+     "TX",
+     127
+    ],
+    [
+     "NY",
+     126
+    ],
+    [
+     "CO",
+     57
+    ],
+    [
+     "WA",
+     54
+    ]
+   ]
+  },
+  {
+   "month": "2015-06",
+   "newRaises": 1436,
+   "usRaises": 1362,
+   "amountSold": 12793455098,
+   "p25Sold": 260000,
+   "medianSold": 1125000,
+   "p75Sold": 5000000,
+   "raises10m": 198,
+   "young": 1076,
+   "newFunds": 554,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     376
+    ],
+    [
+     "Other",
+     307
+    ],
+    [
+     "Other Health Care",
+     89
+    ],
+    [
+     "Commercial",
+     81
+    ],
+    [
+     "Other Real Estate",
+     70
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     329
+    ],
+    [
+     "NY",
+     133
+    ],
+    [
+     "TX",
+     120
+    ],
+    [
+     "MA",
+     90
+    ],
+    [
+     "CO",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2015-07",
+   "newRaises": 1486,
+   "usRaises": 1405,
+   "amountSold": 15660189791,
+   "p25Sold": 250000,
+   "medianSold": 1200000,
+   "p75Sold": 4814500,
+   "raises10m": 207,
+   "young": 1106,
+   "newFunds": 598,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     367
+    ],
+    [
+     "Other",
+     321
+    ],
+    [
+     "Other Health Care",
+     115
+    ],
+    [
+     "Commercial",
+     96
+    ],
+    [
+     "Residential",
+     72
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     307
+    ],
+    [
+     "TX",
+     143
+    ],
+    [
+     "NY",
+     142
+    ],
+    [
+     "MA",
+     80
+    ],
+    [
+     "WA",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2015-08",
+   "newRaises": 1320,
+   "usRaises": 1260,
+   "amountSold": 14363479083,
+   "p25Sold": 226250,
+   "medianSold": 1040357,
+   "p75Sold": 4537504,
+   "raises10m": 159,
+   "young": 1014,
+   "newFunds": 488,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     323
+    ],
+    [
+     "Other",
+     252
+    ],
+    [
+     "Other Health Care",
+     91
+    ],
+    [
+     "Commercial",
+     68
+    ],
+    [
+     "Other Real Estate",
+     67
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     289
+    ],
+    [
+     "TX",
+     126
+    ],
+    [
+     "NY",
+     114
+    ],
+    [
+     "MA",
+     69
+    ],
+    [
+     "WA",
+     56
+    ]
+   ]
+  },
+  {
+   "month": "2015-09",
+   "newRaises": 1315,
+   "usRaises": 1243,
+   "amountSold": 8633245886,
+   "p25Sold": 225000,
+   "medianSold": 1000000,
+   "p75Sold": 3732522,
+   "raises10m": 149,
+   "young": 1021,
+   "newFunds": 479,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     299
+    ],
+    [
+     "Other",
+     290
+    ],
+    [
+     "Other Health Care",
+     95
+    ],
+    [
+     "Commercial",
+     86
+    ],
+    [
+     "Other Real Estate",
+     69
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     270
+    ],
+    [
+     "TX",
+     130
+    ],
+    [
+     "NY",
+     114
+    ],
+    [
+     "MA",
+     64
+    ],
+    [
+     "WA",
+     59
+    ]
+   ]
+  },
+  {
+   "month": "2015-10",
+   "newRaises": 1418,
+   "usRaises": 1355,
+   "amountSold": 12853048967,
+   "p25Sold": 250000,
+   "medianSold": 1002181,
+   "p75Sold": 3832956,
+   "raises10m": 148,
+   "young": 1113,
+   "newFunds": 503,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     341
+    ],
+    [
+     "Other",
+     276
+    ],
+    [
+     "Commercial",
+     142
+    ],
+    [
+     "Other Health Care",
+     103
+    ],
+    [
+     "Other Real Estate",
+     95
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     289
+    ],
+    [
+     "TX",
+     135
+    ],
+    [
+     "NY",
+     134
+    ],
+    [
+     "MA",
+     79
+    ],
+    [
+     "WA",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2015-11",
+   "newRaises": 1179,
+   "usRaises": 1122,
+   "amountSold": 22922583197,
+   "p25Sold": 236846,
+   "medianSold": 1099800,
+   "p75Sold": 4305956,
+   "raises10m": 133,
+   "young": 909,
+   "newFunds": 460,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     266
+    ],
+    [
+     "Other",
+     229
+    ],
+    [
+     "Other Health Care",
+     84
+    ],
+    [
+     "Commercial",
+     73
+    ],
+    [
+     "Other Real Estate",
+     73
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     197
+    ],
+    [
+     "NY",
+     132
+    ],
+    [
+     "TX",
+     95
+    ],
+    [
+     "MA",
+     57
+    ],
+    [
+     "WA",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2015-12",
+   "newRaises": 1574,
+   "usRaises": 1506,
+   "amountSold": 15016078140,
+   "p25Sold": 185000,
+   "medianSold": 1000021,
+   "p75Sold": 4000000,
+   "raises10m": 174,
+   "young": 1205,
+   "newFunds": 652,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     369
+    ],
+    [
+     "Other",
+     282
+    ],
+    [
+     "Other Real Estate",
+     104
+    ],
+    [
+     "Commercial",
+     97
+    ],
+    [
+     "Oil and Gas",
+     92
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     283
+    ],
+    [
+     "NY",
+     205
+    ],
+    [
+     "TX",
+     144
+    ],
+    [
+     "MA",
+     80
+    ],
+    [
+     "FL",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2016-01",
+   "newRaises": 1479,
+   "usRaises": 1408,
+   "amountSold": 10177607525,
+   "p25Sold": 179625,
+   "medianSold": 1050000,
+   "p75Sold": 4284987,
+   "raises10m": 161,
+   "young": 1145,
+   "newFunds": 548,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     321
+    ],
+    [
+     "Other",
+     263
+    ],
+    [
+     "REITS and Finance",
+     139
+    ],
+    [
+     "Other Real Estate",
+     109
+    ],
+    [
+     "Commercial",
+     105
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     287
+    ],
+    [
+     "NY",
+     164
+    ],
+    [
+     "TX",
+     104
+    ],
+    [
+     "GA",
+     68
+    ],
+    [
+     "FL",
+     67
+    ]
+   ]
+  },
+  {
+   "month": "2016-02",
+   "newRaises": 1342,
+   "usRaises": 1284,
+   "amountSold": 6055546121,
+   "p25Sold": 125000,
+   "medianSold": 750000,
+   "p75Sold": 3040388,
+   "raises10m": 127,
+   "young": 1048,
+   "newFunds": 578,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     318
+    ],
+    [
+     "Other",
+     245
+    ],
+    [
+     "REITS and Finance",
+     165
+    ],
+    [
+     "Commercial",
+     85
+    ],
+    [
+     "Other Health Care",
+     76
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     260
+    ],
+    [
+     "NY",
+     138
+    ],
+    [
+     "TX",
+     116
+    ],
+    [
+     "IL",
+     78
+    ],
+    [
+     "CO",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2016-03",
+   "newRaises": 1417,
+   "usRaises": 1336,
+   "amountSold": 8440869206,
+   "p25Sold": 217488,
+   "medianSold": 986518,
+   "p75Sold": 4100062,
+   "raises10m": 131,
+   "young": 1057,
+   "newFunds": 734,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     330
+    ],
+    [
+     "Other",
+     307
+    ],
+    [
+     "Other Health Care",
+     108
+    ],
+    [
+     "Commercial",
+     97
+    ],
+    [
+     "Residential",
+     69
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     286
+    ],
+    [
+     "NY",
+     124
+    ],
+    [
+     "TX",
+     121
+    ],
+    [
+     "CO",
+     61
+    ],
+    [
+     "MA",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2016-04",
+   "newRaises": 1375,
+   "usRaises": 1312,
+   "amountSold": 8212449529,
+   "p25Sold": 247000,
+   "medianSold": 1000000,
+   "p75Sold": 3600000,
+   "raises10m": 145,
+   "young": 1046,
+   "newFunds": 559,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     335
+    ],
+    [
+     "Other",
+     291
+    ],
+    [
+     "Other Health Care",
+     98
+    ],
+    [
+     "Commercial",
+     94
+    ],
+    [
+     "Biotechnology",
+     66
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     252
+    ],
+    [
+     "TX",
+     134
+    ],
+    [
+     "NY",
+     115
+    ],
+    [
+     "MA",
+     77
+    ],
+    [
+     "CO",
+     68
+    ]
+   ]
+  },
+  {
+   "month": "2016-05",
+   "newRaises": 1295,
+   "usRaises": 1220,
+   "amountSold": 11289999295,
+   "p25Sold": 250000,
+   "medianSold": 1027500,
+   "p75Sold": 4374791,
+   "raises10m": 136,
+   "young": 985,
+   "newFunds": 477,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     310
+    ],
+    [
+     "Other",
+     274
+    ],
+    [
+     "Commercial",
+     99
+    ],
+    [
+     "Other Health Care",
+     86
+    ],
+    [
+     "Biotechnology",
+     73
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     261
+    ],
+    [
+     "NY",
+     116
+    ],
+    [
+     "TX",
+     110
+    ],
+    [
+     "CO",
+     59
+    ],
+    [
+     "WA",
+     54
+    ]
+   ]
+  },
+  {
+   "month": "2016-06",
+   "newRaises": 1454,
+   "usRaises": 1360,
+   "amountSold": 13394738284,
+   "p25Sold": 250000,
+   "medianSold": 1112500,
+   "p75Sold": 4000000,
+   "raises10m": 148,
+   "young": 1135,
+   "newFunds": 596,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     334
+    ],
+    [
+     "Other",
+     326
+    ],
+    [
+     "Residential",
+     106
+    ],
+    [
+     "Commercial",
+     104
+    ],
+    [
+     "Other Health Care",
+     85
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     304
+    ],
+    [
+     "NY",
+     139
+    ],
+    [
+     "TX",
+     131
+    ],
+    [
+     "MA",
+     69
+    ],
+    [
+     "WA",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2016-07",
+   "newRaises": 1276,
+   "usRaises": 1192,
+   "amountSold": 8312366041,
+   "p25Sold": 243750,
+   "medianSold": 1000000,
+   "p75Sold": 4000000,
+   "raises10m": 125,
+   "young": 911,
+   "newFunds": 562,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     291
+    ],
+    [
+     "Other",
+     258
+    ],
+    [
+     "Commercial",
+     102
+    ],
+    [
+     "Other Health Care",
+     86
+    ],
+    [
+     "Biotechnology",
+     59
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     270
+    ],
+    [
+     "TX",
+     115
+    ],
+    [
+     "NY",
+     95
+    ],
+    [
+     "MA",
+     63
+    ],
+    [
+     "FL",
+     56
+    ]
+   ]
+  },
+  {
+   "month": "2016-08",
+   "newRaises": 1425,
+   "usRaises": 1338,
+   "amountSold": 9324959868,
+   "p25Sold": 275125,
+   "medianSold": 1200000,
+   "p75Sold": 4584024,
+   "raises10m": 167,
+   "young": 1055,
+   "newFunds": 459,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     349
+    ],
+    [
+     "Other",
+     333
+    ],
+    [
+     "Commercial",
+     103
+    ],
+    [
+     "Other Health Care",
+     102
+    ],
+    [
+     "Residential",
+     67
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     249
+    ],
+    [
+     "NY",
+     138
+    ],
+    [
+     "TX",
+     122
+    ],
+    [
+     "WA",
+     78
+    ],
+    [
+     "MA",
+     66
+    ]
+   ]
+  },
+  {
+   "month": "2016-09",
+   "newRaises": 1246,
+   "usRaises": 1162,
+   "amountSold": 9220381166,
+   "p25Sold": 259752,
+   "medianSold": 1100000,
+   "p75Sold": 4060764,
+   "raises10m": 128,
+   "young": 921,
+   "newFunds": 500,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     292
+    ],
+    [
+     "Other Technology",
+     278
+    ],
+    [
+     "Commercial",
+     89
+    ],
+    [
+     "Other Health Care",
+     89
+    ],
+    [
+     "Residential",
+     68
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     225
+    ],
+    [
+     "TX",
+     136
+    ],
+    [
+     "NY",
+     113
+    ],
+    [
+     "MA",
+     72
+    ],
+    [
+     "WA",
+     54
+    ]
+   ]
+  },
+  {
+   "month": "2016-10",
+   "newRaises": 1392,
+   "usRaises": 1296,
+   "amountSold": 24040494663,
+   "p25Sold": 250000,
+   "medianSold": 1083055,
+   "p75Sold": 4860252,
+   "raises10m": 169,
+   "young": 1070,
+   "newFunds": 481,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     296
+    ],
+    [
+     "Other",
+     279
+    ],
+    [
+     "Residential",
+     116
+    ],
+    [
+     "Other Health Care",
+     95
+    ],
+    [
+     "Commercial",
+     93
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     266
+    ],
+    [
+     "NY",
+     138
+    ],
+    [
+     "TX",
+     136
+    ],
+    [
+     "MA",
+     67
+    ],
+    [
+     "WA",
+     59
+    ]
+   ]
+  },
+  {
+   "month": "2016-11",
+   "newRaises": 1351,
+   "usRaises": 1275,
+   "amountSold": 9586610743,
+   "p25Sold": 200000,
+   "medianSold": 1025000,
+   "p75Sold": 4000000,
+   "raises10m": 152,
+   "young": 1037,
+   "newFunds": 507,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     299
+    ],
+    [
+     "Other",
+     262
+    ],
+    [
+     "Commercial",
+     112
+    ],
+    [
+     "Other Health Care",
+     89
+    ],
+    [
+     "REITS and Finance",
+     88
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     235
+    ],
+    [
+     "TX",
+     150
+    ],
+    [
+     "NY",
+     116
+    ],
+    [
+     "MA",
+     66
+    ],
+    [
+     "WA",
+     58
+    ]
+   ]
+  },
+  {
+   "month": "2016-12",
+   "newRaises": 1423,
+   "usRaises": 1340,
+   "amountSold": 13929015389,
+   "p25Sold": 225000,
+   "medianSold": 1268818,
+   "p75Sold": 4542332,
+   "raises10m": 176,
+   "young": 1085,
+   "newFunds": 625,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     317
+    ],
+    [
+     "Other",
+     269
+    ],
+    [
+     "Other Real Estate",
+     130
+    ],
+    [
+     "Commercial",
+     117
+    ],
+    [
+     "REITS and Finance",
+     87
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     283
+    ],
+    [
+     "NY",
+     147
+    ],
+    [
+     "TX",
+     137
+    ],
+    [
+     "MA",
+     72
+    ],
+    [
+     "WA",
+     54
+    ]
+   ]
+  },
+  {
+   "month": "2017-01",
+   "newRaises": 1693,
+   "usRaises": 1619,
+   "amountSold": 10181829491,
+   "p25Sold": 125000,
+   "medianSold": 892248,
+   "p75Sold": 3816250,
+   "raises10m": 176,
+   "young": 1330,
+   "newFunds": 578,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     317
+    ],
+    [
+     "Other",
+     302
+    ],
+    [
+     "REITS and Finance",
+     292
+    ],
+    [
+     "Commercial",
+     128
+    ],
+    [
+     "Other Real Estate",
+     101
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     297
+    ],
+    [
+     "NY",
+     191
+    ],
+    [
+     "FL",
+     164
+    ],
+    [
+     "TX",
+     155
+    ],
+    [
+     "GA",
+     87
+    ]
+   ]
+  },
+  {
+   "month": "2017-02",
+   "newRaises": 1258,
+   "usRaises": 1182,
+   "amountSold": 10241986257,
+   "p25Sold": 125000,
+   "medianSold": 800000,
+   "p75Sold": 3614232,
+   "raises10m": 133,
+   "young": 969,
+   "newFunds": 521,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     259
+    ],
+    [
+     "Other",
+     242
+    ],
+    [
+     "REITS and Finance",
+     155
+    ],
+    [
+     "Commercial",
+     100
+    ],
+    [
+     "Other Health Care",
+     84
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     214
+    ],
+    [
+     "TX",
+     154
+    ],
+    [
+     "NY",
+     116
+    ],
+    [
+     "IL",
+     70
+    ],
+    [
+     "FL",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2017-03",
+   "newRaises": 1581,
+   "usRaises": 1473,
+   "amountSold": 21261304245,
+   "p25Sold": 250000,
+   "medianSold": 1122150,
+   "p75Sold": 4000000,
+   "raises10m": 171,
+   "young": 1156,
+   "newFunds": 766,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     362
+    ],
+    [
+     "Other Technology",
+     331
+    ],
+    [
+     "Other Health Care",
+     111
+    ],
+    [
+     "Commercial",
+     101
+    ],
+    [
+     "Residential",
+     94
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     308
+    ],
+    [
+     "TX",
+     164
+    ],
+    [
+     "NY",
+     120
+    ],
+    [
+     "WA",
+     72
+    ],
+    [
+     "CO",
+     69
+    ]
+   ]
+  },
+  {
+   "month": "2017-04",
+   "newRaises": 1301,
+   "usRaises": 1223,
+   "amountSold": 12920447599,
+   "p25Sold": 250000,
+   "medianSold": 1199998,
+   "p75Sold": 4976040,
+   "raises10m": 168,
+   "young": 960,
+   "newFunds": 613,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     307
+    ],
+    [
+     "Other Technology",
+     274
+    ],
+    [
+     "Commercial",
+     99
+    ],
+    [
+     "Other Health Care",
+     93
+    ],
+    [
+     "Other Real Estate",
+     73
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     268
+    ],
+    [
+     "NY",
+     125
+    ],
+    [
+     "TX",
+     108
+    ],
+    [
+     "CO",
+     67
+    ],
+    [
+     "FL",
+     57
+    ]
+   ]
+  },
+  {
+   "month": "2017-05",
+   "newRaises": 1412,
+   "usRaises": 1340,
+   "amountSold": 9610534253,
+   "p25Sold": 300000,
+   "medianSold": 1250000,
+   "p75Sold": 4693749,
+   "raises10m": 167,
+   "young": 1055,
+   "newFunds": 603,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     328
+    ],
+    [
+     "Other",
+     308
+    ],
+    [
+     "Commercial",
+     120
+    ],
+    [
+     "Other Health Care",
+     100
+    ],
+    [
+     "Residential",
+     81
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     305
+    ],
+    [
+     "NY",
+     127
+    ],
+    [
+     "TX",
+     123
+    ],
+    [
+     "WA",
+     66
+    ],
+    [
+     "MA",
+     64
+    ]
+   ]
+  },
+  {
+   "month": "2017-06",
+   "newRaises": 1449,
+   "usRaises": 1380,
+   "amountSold": 8448092870,
+   "p25Sold": 299999,
+   "medianSold": 1146793,
+   "p75Sold": 4992630,
+   "raises10m": 170,
+   "young": 1074,
+   "newFunds": 677,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     334
+    ],
+    [
+     "Other",
+     306
+    ],
+    [
+     "Commercial",
+     127
+    ],
+    [
+     "Other Health Care",
+     87
+    ],
+    [
+     "Residential",
+     84
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     315
+    ],
+    [
+     "NY",
+     113
+    ],
+    [
+     "TX",
+     101
+    ],
+    [
+     "MA",
+     73
+    ],
+    [
+     "CO",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2017-07",
+   "newRaises": 1287,
+   "usRaises": 1199,
+   "amountSold": 13978069889,
+   "p25Sold": 350000,
+   "medianSold": 1582058,
+   "p75Sold": 5016021,
+   "raises10m": 160,
+   "young": 960,
+   "newFunds": 626,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     287
+    ],
+    [
+     "Other",
+     266
+    ],
+    [
+     "Commercial",
+     130
+    ],
+    [
+     "Other Health Care",
+     80
+    ],
+    [
+     "Other Real Estate",
+     76
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     230
+    ],
+    [
+     "TX",
+     151
+    ],
+    [
+     "NY",
+     112
+    ],
+    [
+     "CO",
+     53
+    ],
+    [
+     "MA",
+     53
+    ]
+   ]
+  },
+  {
+   "month": "2017-08",
+   "newRaises": 1519,
+   "usRaises": 1442,
+   "amountSold": 10967678684,
+   "p25Sold": 261000,
+   "medianSold": 1249999,
+   "p75Sold": 4500000,
+   "raises10m": 168,
+   "young": 1163,
+   "newFunds": 575,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     344
+    ],
+    [
+     "Other",
+     336
+    ],
+    [
+     "Commercial",
+     133
+    ],
+    [
+     "Other Real Estate",
+     118
+    ],
+    [
+     "Other Health Care",
+     104
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     359
+    ],
+    [
+     "NY",
+     129
+    ],
+    [
+     "TX",
+     122
+    ],
+    [
+     "MA",
+     80
+    ],
+    [
+     "CO",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2017-09",
+   "newRaises": 1296,
+   "usRaises": 1226,
+   "amountSold": 9709925847,
+   "p25Sold": 260000,
+   "medianSold": 1055000,
+   "p75Sold": 4000005,
+   "raises10m": 137,
+   "young": 983,
+   "newFunds": 524,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     319
+    ],
+    [
+     "Other",
+     294
+    ],
+    [
+     "Commercial",
+     102
+    ],
+    [
+     "Other Health Care",
+     76
+    ],
+    [
+     "Other Real Estate",
+     64
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     259
+    ],
+    [
+     "NY",
+     125
+    ],
+    [
+     "TX",
+     105
+    ],
+    [
+     "CO",
+     62
+    ],
+    [
+     "MA",
+     60
+    ]
+   ]
+  },
+  {
+   "month": "2017-10",
+   "newRaises": 1452,
+   "usRaises": 1374,
+   "amountSold": 12566906080,
+   "p25Sold": 256000,
+   "medianSold": 1250000,
+   "p75Sold": 5000001,
+   "raises10m": 189,
+   "young": 1062,
+   "newFunds": 646,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     330
+    ],
+    [
+     "Other",
+     312
+    ],
+    [
+     "Commercial",
+     104
+    ],
+    [
+     "Other Health Care",
+     99
+    ],
+    [
+     "Other Real Estate",
+     81
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     285
+    ],
+    [
+     "NY",
+     171
+    ],
+    [
+     "TX",
+     126
+    ],
+    [
+     "CO",
+     78
+    ],
+    [
+     "MA",
+     71
+    ]
+   ]
+  },
+  {
+   "month": "2017-11",
+   "newRaises": 1369,
+   "usRaises": 1286,
+   "amountSold": 9274627316,
+   "p25Sold": 201374,
+   "medianSold": 1075000,
+   "p75Sold": 4500009,
+   "raises10m": 152,
+   "young": 1033,
+   "newFunds": 648,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     289
+    ],
+    [
+     "Other",
+     276
+    ],
+    [
+     "Commercial",
+     101
+    ],
+    [
+     "Other Health Care",
+     79
+    ],
+    [
+     "Residential",
+     78
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     270
+    ],
+    [
+     "TX",
+     145
+    ],
+    [
+     "NY",
+     124
+    ],
+    [
+     "MA",
+     78
+    ],
+    [
+     "CO",
+     66
+    ]
+   ]
+  },
+  {
+   "month": "2017-12",
+   "newRaises": 1491,
+   "usRaises": 1385,
+   "amountSold": 28120475730,
+   "p25Sold": 300000,
+   "medianSold": 1216000,
+   "p75Sold": 4812500,
+   "raises10m": 185,
+   "young": 1152,
+   "newFunds": 709,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     338
+    ],
+    [
+     "Other",
+     312
+    ],
+    [
+     "Commercial",
+     135
+    ],
+    [
+     "Other Real Estate",
+     128
+    ],
+    [
+     "Other Health Care",
+     99
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     299
+    ],
+    [
+     "NY",
+     134
+    ],
+    [
+     "TX",
+     107
+    ],
+    [
+     "CO",
+     68
+    ],
+    [
+     "WA",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2018-01",
+   "newRaises": 1714,
+   "usRaises": 1588,
+   "amountSold": 16683482397,
+   "p25Sold": 150000,
+   "medianSold": 1000000,
+   "p75Sold": 4783750,
+   "raises10m": 207,
+   "young": 1297,
+   "newFunds": 789,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     368
+    ],
+    [
+     "Other Technology",
+     298
+    ],
+    [
+     "REITS and Finance",
+     206
+    ],
+    [
+     "Other Real Estate",
+     132
+    ],
+    [
+     "Commercial",
+     112
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     324
+    ],
+    [
+     "NY",
+     185
+    ],
+    [
+     "TX",
+     127
+    ],
+    [
+     "FL",
+     81
+    ],
+    [
+     "MA",
+     74
+    ]
+   ]
+  },
+  {
+   "month": "2018-02",
+   "newRaises": 1458,
+   "usRaises": 1358,
+   "amountSold": 11575596239,
+   "p25Sold": 150000,
+   "medianSold": 1000000,
+   "p75Sold": 4341075,
+   "raises10m": 151,
+   "young": 1085,
+   "newFunds": 672,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     345
+    ],
+    [
+     "Other",
+     326
+    ],
+    [
+     "REITS and Finance",
+     113
+    ],
+    [
+     "Commercial",
+     94
+    ],
+    [
+     "Other Health Care",
+     91
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     304
+    ],
+    [
+     "TX",
+     135
+    ],
+    [
+     "NY",
+     128
+    ],
+    [
+     "CO",
+     65
+    ],
+    [
+     "MA",
+     61
+    ]
+   ]
+  },
+  {
+   "month": "2018-03",
+   "newRaises": 1546,
+   "usRaises": 1439,
+   "amountSold": 10237999811,
+   "p25Sold": 250000,
+   "medianSold": 1200000,
+   "p75Sold": 4361255,
+   "raises10m": 184,
+   "young": 1149,
+   "newFunds": 809,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     371
+    ],
+    [
+     "Other",
+     352
+    ],
+    [
+     "Other Real Estate",
+     89
+    ],
+    [
+     "Other Health Care",
+     88
+    ],
+    [
+     "Commercial",
+     86
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     272
+    ],
+    [
+     "TX",
+     176
+    ],
+    [
+     "NY",
+     152
+    ],
+    [
+     "MA",
+     72
+    ],
+    [
+     "CO",
+     59
+    ]
+   ]
+  },
+  {
+   "month": "2018-04",
+   "newRaises": 1516,
+   "usRaises": 1425,
+   "amountSold": 122853118492,
+   "p25Sold": 325000,
+   "medianSold": 1395814,
+   "p75Sold": 5133859,
+   "raises10m": 200,
+   "young": 1146,
+   "newFunds": 755,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     372
+    ],
+    [
+     "Other Technology",
+     356
+    ],
+    [
+     "Commercial",
+     119
+    ],
+    [
+     "Other Health Care",
+     104
+    ],
+    [
+     "Biotechnology",
+     68
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     324
+    ],
+    [
+     "TX",
+     163
+    ],
+    [
+     "NY",
+     149
+    ],
+    [
+     "MA",
+     86
+    ],
+    [
+     "FL",
+     57
+    ]
+   ]
+  },
+  {
+   "month": "2018-05",
+   "newRaises": 1560,
+   "usRaises": 1480,
+   "amountSold": 11147294390,
+   "p25Sold": 253182,
+   "medianSold": 1385000,
+   "p75Sold": 5076142,
+   "raises10m": 197,
+   "young": 1202,
+   "newFunds": 782,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     374
+    ],
+    [
+     "Other",
+     361
+    ],
+    [
+     "Commercial",
+     136
+    ],
+    [
+     "Other Health Care",
+     96
+    ],
+    [
+     "Residential",
+     93
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     325
+    ],
+    [
+     "TX",
+     164
+    ],
+    [
+     "NY",
+     156
+    ],
+    [
+     "MA",
+     69
+    ],
+    [
+     "FL",
+     67
+    ]
+   ]
+  },
+  {
+   "month": "2018-06",
+   "newRaises": 1376,
+   "usRaises": 1276,
+   "amountSold": 13903165053,
+   "p25Sold": 300000,
+   "medianSold": 1400000,
+   "p75Sold": 5000000,
+   "raises10m": 178,
+   "young": 999,
+   "newFunds": 811,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     348
+    ],
+    [
+     "Other",
+     337
+    ],
+    [
+     "Commercial",
+     96
+    ],
+    [
+     "Other Real Estate",
+     84
+    ],
+    [
+     "Other Health Care",
+     74
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     247
+    ],
+    [
+     "TX",
+     146
+    ],
+    [
+     "NY",
+     139
+    ],
+    [
+     "FL",
+     56
+    ],
+    [
+     "MA",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2018-07",
+   "newRaises": 1577,
+   "usRaises": 1463,
+   "amountSold": 15218961390,
+   "p25Sold": 291655,
+   "medianSold": 1254033,
+   "p75Sold": 4505524,
+   "raises10m": 183,
+   "young": 1187,
+   "newFunds": 769,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     368
+    ],
+    [
+     "Other",
+     315
+    ],
+    [
+     "Commercial",
+     146
+    ],
+    [
+     "Other Health Care",
+     114
+    ],
+    [
+     "Other Real Estate",
+     88
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     274
+    ],
+    [
+     "TX",
+     158
+    ],
+    [
+     "NY",
+     143
+    ],
+    [
+     "MA",
+     81
+    ],
+    [
+     "CO",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2018-08",
+   "newRaises": 1594,
+   "usRaises": 1504,
+   "amountSold": 15504771001,
+   "p25Sold": 310000,
+   "medianSold": 1296703,
+   "p75Sold": 4800000,
+   "raises10m": 183,
+   "young": 1247,
+   "newFunds": 728,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     377
+    ],
+    [
+     "Other",
+     355
+    ],
+    [
+     "Commercial",
+     147
+    ],
+    [
+     "Other Health Care",
+     94
+    ],
+    [
+     "Residential",
+     89
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     325
+    ],
+    [
+     "NY",
+     165
+    ],
+    [
+     "TX",
+     157
+    ],
+    [
+     "FL",
+     76
+    ],
+    [
+     "MA",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2018-09",
+   "newRaises": 1294,
+   "usRaises": 1221,
+   "amountSold": 35585190598,
+   "p25Sold": 317500,
+   "medianSold": 1250680,
+   "p75Sold": 5000000,
+   "raises10m": 171,
+   "young": 1005,
+   "newFunds": 627,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     302
+    ],
+    [
+     "Other Technology",
+     287
+    ],
+    [
+     "Commercial",
+     136
+    ],
+    [
+     "Other Health Care",
+     87
+    ],
+    [
+     "Other Real Estate",
+     77
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     253
+    ],
+    [
+     "TX",
+     138
+    ],
+    [
+     "NY",
+     110
+    ],
+    [
+     "FL",
+     57
+    ],
+    [
+     "CO",
+     53
+    ]
+   ]
+  },
+  {
+   "month": "2018-10",
+   "newRaises": 1562,
+   "usRaises": 1472,
+   "amountSold": 13272261972,
+   "p25Sold": 325000,
+   "medianSold": 1500000,
+   "p75Sold": 5120000,
+   "raises10m": 196,
+   "young": 1179,
+   "newFunds": 810,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     359
+    ],
+    [
+     "Other Technology",
+     345
+    ],
+    [
+     "Commercial",
+     162
+    ],
+    [
+     "Other Health Care",
+     102
+    ],
+    [
+     "Other Real Estate",
+     97
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     307
+    ],
+    [
+     "TX",
+     150
+    ],
+    [
+     "NY",
+     145
+    ],
+    [
+     "MA",
+     69
+    ],
+    [
+     "PA",
+     67
+    ]
+   ]
+  },
+  {
+   "month": "2018-11",
+   "newRaises": 1431,
+   "usRaises": 1324,
+   "amountSold": 10545321869,
+   "p25Sold": 308000,
+   "medianSold": 1450300,
+   "p75Sold": 5554000,
+   "raises10m": 210,
+   "young": 1111,
+   "newFunds": 747,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     343
+    ],
+    [
+     "Other Technology",
+     334
+    ],
+    [
+     "Commercial",
+     117
+    ],
+    [
+     "Other Real Estate",
+     95
+    ],
+    [
+     "Other Health Care",
+     78
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     294
+    ],
+    [
+     "NY",
+     139
+    ],
+    [
+     "TX",
+     119
+    ],
+    [
+     "MA",
+     87
+    ],
+    [
+     "CO",
+     47
+    ]
+   ]
+  },
+  {
+   "month": "2018-12",
+   "newRaises": 1540,
+   "usRaises": 1454,
+   "amountSold": 15394367735,
+   "p25Sold": 278054,
+   "medianSold": 1316870,
+   "p75Sold": 4996250,
+   "raises10m": 185,
+   "young": 1196,
+   "newFunds": 799,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     336
+    ],
+    [
+     "Other",
+     313
+    ],
+    [
+     "Other Real Estate",
+     139
+    ],
+    [
+     "Commercial",
+     138
+    ],
+    [
+     "REITS and Finance",
+     104
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     282
+    ],
+    [
+     "NY",
+     145
+    ],
+    [
+     "TX",
+     145
+    ],
+    [
+     "MA",
+     64
+    ],
+    [
+     "FL",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2019-01",
+   "newRaises": 1812,
+   "usRaises": 1714,
+   "amountSold": 12514218462,
+   "p25Sold": 125000,
+   "medianSold": 1048392,
+   "p75Sold": 4817385,
+   "raises10m": 205,
+   "young": 1438,
+   "newFunds": 743,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     347
+    ],
+    [
+     "Other Technology",
+     322
+    ],
+    [
+     "REITS and Finance",
+     235
+    ],
+    [
+     "Other Real Estate",
+     174
+    ],
+    [
+     "Commercial",
+     168
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     305
+    ],
+    [
+     "NY",
+     210
+    ],
+    [
+     "TX",
+     175
+    ],
+    [
+     "GA",
+     112
+    ],
+    [
+     "FL",
+     87
+    ]
+   ]
+  },
+  {
+   "month": "2019-02",
+   "newRaises": 1299,
+   "usRaises": 1218,
+   "amountSold": 9614654230,
+   "p25Sold": 200000,
+   "medianSold": 1051199,
+   "p75Sold": 4999936,
+   "raises10m": 160,
+   "young": 999,
+   "newFunds": 627,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     272
+    ],
+    [
+     "Other",
+     271
+    ],
+    [
+     "Commercial",
+     126
+    ],
+    [
+     "REITS and Finance",
+     99
+    ],
+    [
+     "Other Health Care",
+     89
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     243
+    ],
+    [
+     "NY",
+     154
+    ],
+    [
+     "TX",
+     106
+    ],
+    [
+     "MA",
+     67
+    ],
+    [
+     "FL",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2019-03",
+   "newRaises": 1432,
+   "usRaises": 1338,
+   "amountSold": 21079462427,
+   "p25Sold": 300000,
+   "medianSold": 1330000,
+   "p75Sold": 5000000,
+   "raises10m": 178,
+   "young": 1061,
+   "newFunds": 838,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     341
+    ],
+    [
+     "Other",
+     308
+    ],
+    [
+     "Commercial",
+     147
+    ],
+    [
+     "Other Real Estate",
+     91
+    ],
+    [
+     "Other Health Care",
+     82
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     264
+    ],
+    [
+     "TX",
+     132
+    ],
+    [
+     "NY",
+     122
+    ],
+    [
+     "FL",
+     77
+    ],
+    [
+     "MA",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2019-04",
+   "newRaises": 1566,
+   "usRaises": 1454,
+   "amountSold": 11303030996,
+   "p25Sold": 277762,
+   "medianSold": 1390000,
+   "p75Sold": 5000000,
+   "raises10m": 208,
+   "young": 1175,
+   "newFunds": 839,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     400
+    ],
+    [
+     "Other",
+     352
+    ],
+    [
+     "Commercial",
+     133
+    ],
+    [
+     "Other Real Estate",
+     90
+    ],
+    [
+     "Other Health Care",
+     85
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     290
+    ],
+    [
+     "NY",
+     172
+    ],
+    [
+     "TX",
+     151
+    ],
+    [
+     "MA",
+     78
+    ],
+    [
+     "CO",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2019-05",
+   "newRaises": 1614,
+   "usRaises": 1513,
+   "amountSold": 17231422476,
+   "p25Sold": 334875,
+   "medianSold": 1457500,
+   "p75Sold": 5109597,
+   "raises10m": 219,
+   "young": 1214,
+   "newFunds": 764,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     355
+    ],
+    [
+     "Other Technology",
+     350
+    ],
+    [
+     "Commercial",
+     131
+    ],
+    [
+     "Other Real Estate",
+     125
+    ],
+    [
+     "Other Health Care",
+     123
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     319
+    ],
+    [
+     "NY",
+     183
+    ],
+    [
+     "TX",
+     155
+    ],
+    [
+     "CO",
+     76
+    ],
+    [
+     "FL",
+     76
+    ]
+   ]
+  },
+  {
+   "month": "2019-06",
+   "newRaises": 1427,
+   "usRaises": 1340,
+   "amountSold": 8060132361,
+   "p25Sold": 350000,
+   "medianSold": 1500000,
+   "p75Sold": 5442444,
+   "raises10m": 181,
+   "young": 1089,
+   "newFunds": 822,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     314
+    ],
+    [
+     "Other Technology",
+     301
+    ],
+    [
+     "Commercial",
+     119
+    ],
+    [
+     "Other Real Estate",
+     104
+    ],
+    [
+     "Other Health Care",
+     98
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     280
+    ],
+    [
+     "NY",
+     137
+    ],
+    [
+     "TX",
+     120
+    ],
+    [
+     "CO",
+     72
+    ],
+    [
+     "FL",
+     64
+    ]
+   ]
+  },
+  {
+   "month": "2019-07",
+   "newRaises": 1563,
+   "usRaises": 1470,
+   "amountSold": 30288501406,
+   "p25Sold": 300000,
+   "medianSold": 1476000,
+   "p75Sold": 5616558,
+   "raises10m": 218,
+   "young": 1194,
+   "newFunds": 834,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     378
+    ],
+    [
+     "Other Technology",
+     320
+    ],
+    [
+     "Commercial",
+     161
+    ],
+    [
+     "Other Health Care",
+     91
+    ],
+    [
+     "Residential",
+     90
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     345
+    ],
+    [
+     "NY",
+     166
+    ],
+    [
+     "TX",
+     134
+    ],
+    [
+     "MA",
+     72
+    ],
+    [
+     "WA",
+     68
+    ]
+   ]
+  },
+  {
+   "month": "2019-08",
+   "newRaises": 1503,
+   "usRaises": 1382,
+   "amountSold": 10570413805,
+   "p25Sold": 280348,
+   "medianSold": 1469116,
+   "p75Sold": 5024996,
+   "raises10m": 176,
+   "young": 1118,
+   "newFunds": 790,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     365
+    ],
+    [
+     "Other Technology",
+     345
+    ],
+    [
+     "Commercial",
+     139
+    ],
+    [
+     "Other Health Care",
+     95
+    ],
+    [
+     "Other Real Estate",
+     91
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     266
+    ],
+    [
+     "NY",
+     154
+    ],
+    [
+     "TX",
+     128
+    ],
+    [
+     "MA",
+     84
+    ],
+    [
+     "WA",
+     75
+    ]
+   ]
+  },
+  {
+   "month": "2019-09",
+   "newRaises": 1403,
+   "usRaises": 1294,
+   "amountSold": 15724372089,
+   "p25Sold": 332112,
+   "medianSold": 1435500,
+   "p75Sold": 5252365,
+   "raises10m": 180,
+   "young": 1082,
+   "newFunds": 790,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     308
+    ],
+    [
+     "Other",
+     291
+    ],
+    [
+     "Commercial",
+     144
+    ],
+    [
+     "Other Real Estate",
+     105
+    ],
+    [
+     "Other Health Care",
+     93
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     260
+    ],
+    [
+     "TX",
+     136
+    ],
+    [
+     "NY",
+     117
+    ],
+    [
+     "MA",
+     89
+    ],
+    [
+     "CO",
+     71
+    ]
+   ]
+  },
+  {
+   "month": "2019-10",
+   "newRaises": 1575,
+   "usRaises": 1473,
+   "amountSold": 12787974045,
+   "p25Sold": 350000,
+   "medianSold": 1510000,
+   "p75Sold": 5185000,
+   "raises10m": 209,
+   "young": 1233,
+   "newFunds": 751,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     341
+    ],
+    [
+     "Other Technology",
+     320
+    ],
+    [
+     "Commercial",
+     196
+    ],
+    [
+     "Other Real Estate",
+     101
+    ],
+    [
+     "Residential",
+     99
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     283
+    ],
+    [
+     "NY",
+     181
+    ],
+    [
+     "TX",
+     168
+    ],
+    [
+     "MA",
+     72
+    ],
+    [
+     "FL",
+     62
+    ]
+   ]
+  },
+  {
+   "month": "2019-11",
+   "newRaises": 1417,
+   "usRaises": 1325,
+   "amountSold": 11720200904,
+   "p25Sold": 250000,
+   "medianSold": 1250000,
+   "p75Sold": 4733149,
+   "raises10m": 177,
+   "young": 1095,
+   "newFunds": 732,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     315
+    ],
+    [
+     "Other Technology",
+     304
+    ],
+    [
+     "Commercial",
+     128
+    ],
+    [
+     "Other Real Estate",
+     114
+    ],
+    [
+     "Other Health Care",
+     101
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     264
+    ],
+    [
+     "NY",
+     155
+    ],
+    [
+     "TX",
+     123
+    ],
+    [
+     "MA",
+     66
+    ],
+    [
+     "FL",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2019-12",
+   "newRaises": 1481,
+   "usRaises": 1389,
+   "amountSold": 12521238425,
+   "p25Sold": 299999,
+   "medianSold": 1250500,
+   "p75Sold": 5000000,
+   "raises10m": 184,
+   "young": 1178,
+   "newFunds": 886,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     325
+    ],
+    [
+     "Other Technology",
+     298
+    ],
+    [
+     "Commercial",
+     145
+    ],
+    [
+     "Other Real Estate",
+     123
+    ],
+    [
+     "Other Health Care",
+     87
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     276
+    ],
+    [
+     "NY",
+     152
+    ],
+    [
+     "TX",
+     144
+    ],
+    [
+     "MA",
+     65
+    ],
+    [
+     "CO",
+     64
+    ]
+   ]
+  },
+  {
+   "month": "2020-01",
+   "newRaises": 1843,
+   "usRaises": 1734,
+   "amountSold": 12736293115,
+   "p25Sold": 125000,
+   "medianSold": 950000,
+   "p75Sold": 4788442,
+   "raises10m": 231,
+   "young": 1459,
+   "newFunds": 833,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     362
+    ],
+    [
+     "REITS and Finance",
+     300
+    ],
+    [
+     "Other Technology",
+     288
+    ],
+    [
+     "Commercial",
+     199
+    ],
+    [
+     "Other Real Estate",
+     140
+    ]
+   ],
+   "topStates": [
+    [
+     "NY",
+     281
+    ],
+    [
+     "CA",
+     266
+    ],
+    [
+     "TX",
+     154
+    ],
+    [
+     "FL",
+     96
+    ],
+    [
+     "MA",
+     92
+    ]
+   ]
+  },
+  {
+   "month": "2020-02",
+   "newRaises": 1366,
+   "usRaises": 1279,
+   "amountSold": 10136413455,
+   "p25Sold": 194132,
+   "medianSold": 1135000,
+   "p75Sold": 4570000,
+   "raises10m": 174,
+   "young": 1042,
+   "newFunds": 768,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     312
+    ],
+    [
+     "Other Technology",
+     279
+    ],
+    [
+     "Commercial",
+     137
+    ],
+    [
+     "REITS and Finance",
+     106
+    ],
+    [
+     "Other Real Estate",
+     103
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     252
+    ],
+    [
+     "TX",
+     149
+    ],
+    [
+     "NY",
+     136
+    ],
+    [
+     "MA",
+     76
+    ],
+    [
+     "FL",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2020-03",
+   "newRaises": 1383,
+   "usRaises": 1295,
+   "amountSold": 11604946118,
+   "p25Sold": 350001,
+   "medianSold": 1420922,
+   "p75Sold": 4863600,
+   "raises10m": 169,
+   "young": 1010,
+   "newFunds": 1018,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     324
+    ],
+    [
+     "Other Technology",
+     310
+    ],
+    [
+     "Commercial",
+     146
+    ],
+    [
+     "Other Real Estate",
+     79
+    ],
+    [
+     "Other Health Care",
+     77
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     273
+    ],
+    [
+     "NY",
+     136
+    ],
+    [
+     "TX",
+     123
+    ],
+    [
+     "MA",
+     75
+    ],
+    [
+     "CO",
+     62
+    ]
+   ]
+  },
+  {
+   "month": "2020-04",
+   "newRaises": 1137,
+   "usRaises": 1064,
+   "amountSold": 8861579849,
+   "p25Sold": 400000,
+   "medianSold": 1650062,
+   "p75Sold": 6495733,
+   "raises10m": 175,
+   "young": 794,
+   "newFunds": 884,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     303
+    ],
+    [
+     "Other",
+     265
+    ],
+    [
+     "Other Health Care",
+     82
+    ],
+    [
+     "Commercial",
+     67
+    ],
+    [
+     "Residential",
+     65
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     227
+    ],
+    [
+     "NY",
+     100
+    ],
+    [
+     "TX",
+     99
+    ],
+    [
+     "MA",
+     59
+    ],
+    [
+     "FL",
+     46
+    ]
+   ]
+  },
+  {
+   "month": "2020-05",
+   "newRaises": 1134,
+   "usRaises": 1028,
+   "amountSold": 10365998342,
+   "p25Sold": 330029,
+   "medianSold": 1600000,
+   "p75Sold": 5716264,
+   "raises10m": 159,
+   "young": 789,
+   "newFunds": 751,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     282
+    ],
+    [
+     "Other",
+     275
+    ],
+    [
+     "Other Health Care",
+     99
+    ],
+    [
+     "Biotechnology",
+     74
+    ],
+    [
+     "Commercial",
+     66
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     188
+    ],
+    [
+     "NY",
+     114
+    ],
+    [
+     "TX",
+     96
+    ],
+    [
+     "MA",
+     66
+    ],
+    [
+     "FL",
+     47
+    ]
+   ]
+  },
+  {
+   "month": "2020-06",
+   "newRaises": 1197,
+   "usRaises": 1052,
+   "amountSold": 9333459256,
+   "p25Sold": 300000,
+   "medianSold": 1206566,
+   "p75Sold": 4999999,
+   "raises10m": 154,
+   "young": 832,
+   "newFunds": 848,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     297
+    ],
+    [
+     "Other Technology",
+     284
+    ],
+    [
+     "Commercial",
+     85
+    ],
+    [
+     "Biotechnology",
+     70
+    ],
+    [
+     "Other Real Estate",
+     69
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     226
+    ],
+    [
+     "TX",
+     85
+    ],
+    [
+     "NY",
+     79
+    ],
+    [
+     "FL",
+     67
+    ],
+    [
+     "MA",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2020-07",
+   "newRaises": 1288,
+   "usRaises": 1170,
+   "amountSold": 12174444022,
+   "p25Sold": 257063,
+   "medianSold": 1500000,
+   "p75Sold": 5429446,
+   "raises10m": 190,
+   "young": 927,
+   "newFunds": 967,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     291
+    ],
+    [
+     "Other Technology",
+     288
+    ],
+    [
+     "Commercial",
+     106
+    ],
+    [
+     "Other Health Care",
+     87
+    ],
+    [
+     "Other Real Estate",
+     69
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     232
+    ],
+    [
+     "NY",
+     119
+    ],
+    [
+     "TX",
+     118
+    ],
+    [
+     "MA",
+     66
+    ],
+    [
+     "CO",
+     53
+    ]
+   ]
+  },
+  {
+   "month": "2020-08",
+   "newRaises": 1350,
+   "usRaises": 1214,
+   "amountSold": 13962340721,
+   "p25Sold": 270000,
+   "medianSold": 1305000,
+   "p75Sold": 5280000,
+   "raises10m": 188,
+   "young": 976,
+   "newFunds": 891,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     321
+    ],
+    [
+     "Other Technology",
+     312
+    ],
+    [
+     "Commercial",
+     104
+    ],
+    [
+     "Other Real Estate",
+     87
+    ],
+    [
+     "Other Health Care",
+     86
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     251
+    ],
+    [
+     "TX",
+     110
+    ],
+    [
+     "NY",
+     108
+    ],
+    [
+     "FL",
+     77
+    ],
+    [
+     "MA",
+     68
+    ]
+   ]
+  },
+  {
+   "month": "2020-09",
+   "newRaises": 1285,
+   "usRaises": 1176,
+   "amountSold": 10030519954,
+   "p25Sold": 263136,
+   "medianSold": 1350800,
+   "p75Sold": 5166606,
+   "raises10m": 174,
+   "young": 972,
+   "newFunds": 992,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     301
+    ],
+    [
+     "Other",
+     284
+    ],
+    [
+     "Commercial",
+     127
+    ],
+    [
+     "Other Real Estate",
+     86
+    ],
+    [
+     "Residential",
+     83
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     218
+    ],
+    [
+     "TX",
+     119
+    ],
+    [
+     "NY",
+     117
+    ],
+    [
+     "FL",
+     55
+    ],
+    [
+     "MA",
+     50
+    ]
+   ]
+  },
+  {
+   "month": "2020-10",
+   "newRaises": 1485,
+   "usRaises": 1356,
+   "amountSold": 33817377175,
+   "p25Sold": 250000,
+   "medianSold": 1377500,
+   "p75Sold": 6526272,
+   "raises10m": 232,
+   "young": 1112,
+   "newFunds": 1105,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     344
+    ],
+    [
+     "Other",
+     281
+    ],
+    [
+     "Commercial",
+     148
+    ],
+    [
+     "Other Real Estate",
+     105
+    ],
+    [
+     "Residential",
+     91
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     283
+    ],
+    [
+     "TX",
+     144
+    ],
+    [
+     "NY",
+     141
+    ],
+    [
+     "FL",
+     82
+    ],
+    [
+     "MA",
+     57
+    ]
+   ]
+  },
+  {
+   "month": "2020-11",
+   "newRaises": 1409,
+   "usRaises": 1303,
+   "amountSold": 19797847942,
+   "p25Sold": 332500,
+   "medianSold": 1899985,
+   "p75Sold": 7000000,
+   "raises10m": 230,
+   "young": 1060,
+   "newFunds": 930,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     312
+    ],
+    [
+     "Other Technology",
+     280
+    ],
+    [
+     "Commercial",
+     131
+    ],
+    [
+     "Other Health Care",
+     106
+    ],
+    [
+     "Other Real Estate",
+     94
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     235
+    ],
+    [
+     "TX",
+     134
+    ],
+    [
+     "NY",
+     123
+    ],
+    [
+     "FL",
+     70
+    ],
+    [
+     "MA",
+     61
+    ]
+   ]
+  },
+  {
+   "month": "2020-12",
+   "newRaises": 1908,
+   "usRaises": 1777,
+   "amountSold": 47206096551,
+   "p25Sold": 251500,
+   "medianSold": 1877500,
+   "p75Sold": 7499995,
+   "raises10m": 309,
+   "young": 1442,
+   "newFunds": 1354,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     381
+    ],
+    [
+     "Other Technology",
+     346
+    ],
+    [
+     "Commercial",
+     195
+    ],
+    [
+     "Other Real Estate",
+     166
+    ],
+    [
+     "REITS and Finance",
+     137
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     336
+    ],
+    [
+     "NY",
+     176
+    ],
+    [
+     "TX",
+     175
+    ],
+    [
+     "FL",
+     103
+    ],
+    [
+     "CO",
+     95
+    ]
+   ]
+  },
+  {
+   "month": "2021-01",
+   "newRaises": 1735,
+   "usRaises": 1619,
+   "amountSold": 52676475048,
+   "p25Sold": 241920,
+   "medianSold": 1500000,
+   "p75Sold": 6257824,
+   "raises10m": 264,
+   "young": 1320,
+   "newFunds": 1182,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     362
+    ],
+    [
+     "Other Technology",
+     299
+    ],
+    [
+     "REITS and Finance",
+     191
+    ],
+    [
+     "Commercial",
+     167
+    ],
+    [
+     "Other Real Estate",
+     124
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     285
+    ],
+    [
+     "NY",
+     215
+    ],
+    [
+     "TX",
+     140
+    ],
+    [
+     "FL",
+     83
+    ],
+    [
+     "MA",
+     83
+    ]
+   ]
+  },
+  {
+   "month": "2021-02",
+   "newRaises": 1602,
+   "usRaises": 1476,
+   "amountSold": 38973711079,
+   "p25Sold": 246729,
+   "medianSold": 1500000,
+   "p75Sold": 6764843,
+   "raises10m": 279,
+   "young": 1207,
+   "newFunds": 1220,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     345
+    ],
+    [
+     "Other Technology",
+     323
+    ],
+    [
+     "Commercial",
+     125
+    ],
+    [
+     "REITS and Finance",
+     113
+    ],
+    [
+     "Other Real Estate",
+     107
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     278
+    ],
+    [
+     "NY",
+     163
+    ],
+    [
+     "TX",
+     153
+    ],
+    [
+     "MA",
+     71
+    ],
+    [
+     "FL",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2021-03",
+   "newRaises": 1886,
+   "usRaises": 1697,
+   "amountSold": 56266989721,
+   "p25Sold": 362908,
+   "medianSold": 1750000,
+   "p75Sold": 7123628,
+   "raises10m": 330,
+   "young": 1422,
+   "newFunds": 1648,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     432
+    ],
+    [
+     "Other Technology",
+     422
+    ],
+    [
+     "Commercial",
+     165
+    ],
+    [
+     "Other Real Estate",
+     136
+    ],
+    [
+     "Other Health Care",
+     129
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     302
+    ],
+    [
+     "NY",
+     187
+    ],
+    [
+     "TX",
+     181
+    ],
+    [
+     "FL",
+     80
+    ],
+    [
+     "MA",
+     77
+    ]
+   ]
+  },
+  {
+   "month": "2021-04",
+   "newRaises": 1803,
+   "usRaises": 1661,
+   "amountSold": 29242556573,
+   "p25Sold": 490000,
+   "medianSold": 2000000,
+   "p75Sold": 8715000,
+   "raises10m": 360,
+   "young": 1343,
+   "newFunds": 1786,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     441
+    ],
+    [
+     "Other Technology",
+     418
+    ],
+    [
+     "Commercial",
+     154
+    ],
+    [
+     "Residential",
+     122
+    ],
+    [
+     "Other Health Care",
+     96
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     330
+    ],
+    [
+     "TX",
+     152
+    ],
+    [
+     "NY",
+     144
+    ],
+    [
+     "MA",
+     83
+    ],
+    [
+     "FL",
+     82
+    ]
+   ]
+  },
+  {
+   "month": "2021-05",
+   "newRaises": 1718,
+   "usRaises": 1581,
+   "amountSold": 20410676887,
+   "p25Sold": 500000,
+   "medianSold": 2400000,
+   "p75Sold": 7634593,
+   "raises10m": 313,
+   "young": 1324,
+   "newFunds": 1574,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     401
+    ],
+    [
+     "Other Technology",
+     391
+    ],
+    [
+     "Commercial",
+     173
+    ],
+    [
+     "Residential",
+     115
+    ],
+    [
+     "Other Real Estate",
+     93
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     283
+    ],
+    [
+     "NY",
+     220
+    ],
+    [
+     "TX",
+     180
+    ],
+    [
+     "FL",
+     76
+    ],
+    [
+     "MA",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2021-06",
+   "newRaises": 1828,
+   "usRaises": 1684,
+   "amountSold": 50343142621,
+   "p25Sold": 599999,
+   "medianSold": 3000000,
+   "p75Sold": 9886999,
+   "raises10m": 376,
+   "young": 1428,
+   "newFunds": 1838,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     443
+    ],
+    [
+     "Other Technology",
+     430
+    ],
+    [
+     "Commercial",
+     184
+    ],
+    [
+     "Other Real Estate",
+     130
+    ],
+    [
+     "Residential",
+     113
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     331
+    ],
+    [
+     "NY",
+     205
+    ],
+    [
+     "TX",
+     162
+    ],
+    [
+     "CO",
+     75
+    ],
+    [
+     "MA",
+     74
+    ]
+   ]
+  },
+  {
+   "month": "2021-07",
+   "newRaises": 1792,
+   "usRaises": 1645,
+   "amountSold": 53797371513,
+   "p25Sold": 450000,
+   "medianSold": 2112000,
+   "p75Sold": 8375000,
+   "raises10m": 343,
+   "young": 1368,
+   "newFunds": 1777,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     441
+    ],
+    [
+     "Other",
+     387
+    ],
+    [
+     "Commercial",
+     170
+    ],
+    [
+     "Residential",
+     136
+    ],
+    [
+     "Other Real Estate",
+     117
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     308
+    ],
+    [
+     "TX",
+     190
+    ],
+    [
+     "NY",
+     159
+    ],
+    [
+     "MA",
+     90
+    ],
+    [
+     "FL",
+     86
+    ]
+   ]
+  },
+  {
+   "month": "2021-08",
+   "newRaises": 1781,
+   "usRaises": 1655,
+   "amountSold": 25785892173,
+   "p25Sold": 450000,
+   "medianSold": 2096500,
+   "p75Sold": 8626173,
+   "raises10m": 337,
+   "young": 1407,
+   "newFunds": 1696,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     404
+    ],
+    [
+     "Other Technology",
+     402
+    ],
+    [
+     "Commercial",
+     187
+    ],
+    [
+     "Residential",
+     130
+    ],
+    [
+     "Other Health Care",
+     107
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     288
+    ],
+    [
+     "TX",
+     183
+    ],
+    [
+     "NY",
+     173
+    ],
+    [
+     "FL",
+     109
+    ],
+    [
+     "MA",
+     90
+    ]
+   ]
+  },
+  {
+   "month": "2021-09",
+   "newRaises": 1633,
+   "usRaises": 1531,
+   "amountSold": 34677966121,
+   "p25Sold": 543750,
+   "medianSold": 2460000,
+   "p75Sold": 8947500,
+   "raises10m": 328,
+   "young": 1276,
+   "newFunds": 1821,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     396
+    ],
+    [
+     "Other",
+     344
+    ],
+    [
+     "Commercial",
+     159
+    ],
+    [
+     "Residential",
+     121
+    ],
+    [
+     "Other Real Estate",
+     102
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     277
+    ],
+    [
+     "TX",
+     163
+    ],
+    [
+     "NY",
+     144
+    ],
+    [
+     "FL",
+     108
+    ],
+    [
+     "MA",
+     64
+    ]
+   ]
+  },
+  {
+   "month": "2021-10",
+   "newRaises": 1826,
+   "usRaises": 1730,
+   "amountSold": 24636215658,
+   "p25Sold": 500000,
+   "medianSold": 2450000,
+   "p75Sold": 8622078,
+   "raises10m": 355,
+   "young": 1449,
+   "newFunds": 2156,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     418
+    ],
+    [
+     "Other Technology",
+     378
+    ],
+    [
+     "Commercial",
+     221
+    ],
+    [
+     "Residential",
+     131
+    ],
+    [
+     "Other Real Estate",
+     117
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     319
+    ],
+    [
+     "TX",
+     197
+    ],
+    [
+     "NY",
+     155
+    ],
+    [
+     "FL",
+     116
+    ],
+    [
+     "CO",
+     74
+    ]
+   ]
+  },
+  {
+   "month": "2021-11",
+   "newRaises": 1778,
+   "usRaises": 1655,
+   "amountSold": 25895325307,
+   "p25Sold": 473175,
+   "medianSold": 2373640,
+   "p75Sold": 9499990,
+   "raises10m": 364,
+   "young": 1392,
+   "newFunds": 1874,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     415
+    ],
+    [
+     "Other Technology",
+     377
+    ],
+    [
+     "Commercial",
+     195
+    ],
+    [
+     "Residential",
+     131
+    ],
+    [
+     "Other Real Estate",
+     129
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     294
+    ],
+    [
+     "TX",
+     191
+    ],
+    [
+     "NY",
+     173
+    ],
+    [
+     "FL",
+     93
+    ],
+    [
+     "IL",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2021-12",
+   "newRaises": 2184,
+   "usRaises": 2031,
+   "amountSold": 31848816294,
+   "p25Sold": 450000,
+   "medianSold": 2250018,
+   "p75Sold": 9494865,
+   "raises10m": 445,
+   "young": 1756,
+   "newFunds": 2356,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     492
+    ],
+    [
+     "Other Technology",
+     457
+    ],
+    [
+     "Commercial",
+     226
+    ],
+    [
+     "Other Real Estate",
+     167
+    ],
+    [
+     "Residential",
+     166
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     324
+    ],
+    [
+     "TX",
+     237
+    ],
+    [
+     "NY",
+     190
+    ],
+    [
+     "FL",
+     134
+    ],
+    [
+     "MA",
+     107
+    ]
+   ]
+  },
+  {
+   "month": "2022-01",
+   "newRaises": 2121,
+   "usRaises": 1980,
+   "amountSold": 24838604541,
+   "p25Sold": 250000,
+   "medianSold": 1793098,
+   "p75Sold": 7919873,
+   "raises10m": 406,
+   "young": 1732,
+   "newFunds": 2002,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     451
+    ],
+    [
+     "Other Technology",
+     380
+    ],
+    [
+     "REITS and Finance",
+     264
+    ],
+    [
+     "Commercial",
+     196
+    ],
+    [
+     "Other Real Estate",
+     183
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     337
+    ],
+    [
+     "NY",
+     260
+    ],
+    [
+     "TX",
+     223
+    ],
+    [
+     "FL",
+     127
+    ],
+    [
+     "MA",
+     87
+    ]
+   ]
+  },
+  {
+   "month": "2022-02",
+   "newRaises": 1871,
+   "usRaises": 1781,
+   "amountSold": 34244648251,
+   "p25Sold": 125000,
+   "medianSold": 1091671,
+   "p75Sold": 5999956,
+   "raises10m": 296,
+   "young": 1534,
+   "newFunds": 1792,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     390
+    ],
+    [
+     "REITS and Finance",
+     332
+    ],
+    [
+     "Other Technology",
+     307
+    ],
+    [
+     "Commercial",
+     178
+    ],
+    [
+     "Residential",
+     123
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     292
+    ],
+    [
+     "NY",
+     260
+    ],
+    [
+     "TX",
+     201
+    ],
+    [
+     "MA",
+     96
+    ],
+    [
+     "FL",
+     85
+    ]
+   ]
+  },
+  {
+   "month": "2022-03",
+   "newRaises": 2200,
+   "usRaises": 2059,
+   "amountSold": 60005852857,
+   "p25Sold": 400000,
+   "medianSold": 1900000,
+   "p75Sold": 6833110,
+   "raises10m": 379,
+   "young": 1766,
+   "newFunds": 2485,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     506
+    ],
+    [
+     "Other Technology",
+     495
+    ],
+    [
+     "Commercial",
+     224
+    ],
+    [
+     "Residential",
+     138
+    ],
+    [
+     "Other Real Estate",
+     136
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     392
+    ],
+    [
+     "TX",
+     240
+    ],
+    [
+     "NY",
+     223
+    ],
+    [
+     "FL",
+     120
+    ],
+    [
+     "CO",
+     86
+    ]
+   ]
+  },
+  {
+   "month": "2022-04",
+   "newRaises": 1802,
+   "usRaises": 1703,
+   "amountSold": 20142032692,
+   "p25Sold": 400000,
+   "medianSold": 2015000,
+   "p75Sold": 8175000,
+   "raises10m": 333,
+   "young": 1431,
+   "newFunds": 2191,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     411
+    ],
+    [
+     "Other Technology",
+     388
+    ],
+    [
+     "Commercial",
+     225
+    ],
+    [
+     "Residential",
+     131
+    ],
+    [
+     "Other Real Estate",
+     110
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     349
+    ],
+    [
+     "TX",
+     192
+    ],
+    [
+     "NY",
+     162
+    ],
+    [
+     "FL",
+     104
+    ],
+    [
+     "MA",
+     76
+    ]
+   ]
+  },
+  {
+   "month": "2022-05",
+   "newRaises": 1749,
+   "usRaises": 1635,
+   "amountSold": 41987318979,
+   "p25Sold": 500000,
+   "medianSold": 2249659,
+   "p75Sold": 8210249,
+   "raises10m": 328,
+   "young": 1402,
+   "newFunds": 1866,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     409
+    ],
+    [
+     "Other Technology",
+     369
+    ],
+    [
+     "Commercial",
+     224
+    ],
+    [
+     "Residential",
+     152
+    ],
+    [
+     "Other Real Estate",
+     120
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     292
+    ],
+    [
+     "TX",
+     201
+    ],
+    [
+     "NY",
+     149
+    ],
+    [
+     "FL",
+     101
+    ],
+    [
+     "CO",
+     60
+    ]
+   ]
+  },
+  {
+   "month": "2022-06",
+   "newRaises": 1631,
+   "usRaises": 1513,
+   "amountSold": 17003467015,
+   "p25Sold": 450000,
+   "medianSold": 2275888,
+   "p75Sold": 7984633,
+   "raises10m": 294,
+   "young": 1261,
+   "newFunds": 1679,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     387
+    ],
+    [
+     "Other Technology",
+     329
+    ],
+    [
+     "Commercial",
+     188
+    ],
+    [
+     "Other Real Estate",
+     134
+    ],
+    [
+     "Residential",
+     121
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     235
+    ],
+    [
+     "TX",
+     188
+    ],
+    [
+     "NY",
+     127
+    ],
+    [
+     "FL",
+     85
+    ],
+    [
+     "CO",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2022-07",
+   "newRaises": 1628,
+   "usRaises": 1531,
+   "amountSold": 18636475922,
+   "p25Sold": 462500,
+   "medianSold": 2320208,
+   "p75Sold": 7500000,
+   "raises10m": 266,
+   "young": 1295,
+   "newFunds": 1736,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     395
+    ],
+    [
+     "Other Technology",
+     325
+    ],
+    [
+     "Commercial",
+     193
+    ],
+    [
+     "Residential",
+     126
+    ],
+    [
+     "Other Real Estate",
+     123
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     243
+    ],
+    [
+     "TX",
+     192
+    ],
+    [
+     "NY",
+     177
+    ],
+    [
+     "FL",
+     88
+    ],
+    [
+     "CO",
+     66
+    ]
+   ]
+  },
+  {
+   "month": "2022-08",
+   "newRaises": 1747,
+   "usRaises": 1681,
+   "amountSold": 17158973269,
+   "p25Sold": 442500,
+   "medianSold": 2000000,
+   "p75Sold": 7469954,
+   "raises10m": 277,
+   "young": 1384,
+   "newFunds": 1626,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     383
+    ],
+    [
+     "Other",
+     355
+    ],
+    [
+     "Commercial",
+     244
+    ],
+    [
+     "Other Real Estate",
+     127
+    ],
+    [
+     "Residential",
+     120
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     296
+    ],
+    [
+     "TX",
+     210
+    ],
+    [
+     "NY",
+     150
+    ],
+    [
+     "FL",
+     86
+    ],
+    [
+     "MA",
+     71
+    ]
+   ]
+  },
+  {
+   "month": "2022-09",
+   "newRaises": 1566,
+   "usRaises": 1477,
+   "amountSold": 10608708186,
+   "p25Sold": 375000,
+   "medianSold": 1835000,
+   "p75Sold": 7174938,
+   "raises10m": 242,
+   "young": 1195,
+   "newFunds": 1263,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     374
+    ],
+    [
+     "Other Technology",
+     326
+    ],
+    [
+     "Commercial",
+     178
+    ],
+    [
+     "Residential",
+     112
+    ],
+    [
+     "Other Real Estate",
+     102
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     259
+    ],
+    [
+     "TX",
+     179
+    ],
+    [
+     "NY",
+     130
+    ],
+    [
+     "FL",
+     114
+    ],
+    [
+     "CO",
+     77
+    ]
+   ]
+  },
+  {
+   "month": "2022-10",
+   "newRaises": 1510,
+   "usRaises": 1431,
+   "amountSold": 21931949756,
+   "p25Sold": 375000,
+   "medianSold": 2000000,
+   "p75Sold": 6816250,
+   "raises10m": 237,
+   "young": 1202,
+   "newFunds": 1434,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     331
+    ],
+    [
+     "Other",
+     327
+    ],
+    [
+     "Commercial",
+     187
+    ],
+    [
+     "Other Real Estate",
+     116
+    ],
+    [
+     "Residential",
+     91
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     230
+    ],
+    [
+     "TX",
+     172
+    ],
+    [
+     "FL",
+     118
+    ],
+    [
+     "NY",
+     117
+    ],
+    [
+     "MA",
+     82
+    ]
+   ]
+  },
+  {
+   "month": "2022-11",
+   "newRaises": 1604,
+   "usRaises": 1505,
+   "amountSold": 29089262641,
+   "p25Sold": 400000,
+   "medianSold": 1925433,
+   "p75Sold": 6845773,
+   "raises10m": 242,
+   "young": 1264,
+   "newFunds": 1201,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     351
+    ],
+    [
+     "Other Technology",
+     318
+    ],
+    [
+     "Commercial",
+     202
+    ],
+    [
+     "Other Real Estate",
+     132
+    ],
+    [
+     "Residential",
+     122
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     254
+    ],
+    [
+     "TX",
+     148
+    ],
+    [
+     "NY",
+     147
+    ],
+    [
+     "FL",
+     94
+    ],
+    [
+     "MA",
+     75
+    ]
+   ]
+  },
+  {
+   "month": "2022-12",
+   "newRaises": 1666,
+   "usRaises": 1571,
+   "amountSold": 47189561732,
+   "p25Sold": 244000,
+   "medianSold": 1700000,
+   "p75Sold": 6599994,
+   "raises10m": 257,
+   "young": 1316,
+   "newFunds": 1468,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     349
+    ],
+    [
+     "Other Technology",
+     333
+    ],
+    [
+     "Commercial",
+     154
+    ],
+    [
+     "REITS and Finance",
+     148
+    ],
+    [
+     "Other Real Estate",
+     139
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     255
+    ],
+    [
+     "TX",
+     193
+    ],
+    [
+     "NY",
+     157
+    ],
+    [
+     "FL",
+     115
+    ],
+    [
+     "MA",
+     79
+    ]
+   ]
+  },
+  {
+   "month": "2023-01",
+   "newRaises": 1830,
+   "usRaises": 1727,
+   "amountSold": 20666881711,
+   "p25Sold": 125000,
+   "medianSold": 807772,
+   "p75Sold": 4602896,
+   "raises10m": 221,
+   "young": 1454,
+   "newFunds": 1134,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "REITS and Finance",
+     365
+    ],
+    [
+     "Other",
+     355
+    ],
+    [
+     "Other Technology",
+     311
+    ],
+    [
+     "Commercial",
+     134
+    ],
+    [
+     "Residential",
+     113
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     262
+    ],
+    [
+     "NY",
+     260
+    ],
+    [
+     "TX",
+     141
+    ],
+    [
+     "FL",
+     130
+    ],
+    [
+     "MA",
+     83
+    ]
+   ]
+  },
+  {
+   "month": "2023-02",
+   "newRaises": 1289,
+   "usRaises": 1215,
+   "amountSold": 18735408720,
+   "p25Sold": 225675,
+   "medianSold": 1300000,
+   "p75Sold": 5817517,
+   "raises10m": 184,
+   "young": 983,
+   "newFunds": 917,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     292
+    ],
+    [
+     "Other Technology",
+     256
+    ],
+    [
+     "Commercial",
+     112
+    ],
+    [
+     "REITS and Finance",
+     103
+    ],
+    [
+     "Other Health Care",
+     79
+    ]
+   ],
+   "topStates": [
+    [
+     "TX",
+     193
+    ],
+    [
+     "CA",
+     171
+    ],
+    [
+     "NY",
+     124
+    ],
+    [
+     "FL",
+     58
+    ],
+    [
+     "IL",
+     38
+    ]
+   ]
+  },
+  {
+   "month": "2023-03",
+   "newRaises": 1639,
+   "usRaises": 1526,
+   "amountSold": 43234590690,
+   "p25Sold": 350000,
+   "medianSold": 1500274,
+   "p75Sold": 5505000,
+   "raises10m": 200,
+   "young": 1199,
+   "newFunds": 1509,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     391
+    ],
+    [
+     "Other Technology",
+     341
+    ],
+    [
+     "Commercial",
+     159
+    ],
+    [
+     "Other Real Estate",
+     115
+    ],
+    [
+     "Other Health Care",
+     101
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     250
+    ],
+    [
+     "TX",
+     150
+    ],
+    [
+     "NY",
+     136
+    ],
+    [
+     "FL",
+     110
+    ],
+    [
+     "MA",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2023-04",
+   "newRaises": 1452,
+   "usRaises": 1375,
+   "amountSold": 15021620037,
+   "p25Sold": 474080,
+   "medianSold": 1998000,
+   "p75Sold": 6000000,
+   "raises10m": 200,
+   "young": 1091,
+   "newFunds": 1282,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     358
+    ],
+    [
+     "Other Technology",
+     306
+    ],
+    [
+     "Commercial",
+     130
+    ],
+    [
+     "Other Real Estate",
+     96
+    ],
+    [
+     "Other Health Care",
+     93
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     186
+    ],
+    [
+     "TX",
+     183
+    ],
+    [
+     "NY",
+     160
+    ],
+    [
+     "FL",
+     90
+    ],
+    [
+     "CO",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2023-05",
+   "newRaises": 1462,
+   "usRaises": 1356,
+   "amountSold": 11160481587,
+   "p25Sold": 376250,
+   "medianSold": 1575000,
+   "p75Sold": 6341724,
+   "raises10m": 213,
+   "young": 1088,
+   "newFunds": 1193,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     359
+    ],
+    [
+     "Other Technology",
+     325
+    ],
+    [
+     "Commercial",
+     159
+    ],
+    [
+     "Other Health Care",
+     95
+    ],
+    [
+     "Residential",
+     94
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     224
+    ],
+    [
+     "TX",
+     166
+    ],
+    [
+     "NY",
+     128
+    ],
+    [
+     "FL",
+     90
+    ],
+    [
+     "MA",
+     57
+    ]
+   ]
+  },
+  {
+   "month": "2023-06",
+   "newRaises": 1501,
+   "usRaises": 1408,
+   "amountSold": 8413114672,
+   "p25Sold": 350000,
+   "medianSold": 1600000,
+   "p75Sold": 5799095,
+   "raises10m": 191,
+   "young": 1144,
+   "newFunds": 1208,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     361
+    ],
+    [
+     "Other Technology",
+     325
+    ],
+    [
+     "Commercial",
+     164
+    ],
+    [
+     "Other Real Estate",
+     115
+    ],
+    [
+     "Residential",
+     105
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     206
+    ],
+    [
+     "TX",
+     158
+    ],
+    [
+     "NY",
+     150
+    ],
+    [
+     "FL",
+     101
+    ],
+    [
+     "CO",
+     50
+    ]
+   ]
+  },
+  {
+   "month": "2023-07",
+   "newRaises": 1317,
+   "usRaises": 1232,
+   "amountSold": 10726591152,
+   "p25Sold": 400000,
+   "medianSold": 1972000,
+   "p75Sold": 6222500,
+   "raises10m": 196,
+   "young": 1007,
+   "newFunds": 1311,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     340
+    ],
+    [
+     "Other Technology",
+     308
+    ],
+    [
+     "Commercial",
+     131
+    ],
+    [
+     "Other Real Estate",
+     87
+    ],
+    [
+     "Other Health Care",
+     83
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     191
+    ],
+    [
+     "TX",
+     137
+    ],
+    [
+     "NY",
+     112
+    ],
+    [
+     "FL",
+     66
+    ],
+    [
+     "MA",
+     63
+    ]
+   ]
+  },
+  {
+   "month": "2023-08",
+   "newRaises": 1466,
+   "usRaises": 1382,
+   "amountSold": 9371825963,
+   "p25Sold": 350000,
+   "medianSold": 1562501,
+   "p75Sold": 5158317,
+   "raises10m": 193,
+   "young": 1083,
+   "newFunds": 1324,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     319
+    ],
+    [
+     "Other Technology",
+     306
+    ],
+    [
+     "Commercial",
+     144
+    ],
+    [
+     "Other Real Estate",
+     125
+    ],
+    [
+     "Other Health Care",
+     91
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     248
+    ],
+    [
+     "TX",
+     173
+    ],
+    [
+     "NY",
+     154
+    ],
+    [
+     "FL",
+     90
+    ],
+    [
+     "MA",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2023-09",
+   "newRaises": 1283,
+   "usRaises": 1210,
+   "amountSold": 11913579053,
+   "p25Sold": 250000,
+   "medianSold": 1300000,
+   "p75Sold": 4997782,
+   "raises10m": 155,
+   "young": 992,
+   "newFunds": 1040,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     256
+    ],
+    [
+     "Other Technology",
+     249
+    ],
+    [
+     "Commercial",
+     141
+    ],
+    [
+     "Residential",
+     99
+    ],
+    [
+     "Other Real Estate",
+     88
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     252
+    ],
+    [
+     "TX",
+     127
+    ],
+    [
+     "NY",
+     105
+    ],
+    [
+     "FL",
+     100
+    ],
+    [
+     "CO",
+     47
+    ]
+   ]
+  },
+  {
+   "month": "2023-10",
+   "newRaises": 1405,
+   "usRaises": 1298,
+   "amountSold": 12024061286,
+   "p25Sold": 250000,
+   "medianSold": 1387250,
+   "p75Sold": 5500000,
+   "raises10m": 178,
+   "young": 1084,
+   "newFunds": 1306,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     340
+    ],
+    [
+     "Other Technology",
+     274
+    ],
+    [
+     "Commercial",
+     135
+    ],
+    [
+     "Other Real Estate",
+     99
+    ],
+    [
+     "Other Health Care",
+     70
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     257
+    ],
+    [
+     "TX",
+     143
+    ],
+    [
+     "NY",
+     118
+    ],
+    [
+     "FL",
+     80
+    ],
+    [
+     "MA",
+     56
+    ]
+   ]
+  },
+  {
+   "month": "2023-11",
+   "newRaises": 1305,
+   "usRaises": 1235,
+   "amountSold": 8561376083,
+   "p25Sold": 250000,
+   "medianSold": 1260000,
+   "p75Sold": 5093751,
+   "raises10m": 174,
+   "young": 1029,
+   "newFunds": 1005,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     289
+    ],
+    [
+     "Other",
+     275
+    ],
+    [
+     "Commercial",
+     119
+    ],
+    [
+     "Other Real Estate",
+     101
+    ],
+    [
+     "Residential",
+     88
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     203
+    ],
+    [
+     "TX",
+     136
+    ],
+    [
+     "NY",
+     111
+    ],
+    [
+     "FL",
+     79
+    ],
+    [
+     "MA",
+     72
+    ]
+   ]
+  },
+  {
+   "month": "2023-12",
+   "newRaises": 1425,
+   "usRaises": 1331,
+   "amountSold": 14909929900,
+   "p25Sold": 278947,
+   "medianSold": 1623300,
+   "p75Sold": 5400000,
+   "raises10m": 185,
+   "young": 1074,
+   "newFunds": 1268,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     309
+    ],
+    [
+     "Other Technology",
+     300
+    ],
+    [
+     "Commercial",
+     133
+    ],
+    [
+     "Other Real Estate",
+     100
+    ],
+    [
+     "REITS and Finance",
+     86
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     236
+    ],
+    [
+     "TX",
+     150
+    ],
+    [
+     "NY",
+     117
+    ],
+    [
+     "FL",
+     84
+    ],
+    [
+     "MA",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2024-01",
+   "newRaises": 1632,
+   "usRaises": 1531,
+   "amountSold": 12202261058,
+   "p25Sold": 125000,
+   "medianSold": 890375,
+   "p75Sold": 4010490,
+   "raises10m": 180,
+   "young": 1237,
+   "newFunds": 1230,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     331
+    ],
+    [
+     "Other Technology",
+     275
+    ],
+    [
+     "REITS and Finance",
+     226
+    ],
+    [
+     "Commercial",
+     142
+    ],
+    [
+     "Other Real Estate",
+     117
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     227
+    ],
+    [
+     "NY",
+     172
+    ],
+    [
+     "TX",
+     161
+    ],
+    [
+     "FL",
+     102
+    ],
+    [
+     "MA",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2024-02",
+   "newRaises": 1312,
+   "usRaises": 1235,
+   "amountSold": 12960350589,
+   "p25Sold": 238407,
+   "medianSold": 1400000,
+   "p75Sold": 5741998,
+   "raises10m": 174,
+   "young": 982,
+   "newFunds": 1070,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     298
+    ],
+    [
+     "Other Technology",
+     278
+    ],
+    [
+     "Commercial",
+     147
+    ],
+    [
+     "Other Real Estate",
+     114
+    ],
+    [
+     "Other Health Care",
+     72
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     205
+    ],
+    [
+     "TX",
+     134
+    ],
+    [
+     "NY",
+     132
+    ],
+    [
+     "FL",
+     112
+    ],
+    [
+     "CO",
+     58
+    ]
+   ]
+  },
+  {
+   "month": "2024-03",
+   "newRaises": 1427,
+   "usRaises": 1334,
+   "amountSold": 13241721167,
+   "p25Sold": 315000,
+   "medianSold": 1601667,
+   "p75Sold": 6060859,
+   "raises10m": 200,
+   "young": 1070,
+   "newFunds": 1268,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     344
+    ],
+    [
+     "Other Technology",
+     293
+    ],
+    [
+     "Commercial",
+     139
+    ],
+    [
+     "Other Real Estate",
+     133
+    ],
+    [
+     "Residential",
+     81
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     227
+    ],
+    [
+     "NY",
+     155
+    ],
+    [
+     "TX",
+     148
+    ],
+    [
+     "FL",
+     93
+    ],
+    [
+     "MA",
+     77
+    ]
+   ]
+  },
+  {
+   "month": "2024-04",
+   "newRaises": 1428,
+   "usRaises": 1342,
+   "amountSold": 12800197904,
+   "p25Sold": 400000,
+   "medianSold": 1534000,
+   "p75Sold": 6000002,
+   "raises10m": 208,
+   "young": 1069,
+   "newFunds": 1427,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     350
+    ],
+    [
+     "Other Technology",
+     279
+    ],
+    [
+     "Commercial",
+     124
+    ],
+    [
+     "Other Real Estate",
+     120
+    ],
+    [
+     "Residential",
+     91
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     203
+    ],
+    [
+     "TX",
+     153
+    ],
+    [
+     "NY",
+     131
+    ],
+    [
+     "FL",
+     79
+    ],
+    [
+     "MA",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2024-05",
+   "newRaises": 1520,
+   "usRaises": 1414,
+   "amountSold": 17954344865,
+   "p25Sold": 300000,
+   "medianSold": 1490296,
+   "p75Sold": 5500000,
+   "raises10m": 203,
+   "young": 1142,
+   "newFunds": 1340,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     385
+    ],
+    [
+     "Other Technology",
+     304
+    ],
+    [
+     "Commercial",
+     155
+    ],
+    [
+     "Other Real Estate",
+     119
+    ],
+    [
+     "Residential",
+     79
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     224
+    ],
+    [
+     "TX",
+     148
+    ],
+    [
+     "NY",
+     144
+    ],
+    [
+     "FL",
+     95
+    ],
+    [
+     "CO",
+     68
+    ]
+   ]
+  },
+  {
+   "month": "2024-06",
+   "newRaises": 1269,
+   "usRaises": 1183,
+   "amountSold": 11396151391,
+   "p25Sold": 317000,
+   "medianSold": 1557500,
+   "p75Sold": 5000000,
+   "raises10m": 162,
+   "young": 983,
+   "newFunds": 1270,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     301
+    ],
+    [
+     "Other Technology",
+     259
+    ],
+    [
+     "Commercial",
+     152
+    ],
+    [
+     "Other Real Estate",
+     94
+    ],
+    [
+     "Residential",
+     81
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     183
+    ],
+    [
+     "TX",
+     135
+    ],
+    [
+     "NY",
+     112
+    ],
+    [
+     "FL",
+     92
+    ],
+    [
+     "WA",
+     53
+    ]
+   ]
+  },
+  {
+   "month": "2024-07",
+   "newRaises": 1473,
+   "usRaises": 1372,
+   "amountSold": 13544853407,
+   "p25Sold": 320000,
+   "medianSold": 1575000,
+   "p75Sold": 5553252,
+   "raises10m": 198,
+   "young": 1087,
+   "newFunds": 1400,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     333
+    ],
+    [
+     "Other Technology",
+     287
+    ],
+    [
+     "Commercial",
+     175
+    ],
+    [
+     "Other Real Estate",
+     129
+    ],
+    [
+     "Investing",
+     89
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     224
+    ],
+    [
+     "TX",
+     145
+    ],
+    [
+     "NY",
+     112
+    ],
+    [
+     "FL",
+     100
+    ],
+    [
+     "MA",
+     59
+    ]
+   ]
+  },
+  {
+   "month": "2024-08",
+   "newRaises": 1391,
+   "usRaises": 1315,
+   "amountSold": 9835045903,
+   "p25Sold": 315000,
+   "medianSold": 1555258,
+   "p75Sold": 5449432,
+   "raises10m": 172,
+   "young": 1043,
+   "newFunds": 1274,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     358
+    ],
+    [
+     "Other Technology",
+     261
+    ],
+    [
+     "Commercial",
+     160
+    ],
+    [
+     "Other Real Estate",
+     108
+    ],
+    [
+     "Residential",
+     75
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     216
+    ],
+    [
+     "TX",
+     145
+    ],
+    [
+     "NY",
+     124
+    ],
+    [
+     "FL",
+     67
+    ],
+    [
+     "CO",
+     56
+    ]
+   ]
+  },
+  {
+   "month": "2024-09",
+   "newRaises": 1315,
+   "usRaises": 1240,
+   "amountSold": 13847875095,
+   "p25Sold": 373370,
+   "medianSold": 1700000,
+   "p75Sold": 6375250,
+   "raises10m": 181,
+   "young": 976,
+   "newFunds": 1172,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     316
+    ],
+    [
+     "Other Technology",
+     264
+    ],
+    [
+     "Commercial",
+     167
+    ],
+    [
+     "Other Real Estate",
+     115
+    ],
+    [
+     "Residential",
+     79
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     175
+    ],
+    [
+     "NY",
+     134
+    ],
+    [
+     "TX",
+     131
+    ],
+    [
+     "FL",
+     72
+    ],
+    [
+     "MA",
+     48
+    ]
+   ]
+  },
+  {
+   "month": "2024-10",
+   "newRaises": 1498,
+   "usRaises": 1411,
+   "amountSold": 12390282110,
+   "p25Sold": 450000,
+   "medianSold": 1784825,
+   "p75Sold": 6756624,
+   "raises10m": 227,
+   "young": 1144,
+   "newFunds": 1449,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     337
+    ],
+    [
+     "Other Technology",
+     303
+    ],
+    [
+     "Commercial",
+     185
+    ],
+    [
+     "Other Real Estate",
+     126
+    ],
+    [
+     "Investing",
+     85
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     211
+    ],
+    [
+     "TX",
+     179
+    ],
+    [
+     "NY",
+     131
+    ],
+    [
+     "CO",
+     80
+    ],
+    [
+     "FL",
+     78
+    ]
+   ]
+  },
+  {
+   "month": "2024-11",
+   "newRaises": 1233,
+   "usRaises": 1130,
+   "amountSold": 13855684550,
+   "p25Sold": 449998,
+   "medianSold": 1999100,
+   "p75Sold": 7329617,
+   "raises10m": 198,
+   "young": 927,
+   "newFunds": 1154,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     285
+    ],
+    [
+     "Other Technology",
+     224
+    ],
+    [
+     "Commercial",
+     125
+    ],
+    [
+     "Other Real Estate",
+     106
+    ],
+    [
+     "Residential",
+     79
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     201
+    ],
+    [
+     "NY",
+     117
+    ],
+    [
+     "TX",
+     107
+    ],
+    [
+     "FL",
+     78
+    ],
+    [
+     "CO",
+     55
+    ]
+   ]
+  },
+  {
+   "month": "2024-12",
+   "newRaises": 1522,
+   "usRaises": 1404,
+   "amountSold": 24337978239,
+   "p25Sold": 255750,
+   "medianSold": 2000000,
+   "p75Sold": 6194081,
+   "raises10m": 226,
+   "young": 1170,
+   "newFunds": 1649,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     362
+    ],
+    [
+     "Other Technology",
+     257
+    ],
+    [
+     "Commercial",
+     157
+    ],
+    [
+     "REITS and Finance",
+     135
+    ],
+    [
+     "Other Real Estate",
+     130
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     206
+    ],
+    [
+     "TX",
+     152
+    ],
+    [
+     "NY",
+     135
+    ],
+    [
+     "FL",
+     86
+    ],
+    [
+     "MA",
+     76
+    ]
+   ]
+  },
+  {
+   "month": "2025-01",
+   "newRaises": 1663,
+   "usRaises": 1556,
+   "amountSold": 27202750884,
+   "p25Sold": 195556,
+   "medianSold": 1400000,
+   "p75Sold": 5352493,
+   "raises10m": 216,
+   "young": 1192,
+   "newFunds": 1482,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     376
+    ],
+    [
+     "Other Technology",
+     323
+    ],
+    [
+     "REITS and Finance",
+     195
+    ],
+    [
+     "Commercial",
+     134
+    ],
+    [
+     "Other Real Estate",
+     118
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     224
+    ],
+    [
+     "NY",
+     202
+    ],
+    [
+     "TX",
+     156
+    ],
+    [
+     "FL",
+     113
+    ],
+    [
+     "MA",
+     69
+    ]
+   ]
+  },
+  {
+   "month": "2025-02",
+   "newRaises": 1280,
+   "usRaises": 1191,
+   "amountSold": 21076806040,
+   "p25Sold": 255008,
+   "medianSold": 1425000,
+   "p75Sold": 5341000,
+   "raises10m": 165,
+   "young": 963,
+   "newFunds": 1222,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     314
+    ],
+    [
+     "Other Technology",
+     263
+    ],
+    [
+     "Commercial",
+     133
+    ],
+    [
+     "Other Real Estate",
+     110
+    ],
+    [
+     "Other Health Care",
+     68
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     174
+    ],
+    [
+     "TX",
+     158
+    ],
+    [
+     "NY",
+     124
+    ],
+    [
+     "FL",
+     69
+    ],
+    [
+     "CO",
+     50
+    ]
+   ]
+  },
+  {
+   "month": "2025-03",
+   "newRaises": 1329,
+   "usRaises": 1254,
+   "amountSold": 9372270623,
+   "p25Sold": 455416,
+   "medianSold": 1845500,
+   "p75Sold": 6564374,
+   "raises10m": 199,
+   "young": 987,
+   "newFunds": 1695,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     319
+    ],
+    [
+     "Other Technology",
+     287
+    ],
+    [
+     "Commercial",
+     131
+    ],
+    [
+     "Other Real Estate",
+     126
+    ],
+    [
+     "Residential",
+     71
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     184
+    ],
+    [
+     "TX",
+     143
+    ],
+    [
+     "NY",
+     119
+    ],
+    [
+     "FL",
+     79
+    ],
+    [
+     "CO",
+     62
+    ]
+   ]
+  },
+  {
+   "month": "2025-04",
+   "newRaises": 1111,
+   "usRaises": 1025,
+   "amountSold": 13463408302,
+   "p25Sold": 439993,
+   "medianSold": 1742662,
+   "p75Sold": 6099912,
+   "raises10m": 173,
+   "young": 752,
+   "newFunds": 1185,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     288
+    ],
+    [
+     "Other Technology",
+     255
+    ],
+    [
+     "Commercial",
+     73
+    ],
+    [
+     "Other Health Care",
+     71
+    ],
+    [
+     "Other Real Estate",
+     65
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     159
+    ],
+    [
+     "NY",
+     104
+    ],
+    [
+     "TX",
+     99
+    ],
+    [
+     "FL",
+     79
+    ],
+    [
+     "MA",
+     39
+    ]
+   ]
+  },
+  {
+   "month": "2025-05",
+   "newRaises": 1426,
+   "usRaises": 1316,
+   "amountSold": 13697084987,
+   "p25Sold": 410000,
+   "medianSold": 1520000,
+   "p75Sold": 6450000,
+   "raises10m": 200,
+   "young": 1059,
+   "newFunds": 1398,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     351
+    ],
+    [
+     "Other Technology",
+     302
+    ],
+    [
+     "Commercial",
+     163
+    ],
+    [
+     "Other Real Estate",
+     112
+    ],
+    [
+     "Other Health Care",
+     77
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     212
+    ],
+    [
+     "TX",
+     151
+    ],
+    [
+     "NY",
+     112
+    ],
+    [
+     "FL",
+     82
+    ],
+    [
+     "CO",
+     68
+    ]
+   ]
+  },
+  {
+   "month": "2025-06",
+   "newRaises": 1325,
+   "usRaises": 1237,
+   "amountSold": 15945093153,
+   "p25Sold": 462500,
+   "medianSold": 1999967,
+   "p75Sold": 7017496,
+   "raises10m": 217,
+   "young": 970,
+   "newFunds": 1328,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     335
+    ],
+    [
+     "Other Technology",
+     258
+    ],
+    [
+     "Commercial",
+     162
+    ],
+    [
+     "Other Real Estate",
+     100
+    ],
+    [
+     "Residential",
+     79
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     183
+    ],
+    [
+     "TX",
+     141
+    ],
+    [
+     "NY",
+     130
+    ],
+    [
+     "FL",
+     76
+    ],
+    [
+     "CO",
+     58
+    ]
+   ]
+  },
+  {
+   "month": "2025-07",
+   "newRaises": 1447,
+   "usRaises": 1338,
+   "amountSold": 15641673467,
+   "p25Sold": 420729,
+   "medianSold": 2000000,
+   "p75Sold": 7096250,
+   "raises10m": 234,
+   "young": 1036,
+   "newFunds": 1572,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     336
+    ],
+    [
+     "Other Technology",
+     307
+    ],
+    [
+     "Commercial",
+     179
+    ],
+    [
+     "Other Real Estate",
+     139
+    ],
+    [
+     "Residential",
+     68
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     177
+    ],
+    [
+     "TX",
+     147
+    ],
+    [
+     "NY",
+     133
+    ],
+    [
+     "FL",
+     80
+    ],
+    [
+     "CO",
+     66
+    ]
+   ]
+  },
+  {
+   "month": "2025-08",
+   "newRaises": 1482,
+   "usRaises": 1365,
+   "amountSold": 22349002414,
+   "p25Sold": 290790,
+   "medianSold": 1501652,
+   "p75Sold": 5381250,
+   "raises10m": 195,
+   "young": 1127,
+   "newFunds": 1423,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     378
+    ],
+    [
+     "Other Technology",
+     284
+    ],
+    [
+     "Commercial",
+     149
+    ],
+    [
+     "Other Real Estate",
+     123
+    ],
+    [
+     "Residential",
+     111
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     173
+    ],
+    [
+     "TX",
+     154
+    ],
+    [
+     "NY",
+     130
+    ],
+    [
+     "FL",
+     106
+    ],
+    [
+     "CO",
+     71
+    ]
+   ]
+  },
+  {
+   "month": "2025-09",
+   "newRaises": 1491,
+   "usRaises": 1391,
+   "amountSold": 17367253262,
+   "p25Sold": 356230,
+   "medianSold": 1751000,
+   "p75Sold": 6394636,
+   "raises10m": 210,
+   "young": 1131,
+   "newFunds": 1556,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     326
+    ],
+    [
+     "Other Technology",
+     309
+    ],
+    [
+     "Commercial",
+     164
+    ],
+    [
+     "Other Real Estate",
+     148
+    ],
+    [
+     "Investing",
+     88
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     188
+    ],
+    [
+     "TX",
+     162
+    ],
+    [
+     "NY",
+     123
+    ],
+    [
+     "CO",
+     98
+    ],
+    [
+     "FL",
+     77
+    ]
+   ]
+  },
+  {
+   "month": "2025-10",
+   "newRaises": 1603,
+   "usRaises": 1488,
+   "amountSold": 13754948104,
+   "p25Sold": 314375,
+   "medianSold": 1752500,
+   "p75Sold": 6447195,
+   "raises10m": 247,
+   "young": 1196,
+   "newFunds": 1805,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     381
+    ],
+    [
+     "Other Technology",
+     305
+    ],
+    [
+     "Commercial",
+     153
+    ],
+    [
+     "Other Real Estate",
+     118
+    ],
+    [
+     "Residential",
+     113
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     190
+    ],
+    [
+     "TX",
+     163
+    ],
+    [
+     "NY",
+     161
+    ],
+    [
+     "FL",
+     82
+    ],
+    [
+     "CO",
+     74
+    ]
+   ]
+  },
+  {
+   "month": "2025-11",
+   "newRaises": 1285,
+   "usRaises": 1211,
+   "amountSold": 12683428033,
+   "p25Sold": 250000,
+   "medianSold": 1507568,
+   "p75Sold": 6985000,
+   "raises10m": 203,
+   "young": 979,
+   "newFunds": 1259,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     297
+    ],
+    [
+     "Other Technology",
+     253
+    ],
+    [
+     "Commercial",
+     129
+    ],
+    [
+     "Other Real Estate",
+     106
+    ],
+    [
+     "Investing",
+     73
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     183
+    ],
+    [
+     "TX",
+     150
+    ],
+    [
+     "NY",
+     127
+    ],
+    [
+     "FL",
+     80
+    ],
+    [
+     "CO",
+     72
+    ]
+   ]
+  },
+  {
+   "month": "2025-12",
+   "newRaises": 1540,
+   "usRaises": 1432,
+   "amountSold": 28341597935,
+   "p25Sold": 250000,
+   "medianSold": 1665000,
+   "p75Sold": 7000000,
+   "raises10m": 253,
+   "young": 1150,
+   "newFunds": 1810,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     341
+    ],
+    [
+     "Other Technology",
+     270
+    ],
+    [
+     "Commercial",
+     150
+    ],
+    [
+     "Other Real Estate",
+     135
+    ],
+    [
+     "REITS and Finance",
+     117
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     213
+    ],
+    [
+     "NY",
+     149
+    ],
+    [
+     "TX",
+     126
+    ],
+    [
+     "FL",
+     113
+    ],
+    [
+     "CO",
+     73
+    ]
+   ]
+  },
+  {
+   "month": "2026-01",
+   "newRaises": 1672,
+   "usRaises": 1579,
+   "amountSold": 30468696020,
+   "p25Sold": 125000,
+   "medianSold": 928477,
+   "p75Sold": 4973759,
+   "raises10m": 199,
+   "young": 1303,
+   "newFunds": 1663,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     353
+    ],
+    [
+     "REITS and Finance",
+     296
+    ],
+    [
+     "Other Technology",
+     265
+    ],
+    [
+     "Commercial",
+     166
+    ],
+    [
+     "Other Real Estate",
+     142
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     229
+    ],
+    [
+     "NY",
+     208
+    ],
+    [
+     "TX",
+     134
+    ],
+    [
+     "IL",
+     125
+    ],
+    [
+     "FL",
+     96
+    ]
+   ]
+  },
+  {
+   "month": "2026-02",
+   "newRaises": 1288,
+   "usRaises": 1202,
+   "amountSold": 12131484760,
+   "p25Sold": 150000,
+   "medianSold": 1131000,
+   "p75Sold": 5500000,
+   "raises10m": 170,
+   "young": 1015,
+   "newFunds": 1735,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     261
+    ],
+    [
+     "Other Technology",
+     243
+    ],
+    [
+     "Commercial",
+     121
+    ],
+    [
+     "Other Real Estate",
+     117
+    ],
+    [
+     "REITS and Finance",
+     114
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     168
+    ],
+    [
+     "TX",
+     148
+    ],
+    [
+     "NY",
+     128
+    ],
+    [
+     "FL",
+     79
+    ],
+    [
+     "CO",
+     61
+    ]
+   ]
+  },
+  {
+   "month": "2026-03",
+   "newRaises": 1560,
+   "usRaises": 1460,
+   "amountSold": 23937692871,
+   "p25Sold": 325000,
+   "medianSold": 1543750,
+   "p75Sold": 7000828,
+   "raises10m": 245,
+   "young": 1156,
+   "newFunds": 2051,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     368
+    ],
+    [
+     "Other Technology",
+     306
+    ],
+    [
+     "Commercial",
+     158
+    ],
+    [
+     "Other Real Estate",
+     137
+    ],
+    [
+     "Residential",
+     106
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     215
+    ],
+    [
+     "TX",
+     174
+    ],
+    [
+     "NY",
+     117
+    ],
+    [
+     "FL",
+     87
+    ],
+    [
+     "CO",
+     65
+    ]
+   ]
+  },
+  {
+   "month": "2026-04",
+   "newRaises": 1696,
+   "usRaises": 1600,
+   "amountSold": 25874453175,
+   "p25Sold": 250000,
+   "medianSold": 1540000,
+   "p75Sold": 6622486,
+   "raises10m": 263,
+   "young": 1289,
+   "newFunds": 2176,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     409
+    ],
+    [
+     "Other Technology",
+     315
+    ],
+    [
+     "Commercial",
+     178
+    ],
+    [
+     "Other Real Estate",
+     129
+    ],
+    [
+     "Residential",
+     98
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     205
+    ],
+    [
+     "TX",
+     172
+    ],
+    [
+     "NY",
+     162
+    ],
+    [
+     "FL",
+     117
+    ],
+    [
+     "MA",
+     70
+    ]
+   ]
+  },
+  {
+   "month": "2026-05",
+   "newRaises": 1401,
+   "usRaises": 1313,
+   "amountSold": 15036579085,
+   "p25Sold": 250000,
+   "medianSold": 1500000,
+   "p75Sold": 6512498,
+   "raises10m": 216,
+   "young": 1063,
+   "newFunds": 1773,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     318
+    ],
+    [
+     "Other Technology",
+     270
+    ],
+    [
+     "Commercial",
+     143
+    ],
+    [
+     "Other Real Estate",
+     120
+    ],
+    [
+     "Other Health Care",
+     68
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     183
+    ],
+    [
+     "TX",
+     148
+    ],
+    [
+     "NY",
+     124
+    ],
+    [
+     "FL",
+     122
+    ],
+    [
+     "DE",
+     58
+    ]
+   ]
+  },
+  {
+   "month": "2026-06",
+   "newRaises": 1469,
+   "usRaises": 1375,
+   "amountSold": 19969868611,
+   "p25Sold": 250000,
+   "medianSold": 1625000,
+   "p75Sold": 6000000,
+   "raises10m": 226,
+   "young": 1126,
+   "newFunds": 2058,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     343
+    ],
+    [
+     "Other",
+     310
+    ],
+    [
+     "Commercial",
+     126
+    ],
+    [
+     "Other Real Estate",
+     112
+    ],
+    [
+     "Residential",
+     110
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     221
+    ],
+    [
+     "TX",
+     154
+    ],
+    [
+     "NY",
+     109
+    ],
+    [
+     "FL",
+     87
+    ],
+    [
+     "DE",
+     51
+    ]
+   ]
+  },
+  {
+   "month": "2026-07",
+   "newRaises": 1486,
+   "usRaises": 1394,
+   "amountSold": 14774313043,
+   "p25Sold": 230750,
+   "medianSold": 1400000,
+   "p75Sold": 5038877,
+   "raises10m": 204,
+   "young": 1147,
+   "newFunds": 2180,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     330
+    ],
+    [
+     "Other Technology",
+     321
+    ],
+    [
+     "Other Real Estate",
+     138
+    ],
+    [
+     "Commercial",
+     129
+    ],
+    [
+     "Residential",
+     80
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     222
+    ],
+    [
+     "TX",
+     142
+    ],
+    [
+     "NY",
+     131
+    ],
+    [
+     "FL",
+     115
+    ],
+    [
+     "DE",
+     66
+    ]
+   ]
+  },
+  {
+   "month": "2026-08",
+   "newRaises": 1345,
+   "usRaises": 1258,
+   "amountSold": 23270712743,
+   "p25Sold": 250000,
+   "medianSold": 1300000,
+   "p75Sold": 5886631,
+   "raises10m": 216,
+   "young": 1016,
+   "newFunds": 1772,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other",
+     332
+    ],
+    [
+     "Other Technology",
+     310
+    ],
+    [
+     "Commercial",
+     115
+    ],
+    [
+     "Other Real Estate",
+     96
+    ],
+    [
+     "Biotechnology",
+     70
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     195
+    ],
+    [
+     "NY",
+     114
+    ],
+    [
+     "TX",
+     112
+    ],
+    [
+     "FL",
+     81
+    ],
+    [
+     "CO",
+     68
+    ]
+   ]
+  },
+  {
+   "month": "2026-09",
+   "newRaises": 1451,
+   "usRaises": 1381,
+   "amountSold": 23253799230,
+   "p25Sold": 237322,
+   "medianSold": 1489832,
+   "p75Sold": 6007750,
+   "raises10m": 214,
+   "young": 1105,
+   "newFunds": 2057,
+   "preliminary": false,
+   "topIndustries": [
+    [
+     "Other Technology",
+     340
+    ],
+    [
+     "Other",
+     296
+    ],
+    [
+     "Commercial",
+     136
+    ],
+    [
+     "Other Real Estate",
+     117
+    ],
+    [
+     "Other Health Care",
+     78
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     208
+    ],
+    [
+     "NY",
+     138
+    ],
+    [
+     "TX",
+     137
+    ],
+    [
+     "FL",
+     101
+    ],
+    [
+     "DE",
+     50
+    ]
+   ]
+  },
+  {
+   "month": "2026-10",
+   "newRaises": 1526,
+   "usRaises": 1432,
+   "amountSold": 22658261094,
+   "p25Sold": 250000,
+   "medianSold": 1200000,
+   "p75Sold": 5306450,
+   "raises10m": 205,
+   "young": 1171,
+   "newFunds": 2192,
+   "preliminary": true,
+   "topIndustries": [
+    [
+     "Other Technology",
+     343
+    ],
+    [
+     "Other",
+     335
+    ],
+    [
+     "Other Real Estate",
+     135
+    ],
+    [
+     "Commercial",
+     134
+    ],
+    [
+     "Residential",
+     81
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     208
+    ],
+    [
+     "TX",
+     165
+    ],
+    [
+     "NY",
+     151
+    ],
+    [
+     "FL",
+     88
+    ],
+    [
+     "CO",
+     62
+    ]
+   ]
+  },
+  {
+   "month": "2026-11",
+   "newRaises": 1374,
+   "usRaises": 1318,
+   "amountSold": 22677301483,
+   "p25Sold": 242276,
+   "medianSold": 1250000,
+   "p75Sold": 5617268,
+   "raises10m": 197,
+   "young": 1092,
+   "newFunds": 1832,
+   "preliminary": true,
+   "topIndustries": [
+    [
+     "Other Technology",
+     304
+    ],
+    [
+     "Other",
+     283
+    ],
+    [
+     "Commercial",
+     117
+    ],
+    [
+     "Other Real Estate",
+     107
+    ],
+    [
+     "Biotechnology",
+     90
+    ]
+   ],
+   "topStates": [
+    [
+     "CA",
+     216
+    ],
+    [
+     "TX",
+     140
+    ],
+    [
+     "NY",
+     125
+    ],
+    [
+     "UT",
+     74
+    ],
+    [
+     "FL",
+     66
+    ]
+   ]
+  }
+ ]
+}

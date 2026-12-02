@@ -66,3 +66,5 @@ table.chiffres{display:table;width:100%}
 .niv{display:inline-block;padding:2px 9px;border-radius:12px;font-size:.88em;font-weight:600;background:var(--bloc);white-space:nowrap}
 .niv.ok2{color:#067647}.niv.ok1{color:#1d5fb8}.niv.moyen{color:#b54708}.niv.mauvais{color:#b42318}
 @media (prefers-color-scheme:dark){.niv.ok2{color:#75e0a7}.niv.ok1{color:#8ab8ff}.niv.moyen{color:#fec84b}.niv.mauvais{color:#fda29b}}
+.suite-robot{border-top:1px solid var(--trait);margin-top:18px;padding-top:16px}
+.suite-robot p{margin:0 0 12px}

@@ -3,28 +3,28 @@ lang: en
 ---
 # New business filings per month in New York, Colorado and Connecticut (November 2025 to November 2026)
 
-The number of new business entities registered each month in New York, Colorado and Connecticut, counted on 1 December 2026 in each state's open-data portal. This page keeps the same address and is recounted every day, so the latest full month is always here. For the day-by-day figures, see [new business filings per day](us-new-business-filings-per-day.md).
+The number of new business entities registered each month in New York, Colorado and Connecticut, counted on 2 December 2026 in each state's open-data portal. This page keeps the same address and is recounted every day, so the latest full month is always here. For the day-by-day figures, see [new business filings per day](us-new-business-filings-per-day.md).
 
 | Month | New York | Colorado | Connecticut | Total |
 |---|---|---|---|---|
-| December 2026 (so far, to 1 December) | — | — | — | — |
-| November 2026 | 18,677 | 13,432 | 4,410 | 36,519 |
-| October 2026 | 22,623 | 15,234 | 5,109 | 42,966 |
-| September 2026 | 21,890 | 14,401 | 5,359 | 41,650 |
-| August 2026 | 21,988 | 15,500 | 5,299 | 42,787 |
+| December 2026 (so far, to 2 December) | — | — | 1 | — |
+| November 2026 | 19,641 | 14,154 | 4,694 | 38,489 |
+| October 2026 | 22,625 | 15,234 | 5,109 | 42,968 |
+| September 2026 | 21,891 | 14,401 | 5,359 | 41,651 |
+| August 2026 | 21,992 | 15,500 | 5,299 | 42,791 |
 | July 2026 | 22,450 | 16,443 | 5,362 | 44,255 |
 | June 2026 | 23,428 | 16,428 | 5,652 | 45,508 |
-| May 2026 | 23,157 | 18,855 | 5,540 | 47,552 |
-| April 2026 | 24,309 | 21,315 | 5,918 | 51,542 |
-| March 2026 | 26,301 | 19,980 | 6,393 | 52,674 |
+| May 2026 | 23,159 | 18,855 | 5,540 | 47,554 |
+| April 2026 | 24,308 | 21,315 | 5,918 | 51,541 |
+| March 2026 | 26,300 | 19,980 | 6,393 | 52,673 |
 | February 2026 | 21,412 | 16,262 | 5,305 | 42,979 |
-| January 2026 | 24,399 | 17,847 | 5,728 | 47,974 |
+| January 2026 | 24,397 | 17,847 | 5,728 | 47,972 |
 | December 2025 | 21,161 | 13,952 | 4,710 | 39,823 |
-| November 2025 | 19,220 | 13,352 | 4,726 | 37,298 |
+| November 2025 | 19,217 | 13,352 | 4,726 | 37,295 |
 
 ## November 2026 against November 2025
 
-New York 18,677 against 19,220 (-2.8 %); Colorado 13,432 against 13,352 (+0.6 %); Connecticut 4,410 against 4,726 (-6.7 %).
+New York 19,641 against 19,217 (+2.2 %); Colorado 14,154 against 13,352 (+6.0 %); Connecticut 4,694 against 4,726 (-0.7 %).
 
 Read these with care. The New York file only lists entities that are still active, so an older month loses entities as they dissolve and the New York gap overstates growth. Colorado and Connecticut publish their registrations whatever the current status. In every state the latest months can still rise a little while late filings are published.
 

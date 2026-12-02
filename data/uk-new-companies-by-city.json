@@ -1,139 +1,139 @@
 {
- "countedOn": "2026-12-01",
+ "countedOn": "2026-12-02",
  "window": {
-  "from": "2026-11-01",
-  "to": "2026-11-30"
+  "from": "2026-11-02",
+  "to": "2026-12-01"
  },
  "previous": {
-  "from": "2026-10-02",
-  "to": "2026-10-31"
+  "from": "2026-10-03",
+  "to": "2026-11-01"
  },
  "note": "Totals shown by the Companies House advanced search for a registered office address containing the city name. new30/prev30: companies incorporated in the window (any status today); liquidation: companies whose status is liquidation today.",
  "source": "https://find-and-update.company-information.service.gov.uk/advanced-search",
  "cities": {
   "London": {
-   "new30": 16866,
-   "prev30": 17942,
-   "liquidation": 18608
+   "new30": 17558,
+   "prev30": 17571,
+   "liquidation": 18622
   },
   "Birmingham": {
-   "new30": 1491,
-   "prev30": 1566,
-   "liquidation": 3669
+   "new30": 1545,
+   "prev30": 1529,
+   "liquidation": 3670
   },
   "Manchester": {
-   "new30": 1861,
-   "prev30": 1959,
-   "liquidation": 6148
+   "new30": 1943,
+   "prev30": 1926,
+   "liquidation": 6152
   },
   "Leeds": {
-   "new30": 586,
-   "prev30": 615,
+   "new30": 603,
+   "prev30": 603,
    "liquidation": 2895
   },
   "Glasgow": {
-   "new30": 950,
-   "prev30": 891,
-   "liquidation": 1878
+   "new30": 975,
+   "prev30": 860,
+   "liquidation": 1872
   },
   "Liverpool": {
-   "new30": 673,
-   "prev30": 697,
-   "liquidation": 1350
+   "new30": 711,
+   "prev30": 677,
+   "liquidation": 1354
   },
   "Bristol": {
-   "new30": 596,
-   "prev30": 577,
+   "new30": 613,
+   "prev30": 570,
    "liquidation": 1241
   },
   "Sheffield": {
-   "new30": 460,
-   "prev30": 411,
-   "liquidation": 1388
+   "new30": 469,
+   "prev30": 406,
+   "liquidation": 1392
   },
   "Edinburgh": {
-   "new30": 549,
-   "prev30": 539,
-   "liquidation": 950
+   "new30": 573,
+   "prev30": 524,
+   "liquidation": 951
   },
   "Leicester": {
-   "new30": 547,
-   "prev30": 579,
-   "liquidation": 1450
+   "new30": 566,
+   "prev30": 565,
+   "liquidation": 1452
   },
   "Nottingham": {
-   "new30": 539,
-   "prev30": 537,
-   "liquidation": 1063
+   "new30": 559,
+   "prev30": 531,
+   "liquidation": 1062
   },
   "Cardiff": {
-   "new30": 346,
-   "prev30": 477,
-   "liquidation": 1689
+   "new30": 360,
+   "prev30": 469,
+   "liquidation": 1690
   },
   "Newcastle": {
-   "new30": 308,
-   "prev30": 387,
+   "new30": 322,
+   "prev30": 380,
    "liquidation": 1183
   },
   "Belfast": {
-   "new30": 246,
-   "prev30": 212,
-   "liquidation": 1279
+   "new30": 250,
+   "prev30": 206,
+   "liquidation": 1271
   },
   "Brighton": {
-   "new30": 209,
-   "prev30": 182,
-   "liquidation": 1374
+   "new30": 215,
+   "prev30": 181,
+   "liquidation": 1377
   },
   "Southampton": {
-   "new30": 253,
-   "prev30": 262,
-   "liquidation": 1160
+   "new30": 261,
+   "prev30": 251,
+   "liquidation": 1161
   },
   "Coventry": {
-   "new30": 450,
-   "prev30": 427,
-   "liquidation": 618
+   "new30": 462,
+   "prev30": 421,
+   "liquidation": 619
   },
   "Bradford": {
-   "new30": 498,
-   "prev30": 477,
-   "liquidation": 1268
+   "new30": 510,
+   "prev30": 466,
+   "liquidation": 1270
   },
   "Reading": {
-   "new30": 264,
-   "prev30": 248,
-   "liquidation": 321
+   "new30": 268,
+   "prev30": 245,
+   "liquidation": 320
   },
   "Milton Keynes": {
-   "new30": 330,
-   "prev30": 298,
-   "liquidation": 1173
+   "new30": 343,
+   "prev30": 295,
+   "liquidation": 1174
   },
   "Cambridge": {
-   "new30": 288,
-   "prev30": 280,
-   "liquidation": 373
+   "new30": 309,
+   "prev30": 278,
+   "liquidation": 377
   },
   "Oxford": {
-   "new30": 281,
-   "prev30": 326,
-   "liquidation": 1200
+   "new30": 286,
+   "prev30": 321,
+   "liquidation": 1201
   },
   "Aberdeen": {
-   "new30": 149,
-   "prev30": 144,
-   "liquidation": 416
+   "new30": 150,
+   "prev30": 143,
+   "liquidation": 415
   },
   "Norwich": {
-   "new30": 188,
-   "prev30": 245,
-   "liquidation": 3842
+   "new30": 193,
+   "prev30": 236,
+   "liquidation": 3832
   },
   "Plymouth": {
-   "new30": 148,
-   "prev30": 127,
+   "new30": 149,
+   "prev30": 119,
    "liquidation": 284
   }
  }

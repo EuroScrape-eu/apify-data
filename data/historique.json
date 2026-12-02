@@ -117,8 +117,13 @@
   },
   {
    "date": "2026-12-01",
-   "titre": "Cheapest electricity hours in Europe: day-ahead prices for 1 December 2026",
-   "resume": "The three cheapest consecutive hours of electricity on 1 December 2026 in 28 European bidding zones, from the day-ahead market, with the average, lowest…"
+   "titre": "Cheapest electricity hours in Europe: day-ahead prices for 2 December 2026",
+   "resume": "The three cheapest consecutive hours of electricity on 2 December 2026 in 15 European bidding zones, from the day-ahead market, with the average, lowest…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Cheapest electricity hours in Europe: day-ahead prices for 2 December 2026",
+   "resume": "The three cheapest consecutive hours of electricity on 2 December 2026 in 15 European bidding zones, from the day-ahead market, with the average, lowest…"
   }
  ],
  "prix-carburants-villes": [
@@ -241,6 +246,11 @@
    "date": "2026-12-01",
    "titre": "Carburant le moins cher aujourd'hui dans 20 villes de France (1er décembre 2026)",
    "resume": "Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 1er décembre 2026 dans le flux…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Carburant le moins cher aujourd'hui dans 20 villes de France (2 décembre 2026)",
+   "resume": "Le prix le plus bas du gazole, du SP95-E10 et du SP98 dans un rayon de 10 km autour de 20 grandes villes, relevé le 2 décembre 2026 dans le flux officiel…"
   }
  ],
  "us-new-business-filings-per-day": [
@@ -353,6 +363,11 @@
    "date": "2026-12-01",
    "titre": "New business filings per day in New York, Colorado and Connecticut (17 November to 30 November 2026)",
    "resume": "The number of new business entities registered each day in New York, Colorado and Connecticut, counted on 1 December 2026 in each state's open-data…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "New business filings per day in New York, Colorado and Connecticut (18 November to 1 December 2026)",
+   "resume": "The number of new business entities registered each day in New York, Colorado and Connecticut, counted on 2 December 2026 in each state's open-data…"
   }
  ],
  "us-new-business-filings-per-month": [
@@ -460,6 +475,11 @@
    "date": "2026-12-01",
    "titre": "New business filings per month in New York, Colorado and Connecticut (November 2025 to November 2026)",
    "resume": "The number of new business entities registered each month in New York, Colorado and Connecticut, counted on 1 December 2026 in each state's open-data…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "New business filings per month in New York, Colorado and Connecticut (November 2025 to November 2026)",
+   "resume": "The number of new business entities registered each month in New York, Colorado and Connecticut, counted on 2 December 2026 in each state's open-data…"
   }
  ],
  "france-company-births-and-liquidations-per-day": [
@@ -562,6 +582,11 @@
    "date": "2026-12-01",
    "titre": "French company births and liquidations per day in the BODACC (12 November to 30 November 2026)",
    "resume": "The number of notices published each day in the BODACC, the French official bulletin of commercial notices, counted on 1 December 2026 through its…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "French company births and liquidations per day in the BODACC (13 November to 2 December 2026)",
+   "resume": "The number of notices published each day in the BODACC, the French official bulletin of commercial notices, counted on 2 December 2026 through its…"
   }
  ],
  "france-building-permits-by-department": [
@@ -589,6 +614,11 @@
    "date": "2026-12-01",
    "titre": "Building permits granted to companies in France, by department (1 June 2026 to 10 November 2026)",
    "resume": "Housing building permits granted to legal entities (developers, social landlords, property companies) in France since 1 June 2026, counted per department…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Building permits granted to companies in France, by department (1 June 2026 to 10 November 2026)",
+   "resume": "Housing building permits granted to legal entities (developers, social landlords, property companies) in France since 1 June 2026, counted per department…"
   }
  ],
  "france-organic-operators-by-department": [
@@ -609,6 +639,11 @@
   },
   {
    "date": "2026-12-01",
+   "titre": "Certified organic operators in France, by department (28 November 2026)",
+   "resume": "Farms, processors, distributors, storage companies, importers and exporters holding a current organic certificate in France, counted per department of…"
+  },
+  {
+   "date": "2026-12-02",
    "titre": "Certified organic operators in France, by department (28 November 2026)",
    "resume": "Farms, processors, distributors, storage companies, importers and exporters holding a current organic certificate in France, counted per department of…"
   }
@@ -633,6 +668,11 @@
    "date": "2026-12-01",
    "titre": "Food hygiene inspection results in France, by department (29 November 2025 to 27 November 2026)",
    "resume": "Official hygiene inspection results published by the French Ministry of Agriculture (Alim'confiance scheme) for restaurants, bakeries, butchers, food…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Food hygiene inspection results in France, by department (29 November 2025 to 27 November 2026)",
+   "resume": "Official hygiene inspection results published by the French Ministry of Agriculture (Alim'confiance scheme) for restaurants, bakeries, butchers, food…"
   }
  ],
  "france-new-associations-by-department": [
@@ -653,6 +693,11 @@
   },
   {
    "date": "2026-12-01",
+   "titre": "New non-profit associations in France, by department (29 October 2026 to 28 November 2026)",
+   "resume": "Associations (French non-profits under the 1901 law) declared, modified or dissolved and published in the official journal of associations (JOAFE, DILA)…"
+  },
+  {
+   "date": "2026-12-02",
    "titre": "New non-profit associations in France, by department (29 October 2026 to 28 November 2026)",
    "resume": "Associations (French non-profits under the 1901 law) declared, modified or dissolved and published in the official journal of associations (JOAFE, DILA)…"
   }
@@ -677,6 +722,11 @@
    "date": "2026-12-01",
    "titre": "Schools in France, by department: primary schools, collèges and lycées (28 November 2026)",
    "resume": "Open schools listed in the official directory of the French Ministry of Education, counted per department: 63,233 establishments on 28 November 2026, of…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Schools in France, by department: primary schools, collèges and lycées (28 November 2026)",
+   "resume": "Open schools listed in the official directory of the French Ministry of Education, counted per department: 63,233 establishments on 28 November 2026, of…"
   }
  ],
  "france-rge-companies-by-department": [
@@ -697,6 +747,11 @@
   },
   {
    "date": "2026-12-01",
+   "titre": "RGE-certified energy-renovation contractors in France, by department (28 November 2026)",
+   "resume": "Companies holding at least one current RGE qualification (\"Reconnu Garant de l'Environnement\", the French label a contractor needs for its customers to…"
+  },
+  {
+   "date": "2026-12-02",
    "titre": "RGE-certified energy-renovation contractors in France, by department (28 November 2026)",
    "resume": "Companies holding at least one current RGE qualification (\"Reconnu Garant de l'Environnement\", the French label a contractor needs for its customers to…"
   }
@@ -721,6 +776,11 @@
    "date": "2026-12-01",
    "titre": "Public tenders in France, by department: contract notices of the last 30 days (28 November 2026)",
    "resume": "Contract notices (calls for tenders), contract award notices and corrections published in the BOAMP, the official French bulletin of public procurement,…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Public tenders in France, by department: contract notices of the last 30 days (28 November 2026)",
+   "resume": "Contract notices (calls for tenders), contract award notices and corrections published in the BOAMP, the official French bulletin of public procurement,…"
   }
  ],
  "france-energy-ratings-by-department": [
@@ -741,6 +801,11 @@
   },
   {
    "date": "2026-12-01",
+   "titre": "Energy performance of French homes, by department: share of F and G ratings (28 November 2026)",
+   "resume": "Energy performance certificates (DPE) of existing homes recorded by the ADEME since 1 July 2021, counted per department of the address: 16,091,409…"
+  },
+  {
+   "date": "2026-12-02",
    "titre": "Energy performance of French homes, by department: share of F and G ratings (28 November 2026)",
    "resume": "Energy performance certificates (DPE) of existing homes recorded by the ADEME since 1 July 2021, counted per department of the address: 16,091,409…"
   }
@@ -765,6 +830,11 @@
    "date": "2026-12-01",
    "titre": "Classified hotels, campsites and holiday accommodation in France, by department (28 November 2026)",
    "resume": "Tourist accommodation holding an official Atout France star classification, counted per department of the postcode: 21,378 establishments, of which 13,266…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Classified hotels, campsites and holiday accommodation in France, by department (28 November 2026)",
+   "resume": "Tourist accommodation holding an official Atout France star classification, counted per department of the postcode: 21,378 establishments, of which 13,266…"
   }
  ],
  "france-new-companies-without-website": [
@@ -775,6 +845,11 @@
   },
   {
    "date": "2026-12-01",
+   "titre": "New French companies without a website, week by week",
+   "resume": "How many companies registered in France each week have no domain name at their name, so no website yet? Counted every Monday from the official BODACC…"
+  },
+  {
+   "date": "2026-12-02",
    "titre": "New French companies without a website, week by week",
    "resume": "How many companies registered in France each week have no domain name at their name, so no website yet? Counted every Monday from the official BODACC…"
   }
@@ -789,6 +864,11 @@
    "date": "2026-12-01",
    "titre": "New US companies without a website, week by week",
    "resume": "How many companies filed each week in New York, Colorado and Connecticut have no domain name at their name, so no website yet? Counted every Monday from…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "New US companies without a website, week by week",
+   "resume": "How many companies filed each week in New York, Colorado and Connecticut have no domain name at their name, so no website yet? Counted every Monday from…"
   }
  ],
  "uk-new-companies-without-website": [
@@ -801,6 +881,30 @@
    "date": "2026-12-01",
    "titre": "New UK companies without a website, week by week",
    "resume": "How many companies incorporated at Companies House each week have no domain name at their name, so no website yet? Counted every Monday from the public…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "New UK companies without a website, week by week",
+   "resume": "How many companies incorporated at Companies House each week have no domain name at their name, so no website yet? Counted every Monday from the public…"
+  }
+ ],
+ "france-business-failures-monthly": [
+  {
+   "date": "2026-12-01",
+   "titre": "France business failures per month (BODACC, since 2008)",
+   "resume": "Counted on 1 December 2026 from the BODACC open data, the French official bulletin of commercial notices. A failure here is the opening of a receivership…"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "France business failures per month (BODACC, since 2008)",
+   "resume": "Counted on 2 December 2026 from the BODACC open data, the French official bulletin of commercial notices. A failure here is the opening of a receivership…"
+  }
+ ],
+ "france-companies-by-naf-code": [
+  {
+   "date": "2026-12-02",
+   "titre": "Companies in France by NAF code: all 732 activity codes",
+   "resume": "How many active companies does France have in each NAF activity code, the APE code that INSEE gives every French company? This page counts them for all…"
   }
  ]
 }

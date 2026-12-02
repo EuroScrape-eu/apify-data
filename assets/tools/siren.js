@@ -8,7 +8,7 @@
   var FR = document.documentElement.lang === 'fr', MAX = 100;
   var API = 'https://recherche-entreprises.api.gouv.fr/search';
   var BODACC = 'https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/annonces-commerciales/records';
-  function t(en, fr) { return FR ? fr : en; }
+  function t(en, fr) { if (FR) return fr; var d = window.ES_I18N; return d && Object.prototype.hasOwnProperty.call(d, en) ? d[en] : en; }
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function sur(u) { u = String(u == null ? '' : u).trim(); return /^(https?:\/\/|\/(?!\/))/i.test(u) ? u : '#'; }  // 30/11/2026 : seuls les liens http(s) ou internes (pas de « javascript: » venu d'une API)
@@ -55,7 +55,7 @@
     }).then(function (d) {
       if (!d || !d.results) return { erreur: true };
       var e = d.results.filter(function (x) { return x.siren === siren; })[0];
-      if (!e) return { introuvable: true };
+      if (!e || (!e.etat_administratif && !(e.nom_raison_sociale || e.nom_complet))) return { introuvable: true };  // 01/12/2026 : fiche vide renvoyée par le registre (ex. 123456789) : introuvable, pas « fermée »
       var s = e.siege || {};
       return { nom: e.nom_raison_sociale || e.nom_complet, actif: e.etat_administratif === 'A', ferme: e.date_fermeture || null,
                ville: [s.code_postal, s.libelle_commune].filter(Boolean).join(' '), naf: e.activite_principale || '' };
@@ -117,7 +117,7 @@
         var proc = lignes.filter(function (l) { return l.p && l.p.st && LIB[l.p.st] && LIB[l.p.st][1] === 'ko'; }).length;
         var h = '<div class="resultat"><p class="grand"><strong>' + fini + '</strong>/' + liste.length + t(' checked', ' contrôlés') + '</p>' +
           '<p class="quoi">' + actifs + t(' active · ', actifs > 1 ? ' actives · ' : ' active · ') + fermes + t(' ceased · ', fermes > 1 ? ' fermées · ' : ' fermée · ') + proc + t(' under collective proceedings', ' sous procédure collective') + '</p>' +
-          (trop ? '<p class="petit">' + t('Only the first ' + MAX + ' numbers were checked.', 'Seuls les ' + MAX + ' premiers numéros ont été contrôlés.') + '</p>' : '') +
+          (trop ? '<p class="petit">' + t('Only the first {n} numbers were checked.', 'Seuls les {n} premiers numéros ont été contrôlés.').replace('{n}', MAX) + '</p>' : '') +
           (lu.mauvais.length ? '<p class="petit">' + t('Skipped (not a SIREN or SIRET): ', 'Ignorés (ni SIREN ni SIRET) : ') + esc(lu.mauvais.slice(0, 5).join(', ')) + '</p>' : '') +
           (fini === liste.length ? '<p><button type="button" class="copier" id="siren-csv">' + t('Download CSV', 'Télécharger le CSV') + '</button></p>' +
             '<p class="petit">' + t('Same check for thousands of companies, with VAT numbers in VIES, and a weekly watch that only reports what changed: ',
