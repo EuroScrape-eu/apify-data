@@ -2,7 +2,7 @@
 lang: en
 title: Google Flights API: Prices, Cheapest Dates, Alerts
 description: >-
-  A Google Flights API alternative: flight prices, cheapest dates and price-drop alerts as JSON. Pay per flight from $0.0001, free start on Apify.
+  A Google Flights API alternative: flight prices, cheapest dates and price-drop alerts as JSON. Pay per flight ($0.003), no subscription.
 ---
 # Is there a Google Flights API? How to get flight prices and cheapest dates as JSON
 
@@ -12,7 +12,7 @@ Google has no public Google Flights API. The old QPX Express API was shut down y
 
 - **Do it by hand.** Google Flights shows a price graph and a date grid, and it is free. It works for one trip. It does not work when you want to check 40 departure dates, or watch the same route every morning.
 - **A paid SERP API.** Services such as SerpApi or SearchApi offer a Google Flights endpoint. They are mature, well documented and a good choice if you already pay for one of them for other searches. They are usually priced per search or per monthly plan, so a scan of many dates multiplies the number of searches you pay for.
-- **The Google Flights Scraper on Apify** ([EuroScrape](https://apify.com/euroscrape/google-flights-prices)). It reads the public Google Flights results for a route and returns one row per flight. You pay per flight delivered, with no subscription, and the run start is almost free. It can check up to 60 departure dates in one run to find the cheapest day to fly.
+- **The Google Flights Scraper on Apify** ([EuroScrape](https://apify.com/euroscrape/google-flights-prices)). It reads the public Google Flights results for a route and returns one row per flight. You pay per flight delivered, with no subscription, and a run start costs half a cent. It can check up to 60 departure dates in one run to find the cheapest day to fly.
 
 None of these is official. The scraper reads only what any visitor sees on Google Flights, and Google can change its page at any time.
 
@@ -75,7 +75,7 @@ It is good at fare monitoring: a route you watch every day, a calendar of cheap 
 
 ## Pricing
 
-You pay per result, with no subscription: $0.0005 to start a run and $0.0001 per flight delivered. A scan returning 500 flights therefore costs about $0.05 in events, and a scheduled run that finds nothing costs only the start fee. Apify subscribers get 10 to 30% off depending on their plan. Prices read from the actor's pricing file on 8 November 2026.
+You pay per result, with no subscription: $0.005 to start a run and $0.003 per flight delivered. A scan returning 500 flights therefore costs about $1.51 in events, and a scheduled run that finds nothing costs only the start fee. Prices read from the Actor's pricing on 3 December 2026.
 
 ## FAQ
 
