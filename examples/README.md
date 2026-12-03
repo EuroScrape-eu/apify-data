@@ -6,7 +6,7 @@ Each Actor has a page with what it returns, the API call, the MCP server URL for
 
 **Travel prices**
 
-- [Google Flights Scraper 💰$0.10/1K: Cheapest Dates & Prices](google-flights-prices/README.md)
+- [Google Flights Scraper: Cheapest Dates & Prices](google-flights-prices/README.md)
 - [Google Hotels Scraper 💰$2/1K (Google Travel): Hotel Prices](google-hotels-prices/README.md)
 - [Ryanair Low Fare Finder: Cheapest Days, Anywhere & Alerts](ryanair-low-fares/README.md)
 
