@@ -1,0 +1,61 @@
+{
+  "input": "Casino Guichard Perrachon | FR",
+  "matchStatus": "verified",
+  "matchMethod": "registered_name",
+  "matchConfidence": "high",
+  "note": null,
+  "name": "CASINO, GUICHARD-PERRACHON",
+  "tradeName": null,
+  "country": "FR",
+  "registrationNumber": "554501171",
+  "status": "insolvency_proceedings",
+  "registerStatus": "active",
+  "incorporatedOn": "1955-01-01",
+  "closedOn": null,
+  "ageYears": 71,
+  "legalForm": "SA à conseil d'administration (s.a.i.)",
+  "activityCode": "64.20Z",
+  "activity": "Activités des sociétés holding",
+  "address": "1 COURS ANTOINE GUICHARD 42000 SAINT-ETIENNE",
+  "postalCode": "42000",
+  "city": "SAINT-ETIENNE",
+  "employees": "10 à 19 salariés",
+  "directors": [
+    {
+      "name": "(removed here)",
+      "role": "Administrateur",
+      "type": "person",
+      "appointedOn": null
+    }
+  ],
+  "vatNumber": "FR85554501171",
+  "vatStatus": "valid",
+  "insolvency": {
+    "status": "safeguard_plan",
+    "inProceedings": true,
+    "hasHistory": true,
+    "lastNoticeOn": "2024-02-28",
+    "court": "Greffe du Tribunal de Commerce de Paris",
+    "noticeUrl": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202400412912"
+  },
+  "latestAccountsYear": 2024,
+  "accountsOverdue": null,
+  "registerUrl": "https://annuaire-entreprises.data.gouv.fr/entreprise/554501171",
+  "sources": [
+    "SIRENE / RNE (recherche-entreprises.api.gouv.fr)",
+    "BODACC",
+    "VIES"
+  ],
+  "hasCharges": null,
+  "isActive": false,
+  "riskFlags": [
+    "insolvency_safeguard_plan"
+  ],
+  "establishment": null,
+  "sameNameCount": 1,
+  "candidates": [],
+  "duplicateOf": null,
+  "changeType": null,
+  "changes": [],
+  "checkedAt": "2026-12-27T17:52:04.900Z"
+}

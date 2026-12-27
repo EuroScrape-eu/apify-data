@@ -13,6 +13,7 @@ Each Actor has a page with what it returns, the API call, the MCP server URL for
 **Company data and B2B leads**
 
 - [French Companies Scraper: SIRENE Leads, Directors & Emails](france-companies/README.md)
+- [Company Verification API: Bulk KYB Check, UK & France](company-verification/README.md)
 - [UK Companies House API & Scraper: UK Leads, PSC, Charges](uk-companies/README.md)
 - [US New Business Leads: New LLC & Company Filings by State](us-new-companies/README.md)
 - [Switzerland New Companies Scraper: Daily Commercial Register (SOGC)](switzerland-companies/README.md)
