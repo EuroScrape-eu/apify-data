@@ -12,7 +12,7 @@ That's one week and three categories, so don't quote it as a European statistic.
 
 - **TED** (Tenders Electronic Daily), the EU's official journal: every tender above EU thresholds, in all EU countries plus Norway, Switzerland and candidate countries. It has a free search API, and each award notice has an eForms XML with the result **lot by lot**: which company won, at what price, against how many bids.
 - **BOAMP**: French national tenders below EU thresholds.
-- **DECP**: every French contract awarded from €40,000, published by buyers.
+- **DECP**: French contracts already awarded (as a rule from €40,000), published by the buyers, with the winner and the amount. You can try it in the browser with the free tool [Who wins French public contracts](https://euroscrape.com/tools/french-public-contract-winners).
 
 All official open data, but in three formats, with values in many currencies, titles in 24 languages and winners buried in XML.
 
