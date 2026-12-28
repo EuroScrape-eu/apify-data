@@ -54,7 +54,7 @@ Der Datensatz ist gekürzt; die vollständige [Beispielausgabe](/examples/compan
 3. **Ergebnis** als JSON, CSV oder Excel in CRM, Tabelle oder Prüfprozess übernehmen.
 
 ```json
-{ "urls": ["https://example.de"], "verifyInRegistry": true }
+{ "websites": ["https://example.de"], "verifyInRegistry": true }
 ```
 
 KI-Agenten rufen den Scraper über den [Apify-MCP-Server](/guides/euroscrape-mcp-claude-chatgpt-cursor) auf. Eine ähnliche Lösung für Anzeigenportale finden Sie in unserer [Kleinanzeigen-API](/guides/kleinanzeigen-api).
