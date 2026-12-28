@@ -107,6 +107,7 @@ The data is published by public registers. Check the terms of each source and th
 - [New businesses without a website](new-businesses-without-website.md), to find the ones that need a site
 - [New US companies without a website, week by week](/data/us-new-companies-without-website): how many of each week's New York, Colorado and Connecticut filings have no .com or .net at their name (counted every Monday)
 - [New US companies this week, free tool](/tools/us-new-companies-this-week): the filings of one state in your browser, with a CSV and a domain-name check
+- [New restaurant openings list](new-restaurant-openings-list.md): new bars, restaurants and stores of New York and Texas, from their liquor licenses
 - [UK companies: Companies House alternative](companies-house-api-alternative.md)
 
 ---
