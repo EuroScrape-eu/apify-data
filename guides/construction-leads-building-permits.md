@@ -33,7 +33,7 @@ We ran the Actor on the six cities for 1 to 30 November 2026: **24,493 permits i
 - 18,120 permits carry a declared cost, adding up to **$5.02 billion** (median $20,500); 876 declare $1 million or more.
 - 18,549 permits (75.7%) name a contractor or the applicant's company.
 - In the descriptions, 2,515 permits mention a roof, 532 an accessory dwelling unit (ADU), 520 solar panels and 65 EV charging; Los Angeles alone issued 144 pool permits.
-- New York's DOB NOW dataset files new buildings and alterations under the same work type, so New York has no separate new-building count; Austin rarely fills the declared cost.
+- New York's permit dataset does not say which sites are new buildings: that is in a second dataset, the job filings. The figures above predate the link between the two. Since 28 December 2026 the Actor joins them, so New York new buildings have their own category (one permit per trade: keep `General Construction` for one line per building); Austin rarely fills the declared cost.
 
 ## What the Actor returns
 

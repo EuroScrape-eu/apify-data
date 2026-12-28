@@ -32,7 +32,7 @@ By day of issue: Monday 1,120, Tuesday 492, Wednesday 1,970, Thursday 1,264, Fri
 | Signs | 103 |
 | Demolitions | 75 |
 
-New buildings are 2% of the permits. Seattle issued 33 of them, Austin 65, Chicago 20, San Francisco 2. New York issued some too, but its DOB NOW register files new buildings and alterations under the same "General Construction" label, so they only show up through the description ("A new 8 story building with affordable housing", $43.4M, was one of them).
+New buildings are 2% of the permits. Seattle issued 33 of them, Austin 65, Chicago 20, San Francisco 2. New York issued some too, but its DOB NOW register files new buildings and alterations under the same "General Construction" label, so in these figures they only show up through the description ("A new 8 story building with affordable housing", $43.4M, was one of them).
 
 New York's 825 permits for sidewalk sheds, scaffolds and construction fences deserve their own line: they are a quarter of the city's weekly permits and the reason the city looks like a building site. For a scaffolding company, that list, with the general contractor named on each permit, is the market.
 
