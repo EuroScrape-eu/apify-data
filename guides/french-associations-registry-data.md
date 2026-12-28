@@ -51,7 +51,7 @@ Paris alone accounts for 6.2 % of the creations. Every department, with its fiel
 
 **2. This week's new associations, in the browser, free.** The [new French associations tool](/tools/new-french-associations) lists the associations created this week in a department with their purpose and website, and gives a CSV. Nothing to install; the page reads the public API directly. In French: [nouvelles associations de la semaine](/fr/outils/nouvelles-associations).
 
-**3. Filtered export and monitoring, no code.** The [French Associations](https://apify.com/euroscrape/french-associations?fpr=53ztcw) Actor on Apify filters the journal by notice type, department, field of activity, keywords in the purpose and publication dates, and returns one clean row per notice: RNA number, name, declared purpose, field of activity, registered office address, postcode, town, department, GPS position, website when declared, notice type and dates. Give the run a `monitorName` and schedule it weekly: the next runs return only the notices published since the previous run, which is how a software vendor or a bank receives every new sports club or cultural association of its region each Monday.
+**3. Filtered export and monitoring, no code.** The [French Associations](https://apify.com/euroscrape/french-associations?fpr=53ztcw) Actor on Apify filters the journal by notice type, department, field of activity, keywords in the purpose and publication dates, and returns one clean row per notice: RNA number, name, declared purpose, field of activity, registered office address, postcode, town, department, GPS position, website when declared, notice type and dates, with a link to the official PDF of the notice. Give the run a `monitorName` and schedule it weekly: the next runs return only the notices published since the previous run, which is how a software vendor or a bank receives every new sports club or cultural association of its region each Monday.
 
 ## Example exports and what they cost
 
@@ -76,7 +76,7 @@ Prices: $0.003 per notice and $0.003 per run start. No subscription. The counts 
 - **People.** A JOAFE notice names the association, not its officers or members; the Actor and the free tool return no person.
 - **Contact details other than the website.** The notice gives the registered office address and, when declared, a website; no e-mail or phone is published in the source.
 - **Alsace and Moselle associations**, registered under local law at the courts: the Bas-Rhin, Haut-Rhin and Moselle are absent from the counts.
-- **Finances and membership.** The journal publishes declarations, not accounts; associations above the legal thresholds publish their accounts in a separate journal.
+- **Figures in the notices.** Associations above the legal thresholds file their annual accounts, and the journal lists each filing with the SIREN number and the financial year (17,363 filings from 1 January to 28 December 2026, 59 % with a website), but the amounts are only in the filed documents. Membership numbers are not published.
 
 ## FAQ
 
@@ -90,7 +90,7 @@ Paris, with 422 in 30 days (6.2 % of the total), ahead of the Bouches-du-Rhône 
 Yes. Each notice carries an official field of activity; filter on it with the Actor, or add keywords from the declared purpose (for example "football" or "théâtre").
 
 **Does it include the officers of an association?**
-No. The JOAFE names the association and its purpose only; the Actor returns no person. For the legal entity behind a large association (SIREN, accounts), use the company register.
+No. The JOAFE names the association and its purpose only; the Actor returns no person. For large associations, choose the `accounts` notice type: each filing carries the SIREN number, which leads to the legal entity in the company register.
 
 **Is it legal to prospect new associations with this data?**
 The journal is open data under the Licence Ouverte 2.0 and describes legal entities, not people. Mention the source when you republish it, and follow the rules on commercial e-mail to organisations.
