@@ -28,6 +28,10 @@ Real numbers, real code, from building and running the EuroScrape Actors.
 - [370 US companies declared $10.6 billion of private fundraising in one week, and 179 of them were incorporated this year - what SEC Form D filings look like as data](24-us-startup-funding-form-d.md)
 - [Six US cities issued 6,102 building permits in one week, and only 121 were for new buildings - what city open data says about construction right now](25-us-building-permits-six-cities.md)
 - [Australia registered 5,995 companies in one week and deregistered 4,341, two thirds of them in two batches - what the weekly ASIC register says about company births and deaths](26-australia-new-companies-asic.md)
+- [France opened 5,505 liquidations in October 2026, and most of those companies still look "active" in the register - what the BODACC says, month by month](27-french-liquidations-bodacc.md)
+- [About 5,900 new UK companies a week start with no website, and 3,200 in just three US states - one week of company registers, checked domain by domain](28-new-companies-without-website-weekly.md)
+- [France lists 143,107 public charging points, and Paris has only 168 fast ones - what the national EV charging file really says](29-france-ev-charging-points.md)
+- [Asking prices run up to 21% above sold prices in Paris, Lyon and Bordeaux - and new builds can make the gap look like 27%](30-asking-vs-sold-prices-paris-lyon-bordeaux.md)
 - [England and Wales buy-to-let: a 4.5% median gross yield across 316 councils, 5.3% in the North East and 4.4% in London](31-uk-buy-to-let-yields-by-region.md)
 
 [All EuroScrape Actors](../README.md)

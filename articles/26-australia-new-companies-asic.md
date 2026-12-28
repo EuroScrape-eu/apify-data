@@ -71,6 +71,6 @@ Operating companies only, last two weeks:
 { "daysBack": 14, "companyTypes": ["APTY"], "subClasses": ["PROP"], "maxItems": 500 }
 ```
 
-$3 per 1,000 companies, the first 20 of every run free, one free summary row per run. The file is weekly and 5 to 10 days behind: ask for a week that is at least ten days old, or schedule a weekly monitor that delivers each company once.
+$3 per 1,000 companies, the first 20 of every run free, one free summary row per run. The file is weekly, usually published on Monday with data up to the day before, so it runs 1 to 8 days behind: ask for a week that ends on the last Sunday before the file, or schedule a weekly monitor that delivers each company once.
 
 *Source: ASIC – Company Dataset, data.gov.au, file of 2 November 2026 (COMPANY_202611.csv), licence CC BY 3.0 AU, read on 8 November 2026. Registration and deregistration dates as published by ASIC; ages computed from the registration date. Company names only: the file contains no directors and no addresses.*

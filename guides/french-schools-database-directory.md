@@ -20,7 +20,7 @@ Open establishments counted by department from the annuaire de l'éducation (dat
 | EREA (adapted education) | 80 |
 | **All levels** | **63,233** |
 
-52,892 are public and 10,335 private (under contract with the State); 7,664 belong to a priority education network (REP or REP+). 63,021 have an institutional e-mail address and 10,918 a website.
+52,892 are public and 10,335 private (about one private school in five, 2,255 on 28 December 2026, has no contract with the State); 7,664 belong to a priority education network (REP or REP+). 63,021 have an institutional e-mail address and 10,918 a website.
 
 Options declared in the directory:
 
@@ -77,7 +77,7 @@ Prices: $0.003 per school and $0.003 per run start; the first 10 schools of ever
 ## FAQ
 
 **Is every French school in the directory?**
-Yes for public and private schools under contract that are open: 63,233 primary schools, collèges, lycées and EREA on 28 November 2026. Schools that closed are flagged and excluded from the counts here.
+Yes for public and private schools that are open, with or without a state contract: 63,233 primary schools, collèges, lycées and EREA on 28 November 2026. Schools that closed are flagged and excluded from the counts here.
 
 **Does it give a direct contact for each school?**
 It gives the institutional phone number and e-mail of the establishment (63,021 of the 63,233 have an e-mail) and the website when there is one (10,918). It never names the head teacher or any staff member.

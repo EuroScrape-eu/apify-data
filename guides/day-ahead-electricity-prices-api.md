@@ -1,7 +1,7 @@
 ---
 lang: en
 title: Day-Ahead Electricity Prices API: Hourly EU Prices
-description: Day-ahead electricity prices for 40+ European zones as JSON: hourly or 15-minute prices, cheapest hours, negative prices. Pay per result, free summaries.
+description: Day-ahead electricity prices for 15 European zones as JSON: hourly or 15-minute prices, cheapest hours, negative prices. Pay per result, free summaries.
 ---
 # Day-ahead electricity prices API for Europe: hourly prices and the cheapest hours
 
