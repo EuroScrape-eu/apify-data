@@ -38,6 +38,18 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons : 257 ventes seulement dans le 33100 sur dix-huit mois.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 1 299 annonces, dont 23 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Code postal | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| 33000 (centre) | +9 % | +16 % | 5 208 €/m² (296 annonces) |
+| 33100 (rive droite) | +21 % | +20 % | 4 880 €/m² (289 annonces) |
+| 33200 (Caudéran) | +11 % | +16 % | 4 184 €/m² (165 annonces) |
+| 33300 (nord) | +6 % | +6 % | 4 085 €/m² (228 annonces) |
+| 33800 (sud) | +15 % | +16 % | 4 508 €/m² (298 annonces) |
+
 ## Ce que disent aussi les annonces
 
 - **Étiquette énergie** : sur les 759 annonces qui affichent une classe, 25 sont classées F ou G (3,3 %) et 148 A ou B (19,5 %) ; dans le 33300, un tiers des annonces notées sont A ou B (76 sur 226).

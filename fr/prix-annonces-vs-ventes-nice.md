@@ -35,6 +35,17 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons, large ici : au moins 2 200 ventes et 226 annonces anciennes par code postal.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 1 200 annonces, dont 94 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Code postal | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| 06000 | +20 % | +17 % | 6 124 €/m² (253 annonces) |
+| 06100 | +30 % | +32 % | 5 701 €/m² (292 annonces) |
+| 06200 | +25 % | +29 % | 6 220 €/m² (265 annonces) |
+| 06300 | +26 % | +36 % | 6 868 €/m² (296 annonces) |
+
 ## Le piège du neuf
 
 149 des 1 200 annonces lues sont des programmes neufs (12 %), dont 74 sur 300 dans le 06000. Si on les garde, l'écart y paraît de +26 % au lieu de +20 %. Le tableau compare donc les annonces hors programmes neufs aux ventes hors VEFA.

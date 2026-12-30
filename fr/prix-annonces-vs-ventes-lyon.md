@@ -40,6 +40,22 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons : 642 ventes seulement dans le 1er.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 2 700 annonces, dont 569 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Arrondissement | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| Lyon 1er | +6 % | +4 % | 5 000 €/m² (300 annonces) |
+| Lyon 2e | +11 % | +10 % | 5 509 €/m² (195 annonces) |
+| Lyon 3e | +8 % | +5 % | 4 669 €/m² (246 annonces) |
+| Lyon 4e | +3 % | +2 % | 4 935 €/m² (243 annonces) |
+| Lyon 5e | +16 % | +12 % | 4 150 €/m² (262 annonces) |
+| Lyon 6e | +1 % | +2 % | 5 534 €/m² (298 annonces) |
+| Lyon 7e | +12 % | +8 % | 4 828 €/m² (105 annonces) |
+| Lyon 8e | +4 % | +3 % | 4 053 €/m² (183 annonces) |
+| Lyon 9e | +1 % | 0 % | 3 726 €/m² (299 annonces) |
+
 ## Le piège du neuf
 
 498 des 2 700 annonces lues sont des programmes neufs, et presque toutes dans quatre arrondissements : 177 sur 300 dans le 7e, 119 dans le 8e, 69 dans le 2e et 58 dans le 3e. Un appartement neuf se vend plus cher au m² qu'un ancien. Si on les garde, le prix demandé médian monte à 5 741 €/m² dans le 7e et 5 066 €/m² dans le 8e, et l'écart avec les ventes paraît de +27 % dans les deux. Ancien contre ancien, il est de +12 % et +4 %. Le tableau compare donc les annonces hors programmes neufs aux ventes hors VEFA (ventes en l'état futur d'achèvement).

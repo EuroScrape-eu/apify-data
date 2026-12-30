@@ -35,6 +35,15 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons, large ici : au moins 1 726 ventes et 297 annonces anciennes par code postal.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 600 annonces, dont 4 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Code postal | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| 38000 | +2 % | +2 % | 2 859 €/m² (299 annonces) |
+| 38100 | +2 % | +2 % | 2 125 €/m² (297 annonces) |
+
 ## Ce que disent aussi les annonces
 
 - **Étiquette énergie** : sur les 576 annonces qui affichent une classe, 36 sont classées F ou G (6,2 %) et 30 A ou B (5,2 %).

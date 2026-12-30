@@ -101,6 +101,10 @@ On the right bank, listings ask as much as in the centre (4,913 against 4,914 â‚
 
 Nantes and Grenoble list existing flats at about the price they sell for. In Rennes, half the listings are new-build programmes (405 of 808). In Nice, every postcode asks at least a fifth more than buyers paid. In Marseille, the gap passes 40% in the northern arrondissements, where sales are the cheapest in the city, and new builds are more than a quarter of the listings.
 
+## One month later: 30 December 2026
+
+I read the listings again on 30 December 2026, same method and same DVF sales: 29,455 listings in the 23 cities, 4,375 new-build programmes set apart. The median gap across the 102 areas is +10.6%, against +11.5% a month earlier. In 74 of 102 areas the gap moved by three points or less, and the asking price passes the 95% chance threshold in only 5 areas, about what sampling alone would produce: no sign of a general rise or fall in one month. The figures above are those of 30 November; each city page gives both dates.
+
 ## What the gap is, and what it is not
 
 It is not only the negotiation margin. It also mixes:

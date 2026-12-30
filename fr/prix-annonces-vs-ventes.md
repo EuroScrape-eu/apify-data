@@ -40,6 +40,36 @@ Le 30 novembre 2026, nous avons comparé le prix au m² demandé dans **29 361
 
 À Nantes et à Grenoble, les annonces sont presque au prix des ventes. À Nice, chaque code postal demande au moins un cinquième de plus que ce que les acheteurs ont payé. Au Havre, dans le 76610, les annonces sont même sous les ventes (−17 %). À Marseille, l'écart dépasse 40 % dans les arrondissements du nord, où les ventes sont les moins chères de la ville.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même méthode, mêmes ventes DVF, nouvelle lecture des annonces : 29 455 annonces, dont 4 375 programmes neufs écartés. L'écart médian des 102 zones est de +10,6 %, contre +11,5 % un mois plus tôt. Dans 74 zones sur 102, il n'a pas bougé de plus de trois points, et le prix demandé ne dépasse le seuil de hasard (à 95 %) que dans 5 zones, à peu près ce que le tirage des annonces produirait seul. En un mois, rien ne montre donc une hausse ou une baisse générale des prix demandés.
+
+| Ville | Écarts le 30 novembre | Écarts le 30 décembre |
+|---|---|---|
+| [Grenoble](prix-annonces-vs-ventes-grenoble.md) | environ +2 % | environ +2 % |
+| [Nantes](prix-annonces-vs-ventes-nantes.md) | 0 % à +6 % | +2 % à +6 % |
+| [Saint-Étienne](prix-annonces-vs-ventes-saint-etienne.md) | +5 % à +6 % | +3 % à +7 % |
+| [Rouen](prix-annonces-vs-ventes-rouen.md) | +8 % à +12 % | +4 % à +13 % |
+| [Le Havre](prix-annonces-vs-ventes-le-havre.md) | −17 % à +12 % | −20 % à +12 % |
+| [Le Mans](prix-annonces-vs-ventes-le-mans.md) | +7 % à +12 % | +11 % à +17 % |
+| [Lille](prix-annonces-vs-ventes-lille.md) | +6 % à +13 % | +4 % à +16 % |
+| [Orléans](prix-annonces-vs-ventes-orleans.md) | +3 % à +13 % | +4 % à +11 % |
+| [Tours](prix-annonces-vs-ventes-tours.md) | +7 % à +13 % | +4 % à +12 % |
+| [Paris](prix-annonces-vs-ventes-paris.md) | +2 % à +15 % | +2 % à +20 % |
+| [Rennes](prix-annonces-vs-ventes-rennes.md) | +5 % à +15 % | +5 % à +10 % |
+| [Lyon](prix-annonces-vs-ventes-lyon.md) | +1 % à +16 % | 0 % à +12 % |
+| [Limoges](prix-annonces-vs-ventes-limoges.md) | +15 % à +16 % | environ +14 % |
+| [Clermont-Ferrand](prix-annonces-vs-ventes-clermont-ferrand.md) | +12 % à +18 % | +10 % à +18 % |
+| [Perpignan](prix-annonces-vs-ventes-perpignan.md) | +9 % à +19 % | +14 % à +26 % |
+| [Nîmes](prix-annonces-vs-ventes-nimes.md) | +4 % à +21 % | +2 % à +23 % |
+| [Bordeaux](prix-annonces-vs-ventes-bordeaux.md) | +6 % à +21 % | +6 % à +20 % |
+| [Toulon](prix-annonces-vs-ventes-toulon.md) | +13 % à +21 % | +10 % à +21 % |
+| [Amiens](prix-annonces-vs-ventes-amiens.md) | +10 % à +27 % | +10 % à +27 % |
+| [Montpellier](prix-annonces-vs-ventes-montpellier.md) | +7 % à +27 % | +6 % à +24 % |
+| [Nice](prix-annonces-vs-ventes-nice.md) | +20 % à +30 % | +17 % à +36 % |
+| [Toulouse](prix-annonces-vs-ventes-toulouse.md) | +12 % à +39 % | +9 % à +51 % |
+| [Marseille](prix-annonces-vs-ventes-marseille.md) | +4 % à +56 % | +3 % à +55 % |
+
 ## Le piège du neuf
 
 Les programmes neufs se vendent plus cher au m² que l'ancien, et ils sont nombreux dans certaines annonces : 177 sur 300 dans le 7e arrondissement de Lyon, 247 sur 300 dans le 15e de Marseille, 405 sur 808 à Rennes. Les garder fait croire à un écart de +27 % dans le 7e de Lyon (+12 % ancien contre ancien) et de +172 % dans le 15e de Marseille. Toutes les pages comparent donc l'ancien à l'ancien.

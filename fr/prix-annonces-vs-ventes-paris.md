@@ -51,6 +51,33 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons : 502 ventes seulement dans le 1er.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 6 000 annonces, dont 172 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Arrondissement | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| Paris 1er | +15 % | +14 % | 13 783 €/m² (296 annonces) |
+| Paris 2e | +9 % | +8 % | 12 042 €/m² (300 annonces) |
+| Paris 3e | +6 % | +8 % | 12 743 €/m² (300 annonces) |
+| Paris 4e | +3 % | +5 % | 13 333 €/m² (300 annonces) |
+| Paris 5e | +13 % | +15 % | 13 503 €/m² (300 annonces) |
+| Paris 6e | +6 % | +4 % | 14 907 €/m² (300 annonces) |
+| Paris 7e | +8 % | +7 % | 14 975 €/m² (300 annonces) |
+| Paris 8e | +9 % | +12 % | 13 400 €/m² (300 annonces) |
+| Paris 9e | +6 % | +8 % | 11 652 €/m² (298 annonces) |
+| Paris 10e | +9 % | +5 % | 9 681 €/m² (300 annonces) |
+| Paris 11e | +4 % | +3 % | 10 228 €/m² (298 annonces) |
+| Paris 12e | +5 % | +3 % | 9 311 €/m² (299 annonces) |
+| Paris 13e | +6 % | +2 % | 8 801 €/m² (257 annonces) |
+| Paris 14e | +4 % | +5 % | 9 900 €/m² (263 annonces) |
+| Paris 15e | +2 % | +7 % | 10 126 €/m² (285 annonces) |
+| Paris 16e | +13 % | +13 % | 12 250 €/m² (291 annonces) |
+| Paris 17e | +14 % | +20 % | 12 048 €/m² (300 annonces) |
+| Paris 18e | +6 % | +7 % | 9 453 €/m² (270 annonces) |
+| Paris 19e | +3 % | +3 % | 8 321 €/m² (298 annonces) |
+| Paris 20e | +6 % | +5 % | 8 793 €/m² (273 annonces) |
+
 ## Ce que disent aussi les annonces
 
 - **Étiquette énergie** : sur les 5 293 annonces qui affichent une classe, 904 sont classées F ou G (17,1 %) et 71 A ou B (1,3 %) ; dans le 4e, 80 annonces notées sur 286 sont F ou G (28 %), dans le 9e, 25 sur 283 (8,8 %).

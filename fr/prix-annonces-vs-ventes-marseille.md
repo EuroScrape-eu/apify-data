@@ -47,6 +47,29 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons : 53 annonces anciennes seulement dans le 15e et 56 dans le 16e, où les annonces sont surtout du neuf ; 156 ventes dans le 16e.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 4 800 annonces, dont 1 152 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Arrondissement | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| Marseille 1er | +15 % | +13 % | 3 544 €/m² (300 annonces) |
+| Marseille 2e | +11 % | +11 % | 3 562 €/m² (295 annonces) |
+| Marseille 3e | +41 % | +42 % | 2 433 €/m² (299 annonces) |
+| Marseille 4e | +14 % | +20 % | 3 492 €/m² (284 annonces) |
+| Marseille 5e | +9 % | +10 % | 3 784 €/m² (284 annonces) |
+| Marseille 6e | +7 % | +7 % | 4 211 €/m² (300 annonces) |
+| Marseille 7e | +4 % | +3 % | 5 192 €/m² (299 annonces) |
+| Marseille 8e | +24 % | +23 % | 5 244 €/m² (209 annonces) |
+| Marseille 9e | +17 % | +19 % | 3 750 €/m² (202 annonces) |
+| Marseille 10e | +18 % | +24 % | 3 287 €/m² (202 annonces) |
+| Marseille 11e | +42 % | +41 % | 3 786 €/m² (188 annonces) |
+| Marseille 12e | +18 % | +18 % | 3 966 €/m² (237 annonces) |
+| Marseille 13e | +24 % | +21 % | 3 096 €/m² (220 annonces) |
+| Marseille 14e | +45 % | +42 % | 2 170 €/m² (204 annonces) |
+| Marseille 15e | +56 % | +55 % | 2 107 €/m² (71 annonces) |
+| Marseille 16e | +20 % | +18 % | 3 689 €/m² (54 annonces) |
+
 ## Le piège du neuf
 
 1 264 des 4 800 annonces lues sont des programmes neufs, plus d'une sur quatre, et jusqu'à 247 sur 300 dans le 15e et 244 sur 300 dans le 16e. Si on les garde, l'écart avec les ventes paraît de +172 % dans le 15e et de +111 % dans le 14e. Le tableau compare donc les annonces hors programmes neufs aux ventes hors VEFA. Dans le 15e et le 16e, il ne reste alors que 53 et 56 annonces anciennes : ces deux lignes sont à lire avec prudence.

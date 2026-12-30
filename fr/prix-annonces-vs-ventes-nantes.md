@@ -35,6 +35,17 @@ Cet écart ne mesure pas que la marge de négociation. Il mêle aussi :
 - le temps : des ventes de 2025 et du premier semestre 2026 face à des annonces de fin novembre 2026 ;
 - la taille des échantillons : 762 ventes et 224 annonces anciennes seulement dans le 44200.
 
+## Un mois plus tard, le 30 décembre 2026
+
+Même lecture, un mois après : 1 200 annonces, dont 272 programmes neufs écartés, face aux mêmes ventes DVF. Les annonces lues sont les plus récentes, 300 au plus par zone : ce ne sont pas toutes les mêmes qu'en novembre, et une différence de quelques points entre les deux dates ne prouve ni une hausse ni une baisse.
+
+| Code postal | Écart le 30 novembre | Écart le 30 décembre | Prix demandé médian le 30 décembre |
+|---|---|---|---|
+| 44000 | 0 % | +4 % | 3 851 €/m² (212 annonces) |
+| 44100 | +3 % | +2 % | 3 449 €/m² (298 annonces) |
+| 44200 | +5 % | +6 % | 3 361 €/m² (211 annonces) |
+| 44300 | +6 % | +3 % | 3 149 €/m² (207 annonces) |
+
 ## Le piège du neuf
 
 163 des 1 175 annonces lues sont des programmes neufs (14 %), dont 55 sur 300 dans le 44000. Si on les garde, l'écart y paraît de +4 % au lieu de 0 %. Le tableau compare donc les annonces hors programmes neufs aux ventes hors VEFA.
